@@ -310,7 +310,7 @@ Un celular usa un **sistema en un chip** (SoC) que junta CPU, GPU, procesador de
 NVIDIA intentó entrar al mercado de celulares con sus chips Tegra entre 2010 y 2014, pero se retiró (lección 4.7). Sin embargo, un Tegra terminó en la consola Nintendo Switch.
 ## Consolas
 Las consolas usan chips hechos a la medida:
-- **PlayStation 5** y **Xbox Series X|S**: chips diseñados por **AMD** que juntan CPU Zen 2 y GPU Radeon RDNA 2, con memoria GDDR6 compartida.
+- **PlayStation 5** y **Xbox Series X y S**: chips diseñados por **AMD** que juntan CPU Zen 2 y GPU Radeon RDNA 2, con memoria GDDR6 compartida.
 - **Nintendo Switch** (2017): chip **NVIDIA Tegra X1**. **Nintendo Switch 2** (2025): un chip a la medida de NVIDIA con GPU de arquitectura Ampere y soporte para DLSS (lección 16.7).
 ## Laptops gamer
 Las laptops para juegos llevan una GPU dedicada soldada (por ejemplo, una «GeForce RTX 5070 Laptop GPU»), además de la integrada del procesador. Un sistema llamado Optimus (en NVIDIA) o de conmutación decide cuál usar: la integrada para navegar y ahorrar batería, la dedicada para jugar. Ojo: una GPU de laptop con el mismo nombre que una de escritorio **rinde menos**, porque tiene un límite de energía mucho menor (lección 16.3).
