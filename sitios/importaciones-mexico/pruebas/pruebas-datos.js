@@ -25,7 +25,7 @@ Object.keys(T).forEach(k => { const t = T[k]; if (!t.fuente || !t.estado || !t.t
 const G = W.GLOSARIO || [], nombres = new Set();
 G.forEach(g => { const n = g[0].toLowerCase(); if (nombres.has(n)) e("Término repetido en el glosario: " + g[0]); nombres.add(n); if (!g[1] || g[1].length < 20) e("Definición muy corta: " + g[0]); if (g[2] && !C.leccion(g[2])) e("Glosario «" + g[0] + "» apunta a una lección inexistente: " + g[2]); });
 // Lecciones
-const SENSIBLES = /(16 %|8 al millar|33\.5 %|\$350|461\.61|500 (USD|dólares)|1,463 fracciones|tasa global)/;
+const SENSIBLES = /(16 %|8 al millar|33\.5 %|\$350|461\.61|(?<![\d,])500 (USD|dólares)|1,463 fracciones|tasa global)/;
 let conTexto = 0, palabras = [], preguntas = 0, faltan = [];
 C.lecciones.forEach(l => {
   const d = F.leccion(l.id);
