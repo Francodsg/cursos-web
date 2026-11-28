@@ -82,7 +82,7 @@ a.tarjeta{display:block;text-decoration:none;color:var(--txt)} a.tarjeta:hover{b
 .verifica ul{margin:6px 0;padding-left:20px}
 .legal{background:var(--panel2);border:1px dashed var(--borde);padding:10px 14px;border-radius:10px;font-size:.95rem}
 .estimado{font-size:.85rem;color:var(--suave);font-style:italic}
-.tasa{border-bottom:1px dotted var(--aviso-borde);white-space:nowrap}
+.tasa{border-bottom:1px dotted var(--aviso-borde)}
 .tabla{overflow-x:auto;margin:10px 0;max-width:100%}
 table{border-collapse:collapse;width:100%;font-size:.94rem}
 th,td{border:1px solid var(--borde);padding:6px 8px;text-align:left;vertical-align:top}
