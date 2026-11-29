@@ -283,7 +283,7 @@
 ["Garantía", "", "Compromiso del fabricante o la tienda de reparar o cambiar un producto con fallas durante cierto tiempo.", 18],
 ["Game Ready", "", "Controladores de NVIDIA optimizados para juegos nuevos el día de su lanzamiento; los Studio se enfocan en estabilidad para programas creativos.", 19],
 ["Instalación limpia", "", "Instalar un controlador borrando primero la versión anterior y su configuración, por ejemplo con DDU.", 19],
-["Código abierto", "open source", "Software cuyo código se puede leer, modificar y compartir libremente.", 19],
+["Código abierto", "", "Software cuyo código se puede leer, modificar y compartir libremente.", 19],
 ["Motor de juego", "", "Programa con herramientas para crear videojuegos (gráficos, física, sonido), como Unreal Engine, Unity o Godot.", 20],
 ["ROCm", "", "Plataforma de software de código abierto de AMD para programar sus GPU, alternativa a CUDA.", 21],
 ["NVIDIA Reflex", "Reflex", "Tecnología de NVIDIA que reduce la latencia entre el clic del jugador y la imagen en pantalla.", 22],

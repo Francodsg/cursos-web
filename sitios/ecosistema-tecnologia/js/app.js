@@ -301,6 +301,7 @@
     var f = document.getElementById("searchform"), inp = document.getElementById("q"), sug = document.getElementById("sugerencias"), sel = -1;
     inp.placeholder = T.buscarPh;
     function cerrar() { sug.hidden = true; sel = -1; inp.setAttribute("aria-expanded", "false"); }
+    g.addEventListener("hashchange", cerrar);
     inp.addEventListener("input", function () {
       indice();
       var res = inp.value.trim().length >= 2 ? g.BUSCADOR.buscar(inp.value).slice(0, 8) : [];
