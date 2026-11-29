@@ -122,7 +122,11 @@ Ninguna categoría es «mejor»: cada una tiene riesgos distintos. Saber en cuá
 1. ¿Qué **serie** estoy comprando y qué derechos tiene?
 2. ¿Es una acción local o del **SIC** (y por lo tanto con riesgo cambiario)?
 3. ¿Es una empresa **líquida**? Algunas series se negocian muy poco.
-4. ¿En qué **sector** está y qué tan cíclica es?`,
+4. ¿En qué **sector** está y qué tan cíclica es?
+
+## Un ejemplo de lectura de claves
+
+Si en tu app ves una clave como «EMPRESA B», la letra final indica la serie. Si la misma empresa aparece también como «EMPRESA L», son dos series distintas de la misma compañía, con precios y liquidez que pueden diferir. Normalmente la serie más negociada es la que conviene revisar primero, porque tiene un diferencial más pequeño entre compra y venta.`,
   clave: "Las acciones pueden ser **comunes** (con voto) o **preferentes** (preferencia económica y voto limitado). En México se dividen en **series** (A, B, L, O…) cuyo significado define cada empresa; los **CPO** agrupan acciones en un fideicomiso. Los **ADR** son empresas extranjeras en EE. UU.; el **SIC** lista acciones extranjeras en México, en pesos.",
   mx: "En el SIC de la BMV y BIVA puedes comprar en pesos acciones y ETFs de otros mercados. Sus dividendos y ganancias tienen reglas fiscales propias (lección 6.7). Revisa en el sitio de la bolsa qué valores están listados en el SIC y qué serie de una empresa mexicana es la más negociada. {{v:2026|bmv}}",
   ej: { p: "Un ADR de una empresa mexicana cotiza en Nueva York a 25 dólares y representa 10 acciones serie L. El tipo de cambio es de 18 pesos por dólar. ¿A qué precio en pesos debería cotizar aproximadamente cada acción L en la BMV?",
@@ -196,7 +200,15 @@ Además, las empresas que cotizan deben tener un **consejo de administración** 
 
 ## Por qué importa el control
 
-Muchas empresas mexicanas tienen un **accionista de control** (frecuentemente una familia) que decide la mayoría de las votaciones. Esto puede ser bueno, porque da visión de largo plazo y estabilidad, o malo, si el accionista de control toma decisiones que lo benefician a él más que a los minoritarios. Como inversionista minoritario, conviene revisar en el informe anual quién controla la empresa, cuántos consejeros independientes hay y qué operaciones hace con partes relacionadas. Lo verás en la lección 8.6.`,
+Muchas empresas mexicanas tienen un **accionista de control** (frecuentemente una familia) que decide la mayoría de las votaciones. Esto puede ser bueno, porque da visión de largo plazo y estabilidad, o malo, si el accionista de control toma decisiones que lo benefician a él más que a los minoritarios. Como inversionista minoritario, conviene revisar en el informe anual quién controla la empresa, cuántos consejeros independientes hay y qué operaciones hace con partes relacionadas. Lo verás en la lección 8.6.
+
+## Ejemplo de calendario de un dividendo
+
+Cuando la asamblea aprueba un dividendo, se publican varias fechas: la de **decreto** (cuando se aprueba), la fecha **ex-dividendo** (desde la cual quien compra ya no recibe ese pago) y la fecha de **pago**. Si Diego vende sus acciones un día antes de la fecha ex-dividendo, no recibirá el pago; si las vende el mismo día ex-dividendo o después, sí lo recibirá. Lo verás con números en la lección 6.2.
+
+## Cómo votar siendo pequeño
+
+En la práctica, si quieres ejercer tu voto debes pedir a tu casa de bolsa la constancia de tus acciones antes de la fecha que indique la convocatoria y presentarla para registrarte en la asamblea, o dar un poder a otra persona. Muchas veces el trámite es más complicado que el beneficio para un inversionista pequeño, pero conocer el proceso es parte de entender que eres socio.`,
   clave: "El accionista tiene **derechos económicos** (dividendos que decrete la asamblea, participación en una venta o liquidación, preferencia en emisiones) y **corporativos** (votar en la **asamblea**, recibir información igual que todos, y derechos de minoría si reúne cierto porcentaje). No puede dar órdenes ni exigir que le devuelvan su dinero: para salir, vende en la bolsa.",
   mx: "La **Ley del Mercado de Valores** exige a las S.A.B. un consejo de administración con consejeros independientes, comité de auditoría y de prácticas societarias, y publicar eventos relevantes. Las convocatorias a asambleas y los reportes se publican en los sitios de la **BMV** y **BIVA**. {{v:2026|dof}}",
   ej: { p: "Tortas del Bajío (ficticia) tiene 800 millones de acciones. La familia fundadora tiene 420 millones, una Afore 40 millones, otros fondos 200 millones y el público 140 millones. En una votación, la familia vota a favor y todos los demás en contra.",
@@ -271,7 +283,15 @@ No. Es cierto que, en promedio, muchas OPI suben el primer día porque los coloc
 
 ## Otras formas de cotizar
 
-Además de la OPI tradicional, una empresa puede listarse directamente sin vender acciones nuevas (listado directo), mediante una fusión con una empresa que ya cotiza o, en el caso de empresas extranjeras, listando sus acciones en el SIC. En México también existen emisiones de **capital de desarrollo** (CKD) y certificados de proyectos de inversión (CERPI), dirigidos principalmente a inversionistas institucionales.`,
+Además de la OPI tradicional, una empresa puede listarse directamente sin vender acciones nuevas (listado directo), mediante una fusión con una empresa que ya cotiza o, en el caso de empresas extranjeras, listando sus acciones en el SIC. En México también existen emisiones de **capital de desarrollo** (CKD) y certificados de proyectos de inversión (CERPI), dirigidos principalmente a inversionistas institucionales.
+
+## OPI en México y en Estados Unidos
+
+En los últimos años, la mayoría de las OPI del mundo se han hecho en bolsas de Estados Unidos, China y Hong Kong, India y Arabia Saudita, mientras que en México ha habido pocas. Algunas empresas mexicanas grandes han preferido listarse directamente en Nueva York o mantenerse privadas. Para el inversionista mexicano esto significa que muchas de las empresas «nuevas» que se ofrecen en bolsa son extranjeras y se compran a través del SIC después de su salida al mercado, no en la colocación.
+
+## La emoción de lo nuevo
+
+Las OPI suelen venir acompañadas de mucha publicidad y cobertura en medios. Esa atención genera la sensación de que hay que «entrar antes de que suba». Recuerda que el precio de colocación lo fijan vendedores bien informados que eligen el momento, y que tú tendrás menos información que ellos.`,
   clave: "En una **OPI** la empresa vende acciones al público por primera vez y empieza a **cotizar**. Puede ser **primaria** (la empresa recibe el dinero) o **secundaria** (los socios venden). Requiere **prospecto** autorizado por la **CNBV**, colocadores y construcción del libro. Las OPI **no** suben siempre y, en promedio, no han superado al mercado en los años siguientes.",
   mx: "En México, una OPI requiere la autorización de la **CNBV** para la oferta pública, el listado en la **BMV** o **BIVA** y la participación de intermediarios colocadores. Los prospectos y avisos de oferta se publican en los sitios de las bolsas. En los últimos años ha habido pocas OPI de acciones en México. {{v:2026|cnbv}}",
   ej: { p: "Una empresa coloca 50 millones de acciones a $25 en su OPI: 30 millones son nuevas (primaria) y 20 millones las venden los fundadores (secundaria). Los costos de la emisión son 4 % del total. El primer día la acción cierra en $27.",
@@ -424,7 +444,11 @@ Los bonos suelen ser menos riesgosos que las acciones, pero **no están libres d
 
 ## Bonos contra acciones en una frase
 
-Con una acción eres **dueño** y tu ganancia depende de cómo le vaya a la empresa; con un bono eres **prestamista** y tu ganancia está pactada, siempre que el emisor pague. Por eso, en una cartera, los bonos de buena calidad suelen servir para dar estabilidad y las acciones para buscar crecimiento a largo plazo.`,
+Con una acción eres **dueño** y tu ganancia depende de cómo le vaya a la empresa; con un bono eres **prestamista** y tu ganancia está pactada, siempre que el emisor pague. Por eso, en una cartera, los bonos de buena calidad suelen servir para dar estabilidad y las acciones para buscar crecimiento a largo plazo.
+
+## Comparar un bono con un depósito
+
+Un pagaré bancario también es un préstamo (al banco) y paga intereses, pero no se negocia en un mercado y, dentro de un límite, lo protege el IPAB. Un bono se negocia en la bolsa o fuera de ella, su precio cambia día a día y no tiene protección del IPAB. A cambio, los bonos ofrecen más variedad de plazos y emisores y, en el caso del gobierno, un riesgo de crédito muy bajo.`,
   clave: "Un **bono** es un préstamo dividido en títulos: el emisor paga **cupones** (intereses) sobre el **valor nominal** y lo devuelve al **vencimiento**. Hay bonos con cupón y **cupón cero** (se compran con descuento, como los CETES); de tasa **fija**, **variable** o **real**. Riesgos: **crédito, tasa de interés, inflación, liquidez, reinversión** y **tipo de cambio**.",
   mx: "Las empresas mexicanas suelen emitir deuda como **certificados bursátiles** en la BMV o BIVA. El Gobierno Federal emite **CETES, Bonos M, Udibonos y Bondes**, que puedes comprar con una casa de bolsa, un banco o directamente en **Cetesdirecto**. Los intereses pagan ISR (lección 6.7). {{v:2026|cetesdirecto}}",
   ej: { p: "Un bono tiene valor nominal de $100, cupón de 9 % anual pagado cada seis meses y vence en 2 años. Diego compra 50 títulos a $100.",
@@ -595,7 +619,15 @@ Si una empresa incumple, entra en un proceso de **reestructura** o de **concurso
 
 ## Cómo invierte una persona común en bonos corporativos
 
-Comprar bonos corporativos individuales suele requerir montos altos y conocimiento. La forma más común para una persona es un **fondo de inversión de deuda corporativa** o un **ETF de bonos**, que reparte el riesgo entre muchos emisores. Así, si uno no paga, el daño se diluye.`,
+Comprar bonos corporativos individuales suele requerir montos altos y conocimiento. La forma más común para una persona es un **fondo de inversión de deuda corporativa** o un **ETF de bonos**, que reparte el riesgo entre muchos emisores. Así, si uno no paga, el daño se diluye.
+
+## Una regla práctica
+
+Si un bono rinde varios puntos más que bonos parecidos del mismo plazo y calificación, pregúntate qué sabe el mercado que tú no sabes. Muchas veces la respuesta está en el último reporte trimestral de la empresa, en un evento relevante reciente o en una nota de la calificadora. Rendimiento alto y riesgo alto casi siempre viajan juntos.
+
+## Deuda corporativa en dólares
+
+Algunas empresas mexicanas emiten bonos en dólares en mercados internacionales. Para un inversionista que gasta en pesos, esos bonos agregan riesgo cambiario: si el peso se fortalece, el valor en pesos de los cupones y del principal baja. Y para la empresa emisora, si sus ingresos son en pesos y su deuda en dólares, una devaluación encarece su deuda, lo que aumenta el riesgo de crédito.`,
   clave: "Los **bonos corporativos** pagan una **sobretasa** sobre los del gobierno por su mayor **riesgo de crédito**. Las **calificadoras** (S&P, Moody's, Fitch, HR Ratings) los califican de AAA a D: **grado de inversión** (BBB− o mejor) y **grado especulativo** (BB+ o peor). Las calificaciones son opiniones útiles, no garantías.",
   mx: "Las empresas mexicanas emiten **certificados bursátiles** en la BMV y BIVA, con calificaciones en **escala nacional** (por ejemplo «mxAAA» o «AAA(mex)»). Las calificadoras que operan en México están autorizadas por la CNBV. Una persona suele invertir en deuda corporativa a través de **fondos de inversión de deuda**. {{v:2026|cnbv}}",
   ej: { p: "Un bono del gobierno a 3 años rinde 9 % y uno de Aerolíneas Colibrí (ficticia), calificado BB, rinde 14 %. Diego invierte $10,000 por 3 años. Compara dos escenarios para el bono corporativo: la empresa paga todo, o quiebra al final del año 2 y se recupera el 40 % del principal.",
