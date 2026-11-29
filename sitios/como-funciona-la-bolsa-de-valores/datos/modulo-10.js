@@ -265,5 +265,296 @@ El MACD es una herramienta útil para **visualizar** el impulso de la tendencia 
     { t: "num", p: "EMA(12) = 103.5 y EMA(26) = 101.0. ¿Valor del MACD?", r: 2.5, u: "", tol: 0.001, e: "103.5 − 101.0 = 2.5." }
   ],
   res: ["MACD = EMA(12) − EMA(26); señal = EMA(9) del MACD.", "El histograma muestra la distancia entre ambas líneas.", "Los cruces se leen como cambios de impulso.", "Tiene retraso y señales falsas en mercados laterales.", "Usarlo con RSI no siempre agrega información."],
-  g: ["macd", "media-movil-exponencial", "cruce-dorado", "sobreajuste"], h: ["S5"] }
-], []);
+  g: ["macd", "media-movil-exponencial", "cruce-dorado", "sobreajuste"], h: ["S5"] },
+{ n: "10.5", t: "Bandas de Bollinger", min: 35,
+  sit: "Diego activa en el simulador unas líneas punteadas que rodean el precio y se ensanchan y estrechan. Cuando el precio toca la banda de arriba, piensa: «está caro, hay que vender». ¿Es correcto?",
+  obj: ["Explicar cómo se construyen las Bandas de Bollinger.", "Interpretar la anchura de las bandas como medida de volatilidad.", "Evitar la interpretación simplista de «tocar la banda»."],
+  exp: `## Cómo se construyen
+
+Las **Bandas de Bollinger**, creadas por John Bollinger en los años ochenta, tienen tres líneas:
+
+- **Banda media**: media móvil simple de 20 periodos.
+- **Banda superior**: banda media + 2 desviaciones estándar de los precios de esos 20 periodos.
+- **Banda inferior**: banda media − 2 desviaciones estándar.
+
+Como la desviación estándar mide la dispersión (lección 5.3), las bandas se **ensanchan** cuando la volatilidad sube y se **estrechan** cuando baja.
+
+## Un ejemplo
+
+Si la media de 20 días es $50 y la desviación estándar de esos 20 cierres es $1.50:
+
+- Banda superior: 50 + 2 × 1.50 = **$53**.
+- Banda inferior: 50 − 2 × 1.50 = **$47**.
+
+Si al mes siguiente la volatilidad baja y la desviación es $0.80, las bandas quedan en $51.60 y $48.40 (más estrechas).
+
+## Lecturas tradicionales
+
+1. **Extremos relativos**: un precio cerca de la banda superior está alto **respecto a su promedio reciente**; cerca de la inferior, bajo. En una distribución normal, cerca del 95 % de los datos caería entre ±2 desviaciones, pero los precios no son normales y salen de las bandas con frecuencia.
+2. **El «apretón»** (*squeeze*): bandas muy estrechas indican baja volatilidad. Muchos practicantes lo leen como antesala de un movimiento fuerte, aunque no dice en qué dirección.
+3. **Caminar por la banda**: en tendencias fuertes, el precio puede «caminar» pegado a la banda superior (o inferior) durante semanas.
+
+## Por qué «toca la banda, vendo» es un error
+
+Tocar la banda superior significa que el precio subió más de lo habitual **en relación con su volatilidad reciente**. En un rango lateral, eso puede anticipar un regreso a la media. Pero en una **tendencia fuerte**, el precio puede seguir tocando la banda superior una y otra vez mientras sube. El propio John Bollinger ha insistido en que tocar una banda **no es una señal** por sí misma, y recomienda combinar las bandas con otros indicadores y con el contexto.
+
+## Para qué sirven de verdad
+
+- **Medir la volatilidad** de forma visual: si las bandas se ensanchan mucho, el mercado está nervioso; si se estrechan, está tranquilo.
+- **Ubicar el precio** respecto a su rango reciente.
+- **Ajustar stops** según la volatilidad: en periodos de bandas anchas, un stop muy cercano será activado por el ruido.
+
+## En el simulador
+
+En el simulador **S5** activa «Bollinger» y observa: en tramos laterales, el precio va y viene entre las bandas; en tramos con tendencia, se pega a una de ellas. Las bandas se ensanchan después de movimientos bruscos.
+
+## Para Diego
+
+Las bandas no le dicen a Diego si su ETF está «caro» o «barato» en un sentido fundamental: solo le dicen si el precio está alto o bajo respecto a sus últimas cuatro semanas. Para decidir si una inversión vale la pena, necesita el análisis fundamental y su plan. Las bandas pueden, como mucho, ayudarle a no comprar en el pico de un movimiento muy brusco.`,
+  clave: "Las **Bandas de Bollinger** son una media de 20 periodos ± 2 desviaciones estándar. Se **ensanchan** con más volatilidad y se **estrechan** con menos. Un precio cerca de una banda está alto o bajo **respecto a su rango reciente**; en tendencias fuertes puede «caminar» por la banda. Tocar una banda **no es una señal** por sí misma.",
+  mx: "Las Bandas de Bollinger están disponibles en las plataformas de las casas de bolsa en México. Son útiles para ver cuándo una emisora o un índice entra en periodos de alta volatilidad, por ejemplo alrededor de decisiones de Banxico o publicaciones de resultados.",
+  ej: { p: "La media de 20 días de una acción es $80 y la desviación estándar de esos 20 cierres es $2.50. Hoy cierra en $86.",
+    pasos: ["Banda superior: 80 + 2 × 2.50 = $85.", "Banda inferior: 80 − 2 × 2.50 = $75.", "El cierre de $86 está por encima de la banda superior.", "Lectura: subió más de lo habitual respecto a su volatilidad reciente; en una tendencia fuerte puede seguir así, en un rango podría regresar hacia $80."],
+    r: "Bandas en $75–$85 y precio en $86: movimiento fuerte, no una orden automática de venta." },
+  real: { t: "John Bollinger desarrolló las bandas que llevan su nombre en la década de 1980 y publicó «Bollinger on Bollinger Bands» (2001), donde advierte que tocar una banda no constituye por sí mismo una señal de compra o venta.", f: "Bollinger, J. (2001). «Bollinger on Bollinger Bands»", u: "", v: "2001" },
+  err: ["Vender automáticamente al tocar la banda superior.", "Comprar automáticamente al tocar la inferior en plena caída.", "Ignorar que las bandas cambian con la volatilidad.", "Creer que las bandas miden el valor de la empresa."],
+  act: { p: "Calcula las bandas para una media de $40 con desviación estándar de $1.20 y luego con $3.00. ¿Qué te dice el cambio?", s: "Con $1.20: $37.60–$42.40. Con $3.00: $34–$46. Las bandas se ensancharon mucho: la volatilidad aumentó y los movimientos normales ahora son más amplios." },
+  q: [
+    ["¿Cómo se calcula la banda superior de Bollinger estándar?", ["Media de 20 + 2 desviaciones estándar", "Máximo de 20 días", "Media de 200 días", "Precio × 2"], 0, "Media ± 2 desviaciones."],
+    ["Bandas que se estrechan indican…", ["Baja volatilidad", "Alta volatilidad", "Un dividendo", "Más deuda"], 0, "El rango de precios se reduce."],
+    ["Tocar la banda superior es una señal segura de venta.", ["Verdadero", "Falso"], 1, "En tendencias fuertes el precio puede caminar por la banda."],
+    ["¿Qué mide la anchura de las bandas?", ["La volatilidad reciente", "El valor de la empresa", "El volumen", "El PER"], 0, "Se basa en la desviación estándar."],
+    { t: "num", p: "Media de 20 días $60 y desviación estándar $2. ¿Banda inferior?", r: 56, u: "$", tol: 0.001, e: "60 − 2 × 2 = $56." }
+  ],
+  res: ["Bandas: media de 20 ± 2 desviaciones estándar.", "Se ensanchan y estrechan con la volatilidad.", "Ubican el precio respecto a su rango reciente.", "En tendencias fuertes, el precio camina por la banda.", "Tocar una banda no es una señal por sí sola."],
+  g: ["bollinger", "desviacion-estandar", "volatilidad", "media-movil"], h: ["S5", "C11"] },
+
+{ n: "10.6", t: "Indicadores de volumen", min: 30,
+  sit: "Diego aprendió que el volumen confirma o contradice los movimientos del precio. Ahora ve un indicador llamado OBV que sube y baja en una línea. ¿Cómo se calcula y qué agrega?",
+  obj: ["Calcular el OBV (volumen en balance).", "Interpretar el volumen promedio y el volumen relativo.", "Reconocer los límites de los indicadores de volumen."],
+  exp: `## Volumen en una línea
+
+Mirar las barras de volumen día por día puede ser confuso. Los **indicadores de volumen** intentan resumir la relación entre precio y volumen en una línea o un número.
+
+## OBV: volumen en balance
+
+El **OBV** (*on balance volume*), propuesto por Joseph Granville en 1963, es un total acumulado:
+
+- Si el precio **sube** respecto al día anterior, se **suma** el volumen del día.
+- Si **baja**, se **resta**.
+- Si no cambia, el OBV no cambia.
+
+Ejemplo:
+
+| Día | Cierre | Volumen | OBV |
+|---|---|---|---|
+| 1 | $50.00 | — | 0 |
+| 2 | $50.80 (sube) | 120,000 | +120,000 |
+| 3 | $50.40 (baja) | 60,000 | +60,000 |
+| 4 | $51.20 (sube) | 150,000 | +210,000 |
+| 5 | $51.00 (baja) | 40,000 | +170,000 |
+
+El valor absoluto del OBV no importa; importa su **dirección**:
+
+- **OBV que sube junto con el precio**: el volumen «acompaña» la subida.
+- **Precio que sube con OBV plano o que baja**: la subida tiene poco respaldo de volumen (una forma de divergencia).
+- **OBV que sube antes que el precio**: algunos lo interpretan como acumulación (compradores entrando sin mover mucho el precio todavía).
+
+## Volumen promedio y volumen relativo
+
+Indicadores más sencillos y muy útiles:
+
+- **Volumen promedio** (por ejemplo, de 20 o 50 días): la referencia de lo «normal».
+- **Volumen relativo** = volumen de hoy ÷ volumen promedio. Un volumen relativo de 3 significa que hoy se negoció el triple de lo normal. Es una forma rápida de detectar días especiales (noticias, rupturas, pánicos).
+
+## Otros indicadores
+
+Existen muchos más (acumulación/distribución, flujo de dinero, precio promedio ponderado por volumen o VWAP). El **VWAP** (*volume weighted average price*), por ejemplo, es el precio promedio del día ponderado por el volumen; lo usan instituciones para evaluar si compraron bien o mal respecto al promedio del día.
+
+## Límites
+
+- El OBV trata igual un día que subió 0.1 % y uno que subió 8 %: solo mira la dirección.
+- Un solo día de volumen enorme (por ejemplo, por un cambio de índice) puede distorsionar el indicador por mucho tiempo.
+- En valores poco líquidos, los indicadores de volumen son poco confiables.
+- Como todo indicador técnico, describe el pasado; no predice con certeza.
+
+## Para el inversionista de largo plazo
+
+Lo más útil del volumen para Diego es práctico: saber si una acción o ETF es **líquido** (volumen promedio), y detectar días anormales (volumen relativo alto) que merecen buscar la noticia. Los indicadores más elaborados son herramientas de quienes operan con más frecuencia.`,
+  clave: "El **OBV** suma el volumen de los días de subida y resta el de los días de bajada; importa su **dirección**: si acompaña al precio o diverge. El **volumen relativo** (hoy ÷ promedio) detecta días anormales. El **VWAP** es el precio promedio ponderado por volumen. Son indicadores descriptivos, poco confiables en valores ilíquidos.",
+  mx: "En la BMV y BIVA puedes ver el volumen y el importe negociado de cada emisora. Muchas plataformas mexicanas calculan el VWAP y el volumen promedio; úsalos para saber si un día es normal o excepcional antes de operar.",
+  ej: { p: "Cierres y volúmenes: Día 1 $20.00; Día 2 $20.40 (200,000); Día 3 $20.20 (80,000); Día 4 $20.60 (150,000); Día 5 $20.80 (50,000). El volumen promedio es 150,000.",
+    pasos: ["OBV: día 2 +200,000; día 3 +120,000; día 4 +270,000; día 5 +320,000.", "El OBV sube junto con el precio: el volumen acompaña.", "Volumen relativo del día 2: 200,000 ÷ 150,000 ≈ 1.33.", "Volumen relativo del día 5: 50,000 ÷ 150,000 ≈ 0.33: subida con muy poco volumen."],
+    r: "OBV de +320,000 y creciente; pero la última subida tuvo poco volumen, un detalle a vigilar." },
+  real: { t: "Joseph Granville presentó el indicador On Balance Volume en su libro «Granville's New Key to Stock Market Profits» (1963), con la idea de que los cambios en el volumen pueden anticipar los movimientos del precio.", f: "Granville, J. (1963). «Granville's New Key to Stock Market Profits»", u: "", v: "1963" },
+  err: ["Interpretar el valor absoluto del OBV en lugar de su dirección.", "Usar indicadores de volumen en valores ilíquidos.", "Olvidar que un día extraordinario distorsiona el OBV.", "Tomar la «acumulación» como una certeza."],
+  act: { p: "Calcula el OBV para estos cierres y volúmenes: $10 (—), $10.50 (300), $10.20 (500), $10.10 (400), $10.60 (200). ¿Acompaña el volumen al precio?", s: "OBV: +300; −200; −600; −400. El precio terminó más alto que al inicio ($10.60 contra $10), pero el OBV es negativo: las bajadas tuvieron más volumen que las subidas. Divergencia: la subida tiene poco respaldo." },
+  q: [
+    ["¿Cómo se calcula el OBV?", ["Suma el volumen en días de subida y lo resta en días de bajada", "Promedia los precios", "Suma dividendos", "Resta comisiones"], 0, "Total acumulado."],
+    ["En el OBV, lo que más importa es…", ["Su dirección", "Su valor absoluto", "Su color", "Nada"], 0, "Si acompaña o diverge del precio."],
+    ["El volumen relativo es…", ["Volumen de hoy ÷ volumen promedio", "Precio ÷ volumen", "Volumen × precio", "El OBV"], 0, "Detecta días anormales."],
+    ["Los indicadores de volumen son muy confiables en acciones poco líquidas.", ["Verdadero", "Falso"], 1, "Pocas operaciones los distorsionan."],
+    { t: "num", p: "Volumen de hoy 900,000 y volumen promedio 300,000. ¿Volumen relativo?", r: 3, u: "veces", tol: 0.001, e: "900,000 ÷ 300,000 = 3." }
+  ],
+  res: ["El OBV acumula volumen según la dirección del precio.", "Importa si acompaña o diverge del precio.", "El volumen relativo detecta días anormales.", "El VWAP es el precio promedio ponderado por volumen.", "En valores ilíquidos, estos indicadores fallan."],
+  g: ["obv", "volumen", "liquidez", "bursatilidad"], h: ["S5"] },
+
+{ n: "10.7", t: "Los límites: sobreajuste, sesgos y costos", min: 35, e: true,
+  sit: "Diego probó 40 combinaciones de medias en el simulador y encontró una (la 13/37) que ganó 60 % más que comprar y mantener en una serie. Emocionado, quiere usarla con dinero real. Su prima le pregunta: «¿Y funcionará en la próxima serie?».",
+  obj: ["Explicar el sobreajuste y por qué las reglas «perfectas» del pasado fallan en el futuro.", "Identificar los sesgos que afectan al análisis técnico.", "Calcular el efecto de los costos en una estrategia de operación frecuente."],
+  exp: `## El sobreajuste
+
+El **sobreajuste** (*overfitting*) ocurre cuando ajustas una regla a los datos del pasado hasta que funciona perfecto… con esos datos. Si pruebas suficientes combinaciones, **alguna** funcionará muy bien por **puro azar**. Pero como su éxito vino del azar, no hay razón para que se repita.
+
+Diego probó 40 combinaciones y eligió la mejor. Es como lanzar 40 monedas y quedarse con la que más «caras» sacó: no significa que esa moneda tenga algo especial. La combinación 13/37 probablemente funcionó por las particularidades de **esa** serie.
+
+## Cómo protegerse del sobreajuste
+
+1. **Datos fuera de muestra**: diseña la regla con una parte de los datos (por ejemplo, 2010–2017) y pruébala, sin cambiarla, en otra parte (2018–2024). Si solo funciona en la primera, está sobreajustada.
+2. **Muchos mercados y periodos**: una regla robusta debería funcionar razonablemente en distintos activos y épocas.
+3. **Reglas simples y con lógica**: desconfía de reglas con muchos parámetros y números raros (13/37) sin una razón económica.
+4. **Ser escéptico de los resultados espectaculares**: si algo parece demasiado bueno, probablemente lo es.
+
+En el simulador **S5**, usa el botón «Otra serie» para ver que la mejor combinación en una serie rara vez es la mejor en otra.
+
+## Los costos
+
+Cada operación cuesta: comisión con IVA, diferencial y, si hay ganancia, impuestos (lección 6.5). Una estrategia que opera mucho necesita ganar mucho más que comprar y mantener solo para empatar.
+
+| Operaciones al año | Costo aproximado (0.29 % por operación con IVA + 0.1 % de diferencial) |
+|---|---|
+| 2 | ≈ 0.8 % |
+| 12 | ≈ 4.7 % |
+| 50 | ≈ 19.5 % |
+| 200 | ≈ 78 % |
+
+Con 200 operaciones al año, los costos se comen casi todo. Por eso las estrategias de muy alta frecuencia son terreno de instituciones con costos mínimos, no de personas con una app.
+
+## Los sesgos
+
+El análisis técnico es especialmente vulnerable a los sesgos del módulo 14:
+
+- **Sesgo de confirmación**: ver solo las señales que apoyan lo que ya crees.
+- **Sesgo retrospectivo**: creer que una figura era obvia después de que el precio se movió.
+- **Ilusión de control**: sentir que entiendes y controlas el mercado porque tienes muchas líneas en la gráfica.
+- **Exceso de confianza**: después de unas cuantas operaciones exitosas, creer que encontraste un método infalible.
+- **Sesgo de supervivencia**: los gurús que ves son los que tuvieron suerte; los que fracasaron desaparecieron.
+
+## La evidencia sobre los operadores individuales
+
+Además de los estudios de Barber y Odean (lección 9.1), investigaciones con datos de operadores intradía en mercados como el de Taiwán y Brasil encontraron que **la gran mayoría** de quienes intentan vivir de operar en el día pierde dinero después de costos, y que muy pocos logran ganar de forma persistente. Un estudio sobre operadores intradía en Brasil (Chague, De-Losso y Giovannetti) encontró que casi todos los que persistieron durante más de 300 días perdieron dinero.
+
+## No todo es negativo
+
+Reconocer estos límites no significa que todo el análisis técnico sea inútil: sirve para entender el contexto, ubicar niveles y gestionar el riesgo. Significa que hay que usarlo con **humildad**, reglas simples, costos bajos y un registro honesto de resultados.
+
+## Volviendo a Diego
+
+Antes de usar su regla 13/37 con dinero real, Diego debería probarla en muchas otras series sin cambiarla, incluir todos los costos e impuestos, y compararla con comprar y mantener. Lo más probable es que descubra que su ventaja desaparece. Y eso, descubierto en el simulador y no con su ahorro, es una gran lección.`,
+  clave: "El **sobreajuste** es ajustar una regla al pasado hasta que funcione por azar; se combate con datos **fuera de muestra**, muchos periodos y reglas simples. Los **costos** crecen con cada operación y destruyen las estrategias de alta frecuencia. Los **sesgos** (confirmación, retrospectivo, exceso de confianza, supervivencia) son especialmente peligrosos en el análisis técnico.",
+  mx: "Para un inversionista en México, cada operación paga comisión más IVA y el diferencial, y las ganancias pagan ISR. La CONDUSEF ha advertido sobre cursos y plataformas que prometen ganancias con operación frecuente. Antes de operar con frecuencia, calcula tus costos reales anuales. {{v:2026|condusef}}",
+  ej: { p: "Diego quiere operar 50 veces al año con $50,000. Comisión 0.25 % + IVA y diferencial promedio de 0.10 % por operación.",
+    pasos: ["Costo por operación: 0.25 % × 1.16 + 0.10 % = 0.39 %.", "Costo anual aproximado: 50 × 0.39 % = 19.5 % del capital.", "En pesos: 50,000 × 19.5 % ≈ $9,750 al año.", "Para empatar con comprar y mantener, su estrategia debería ganar casi 20 puntos más al año antes de costos."],
+    r: "Operar 50 veces al año le costaría unos $9,750 (19.5 %): una barrera enorme." },
+  real: { t: "Un estudio sobre operadores intradía de futuros del índice en Brasil entre 2013 y 2015 (Chague, De-Losso y Giovannetti, 2019) encontró que el 97 % de las personas que persistieron más de 300 días perdió dinero, y que solo una fracción mínima ganó más que el salario mínimo.", f: "Chague, F., De-Losso, R. y Giovannetti, B. (2019). «Day Trading for a Living?», documento de trabajo, SSRN", u: "https://papers.ssrn.com", v: "2019" },
+  err: ["Elegir la mejor de muchas reglas probadas en los mismos datos.", "Ignorar los costos y los impuestos de operar con frecuencia.", "Creer que unas cuantas operaciones exitosas prueban un método.", "Seguir a gurús sin considerar a los que fracasaron."],
+  act: { p: "En el simulador S5, encuentra la combinación de medias que mejor funciona en la serie actual. Luego, sin cambiarla, presiona «Otra serie» cinco veces y anota su resultado frente a comprar y mantener en cada una.", s: "Lo más probable es que la combinación «ganadora» pierda contra comprar y mantener en varias de las nuevas series. Es la demostración práctica del sobreajuste." },
+  q: [
+    ["¿Qué es el sobreajuste?", ["Ajustar una regla al pasado hasta que funcione por azar", "Usar pocas reglas", "Comprar y mantener", "Pagar impuestos"], 0, "Funciona en los datos usados, no en los nuevos."],
+    ["¿Cómo se detecta el sobreajuste?", ["Probando la regla, sin cambiarla, en datos distintos", "Probando más combinaciones en los mismos datos", "Preguntando en redes", "Usando apalancamiento"], 0, "Datos fuera de muestra."],
+    ["Una estrategia con 200 operaciones al año tiene costos insignificantes.", ["Verdadero", "Falso"], 1, "Los costos pueden comerse casi todo."],
+    ["¿Qué sesgo hace creer que una figura era obvia después de que el precio se movió?", ["Sesgo retrospectivo", "Aversión a la pérdida", "Anclaje", "Contabilidad mental"], 0, "Ver el pasado como predecible."],
+    ["Según los estudios, la mayoría de quienes intentan vivir de operar intradía…", ["Gana mucho", "Pierde dinero después de costos", "Empata", "No paga impuestos"], 1, "Muy pocos ganan de forma persistente."]
+  ],
+  res: ["El sobreajuste hace que reglas «perfectas» fallen en datos nuevos.", "Pruébalas fuera de muestra, en muchos periodos, con reglas simples.", "Los costos crecen con cada operación.", "Los sesgos son especialmente peligrosos en el análisis técnico.", "La mayoría de los operadores intradía pierde dinero."],
+  g: ["sobreajuste", "overtrading", "sesgo-confirmacion", "exceso-confianza", "comision", "day-trading"], h: ["S5"] },
+
+{ n: "10.8", t: "Taller: fundamental y técnico juntos", min: 45, e: true,
+  sit: "Diego ya sabe analizar una empresa por sus fundamentales y leer una gráfica. Quiere un método sencillo y honesto para combinar ambos, sin caer en operar de más.",
+  obj: ["Diseñar un proceso que combine análisis fundamental, técnico y gestión del riesgo.", "Escribir reglas de entrada, salida y tamaño de posición antes de operar.", "Evaluar el proceso con un registro de decisiones."],
+  exp: `## El orden importa
+
+Una forma razonable de combinar los enfoques es usar cada uno para la pregunta que mejor responde:
+
+1. **Plan personal** (módulo 12): ¿qué parte de mi patrimonio puede ir a acciones individuales? ¿Cuál es mi horizonte?
+2. **Análisis fundamental** (módulos 7 y 8): **qué** empresa y a **qué precio** máximo (con margen de seguridad).
+3. **Análisis técnico** (módulos 9 y 10): **contexto y momento**: evitar comprar en plena caída vertical sin señales de estabilización o tras una subida explosiva; ubicar niveles para órdenes y stops.
+4. **Gestión del riesgo** (lección 12.9): **cuánto** comprar y **dónde** salir si la idea falla.
+5. **Registro**: anotar la decisión y revisarla después.
+
+El análisis técnico nunca debería **reemplazar** al fundamental para decidir qué comprar a largo plazo; como mucho, lo complementa.
+
+## Un proceso en 8 pasos
+
+| Paso | Pregunta | Herramienta |
+|---|---|---|
+| 1 | ¿Encaja en mi plan y en mi diversificación? | Plan de inversión |
+| 2 | ¿Entiendo el negocio y es sólido? | Ficha fundamental (8.9) |
+| 3 | ¿Cuál es mi precio máximo con margen de seguridad? | C9 |
+| 4 | ¿El precio actual está por debajo de ese máximo? | Cotización |
+| 5 | ¿Qué dice la gráfica: tendencia, soportes, volumen? | S4, S5 |
+| 6 | ¿Dónde está mi stop o mi criterio de salida? | Soporte, tesis fundamental |
+| 7 | ¿Cuántas acciones compro para arriesgar como máximo un porcentaje de mi capital? | C13 |
+| 8 | ¿Qué me haría cambiar de opinión? | Diario de inversión |
+
+## Ejemplo con Tortas del Bajío (ficticia)
+
+1. **Plan**: Diego permite hasta 20 % de su cartera en acciones individuales, máximo 5 % por empresa. Su cartera: $100,000 → máximo $5,000 en Tortas.
+2. **Fundamental**: negocio sólido, poca deuda, ROIC ≈ 17 %.
+3. **Precio máximo**: valor central $48 con margen de 25 % → $36.
+4. **Precio actual**: $42 → todavía por encima del máximo; **espera**.
+5. Meses después, tras una caída general del mercado, cotiza en $35.50. La gráfica muestra una caída fuerte que se frena en una zona de soporte cerca de $34, con una vela de mecha inferior larga y volumen alto.
+6. **Salida**: si la tesis fundamental cambia (márgenes que caen dos trimestres seguidos), o un stop técnico al cierre por debajo de $31.50 (debajo del soporte).
+7. **Tamaño**: arriesga como máximo 1 % de la cartera ($1,000). Riesgo por acción: 35.50 − 31.50 = $4. Acciones: 1,000 ÷ 4 = 250 → $8,875, pero su límite por empresa es $5,000 → compra **140 acciones** (≈ $4,970), arriesgando unos $560.
+8. **Registro**: anota precio, razones, stop, objetivo de revisión y qué lo haría vender.
+
+## Cuándo **no** usar stops técnicos
+
+Si tu tesis es de largo plazo y fundamental, un stop técnico muy cercano puede sacarte por ruido de una buena empresa. Algunos inversionistas de largo plazo prefieren criterios de salida **fundamentales** (deterioro del negocio, deuda creciente, fraude) y controlan el riesgo con **tamaño de posición** y **diversificación** en lugar de stops. Lo importante es **decidirlo antes**.
+
+## Evaluar el proceso, no solo los resultados
+
+Un buen proceso puede dar un mal resultado por mala suerte, y uno malo puede dar un buen resultado por suerte. Por eso conviene evaluar, cada cierto tiempo, si **seguiste tu proceso** y si tus decisiones fueron razonables con la información que tenías. Con decenas de decisiones registradas, verás patrones de tus aciertos y errores.
+
+## El papel de los ETFs
+
+Recuerda que, para la mayoría, la base de la cartera puede ser un conjunto de ETFs diversificados, comprados con aportaciones periódicas y rebalanceados, sin necesidad de gráficas. Este taller es para la parte de la cartera que decidas manejar de forma activa, si es que decides tenerla.`,
+  clave: "Usa cada herramienta para su pregunta: **plan** (cuánto en acciones individuales), **fundamental** (qué y a qué precio), **técnico** (contexto, niveles), **riesgo** (cuánto comprar y dónde salir) y **registro** (qué te haría cambiar de opinión). Define todo **antes** de operar y evalúa el **proceso**, no solo el resultado.",
+  mx: "Si combinas análisis fundamental y técnico con acciones de la BMV o BIVA, recuerda los costos (comisión con IVA, diferencial e ISR), las suspensiones y la liquidez de cada emisora. Para la base de la cartera, los ETFs locales y del SIC ofrecen diversificación sin necesidad de análisis individual. {{v:2026|bmv}}",
+  ej: { p: "Cartera de $60,000. Límite de 5 % por empresa y riesgo máximo de 1 % por idea. Una acción ficticia que cumple el análisis fundamental cotiza en $24 con un soporte en $21; Diego pone el stop en $20.40.",
+    pasos: ["Límite por empresa: 60,000 × 5 % = $3,000.", "Riesgo máximo: 60,000 × 1 % = $600.", "Riesgo por acción: 24 − 20.40 = $3.60 → 600 ÷ 3.60 ≈ 166 acciones ($3,984).", "Pero el límite por empresa es $3,000 → 3,000 ÷ 24 = 125 acciones.", "Compra 125 acciones (≈ $3,000), arriesgando 125 × 3.60 = $450 si se activa el stop."],
+    r: "Compra 125 acciones: el límite por empresa manda; arriesga unos $450 (0.75 % de la cartera), salvo huecos." },
+  real: { t: "Muchos inversionistas profesionales y académicos, como Annie Duke en «Thinking in Bets» (2018), proponen evaluar las decisiones por la calidad del proceso y la información disponible, no solo por el resultado, porque en entornos inciertos la suerte influye mucho en los resultados de corto plazo.", f: "Duke, A. (2018). «Thinking in Bets»", u: "", v: "2018" },
+  err: ["Usar el análisis técnico para decidir qué comprar a largo plazo.", "Comprar sin definir antes la salida y el tamaño.", "Ignorar los límites de concentración por empresa.", "Juzgar una decisión solo por su resultado."],
+  act: { p: "Aplica los 8 pasos a una empresa ficticia de la Bolsa Escuela con tu propia cartera imaginaria de $100,000. Escribe cada paso en tus notas y calcula el tamaño de posición con la calculadora C13.", s: "Respuesta personal. Comprueba que: (1) respetaste un límite por empresa; (2) tu precio máximo viene de un análisis fundamental; (3) el stop o criterio de salida está definido antes de comprar; (4) el tamaño limita la pérdida a un porcentaje pequeño de tu cartera; (5) escribiste qué te haría cambiar de opinión." },
+  q: [
+    ["¿Para qué pregunta es más adecuado el análisis fundamental?", ["Qué empresa y a qué precio", "Dónde poner el stop", "Cuántas acciones comprar", "Qué temporalidad usar"], 0, "Qué y a qué precio."],
+    ["¿Qué debe definirse antes de comprar?", ["La salida y el tamaño de posición", "Nada", "Solo el precio de venta deseado", "La opinión de un foro"], 0, "Decidir antes, no durante."],
+    ["Si el tamaño por riesgo da más acciones que el límite por empresa, ¿qué se respeta?", ["El límite más restrictivo", "El que dé más acciones", "Ninguno", "El del foro"], 0, "La regla más conservadora manda."],
+    ["Una decisión con buen proceso siempre da un buen resultado.", ["Verdadero", "Falso"], 1, "La suerte influye en el corto plazo."],
+    { t: "num", p: "Cartera de $80,000, riesgo máximo 1 %, entrada $40 y stop $36. ¿Cuántas acciones según el riesgo?", r: 200, u: "acciones", tol: 0.001, e: "800 ÷ 4 = 200 acciones." }
+  ],
+  res: ["Plan, fundamental, técnico, riesgo y registro: cada uno con su pregunta.", "El fundamental decide qué y a qué precio; el técnico aporta contexto.", "Define salida y tamaño antes de comprar.", "Respeta límites por empresa y por riesgo.", "Evalúa el proceso, no solo el resultado."],
+  g: ["analisis-fundamental", "analisis-tecnico", "tamano-posicion", "margen-seguridad", "diario-inversion"], h: ["S4", "S5", "C9", "C13"] }
+], [
+  ["SMA de 5 días = …", ["Suma de los últimos 5 cierres ÷ 5", "Máximo de 5 días", "Volumen ÷ 5", "Último cierre"], 0, "Promedio móvil."],
+  { t: "num", p: "Cierres: 30, 32, 31, 33, 34. ¿SMA de 5 días?", r: 32, u: "$", tol: 0.001, e: "160 ÷ 5 = 32." },
+  ["La media exponencial…", ["Da más peso a los precios recientes", "Ignora los precios recientes", "Usa volumen", "Es el RSI"], 0, "Reacciona más rápido."],
+  ["Todas las medias móviles tienen…", ["Retraso", "Garantía", "Dividendos", "Volumen"], 0, "Se basan en precios pasados."],
+  ["Cruce dorado: …", ["Media corta cruza hacia arriba a la larga", "Media corta cruza hacia abajo", "RSI en 70", "MACD en cero"], 0, "Señal tradicionalmente alcista."],
+  ["En mercados laterales, las reglas de cruces generan…", ["Señales falsas", "Ganancias seguras", "Dividendos", "Nada"], 0, "Se cruzan una y otra vez."],
+  { t: "num", p: "Ganancia media 0.5 y pérdida media 0.5. ¿RSI?", r: 50, u: "", tol: 0.001, e: "RS = 1; RSI = 100 − 100 ÷ 2 = 50." },
+  ["RSI por debajo de 30 se llama…", ["Sobreventa", "Sobrecompra", "Equilibrio", "Capitulación"], 0, "Bajó mucho y rápido."],
+  ["En una tendencia fuerte, el RSI…", ["Puede quedarse en zona extrema mucho tiempo", "Siempre vuelve a 50 al día siguiente", "No se calcula", "Es cero"], 0, "Por eso no es señal automática."],
+  ["MACD = …", ["EMA(12) − EMA(26)", "SMA(50) − SMA(200)", "RSI − 30", "Precio − volumen"], 0, "Diferencia de medias exponenciales."],
+  ["El histograma del MACD es…", ["MACD − línea de señal", "Volumen", "RSI", "Precio"], 0, "Muestra la distancia entre ambas líneas."],
+  { t: "num", p: "Media de 20 días $50 y desviación estándar $3. ¿Banda superior de Bollinger?", r: 56, u: "$", tol: 0.001, e: "50 + 2 × 3 = $56." },
+  ["Bandas de Bollinger anchas indican…", ["Alta volatilidad", "Baja volatilidad", "Mucha deuda", "Dividendos altos"], 0, "Se basan en la desviación estándar."],
+  ["Tocar la banda superior es una señal segura de venta.", ["Verdadero", "Falso"], 1, "En tendencias el precio camina por la banda."],
+  ["El OBV suma el volumen cuando…", ["El precio sube", "El precio baja", "Hay dividendo", "Siempre"], 0, "Y lo resta cuando baja."],
+  { t: "num", p: "Volumen de hoy 1,200,000 y promedio 400,000. ¿Volumen relativo?", r: 3, u: "veces", tol: 0.001, e: "1,200,000 ÷ 400,000 = 3." },
+  ["¿Qué es el sobreajuste?", ["Ajustar una regla al pasado hasta que funciona por azar", "Comprar y mantener", "Diversificar", "Pagar impuestos"], 0, "No funciona en datos nuevos."],
+  ["¿Cómo se combate el sobreajuste?", ["Probando la regla en datos distintos sin cambiarla", "Probando más combinaciones en los mismos datos", "Usando apalancamiento", "No midiendo"], 0, "Datos fuera de muestra."],
+  { t: "num", p: "Una estrategia hace 20 operaciones al año con un costo de 0.4 % cada una. ¿Costo anual aproximado en %?", r: 8, u: "%", tol: 0.001, e: "20 × 0.4 % = 8 %." },
+  ["¿Qué herramienta responde mejor qué empresa comprar a largo plazo?", ["Análisis fundamental", "RSI", "Bandas de Bollinger", "OBV"], 0, "El técnico aporta contexto."]
+]);
