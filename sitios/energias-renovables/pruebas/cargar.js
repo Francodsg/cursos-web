@@ -9,6 +9,7 @@ function cargar() {
   const html = fs.readFileSync(path.join(RAIZ, "index.html"), "utf8");
   const scripts = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m => m[1]).filter(s => !/app\.js$/.test(s));
   for (const s of scripts) {
+    if (!fs.existsSync(path.join(RAIZ, s))) { console.log("(aviso) falta " + s); continue; }
     const codigo = fs.readFileSync(path.join(RAIZ, s), "utf8");
     vm.runInContext(codigo, ctx, { filename: s });
   }
