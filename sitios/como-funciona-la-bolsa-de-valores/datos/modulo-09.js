@@ -283,5 +283,307 @@ En el banco de preguntas de este módulo verás pequeñas gráficas con patrones
     ["La evidencia académica muestra que los patrones de velas son señales muy confiables.", ["Verdadero", "Falso"], 1, "Su capacidad predictiva es débil e inestable."]
   ],
   res: ["Martillo, estrella fugaz, doji y envolventes son los patrones más conocidos.", "Su significado depende del contexto y del volumen.", "Muchos practicantes esperan confirmación.", "La evidencia de su poder predictivo es débil.", "En datos aleatorios también aparecen: sé escéptico."],
-  g: ["martillo", "doji", "envolvente", "estrella-fugaz", "vela"], h: ["S4"] }
-], []);
+  g: ["martillo", "doji", "envolvente", "estrella-fugaz", "vela"], h: ["S4"] },
+{ n: "9.5", t: "Tendencias", min: 40, e: true,
+  sit: "Diego escucha la frase «la tendencia es tu amiga». Quiere saber cómo se identifica una tendencia en una gráfica, cómo se traza una línea de tendencia y cómo saber si se rompió.",
+  obj: ["Identificar tendencias alcistas, bajistas y laterales por sus máximos y mínimos.", "Trazar líneas de tendencia correctamente.", "Reconocer señales de debilitamiento o ruptura de una tendencia."],
+  exp: `## Qué es una tendencia
+
+Una **tendencia** es la dirección general del precio en un periodo. Se reconoce por la secuencia de **máximos** y **mínimos**:
+
+| Tendencia | Máximos | Mínimos |
+|---|---|---|
+| **Alcista** | Cada vez más altos | Cada vez más altos |
+| **Bajista** | Cada vez más bajos | Cada vez más bajos |
+| **Lateral** (rango) | Parecidos | Parecidos |
+
+En una tendencia alcista, el precio sube, retrocede un poco (sin llegar al mínimo anterior) y vuelve a subir más que antes. En una bajista, al revés. En un rango lateral, el precio oscila entre un «piso» y un «techo».
+
+## Temporalidades distintas, tendencias distintas
+
+La teoría de Dow distinguía tres niveles: la **tendencia primaria** (meses o años), las **secundarias** (correcciones de semanas o meses dentro de la primaria) y las **menores** (días). Una acción puede estar en tendencia primaria alcista y, a la vez, en una corrección secundaria bajista. Como viste en la lección 9.2, define primero tu horizonte.
+
+## Trazar una línea de tendencia
+
+- **Alcista**: une al menos **dos mínimos** crecientes con una línea que sube; la línea queda **por debajo** del precio.
+- **Bajista**: une al menos **dos máximos** decrecientes con una línea que baja; queda **por encima** del precio.
+
+Cuantas más veces el precio «toca» la línea sin romperla, más importante se considera. Una línea con una pendiente muy empinada suele romperse pronto; las más suaves son más duraderas.
+
+En el simulador **S4** puedes trazar líneas tocando dos puntos: la herramienta te dice si tu línea sube (debería unir mínimos) o baja (debería unir máximos).
+
+## Canales
+
+Si trazas una línea paralela a la de tendencia que una los máximos (en una alcista) o los mínimos (en una bajista), obtienes un **canal**: una franja dentro de la cual se mueve el precio.
+
+## Señales de debilitamiento
+
+Ninguna tendencia dura para siempre. Algunas señales de que podría estar perdiendo fuerza:
+
+- **Máximos más bajos** en una tendencia alcista (o mínimos más altos en una bajista).
+- **Ruptura de la línea de tendencia** con un cierre claro del otro lado, mejor si es con volumen alto.
+- **Volumen que disminuye** en los movimientos a favor de la tendencia.
+- **Divergencias** en indicadores como el RSI o el MACD (módulo 10).
+- **Velas de rechazo** en zonas importantes (lección 9.4).
+
+Una ruptura no significa necesariamente un cambio a la tendencia contraria: puede pasar a un rango lateral.
+
+## «La tendencia es tu amiga»… hasta que termina
+
+La frase resume el efecto **momentum** (lección 9.1): las tendencias tienden a continuar un tiempo. Pero también tiene un final, y nadie sabe con certeza cuándo. Quien sigue tendencias acepta que va a entrar tarde y salir tarde: no compra en el mínimo ni vende en el máximo, sino que intenta quedarse con la parte media del movimiento. Y debe tener reglas claras de salida.
+
+## Rangos laterales
+
+Muchas acciones pasan largos periodos sin tendencia clara. En un rango, algunos operadores compran cerca del piso y venden cerca del techo, pero cuando el rango se rompe, el movimiento puede ser fuerte. Para un inversionista de largo plazo, un rango lateral de meses o años puede ser simplemente un periodo de espera mientras la empresa crece y su valuación se ajusta.
+
+## Para el inversionista de largo plazo
+
+Si inviertes en un ETF de índice amplio, la tendencia primaria de los índices de acciones ha sido históricamente alcista en periodos muy largos, interrumpida por mercados bajistas (lección 5.6). Intentar salir y entrar en cada cambio de tendencia secundaria suele ser costoso y poco efectivo. Saber identificar tendencias sirve, sobre todo, para entender el contexto y no asustarse por cada corrección.`,
+  clave: "**Tendencia alcista**: máximos y mínimos cada vez más altos; **bajista**: cada vez más bajos; **lateral**: parecidos. La **línea de tendencia** alcista une mínimos crecientes; la bajista une máximos decrecientes. Señales de debilitamiento: máximos más bajos, ruptura de la línea con volumen, volumen decreciente y divergencias. Las tendencias continúan un tiempo, pero terminan.",
+  mx: "Puedes trazar líneas de tendencia en las gráficas de las plataformas de las casas de bolsa mexicanas. Para valores poco líquidos de la BMV, las tendencias pueden ser engañosas porque pocas operaciones mueven mucho el precio.",
+  ej: { p: "Una acción ficticia marca estos mínimos y máximos sucesivos: mínimo $40, máximo $46, mínimo $43, máximo $50, mínimo $47, máximo $49, mínimo $44.",
+    pasos: ["Mínimos: 40 → 43 → 47: crecientes (tendencia alcista).", "Máximos: 46 → 50: crecientes; luego 49: más bajo que 50.", "Último mínimo: 44, más bajo que 47.", "Se rompió la secuencia de máximos y mínimos crecientes."],
+    r: "La tendencia alcista se debilitó: primero un máximo más bajo (49) y luego un mínimo más bajo (44)." },
+  real: { t: "Los estudios sobre el efecto momentum, como el de Jegadeesh y Titman (1993), encontraron que las acciones con mejores rendimientos en los 3 a 12 meses anteriores tendieron a seguir superando a las de peores rendimientos en los meses siguientes, aunque el efecto ha variado con el tiempo y tiene episodios de fuertes pérdidas.", f: "Jegadeesh, N. y Titman, S. (1993). Journal of Finance, 48(1)", u: "", v: "1993" },
+  err: ["Trazar una línea alcista uniendo máximos en vez de mínimos.", "Confundir una corrección secundaria con el fin de la tendencia primaria.", "Creer que una ruptura siempre lleva a la tendencia contraria.", "Seguir tendencias sin reglas de salida."],
+  act: { p: "En el simulador S4, elige la Serie 4, traza una línea de tendencia uniendo dos mínimos y luego presiona «Mostrar solución». ¿Qué tendencia tiene la serie completa?", s: "La serie 4 tiene una tendencia de fondo alcista; tu línea debe unir mínimos crecientes y quedar por debajo de la mayoría de las velas. La solución muestra la media de 20 días y los niveles de soporte y resistencia recientes." },
+  q: [
+    ["Una tendencia alcista se reconoce por…", ["Máximos y mínimos cada vez más altos", "Máximos y mínimos cada vez más bajos", "Volumen bajo", "Velas rojas"], 0, "Secuencia ascendente."],
+    ["Una línea de tendencia alcista se traza uniendo…", ["Máximos", "Mínimos crecientes", "Cierres al azar", "Volúmenes"], 1, "Queda por debajo del precio."],
+    ["¿Qué figura muestra una tendencia alcista?", ["Tendencia alcista", "Tendencia bajista", "Rango lateral", "Doble techo"], 0, "Máximos y mínimos crecientes.", "tendencia-alcista"],
+    ["La ruptura de una tendencia alcista siempre lleva a una tendencia bajista.", ["Verdadero", "Falso"], 1, "Puede pasar a un rango lateral."],
+    ["¿Qué figura muestra un rango lateral?", ["Tendencia alcista", "Tendencia bajista", "Rango lateral", "Hombro-cabeza-hombro"], 2, "Máximos y mínimos parecidos.", "lateral"]
+  ],
+  res: ["Las tendencias se ven en la secuencia de máximos y mínimos.", "Alcista une mínimos crecientes; bajista une máximos decrecientes.", "Hay tendencias primarias, secundarias y menores.", "Señales de debilitamiento: máximos más bajos, rupturas, volumen y divergencias.", "Las tendencias continúan un tiempo, pero terminan."],
+  g: ["tendencia", "linea-tendencia", "alcista", "bajista", "maximo", "minimo"], h: ["S4"] },
+
+{ n: "9.6", t: "Soportes y resistencias", min: 45, e: true,
+  sit: "Diego nota que una acción ficticia bajó tres veces hasta cerca de $10 y en las tres rebotó, y que cada vez que se acerca a $14 vuelve a bajar. Su prima le dice: «$10 es un soporte y $14 una resistencia». ¿Por qué pasa eso?",
+  obj: ["Definir soporte y resistencia y explicar su lógica psicológica.", "Identificar zonas de soporte y resistencia en una gráfica.", "Explicar el cambio de papel y las rupturas falsas."],
+  exp: `## Definiciones
+
+- **Soporte**: zona de precio donde, en el pasado, las caídas se **detuvieron** porque aparecieron suficientes compradores.
+- **Resistencia**: zona de precio donde, en el pasado, las subidas se **detuvieron** porque aparecieron suficientes vendedores.
+
+Son **zonas**, no líneas exactas: el precio puede perforarlas por unos centavos y regresar.
+
+## Por qué existen
+
+Los soportes y resistencias reflejan la **memoria** y las **emociones** de los participantes:
+
+- Quienes compraron cerca de $10 y vieron subir el precio están contentos; si vuelve a $10, pueden comprar más. Quienes no compraron la vez anterior y se arrepintieron, esperan otra oportunidad en $10.
+- Quienes compraron cerca de $14 y vieron caer el precio quieren «salir sin perder»; cuando el precio regresa a $14, venden. Eso crea oferta en esa zona.
+- Muchos ponen órdenes limitadas en **números redondos** ($10, $50, $100) o en máximos y mínimos anteriores, lo que concentra órdenes en esos niveles.
+
+## Cómo identificarlos
+
+1. Busca **mínimos** y **máximos** anteriores donde el precio se dio la vuelta varias veces.
+2. Cuantas **más veces** se tocó un nivel y **más volumen** hubo ahí, más importante se considera.
+3. Los niveles en temporalidades **mayores** (semanal, mensual) pesan más que los intradía.
+4. Los **números redondos** y los **máximos históricos** suelen funcionar como referencias psicológicas.
+
+En el simulador **S4**, el botón «Mostrar solución» marca el mínimo y el máximo de los últimos 30 días como soporte y resistencia aproximados.
+
+## Cambio de papel
+
+Una idea clásica: cuando el precio **rompe** una resistencia con claridad, esa zona tiende a convertirse en **soporte**; cuando rompe un soporte, tiende a convertirse en **resistencia**. Ejemplo: si la acción supera $14 y sube a $16, en la siguiente caída quizá encuentre compradores cerca de $14, donde antes había vendedores.
+
+## Rupturas y rupturas falsas
+
+Una **ruptura** ocurre cuando el precio cierra claramente más allá de un soporte o resistencia, idealmente con **volumen alto**. Pero muchas rupturas son **falsas**: el precio cruza el nivel, activa órdenes stop y compras de quienes buscan rupturas, y luego regresa. Por eso los practicantes suelen:
+
+- Esperar un **cierre** (no solo un movimiento durante el día) más allá del nivel.
+- Buscar **volumen** que confirme.
+- Aceptar que, aun así, algunas rupturas fallarán.
+
+## Usos prácticos
+
+- **Órdenes limitadas de compra** cerca de un soporte, para no comprar en medio del rango.
+- **Órdenes limitadas de venta** cerca de una resistencia, si tu plan es vender en un objetivo.
+- **Stops** un poco **por debajo** de un soporte (no justo en él, donde suelen acumularse y donde el ruido puede activarlos).
+- **Tamaño de posición**: la distancia entre tu precio de entrada y tu stop define cuánto arriesgas por acción (calculadora **C13**).
+
+## Límites
+
+- Los soportes y resistencias **no garantizan** nada: un soporte puede romperse con fuerza ante una mala noticia.
+- En valores poco líquidos, los niveles son menos confiables.
+- Las noticias fundamentales (resultados, deuda, fraude) pueden hacer irrelevantes los niveles anteriores.
+
+## Para Diego
+
+Ver que una acción rebotó tres veces en $10 le dice a Diego que ahí hubo compradores; no le garantiza que los habrá la próxima vez. Si decide comprar cerca de $10, debe tener una razón fundamental, un stop por debajo de la zona (por ejemplo, en $9.40) y un tamaño de posición que limite su pérdida si el soporte se rompe.`,
+  clave: "**Soporte**: zona donde las caídas se detuvieron por compradores; **resistencia**: donde las subidas se detuvieron por vendedores. Son **zonas**, más fuertes cuanto más se tocaron, con más volumen y en temporalidades mayores. Al romperse suelen **cambiar de papel**. Hay muchas **rupturas falsas**: espera cierre y volumen, y usa stops un poco más allá del nivel.",
+  mx: "En la BMV y BIVA los precios se mueven en múltiplos de una **puja** mínima, y los números redondos funcionan como referencias psicológicas igual que en otros mercados. En emisoras poco bursátiles, los soportes y resistencias son menos confiables por la poca negociación.",
+  ej: { p: "Una acción ficticia tiene soporte en $10 y resistencia en $14. Diego compra a $10.30 con un stop en $9.40 y un objetivo de venta limitada en $13.80. Tiene $20,000 y quiere arriesgar como máximo 1 %.",
+    pasos: ["Riesgo por acción: 10.30 − 9.40 = $0.90.", "Riesgo máximo: 20,000 × 1 % = $200.", "Acciones: 200 ÷ 0.90 ≈ 222 acciones (≈ $2,287).", "Ganancia potencial si llega al objetivo: (13.80 − 10.30) × 222 ≈ $777.", "Relación ganancia/riesgo ≈ 777 ÷ 200 ≈ 3.9 a 1 (sin comisiones; el stop puede ejecutarse peor con huecos)."],
+    r: "Compra 222 acciones arriesgando unos $200 para buscar unos $777: un plan con salida definida, no una certeza." },
+  real: { t: "Investigaciones sobre la formación de precios han documentado que las órdenes tienden a concentrarse en números redondos, y que los precios se comportan de forma distinta cerca de esos niveles, lo que da cierta base a la idea de soportes y resistencias psicológicos (por ejemplo, Osler, 2000, sobre el mercado de divisas).", f: "Osler, C. (2000). «Support for Resistance: Technical Analysis and Intraday Exchange Rates», Federal Reserve Bank of New York Economic Policy Review", u: "https://www.newyorkfed.org", v: "2000" },
+  err: ["Tratar los soportes y resistencias como líneas exactas.", "Poner el stop justo en el soporte, donde el ruido lo activa.", "Comprar en cada ruptura sin esperar confirmación.", "Ignorar las noticias fundamentales que pueden romper cualquier nivel."],
+  act: { p: "En el simulador S4, elige la Serie 3 (más lateral), identifica a ojo un soporte y una resistencia, trázalos con líneas casi horizontales y luego presiona «Mostrar solución». ¿Se parecen?", s: "En una serie lateral, el soporte y la resistencia suelen estar en los mínimos y máximos repetidos de las últimas semanas. Tus líneas deberían estar cerca de las líneas punteadas de la solución, aunque no exactamente en el mismo valor: son zonas." },
+  q: [
+    ["¿Qué es un soporte?", ["Una zona donde las caídas se detuvieron por compradores", "Una zona donde las subidas se detuvieron", "Un tipo de orden", "Un dividendo"], 0, "Piso donde aparecieron compradores."],
+    ["¿Qué figura muestra un soporte (línea punteada)?", ["Soporte", "Resistencia", "Doble techo", "Hombro-cabeza-hombro"], 0, "El precio rebota varias veces en la misma zona baja.", "soporte"],
+    ["Cuando una resistencia se rompe con claridad, suele convertirse en…", ["Soporte", "Resistencia más fuerte", "Nada", "Dividendo"], 0, "Cambio de papel."],
+    ["Todas las rupturas de soportes o resistencias son verdaderas.", ["Verdadero", "Falso"], 1, "Hay muchas rupturas falsas."],
+    ["¿Dónde conviene poner un stop si compras cerca de un soporte?", ["Justo en el soporte", "Un poco por debajo del soporte", "Muy por encima", "No usar stop nunca"], 1, "Para evitar que el ruido lo active."]
+  ],
+  res: ["Soporte: zona de compradores; resistencia: zona de vendedores.", "Son zonas, más fuertes con más toques, volumen y temporalidad mayor.", "Al romperse suelen cambiar de papel.", "Hay rupturas falsas: espera cierre y volumen.", "Úsalos para órdenes, stops y tamaño de posición, sin garantías."],
+  g: ["soporte", "resistencia", "orden-limitada", "orden-stop", "tamano-posicion", "volumen"], h: ["S4", "C13"] },
+
+{ n: "9.7", t: "Volumen", min: 35,
+  sit: "Dos días seguidos una acción ficticia sube 4 %. El primer día se negociaron 50,000 acciones; el segundo, 2 millones. Diego se pregunta si da igual o si el volumen dice algo.",
+  obj: ["Explicar qué es el volumen y cómo se lee en una gráfica.", "Interpretar el volumen como confirmación o advertencia.", "Reconocer los picos de volumen en eventos extremos."],
+  exp: `## Qué es el volumen
+
+El **volumen** es la cantidad de acciones (o títulos) que se negociaron en un periodo. Se dibuja normalmente como **barras verticales debajo** de la gráfica de precios, una por cada vela. En el simulador **S4** las barras de volumen tienen el mismo estilo que su vela: rellenas si la vela fue alcista y huecas si fue bajista.
+
+Junto con el volumen, conviene mirar el **importe negociado** (volumen × precio), que dice cuánto dinero se movió, y el **volumen promedio** de los últimos días o semanas para saber si un día fue normal o excepcional.
+
+## La idea central: el volumen mide la convicción
+
+Un movimiento de precio con **mucho volumen** indica que muchos participantes estuvieron dispuestos a comprar o vender a esos precios: hay **convicción**. Un movimiento con **poco volumen** puede deberse a unas pocas órdenes y ser más fácil de revertir.
+
+En el caso de Diego:
+
+- Día 1: +4 % con 50,000 acciones (supón que el promedio es 300,000) → subida con poca participación: menos confiable.
+- Día 2: +4 % con 2,000,000 de acciones (casi 7 veces el promedio) → subida con mucha participación: probablemente hubo una noticia o un interés fuerte.
+
+## Lecturas comunes del volumen
+
+| Situación | Lectura tradicional |
+|---|---|
+| Tendencia alcista con volumen creciente en las subidas | Tendencia «sana», con participación |
+| Subidas con volumen decreciente | La tendencia podría estar perdiendo fuerza |
+| Ruptura de una resistencia con volumen muy alto | Ruptura más confiable |
+| Ruptura con volumen bajo | Mayor riesgo de ruptura falsa |
+| Caída fuerte con volumen extremo tras una larga baja | Posible **capitulación**: venta de pánico que a veces marca mínimos |
+| Precio estable con volumen muy bajo | Desinterés; el mercado espera información |
+
+Son lecturas **orientativas**, no reglas. Como todo en el análisis técnico, dependen del contexto y fallan con frecuencia.
+
+## Picos de volumen y eventos
+
+Los mayores volúmenes suelen aparecer en:
+
+- **Publicación de resultados** y eventos relevantes.
+- **Cambios en índices** (los fondos indexados compran o venden en el cierre).
+- **Vencimientos de derivados**.
+- **Crisis y pánicos**: en marzo de 2020, por ejemplo, el volumen negociado en las bolsas de Estados Unidos alcanzó niveles récord.
+- **Fechas de rebalanceo** de grandes fondos.
+
+Un pico de volumen sin noticia conocida merece atención: puede haber información que aún no es pública (y recuerda que operar con información privilegiada está prohibido) o un participante grande entrando o saliendo.
+
+## Volumen y liquidez
+
+El volumen también es una medida de **liquidez** (lección 5.2). Antes de comprar, revisa el volumen promedio: si quieres comprar o vender una cantidad grande respecto al volumen diario, moverás el precio. Para un inversionista individual con montos normales y acciones del IPC o ETFs grandes, esto rara vez es un problema; en emisoras de baja bursatilidad, sí.
+
+## Indicadores de volumen
+
+Hay indicadores que resumen la relación entre precio y volumen, como el **OBV** (volumen en balance), que verás en la lección 10.6. Suma el volumen de los días de subida y resta el de los días de bajada, para ver si el volumen «acompaña» a la tendencia.
+
+## Volumen en valores del SIC
+
+En los valores del SIC, el volumen local en la BMV o BIVA puede ser una fracción pequeña del volumen en su bolsa de origen. Para leer el volumen de una acción extranjera, conviene mirar el de su mercado principal.`,
+  clave: "El **volumen** es cuántas acciones se negociaron en un periodo y mide la **convicción** detrás de un movimiento. Subidas o rupturas con **volumen alto** son más confiables; con **volumen bajo**, más sospechosas. Los picos de volumen aparecen en resultados, cambios de índices, vencimientos y **pánicos** (posible capitulación). Compara siempre con el **volumen promedio**.",
+  mx: "Las apps de las casas de bolsa y los sitios de la **BMV** y **BIVA** muestran el volumen y el importe negociado de cada emisora. El índice de **bursatilidad** de la BMV resume, en parte, el volumen y la frecuencia de negociación. {{v:2026|bmv}}",
+  ej: { p: "El volumen promedio diario de una acción ficticia es de 400,000 acciones. Durante cinco días la acción sube, con volúmenes de 600,000; 520,000; 410,000; 300,000 y 210,000.",
+    pasos: ["El precio sigue subiendo los cinco días.", "El volumen pasa de 1.5 veces el promedio a apenas 0.5 veces.", "Lectura tradicional: cada vez menos participantes apoyan la subida.", "No es una señal de venta automática, pero sí una advertencia de que la subida pierde fuerza."],
+    r: "Subida con volumen decreciente: la tendencia podría estar debilitándose; conviene vigilar el próximo soporte." },
+  real: { t: "Durante la volatilidad de marzo de 2020, al inicio de la pandemia, el volumen negociado en las bolsas de Estados Unidos alcanzó niveles récord en varias sesiones, acompañado de caídas fuertes y de la activación de los mecanismos de interrupción del mercado.", f: "Reportes de la NYSE y de Cboe sobre volúmenes de mercado en 2020", u: "https://www.nyse.com", v: "2020" },
+  err: ["Mirar solo el precio e ignorar el volumen.", "Interpretar el volumen sin compararlo con su promedio.", "Tomar las lecturas de volumen como reglas infalibles.", "Usar el volumen local de un valor del SIC como si fuera el de su mercado principal."],
+  act: { p: "En el simulador S4, busca el día con mayor volumen de una serie. ¿Fue una vela alcista o bajista? ¿Qué pasó con el precio en los días siguientes?", s: "Respuesta según la serie. En datos ficticios aleatorios, los días de mucho volumen suelen coincidir con velas de gran tamaño; lo que sigue después es variable, lo que muestra que el volumen ayuda a interpretar, no a predecir con certeza." },
+  q: [
+    ["¿Qué mide el volumen?", ["Cuántas acciones se negociaron en un periodo", "El precio máximo", "El dividendo", "La deuda"], 0, "Se dibuja debajo de la gráfica."],
+    ["Una ruptura de resistencia con volumen muy alto se considera…", ["Más confiable", "Menos confiable", "Irrelevante", "Ilegal"], 0, "Hay convicción detrás."],
+    ["Subidas con volumen decreciente sugieren…", ["Una tendencia que podría perder fuerza", "Una tendencia más fuerte", "Un dividendo próximo", "Nada"], 0, "Menos participantes apoyan la subida."],
+    ["Un pico de volumen en una caída fuerte tras una larga baja puede indicar…", ["Capitulación", "Euforia", "Un split", "Un dividendo"], 0, "Venta de pánico."],
+    ["El volumen solo tiene sentido si se compara con el volumen promedio.", ["Verdadero", "Falso"], 0, "Así sabes si un día fue normal o excepcional."]
+  ],
+  res: ["El volumen mide cuántas acciones se negociaron.", "Indica la convicción detrás de un movimiento.", "Rupturas y tendencias con volumen alto son más confiables.", "Los picos aparecen en resultados, índices, vencimientos y pánicos.", "Compara con el promedio; es una guía, no una regla."],
+  g: ["volumen", "liquidez", "capitulacion", "obv", "resistencia"], h: ["S4"] },
+
+{ n: "9.8", t: "Figuras chartistas", min: 40,
+  sit: "En un foro, alguien muestra una gráfica y dice: «¡Hombro-cabeza-hombro! Va a caer 20 %». Otro responde: «No, es un doble suelo, va a subir». Diego quiere entender qué son esas figuras y por qué dos personas pueden ver cosas distintas en la misma gráfica.",
+  obj: ["Reconocer las figuras chartistas más conocidas.", "Explicar cómo se interpretan tradicionalmente.", "Evaluar críticamente su subjetividad y su fiabilidad."],
+  exp: `## Qué son
+
+Las **figuras chartistas** (de *chart*, gráfica) son formas que dibujan los precios durante varias semanas o meses y que, según la tradición técnica, anticipan un **cambio** de tendencia (figuras de **cambio**) o una **continuación** (figuras de **continuación**).
+
+## Figuras de cambio
+
+| Figura | Cómo se ve | Interpretación tradicional |
+|---|---|---|
+| **Hombro-cabeza-hombro** | Tres máximos: el del centro (cabeza) más alto que los dos laterales (hombros); los mínimos entre ellos forman la «línea de cuello» | Al romper la línea de cuello hacia abajo, posible cambio a tendencia bajista |
+| **Hombro-cabeza-hombro invertido** | Lo mismo, pero con mínimos | Posible cambio a tendencia alcista |
+| **Doble techo** | Dos máximos parecidos separados por una caída | Si rompe el mínimo intermedio, posible cambio a la baja |
+| **Doble suelo** | Dos mínimos parecidos separados por una subida | Si rompe el máximo intermedio, posible cambio al alza |
+
+## Figuras de continuación
+
+| Figura | Cómo se ve | Interpretación tradicional |
+|---|---|---|
+| **Triángulos** (simétrico, ascendente, descendente) | El rango de precios se va estrechando entre dos líneas que convergen | Al romper, continuación (a veces cambio) en la dirección de la ruptura |
+| **Banderas y banderines** | Una subida o caída fuerte (el «mástil») seguida de una pausa corta inclinada o triangular | Continuación del movimiento previo |
+| **Rectángulos** | Rango lateral entre soporte y resistencia | Ruptura en cualquier dirección |
+
+## El «objetivo» de una figura
+
+Los practicantes suelen proyectar un **objetivo de precio** midiendo la altura de la figura. En un hombro-cabeza-hombro, por ejemplo, la distancia de la cabeza a la línea de cuello se proyecta hacia abajo desde el punto de ruptura. Si la cabeza está en $15 y la línea de cuello en $11, el objetivo tradicional estaría en $11 − $4 = $7. Estos objetivos son **aproximaciones** y fallan a menudo.
+
+## La subjetividad
+
+Uno de los mayores problemas de las figuras es que **dos personas pueden ver figuras distintas en la misma gráfica**, como en el foro de Diego. ¿Dónde empieza y dónde termina la figura? ¿Qué tan parecidos deben ser los dos máximos para ser un doble techo? ¿Qué temporalidad se usa? Esa flexibilidad facilita encontrar después la figura que «explica» lo que pasó, pero hace difícil usarla de forma consistente antes.
+
+## Qué dice la evidencia
+
+Algunos estudios académicos intentaron definir las figuras de forma objetiva con algoritmos. Lo, Mamaysky y Wang (2000), por ejemplo, encontraron que algunas figuras aportaban **cierta información** estadística sobre los rendimientos siguientes en acciones de Estados Unidos, aunque modesta. Otros estudios encontraron resultados débiles o que desaparecían al incluir costos. En conjunto, la evidencia sugiere que las figuras **no** son un método fiable para ganar dinero de forma consistente, y menos para un inversionista individual que paga comisiones.
+
+## Si decides usarlas
+
+- Úsalas como **contexto**, junto con el análisis fundamental.
+- Espera la **ruptura** confirmada (cierre y volumen), no la anticipes.
+- Define **antes** tu stop (por ejemplo, del otro lado de la línea de cuello) y tu tamaño de posición.
+- Registra tus resultados para ver si realmente te funcionan, **después de costos**.
+
+## La lección del módulo
+
+Las herramientas de este módulo (velas, tendencias, soportes, resistencias, volumen y figuras) te ayudan a **leer** una gráfica y a entender lo que hacen los compradores y vendedores. Lo que no hacen es **predecir** con certeza. Usadas con humildad y con reglas de riesgo, pueden ser útiles; usadas como «sistema infalible», suelen salir caras. En el módulo 10 verás los indicadores técnicos y cómo probar una regla de forma honesta.`,
+  clave: "Figuras de **cambio**: hombro-cabeza-hombro (y su versión invertida), doble techo y doble suelo. Figuras de **continuación**: triángulos, banderas y rectángulos. Se confirman con la **ruptura** (cierre y volumen) y sus objetivos se miden por la altura de la figura. Son **subjetivas** y su fiabilidad, según la evidencia, es **modesta**.",
+  mx: "Las figuras chartistas son tema común en cursos y grupos de inversión en redes. Antes de pagar por «señales» basadas en figuras, verifica si quien las vende está registrado ante la CNBV y si muestra resultados verificables con costos y pérdidas incluidos. {{v:2026|cnbv}}",
+  ej: { p: "En una gráfica ficticia, la cabeza de un hombro-cabeza-hombro está en $15, los hombros en $13.50 y $13.40, y la línea de cuello en $11.20. El precio cierra en $10.90 con volumen alto.",
+    pasos: ["Altura de la figura: 15 − 11.20 = $3.80.", "Ruptura: cierre en $10.90, por debajo de la línea de cuello, con volumen alto.", "Objetivo tradicional: 11.20 − 3.80 = $7.40.", "Stop tradicional para quien vende en corto o como referencia de invalidación: por encima del hombro derecho, $13.40."],
+    r: "Ruptura confirmada con objetivo tradicional cerca de $7.40, que es solo una aproximación y puede no cumplirse." },
+  real: { t: "Andrew Lo, Harry Mamaysky y Jiang Wang publicaron en el Journal of Finance (2000) un estudio que definió figuras chartistas con métodos estadísticos objetivos y encontró que algunas aportaban información modesta sobre los rendimientos siguientes de acciones estadounidenses entre 1962 y 1996.", f: "Lo, A., Mamaysky, H. y Wang, J. (2000). «Foundations of Technical Analysis», Journal of Finance, 55(4)", u: "", v: "2000" },
+  err: ["Anticipar la ruptura en lugar de esperarla.", "Ver la figura que uno quiere ver.", "Tomar los objetivos de precio como seguros.", "Usar figuras sin stop ni tamaño de posición."],
+  act: { p: "Identifica qué figura muestra cada descripción: (a) dos máximos parecidos en $50 separados por una caída a $44; (b) tres mínimos, el del centro más bajo; (c) una subida fuerte seguida de una pausa corta ligeramente inclinada hacia abajo.", s: "(a) Doble techo (se confirma si rompe $44). (b) Hombro-cabeza-hombro invertido. (c) Bandera alcista (figura de continuación)." },
+  q: [
+    ["¿Qué figura aparece?", ["Hombro-cabeza-hombro", "Doble suelo", "Bandera", "Triángulo"], 0, "Tres máximos con el central más alto.", "hch"],
+    ["¿Qué figura aparece?", ["Doble techo", "Doble suelo", "Tendencia alcista", "Soporte"], 0, "Dos máximos parecidos y luego caída.", "doble-techo"],
+    ["¿Qué figura aparece?", ["Doble suelo", "Doble techo", "Hombro-cabeza-hombro", "Rango lateral"], 0, "Dos mínimos parecidos y luego subida.", "doble-suelo"],
+    ["¿Cuándo se considera confirmado un hombro-cabeza-hombro?", ["Al formarse la cabeza", "Al romper la línea de cuello", "Al formarse el primer hombro", "Nunca"], 1, "La ruptura confirma la figura."],
+    ["Dos analistas pueden ver figuras distintas en la misma gráfica.", ["Verdadero", "Falso"], 0, "Las figuras son subjetivas."]
+  ],
+  res: ["Hay figuras de cambio (HCH, doble techo y suelo) y de continuación (triángulos, banderas).", "Se confirman con la ruptura, cierre y volumen.", "Sus objetivos se miden por la altura y son aproximados.", "Son subjetivas y su fiabilidad es modesta.", "Úsalas como contexto, con stops y tamaño de posición."],
+  g: ["figura-chartista", "hch", "doble-techo", "doble-suelo", "tendencia", "volumen"], h: ["S4"] }
+], [
+  ["¿Qué estudia el análisis técnico?", ["Precios y volúmenes pasados", "Estados financieros", "Gobierno corporativo", "Impuestos"], 0, "Se basa en gráficas."],
+  ["La evidencia sobre operar con mucha frecuencia sugiere que…", ["Mejora el rendimiento", "En promedio empeora el rendimiento neto", "No tiene costos", "Garantiza ganancias"], 1, "Por los costos y los errores."],
+  ["¿Qué precios usa una vela?", ["Apertura, máximo, mínimo y cierre", "Solo el cierre", "Solo el máximo", "El volumen"], 0, "OHLC."],
+  ["Una vela es bajista cuando…", ["El cierre es menor que la apertura", "El cierre es mayor que la apertura", "Tiene mucho volumen", "No tiene mechas"], 0, "Dominaron los vendedores."],
+  ["¿Qué muestra la figura?", ["Vela bajista", "Vela alcista", "Doji", "Martillo"], 0, "Cierre menor que la apertura.", "vela-bajista"],
+  ["¿Qué patrón muestra la figura?", ["Estrella fugaz", "Martillo", "Doji", "Envolvente alcista"], 0, "Mecha superior larga tras una subida.", "estrella-fugaz"],
+  ["¿Qué patrón muestra la figura?", ["Envolvente bajista", "Envolvente alcista", "Martillo", "Doji"], 0, "Una vela bajista cubre a la alcista anterior tras una subida.", "envolvente-bajista"],
+  ["Un martillo tiene más sentido…", ["Después de una caída", "En medio de un rango sin tendencia", "Después de un dividendo", "En cualquier lugar"], 0, "Rechazo de precios bajos."],
+  ["Para un inversionista de largo plazo, ¿qué temporalidad es más útil?", ["Semanal o mensual", "1 minuto", "5 segundos", "Ninguna"], 0, "Coincide con su horizonte."],
+  ["La escala logarítmica es útil para…", ["Periodos largos", "Gráficas de un minuto", "Calcular impuestos", "Nada"], 0, "Muestra cambios porcentuales iguales con la misma altura."],
+  ["¿Qué figura muestra una tendencia bajista?", ["Tendencia bajista", "Tendencia alcista", "Rango lateral", "Doble suelo"], 0, "Máximos y mínimos decrecientes.", "tendencia-bajista"],
+  ["Una línea de tendencia bajista une…", ["Máximos decrecientes", "Mínimos crecientes", "Volúmenes", "Dividendos"], 0, "Queda por encima del precio."],
+  ["¿Qué muestra la figura (línea punteada arriba)?", ["Resistencia", "Soporte", "Martillo", "Doji"], 0, "Las subidas se detienen en la misma zona.", "resistencia"],
+  ["Cuando un soporte se rompe, tiende a convertirse en…", ["Resistencia", "Soporte más fuerte", "Dividendo", "Nada"], 0, "Cambio de papel."],
+  ["Una ruptura con volumen bajo es…", ["Más sospechosa de ser falsa", "Más confiable", "Imposible", "Obligatoria"], 0, "Falta convicción."],
+  { t: "num", p: "Compras en $20 con stop en $18.50 y quieres arriesgar como máximo $300. ¿Cuántas acciones compras?", r: 200, u: "acciones", tol: 0.001, e: "300 ÷ (20 − 18.50) = 300 ÷ 1.50 = 200." },
+  ["Un pico de volumen en una caída fuerte tras una larga baja puede indicar…", ["Capitulación", "Euforia", "Un split", "Nada"], 0, "Venta de pánico."],
+  ["¿Cuándo se confirma un doble techo?", ["Al romper el mínimo intermedio", "Al formarse el segundo máximo", "Al primer día", "Nunca"], 0, "La ruptura lo confirma."],
+  { t: "num", p: "En un hombro-cabeza-hombro, la cabeza está en $30 y la línea de cuello en $24. ¿Objetivo tradicional tras la ruptura?", r: 18, u: "$", tol: 0.001, e: "24 − (30 − 24) = $18." },
+  ["Las figuras chartistas son objetivas: todos ven lo mismo.", ["Verdadero", "Falso"], 1, "Son subjetivas."]
+]);
