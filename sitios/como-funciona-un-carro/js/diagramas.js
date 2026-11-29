@@ -98,6 +98,36 @@
     return svg("0 0 490 175", c, "Esquema de un turbocompresor con intercooler");
   };
 
+  D["embrague"] = function (o) {
+    var h = o && o.hot, c = "";
+    c += pieza(h, "volante", '<rect x="40" y="20" width="30" height="160" rx="6" fill="var(--metal)"/>') + txt(55, 198, "volante motor", { s: 10 });
+    c += pieza(h, "disco", '<rect x="78" y="35" width="14" height="130" rx="4" fill="var(--aceite)"/>') + txt(85, 18, "disco", { s: 10 });
+    c += pieza(h, "plato", '<path d="M98 30 L150 30 L150 170 L98 170 Z" fill="var(--acero)" opacity=".75"/>') + txt(124, 198, "plato de presión", { s: 10 });
+    c += pieza(h, "collarin", '<rect x="165" y="85" width="22" height="30" rx="4" fill="var(--rojo)"/>') + txt(176, 70, "collarín", { s: 10 });
+    c += '<line x1="20" y1="100" x2="40" y2="100" stroke="currentColor" stroke-width="8"/>' + txt(18, 92, "cigüeñal", { s: 9, a: "start" });
+    c += pieza(h, "flecha-entrada", '<line x1="92" y1="100" x2="300" y2="100" stroke="currentColor" stroke-width="7"/>') + txt(260, 92, "a la caja →", { s: 10 });
+    c += '<path d="M200 140 L240 170 L240 190" stroke="currentColor" stroke-width="4" fill="none"/>' + txt(250, 186, "horquilla (pedal)", { s: 9, a: "start" });
+    return svg("0 0 320 205", c, "Partes del embrague");
+  };
+  D["freno-disco"] = function (o) {
+    var h = o && o.hot, c = "";
+    c += pieza(h, "disco", '<circle cx="130" cy="110" r="90" fill="var(--metal)" opacity=".85"/>') + '<circle cx="130" cy="110" r="30" fill="var(--panel2)"/>';
+    for (var i = 0; i < 5; i++) { var a = i * 2 * Math.PI / 5; c += '<circle cx="' + (130 + 18 * Math.cos(a)) + '" cy="' + (110 + 18 * Math.sin(a)) + '" r="4" fill="currentColor"/>'; }
+    c += pieza(h, "caliper", '<path d="M190 40 Q245 110 190 180 L215 185 Q275 110 215 35 Z" fill="var(--rojo)"/>');
+    c += pieza(h, "pastillas", '<path d="M196 55 Q232 110 196 165" stroke="var(--aceite)" stroke-width="8" fill="none"/>');
+    c += pieza(h, "linea", '<path d="M250 60 Q300 40 310 10" stroke="var(--amarillo)" stroke-width="4" fill="none"/>');
+    c += txt(130, 215, "disco (rotor)", { s: 11 }) + txt(290, 120, "caliper", { s: 11, a: "start" }) + txt(150, 30, "pastillas (balatas)", { s: 10 }) + txt(318, 24, "línea de freno", { s: 10, a: "start" });
+    return svg("0 0 420 225", c, "Freno de disco");
+  };
+  D["llanta-costado"] = function () {
+    var c = '<path d="M10 120 Q210 20 410 120" fill="none" stroke="#333" stroke-width="60"/>';
+    c += '<text x="210" y="78" text-anchor="middle" font-size="22" font-weight="700" fill="#eee" font-family="monospace">205/55 R16 91V</text>';
+    var etq = [[110, "ancho 205 mm"], [158, "perfil 55 %"], [205, "R = radial"], [232, "rin 16 pulg."], [272, "carga 91"], [298, "velocidad V"]];
+    etq.forEach(function (e, i) { c += '<line x1="' + e[0] + '" y1="88" x2="' + (40 + i * 68) + '" y2="150" stroke="currentColor"/>' + txt(40 + i * 68, 165, e[1], { s: 10 }); });
+    c += '<text x="345" y="112" font-size="11" fill="#eee" font-family="monospace" transform="rotate(25 345 112)">DOT 2423</text>' + txt(360, 190, "fabricada: semana 24 de 2023", { s: 10 });
+    return svg("0 0 420 200", c, "Cómo leer el costado de una llanta");
+  };
+
   window.Diagramas = D;
   window.Diagramas._svg = svg; window.Diagramas._txt = txt; window.Diagramas._pieza = pieza;
 })();
