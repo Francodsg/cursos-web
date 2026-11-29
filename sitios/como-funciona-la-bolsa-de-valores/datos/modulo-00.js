@@ -137,7 +137,15 @@ El botón ☾/☀ de la cabecera cambia entre modo claro y oscuro. Por defecto l
 
 ## Un hábito de estudio
 
-Lo más útil es estudiar poco pero seguido. Te recomendamos: lee la lección, haz el ejemplo resuelto con lápiz, abre la herramienta que se menciona, escribe tu actividad en el cuadro de notas y termina con el mini-quiz. La página **Mi progreso** te muestra tu **racha** de días seguidos estudiando.`,
+Lo más útil es estudiar poco pero seguido. Te recomendamos: lee la lección, haz el ejemplo resuelto con lápiz, abre la herramienta que se menciona, escribe tu actividad en el cuadro de notas y termina con el mini-quiz. La página **Mi progreso** te muestra tu **racha** de días seguidos estudiando.
+
+## Accesibilidad y lectura cómoda
+
+La web se puede usar solo con el teclado: la tecla Tab recorre los enlaces y botones, y al principio de cada página hay un enlace oculto «Saltar al contenido» que aparece al presionar Tab. Los colores cumplen un contraste suficiente en modo claro y en modo oscuro, y en las gráficas de velas las velas que suben se dibujan rellenas y las que bajan huecas, para que puedas distinguirlas aunque no veas bien los colores verde y rojo. Si tu sistema tiene activada la opción de reducir animaciones, la web la respeta. También puedes imprimir cualquier lección o guardarla como PDF desde el menú de impresión de tu navegador: la versión impresa oculta los menús y los botones para que solo quede el texto.
+
+## Las secciones extra
+
+Además de las lecciones, en el menú encontrarás la **hoja de fórmulas** con todas las fórmulas del curso, la **línea de tiempo** de la historia de la bolsa, los **personajes** cuyas ideas estudiaremos (como Benjamin Graham, John Bogle o Daniel Kahneman), los **casos reales** y la página de **fuentes oficiales** para verificar datos.`,
   clave: "El progreso se guarda **en tu navegador** (clave `bolsa-progreso-v1`). Para usarlo en otro dispositivo, **exporta** el archivo en «Mi progreso» e **impórtalo** en el otro. El buscador entiende sinónimos y no le importan los acentos.",
   mx: "Los datos de ejemplo usan pesos mexicanos y el formato **1,234.56** (coma para miles y punto para decimales), como en México. Las calculadoras también aceptan coma decimal (por ejemplo «0,25»).",
   ej: { p: "Diego estudió 12 lecciones en su celular y quiere seguir en la computadora del trabajo.",
@@ -208,7 +216,11 @@ Si después de estudiar quieres invertir, estas son algunas opciones responsable
 
 ## Tu compromiso
 
-Antes de seguir, conviene que hagas un compromiso contigo mismo: no invertir dinero que necesites pronto, no invertir lo que no entiendas, verificar siempre que la institución esté autorizada, desconfiar de las promesas de ganancias garantizadas y revisar los datos en fuentes oficiales. Si aceptas el aviso, la web lo recordará y no volverá a mostrarte la ventana inicial, pero la franja amarilla seguirá arriba en todas las páginas como recordatorio.`,
+Antes de seguir, conviene que hagas un compromiso contigo mismo: no invertir dinero que necesites pronto, no invertir lo que no entiendas, verificar siempre que la institución esté autorizada, desconfiar de las promesas de ganancias garantizadas y revisar los datos en fuentes oficiales. Si aceptas el aviso, la web lo recordará y no volverá a mostrarte la ventana inicial, pero la franja amarilla seguirá arriba en todas las páginas como recordatorio.
+
+## Lo que sí hará el curso por ti
+
+Aunque no te diga qué comprar, el curso sí te dará herramientas para decidir mejor por tu cuenta o para hacer buenas preguntas a quien te asesore. Al terminar podrás leer una cotización y un libro de órdenes, elegir el tipo de orden adecuado, calcular cuánto ganas de verdad después de comisiones, impuestos e inflación, leer los estados financieros de una empresa, interpretar una gráfica sin creer que adivina el futuro, comprobar que una institución está autorizada, armar una cartera diversificada en el simulador y escribir un plan con reglas para los momentos de miedo o de euforia. También sabrás reconocer los errores y los sesgos más comunes, que son la causa de muchas pérdidas. Eso es lo que significa ser un inversionista informado: no alguien que acierta siempre, sino alguien que entiende lo que hace y los riesgos que acepta.`,
   clave: "**Educación financiera** = explicar cómo funcionan las cosas, para cualquiera. **Asesoría financiera** = recomendación personalizada que requiere conocer tu situación y, en México, estar autorizado o registrado ante la CNBV. Este curso es solo educación. Los rendimientos pasados no garantizan rendimientos futuros.",
   mx: "En México regulan y protegen: la **CNBV** (autoriza y supervisa a bolsas, casas de bolsa, bancos y asesores), la **CONDUSEF** (quejas y defensa de usuarios), **Banxico** (política monetaria y subastas de valores del gobierno) y el **SAT** (impuestos). La **AMIB** certifica a promotores y asesores. El **IPAB** protege depósitos bancarios hasta un límite, pero **no** protege inversiones en bolsa. {{v:2026|cnbv}}",
   ej: { p: "Un video en redes dice: «Este curso de $3,000 te enseña el método que me hace ganar 8 % cada semana, garantizado». Diego quiere analizarlo con lo aprendido.",
