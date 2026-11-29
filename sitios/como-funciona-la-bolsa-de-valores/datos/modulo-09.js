@@ -49,7 +49,19 @@ Un 3 % diario compuesto durante un año (unos 250 días hábiles) multiplicaría
 
 ## Lo que verás en este módulo y el siguiente
 
-Aprenderás a leer gráficas y velas, identificar tendencias, soportes, resistencias, volumen y figuras (M9), y a usar indicadores como medias móviles, RSI, MACD y Bandas de Bollinger (M10). Lo harás con **datos ficticios** en los simuladores **S4** y **S5**, con una mirada crítica: entender estas herramientas te sirve para usarlas con prudencia y para no caer en promesas falsas.`,
+Aprenderás a leer gráficas y velas, identificar tendencias, soportes, resistencias, volumen y figuras (M9), y a usar indicadores como medias móviles, RSI, MACD y Bandas de Bollinger (M10). Lo harás con **datos ficticios** en los simuladores **S4** y **S5**, con una mirada crítica: entender estas herramientas te sirve para usarlas con prudencia y para no caer en promesas falsas.
+
+## Fundamental, técnico y pasivo
+
+Puedes pensar en tres grandes formas de invertir en acciones: el **análisis fundamental** (elegir empresas por su valor), el **análisis técnico** (decidir según el comportamiento del precio) y la **inversión pasiva** (comprar todo el mercado mediante índices y no intentar elegir ni adivinar). Para la mayoría de las personas, la evidencia favorece a la inversión pasiva como base de la cartera, por sus costos bajos y porque evita muchos errores de conducta. Los otros dos enfoques pueden tener un lugar, sobre todo con una parte menor del dinero y con reglas claras.
+
+## La prueba honesta
+
+Si alguna vez quieres usar una regla técnica, hazte tres preguntas: ¿funcionó en muchos periodos y mercados distintos, o solo en uno?, ¿sigue funcionando después de comisiones, diferenciales e impuestos?, ¿la regla estaba definida **antes** de mirar los datos, o la ajustaste hasta que funcionara? En el simulador S5 podrás comprobar lo fácil que es que una regla gane en una serie y pierda en otra.
+
+## Un recordatorio sobre el tiempo
+
+El análisis técnico exige vigilar el mercado con frecuencia, lo cual tiene un costo en tiempo y en tranquilidad. Muchas personas descubren que pasar horas frente a las gráficas aumenta su ansiedad y sus decisiones impulsivas. Antes de adoptar cualquier método, pregúntate si encaja con tu vida y tu horizonte.`,
   clave: "El **análisis técnico** estudia precios y volúmenes pasados para identificar tendencias, niveles y patrones. La **evidencia** es mixta: hay efectos documentados (como el momentum), pero después de costos la mayoría de las reglas no supera a comprar y mantener, y operar mucho suele salir caro. Úsalo con prudencia (contexto, niveles, riesgo) y desconfía de patrones «infalibles».",
   mx: "Las plataformas de las casas de bolsa en México suelen incluir gráficas e indicadores técnicos. La **CONDUSEF** y la **CNBV** han alertado sobre ofertas en redes sociales de cursos y «señales» con promesas de ganancias garantizadas; verifica siempre a quién le compras un servicio. {{v:2026|condusef}}",
   ej: { p: "Un curso promete 3 % de ganancia diaria. Diego calcula qué significaría con $10,000 durante 250 días hábiles.",
@@ -122,7 +134,19 @@ Debajo de muchas gráficas aparecen barras de **volumen**: cuántas acciones se 
 
 ## Practica
 
-En el simulador **S4** verás gráficas de velas diarias ficticias con su volumen. Compara mentalmente cómo se vería la misma serie como línea, y prueba a describir su tendencia en las primeras 20 velas y en las 60 completas: verás que la respuesta cambia con el periodo que miras.`,
+En el simulador **S4** verás gráficas de velas diarias ficticias con su volumen. Compara mentalmente cómo se vería la misma serie como línea, y prueba a describir su tendencia en las primeras 20 velas y en las 60 completas: verás que la respuesta cambia con el periodo que miras.
+
+## Gráficas comparativas
+
+Otra herramienta útil es la **gráfica comparativa**, que pone en la misma escala el rendimiento de dos o más activos desde un punto de partida común (por ejemplo, todos empiezan en 100). Así puedes ver, por ejemplo, cómo le fue a una acción frente a su índice o frente a un competidor, sin que la diferencia de precios por acción confunda. Para comparar honestamente, usa datos con dividendos incluidos.
+
+## Las gráficas también engañan
+
+Una gráfica puede contar historias muy distintas según el periodo elegido, la escala y el punto de inicio. Un anuncio puede mostrar la gráfica de un fondo desde su peor momento para que parezca que subió mucho, o recortar el eje vertical para exagerar un movimiento pequeño. Cuando veas una gráfica en publicidad o en redes, revisa: ¿desde cuándo empieza?, ¿qué escala usa?, ¿incluye dividendos y costos?, ¿por qué eligieron ese periodo?
+
+## Ruido y señal en las gráficas
+
+En temporalidades muy cortas, casi todo el movimiento es ruido; en las largas, se ve mejor la señal. Esa es otra razón para que el inversionista de largo plazo use gráficas semanales o mensuales.`,
   clave: "Hay gráficas de **línea** (solo cierres), **barras** y **velas** (apertura, máximo, mínimo y cierre). Cada vela puede ser un minuto, un día o una semana (**temporalidad**). Usa la temporalidad que coincida con **tu horizonte**. La escala **logarítmica** muestra cambios porcentuales iguales con la misma altura: úsala para periodos largos. Revisa si la gráfica está ajustada por splits y dividendos.",
   mx: "Las apps de las casas de bolsa en México y los sitios de la BMV y BIVA muestran gráficas de las emisoras. Para valores del SIC, la gráfica local en pesos combina el precio de la bolsa de origen y el tipo de cambio; para analizar la empresa en sí, conviene mirar también la gráfica en su moneda original.",
   ej: { p: "Un índice pasó de 1,000 a 2,000 puntos en sus primeros 10 años y de 10,000 a 20,000 en los últimos 10. En una gráfica lineal, ¿qué movimiento se ve más grande? ¿Y en una logarítmica?",
@@ -202,7 +226,25 @@ Las velas **describen** lo que pasó; no **predicen** con certeza lo que pasará
 
 ## Practica
 
-En el simulador **S4**, pasa el cursor o toca una vela: verás su apertura, máximo, mínimo y cierre. Identifica una vela alcista grande, una bajista grande y una con mecha larga, y describe qué pasó en cada una.`,
+En el simulador **S4**, pasa el cursor o toca una vela: verás su apertura, máximo, mínimo y cierre. Identifica una vela alcista grande, una bajista grande y una con mecha larga, y describe qué pasó en cada una.
+
+## Velas en distintas temporalidades
+
+Una vela semanal resume cinco velas diarias: su apertura es la del lunes, su cierre el del viernes, y su máximo y mínimo los de toda la semana. Por eso una semana puede mostrar una vela alcista aunque haya tenido tres días bajistas, si el viernes cerró por encima de la apertura del lunes. Cambiar de temporalidad cambia la historia que cuentan las velas, y conviene mirar al menos dos: la de tu horizonte y una mayor.
+
+## Huecos entre velas
+
+Cuando una vela abre muy lejos del cierre de la anterior, se forma un **hueco** (*gap*). Los huecos suelen aparecer tras noticias publicadas fuera del horario de la bolsa, como resultados trimestrales. Recuerda la lección 4.6: un hueco puede hacer que una orden stop se ejecute mucho peor de lo esperado.
+
+## Velas y emociones
+
+Las velas son populares porque hacen visible la «batalla» entre compradores y vendedores. Una vela con mecha inferior muy larga cuenta una historia de miedo que se convirtió en compra; una con mecha superior larga, una historia de euforia que se desinfló. Aprender a leer esas historias ayuda a no dejarte llevar por la emoción del momento, aunque no te diga qué pasará mañana.
+
+## Un ejercicio
+
+Toma una semana de velas diarias de cualquier acción y escribe en una frase la historia de cada día; al final, resume la semana. Verás que las velas te obligan a mirar más allá del precio de cierre.
+
+Con práctica, leerás una gráfica de velas tan rápido como un texto.`,
   clave: "Una **vela** muestra apertura, máximo, mínimo y cierre: el **cuerpo** va de la apertura al cierre y las **mechas** al máximo y al mínimo. **Alcista**: cierre mayor que apertura; **bajista**: cierre menor. Mechas largas indican **rechazo** de precios. Una vela sola dice poco: importan el **contexto**, el volumen y la temporalidad.",
   mx: "Las plataformas de las casas de bolsa mexicanas permiten elegir gráficas de velas y sus colores. En valores del **SIC**, las velas locales pueden tener huecos o poco volumen cuando la bolsa de origen está cerrada.",
   ej: { p: "Una vela diaria de una acción ficticia: apertura $25.00, máximo $25.40, mínimo $22.80, cierre $25.20.",
@@ -266,7 +308,23 @@ Nuestro cerebro es una máquina de encontrar patrones, incluso en datos al azar.
 
 ## Las figuras del simulador
 
-En el banco de preguntas de este módulo verás pequeñas gráficas con patrones ficticios. El objetivo es que sepas **reconocerlos** y **explicarlos**, no que los uses como sistema de inversión.`,
+En el banco de preguntas de este módulo verás pequeñas gráficas con patrones ficticios. El objetivo es que sepas **reconocerlos** y **explicarlos**, no que los uses como sistema de inversión.
+
+## Patrones y probabilidades
+
+Si decides estudiar patrones con más rigor, piensa en términos de **probabilidades**, no de certezas. Una pregunta útil es: de todas las veces que apareció este patrón en condiciones parecidas, ¿en qué porcentaje el precio subió en los días siguientes, cuánto subió en promedio y cuánto bajó cuando falló? Sin esos datos, un patrón es solo una historia. Y aun con ellos, el resultado del pasado puede no repetirse.
+
+## Combinar con el análisis fundamental
+
+Un uso razonable para un inversionista de largo plazo es este: primero decide con el análisis fundamental qué empresa te interesa y a qué precio; después, si quieres, observa la gráfica para no comprar en pleno desplome sin señales de estabilización, o en plena euforia tras una subida vertical. El patrón no decide qué comprar; a lo mucho, ayuda a elegir un momento menos agitado.
+
+## Cuidado con la sobreinterpretación
+
+Entre más patrones conoces, más ves en cada gráfica. Eso puede llevarte a operar demasiado, a cambiar de opinión con cada vela y a pagar más comisiones. Elige pocas herramientas, entiéndelas bien y úsalas de forma consistente.
+
+## Un registro honesto
+
+Si usas patrones, anota cada vez que aparecen y qué pasó después, incluidas las veces que no actuaste. Al cabo de unos meses tendrás tu propia estadística, más honesta que los ejemplos elegidos de los libros y las redes.`,
   clave: "Patrones comunes: **martillo** (tras caída, rechazo de precios bajos), **estrella fugaz** (tras subida, rechazo de precios altos), **doji** (indecisión) y **envolventes** (cambio de control). Dependen del **contexto** y suelen pedir **confirmación**. La evidencia de su capacidad predictiva es **débil e inestable**: úsalos como contexto, no como señales automáticas.",
   mx: "Muchos cursos y grupos en redes sociales en México enseñan patrones de velas con promesas de ganancias. Antes de pagar por uno, revisa si quien lo ofrece está registrado como asesor ante la CNBV y si muestra resultados verificables con pérdidas incluidas. {{v:2026|cnbv}}",
   ej: { p: "Después de cinco días de caída, una acción ficticia forma una vela con apertura $16.00, máximo $16.30, mínimo $13.00 y cierre $16.10. Al día siguiente sube a $17.80 con volumen alto.",
@@ -338,7 +396,19 @@ Muchas acciones pasan largos periodos sin tendencia clara. En un rango, algunos 
 
 ## Para el inversionista de largo plazo
 
-Si inviertes en un ETF de índice amplio, la tendencia primaria de los índices de acciones ha sido históricamente alcista en periodos muy largos, interrumpida por mercados bajistas (lección 5.6). Intentar salir y entrar en cada cambio de tendencia secundaria suele ser costoso y poco efectivo. Saber identificar tendencias sirve, sobre todo, para entender el contexto y no asustarse por cada corrección.`,
+Si inviertes en un ETF de índice amplio, la tendencia primaria de los índices de acciones ha sido históricamente alcista en periodos muy largos, interrumpida por mercados bajistas (lección 5.6). Intentar salir y entrar en cada cambio de tendencia secundaria suele ser costoso y poco efectivo. Saber identificar tendencias sirve, sobre todo, para entender el contexto y no asustarse por cada corrección.
+
+## Tendencias y fundamentales
+
+A largo plazo, las tendencias de los precios suelen reflejar cambios en los fundamentales: una empresa cuyas utilidades crecen año tras año tiende a mostrar una tendencia alcista de largo plazo, y una cuyo negocio se deteriora, una bajista. Por eso muchos inversionistas usan la tendencia como una **pregunta**: si la acción de una empresa que te parece excelente lleva un año en tendencia bajista, ¿qué está viendo el mercado que tú no ves? A veces es una oportunidad; otras, una advertencia.
+
+## Medias móviles como guía de tendencia
+
+En el módulo 10 verás las **medias móviles**, una forma objetiva de describir la tendencia: si el precio está por encima de su media de 200 días y esa media sube, muchos consideran que la tendencia de largo plazo es alcista. Es una regla más objetiva que trazar líneas a mano, aunque también tiene limitaciones.
+
+## No pelear contra la tendencia (pero tampoco perseguirla)
+
+Comprar una acción en fuerte tendencia bajista solo porque «ya bajó mucho» puede ser como intentar atrapar un cuchillo que cae. Pero perseguir una tendencia alcista después de una subida vertical, por miedo a quedarse fuera, también suele salir caro. El punto medio es tener un plan con precios y reglas definidos de antemano.`,
   clave: "**Tendencia alcista**: máximos y mínimos cada vez más altos; **bajista**: cada vez más bajos; **lateral**: parecidos. La **línea de tendencia** alcista une mínimos crecientes; la bajista une máximos decrecientes. Señales de debilitamiento: máximos más bajos, ruptura de la línea con volumen, volumen decreciente y divergencias. Las tendencias continúan un tiempo, pero terminan.",
   mx: "Puedes trazar líneas de tendencia en las gráficas de las plataformas de las casas de bolsa mexicanas. Para valores poco líquidos de la BMV, las tendencias pueden ser engañosas porque pocas operaciones mueven mucho el precio.",
   ej: { p: "Una acción ficticia marca estos mínimos y máximos sucesivos: mínimo $40, máximo $46, mínimo $43, máximo $50, mínimo $47, máximo $49, mínimo $44.",
@@ -411,7 +481,23 @@ Una **ruptura** ocurre cuando el precio cierra claramente más allá de un sopor
 
 ## Para Diego
 
-Ver que una acción rebotó tres veces en $10 le dice a Diego que ahí hubo compradores; no le garantiza que los habrá la próxima vez. Si decide comprar cerca de $10, debe tener una razón fundamental, un stop por debajo de la zona (por ejemplo, en $9.40) y un tamaño de posición que limite su pérdida si el soporte se rompe.`,
+Ver que una acción rebotó tres veces en $10 le dice a Diego que ahí hubo compradores; no le garantiza que los habrá la próxima vez. Si decide comprar cerca de $10, debe tener una razón fundamental, un stop por debajo de la zona (por ejemplo, en $9.40) y un tamaño de posición que limite su pérdida si el soporte se rompe.
+
+## Soportes y resistencias en los índices
+
+También los índices tienen zonas que los medios mencionan con frecuencia: «el IPC no logra superar los 60,000 puntos» o «el S&P 500 encontró soporte en su mínimo de marzo». Para un inversionista de largo plazo que aporta con regularidad a un ETF, estos niveles tienen poca importancia práctica; para quien opera a corto plazo, son referencias habituales. Saber qué significan te ayuda a entender las noticias sin sentir que debes actuar.
+
+## Soportes y resistencias dinámicos
+
+Además de los niveles horizontales, una línea de tendencia o una media móvil pueden actuar como soporte o resistencia **dinámicos**, que se mueven con el tiempo. En una tendencia alcista, el precio suele retroceder hasta su línea de tendencia o hasta su media de 50 días y rebotar, hasta que un día no lo hace.
+
+## Planear antes, no durante
+
+La mejor forma de usar estos niveles es planear antes de que el precio llegue a ellos: «si baja a la zona de $10 y la empresa sigue bien, compro tanto; si rompe $9.40 al cierre, salgo». Decidir en el momento, con el precio moviéndose y las emociones activas, suele llevar a errores.
+
+## Niveles y órdenes de otros
+
+Recuerda que muchos participantes ven los mismos niveles y ponen sus órdenes cerca de ellos. Por eso, justo debajo de un soporte muy visible suelen acumularse órdenes stop, y cuando el precio las toca, la caída puede acelerarse un momento antes de rebotar. Ese fenómeno explica muchas rupturas falsas.`,
   clave: "**Soporte**: zona donde las caídas se detuvieron por compradores; **resistencia**: donde las subidas se detuvieron por vendedores. Son **zonas**, más fuertes cuanto más se tocaron, con más volumen y en temporalidades mayores. Al romperse suelen **cambiar de papel**. Hay muchas **rupturas falsas**: espera cierre y volumen, y usa stops un poco más allá del nivel.",
   mx: "En la BMV y BIVA los precios se mueven en múltiplos de una **puja** mínima, y los números redondos funcionan como referencias psicológicas igual que en otros mercados. En emisoras poco bursátiles, los soportes y resistencias son menos confiables por la poca negociación.",
   ej: { p: "Una acción ficticia tiene soporte en $10 y resistencia en $14. Diego compra a $10.30 con un stop en $9.40 y un objetivo de venta limitada en $13.80. Tiene $20,000 y quiere arriesgar como máximo 1 %.",
@@ -483,7 +569,25 @@ Hay indicadores que resumen la relación entre precio y volumen, como el **OBV**
 
 ## Volumen en valores del SIC
 
-En los valores del SIC, el volumen local en la BMV o BIVA puede ser una fracción pequeña del volumen en su bolsa de origen. Para leer el volumen de una acción extranjera, conviene mirar el de su mercado principal.`,
+En los valores del SIC, el volumen local en la BMV o BIVA puede ser una fracción pequeña del volumen en su bolsa de origen. Para leer el volumen de una acción extranjera, conviene mirar el de su mercado principal.
+
+## Volumen y noticias
+
+Cuando una empresa publica resultados, el volumen suele dispararse. Si el precio sube con mucho volumen tras unos buenos resultados, muchos lo interpretan como que el mercado «acepta» la noticia; si sube con poco volumen, la reacción es menos convincente. Lo mismo ocurre con las malas noticias: una caída con volumen enorme indica que muchos inversionistas reaccionaron y cambiaron de opinión.
+
+## Volumen y manipulación
+
+Recuerda la lección 5.8: un volumen que aparece de repente en una acción pequeña, sin noticia oficial, acompañado de mensajes entusiastas en redes, puede ser parte de un esquema de bombeo y descarga. El volumen alto no siempre significa interés genuino; a veces significa que alguien está vendiendo a los que llegan tarde.
+
+## Volumen y horizonte
+
+Para el inversionista de largo plazo, el volumen sirve sobre todo como medida de **liquidez**: si podrá comprar y vender sin mover el precio. Las lecturas más finas de volumen son herramientas de quienes operan con más frecuencia. No es necesario dominarlas todas para invertir bien.
+
+## Un vistazo práctico
+
+Antes de comprar cualquier acción, mira su volumen promedio de los últimos tres meses y compáralo con el monto que quieres comprar. Si tu compra representa una parte importante del volumen diario, usa órdenes limitadas y quizá divídela en varios días.
+
+Así el volumen trabaja a tu favor.`,
   clave: "El **volumen** es cuántas acciones se negociaron en un periodo y mide la **convicción** detrás de un movimiento. Subidas o rupturas con **volumen alto** son más confiables; con **volumen bajo**, más sospechosas. Los picos de volumen aparecen en resultados, cambios de índices, vencimientos y **pánicos** (posible capitulación). Compara siempre con el **volumen promedio**.",
   mx: "Las apps de las casas de bolsa y los sitios de la **BMV** y **BIVA** muestran el volumen y el importe negociado de cada emisora. El índice de **bursatilidad** de la BMV resume, en parte, el volumen y la frecuencia de negociación. {{v:2026|bmv}}",
   ej: { p: "El volumen promedio diario de una acción ficticia es de 400,000 acciones. Durante cinco días la acción sube, con volúmenes de 600,000; 520,000; 410,000; 300,000 y 210,000.",
@@ -547,7 +651,19 @@ Algunos estudios académicos intentaron definir las figuras de forma objetiva co
 
 ## La lección del módulo
 
-Las herramientas de este módulo (velas, tendencias, soportes, resistencias, volumen y figuras) te ayudan a **leer** una gráfica y a entender lo que hacen los compradores y vendedores. Lo que no hacen es **predecir** con certeza. Usadas con humildad y con reglas de riesgo, pueden ser útiles; usadas como «sistema infalible», suelen salir caras. En el módulo 10 verás los indicadores técnicos y cómo probar una regla de forma honesta.`,
+Las herramientas de este módulo (velas, tendencias, soportes, resistencias, volumen y figuras) te ayudan a **leer** una gráfica y a entender lo que hacen los compradores y vendedores. Lo que no hacen es **predecir** con certeza. Usadas con humildad y con reglas de riesgo, pueden ser útiles; usadas como «sistema infalible», suelen salir caras. En el módulo 10 verás los indicadores técnicos y cómo probar una regla de forma honesta.
+
+## Figuras y sesgo retrospectivo
+
+Las figuras son muy claras **después** de que ocurrieron: cuando el precio ya cayó, todos ven el hombro-cabeza-hombro. Pero en tiempo real, la misma gráfica podría haberse convertido en otra cosa: el «tercer hombro» podría haber seguido subiendo y la figura nunca se habría completado. A esto se le llama **sesgo retrospectivo**: creer que algo era predecible porque ya sabemos cómo terminó. Para evitarlo, practica identificando figuras en gráficas que **no** muestren el final, y anota tu predicción antes de ver lo que pasó.
+
+## Figuras en datos aleatorios
+
+Como con los patrones de velas, si generas precios al azar aparecerán dobles techos, triángulos y banderas. El simulador S4 usa series aleatorias: busca en ellas figuras y verás que se forman sin ninguna razón detrás. No significa que las figuras reales sean siempre ruido, pero sí que su sola presencia no prueba nada.
+
+## Lo esencial del módulo
+
+Antes de pasar a los indicadores, recuerda la jerarquía para un inversionista de largo plazo: primero el **plan** (objetivo, horizonte, perfil y diversificación), después el **análisis fundamental** si eliges empresas, y solo al final, como herramienta auxiliar, el **análisis técnico**. Invertir el orden suele llevar a operar demasiado y a perder de vista lo importante.`,
   clave: "Figuras de **cambio**: hombro-cabeza-hombro (y su versión invertida), doble techo y doble suelo. Figuras de **continuación**: triángulos, banderas y rectángulos. Se confirman con la **ruptura** (cierre y volumen) y sus objetivos se miden por la altura de la figura. Son **subjetivas** y su fiabilidad, según la evidencia, es **modesta**.",
   mx: "Las figuras chartistas son tema común en cursos y grupos de inversión en redes. Antes de pagar por «señales» basadas en figuras, verifica si quien las vende está registrado ante la CNBV y si muestra resultados verificables con costos y pérdidas incluidos. {{v:2026|cnbv}}",
   ej: { p: "En una gráfica ficticia, la cabeza de un hombro-cabeza-hombro está en $15, los hombros en $13.50 y $13.40, y la línea de cuello en $11.20. El precio cierra en $10.90 con volumen alto.",
