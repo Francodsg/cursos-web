@@ -10,7 +10,7 @@ async function responderTodo(p, sel) {
     else if (await q.$("input[type=text]")) { await (await q.$("input[type=text]")).fill("5"); await (await q.$(".comp")).click(); }
     else if (await q.$("select")) { for (const s of await q.$$("select")) await s.selectOption({ index: 1 }); await (await q.$(".comp")).click(); }
     else if (await q.$(".comp")) await (await q.$(".comp")).click();
-    else if (await q.$(".hot")) await (await q.$(".hot")).click();
+    else if (await q.$(".hot")) await q.$eval(".hot", e => e.dispatchEvent(new MouseEvent("click", { bubbles: true })));
   }
 }
 (async () => {

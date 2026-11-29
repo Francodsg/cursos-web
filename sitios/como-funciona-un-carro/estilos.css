@@ -225,3 +225,7 @@ select{max-width:100%}
   body{background:#fff;color:#000;padding:0}
   .panel,.tarjeta,.recuadro{box-shadow:none}
 }
+.controles label{flex-wrap:wrap;max-width:100%;min-width:0}
+.controles select{max-width:100%;min-width:0}
+.sim .panel ul{padding-left:1.1rem}
+.sim li{overflow-wrap:anywhere}
