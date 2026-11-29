@@ -253,7 +253,9 @@ Un rendimiento de 7 % anual puede ser excelente o decepcionante según el contex
 
 Dos inversiones con el mismo rendimiento anualizado no son iguales si una tuvo caídas de 40 % en el camino y la otra nunca bajó más de 5 %. Al comparar, mira también la peor caída (llamada *drawdown*) y la volatilidad. Un rendimiento ligeramente menor con mucho menos riesgo puede ser mejor para tu tranquilidad y para que no vendas en pánico.
 
-Por último, desconfía de las cifras de rendimiento sin fecha ni periodo: un «rendimiento de 40 %» puede ser de un año excepcional elegido a conveniencia.`,
+Por último, desconfía de las cifras de rendimiento sin fecha ni periodo: un «rendimiento de 40 %» puede ser de un año excepcional elegido a conveniencia.
+
+Pide siempre el periodo, la fuente y si incluye costos.`,
   clave: "**Rendimiento total** = (valor final + dividendos − inicial) ÷ inicial. **Rendimiento anualizado** = (1 + total)^(1/años) − 1: permite comparar plazos distintos. El promedio aritmético engaña: +50 % y −50 % es una **pérdida** de 25 %. Compara siempre en el mismo periodo, con costos e inflación.",
   mx: "Los fondos de inversión en México publican sus rendimientos por serie en distintos plazos, normalmente **anualizados** y **después de comisiones**. La **CONSAR** publica el rendimiento neto de las Afores. Compara siempre plazos iguales y verifica cómo se calcula cada cifra. {{v:2026|consar}}",
   ej: { p: "Inversión A: $20,000 se vuelven $26,000 en 3 años, sin dividendos. Inversión B: $20,000 se vuelven $24,000 en 2 años y cobró $600 de dividendos que no reinvirtió.",
@@ -886,7 +888,9 @@ No se trata de no perder nunca: quien invierte en acciones **va a ver pérdidas 
 
 Casi todos los inversionistas experimentados tienen historias de pérdidas. La diferencia está en que convirtieron esas pérdidas en reglas: «no vuelvo a usar apalancamiento», «no compro nada que no entienda», «no pongo más de 5 % en una sola acción». Si algún día pierdes dinero, escribe qué pasó, qué sabías en ese momento y qué regla te habría protegido. Ese ejercicio, que verás en el diario de inversión del módulo 14, convierte un mal momento en aprendizaje.
 
-Y recuerda que el miedo a perder también tiene un costo: quien nunca invierte por temor a las caídas pierde, en silencio, frente a la inflación.`,
+Y recuerda que el miedo a perder también tiene un costo: quien nunca invierte por temor a las caídas pierde, en silencio, frente a la inflación.
+
+Invertir con prudencia es el punto medio entre ambos extremos.`,
   clave: "Distingue pérdidas **temporales** (el precio baja pero puede recuperarse) de **permanentes** (quiebra, fraude, apalancamiento, vender en pánico). Las principales formas de perder: caídas del mercado, quiebras, pagar demasiado, **apalancamiento**, **pánico y euforia**, costos, inflación, fraudes, tipo de cambio, liquidez y concentración. El objetivo es que ninguna pérdida te saque del juego.",
   mx: "En México, además de los riesgos de mercado, conviene cuidar el **riesgo de concentración** (pocas emisoras pesan mucho en el IPC), verificar intermediarios en la **CNBV** y la **CONDUSEF**, y revisar los **eventos relevantes** de las emisoras en la BMV y BIVA. {{v:2026|condusef}}",
   ej: { p: "Compara a tres inversionistas ficticios que empiezan con $100,000 antes de una caída de 40 % del mercado seguida de una recuperación de 80 % desde el mínimo.",
