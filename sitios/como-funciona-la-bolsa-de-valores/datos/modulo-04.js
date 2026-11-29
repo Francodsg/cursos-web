@@ -147,7 +147,11 @@ Además del precio, cada postura tiene un **tamaño**: cuántas acciones se ofre
 
 1. ¿Cuál es el diferencial en porcentaje? Si es mayor a 0.5 % o 1 %, conviene pensar en usar una orden limitada.
 2. ¿Cuántas acciones hay en la mejor postura? ¿Alcanzan para lo que quiero comprar?
-3. ¿Es un buen momento del día? Evitar los primeros minutos puede reducir el diferencial en algunos valores.`,
+3. ¿Es un buen momento del día? Evitar los primeros minutos puede reducir el diferencial en algunos valores.
+
+## El diferencial en distintos instrumentos
+
+Como referencia general, los ETFs más grandes del mundo y las acciones más negociadas suelen tener diferenciales de una fracción de punto porcentual muy pequeña; muchas acciones medianas, de décimas; y las acciones pequeñas o poco negociadas, de uno o varios puntos. En los bonos que se negocian fuera de bolsa y en algunos productos complejos, los diferenciales pueden ser todavía mayores y menos visibles. Por eso, al comparar dos instrumentos parecidos, el diferencial es un criterio tan importante como la comisión.`,
   clave: "La **postura de compra (bid)** es el precio más alto que ofrecen los compradores; la **postura de venta (ask)** es el precio más bajo que piden los vendedores. **Compras ya al ask y vendes ya al bid.** El **diferencial** = ask − bid es un **costo implícito** que pagas en cada operación inmediata; es mayor en valores **poco líquidos** y en momentos volátiles.",
   mx: "En México, las bolsas establecen **pujas** (variaciones mínimas de precio) según el rango de precio de cada valor, y existen **formadores de mercado** que mejoran la liquidez de algunas emisoras y ETFs. En los valores del **SIC**, el diferencial puede ampliarse cuando la bolsa de origen está cerrada. {{v:2026|bmv}}",
   ej: { p: "Una acción muy líquida tiene bid $85.10 y ask $85.12. Otra, poco negociada, tiene bid $12.40 y ask $12.70. Diego compra y vende de inmediato $10,000 de cada una (ignora comisiones).",
@@ -228,7 +232,11 @@ Muchas apps muestran solo el **nivel 1** (la mejor postura de compra y de venta 
 
 ## Practica
 
-En el simulador **S1** puedes enviar órdenes de compra y venta, limitadas o a mercado, contra un libro ficticio de TORTA y ver cómo se ejecutan con la prioridad precio-tiempo, a qué precio promedio, qué parte queda esperando en el libro y qué parte se cancela si no hay contraparte.`,
+En el simulador **S1** puedes enviar órdenes de compra y venta, limitadas o a mercado, contra un libro ficticio de TORTA y ver cómo se ejecutan con la prioridad precio-tiempo, a qué precio promedio, qué parte queda esperando en el libro y qué parte se cancela si no hay contraparte.
+
+## Un error común: la orden gigante en un libro pequeño
+
+Imagina que Diego hereda $500,000 y decide comprarlos de golpe, con una sola orden a mercado, en una acción poco negociada cuyo libro solo tiene unas pocas miles de acciones en cada nivel. Su orden recorrería muchos niveles y podría subir el precio varios puntos porcentuales; luego, cuando el libro se recupere, el precio podría bajar de nuevo, y él habría comprado caro. Los inversionistas institucionales evitan esto dividiendo sus órdenes en partes pequeñas a lo largo del día o de varios días. Un inversionista individual con montos grandes puede hacer lo mismo con órdenes limitadas escalonadas.`,
   clave: "El **libro de órdenes** lista las órdenes limitadas que esperan: compras de **mayor a menor** precio y ventas de **menor a mayor**. Se ejecutan por **prioridad precio-tiempo**. Una orden grande **recorre varios niveles** y su precio promedio es peor que la mejor postura (**impacto de mercado**). El libro visible no siempre muestra toda la oferta (órdenes iceberg).",
   mx: "La **BMV** y **BIVA** usan libros de órdenes electrónicos con prioridad precio-tiempo. Las casas de bolsa muestran el nivel 1 en sus apps y algunas ofrecen profundidad adicional. Las reglas específicas (tipos de orden, pujas, órdenes ocultas) están en el reglamento de cada bolsa. {{v:2026|bmv}}",
   ej: { p: "Con el libro de la explicación, Diego quiere **vender 1,200 acciones a mercado**. ¿A qué precios se ejecuta y cuál es su precio promedio?",
@@ -300,7 +308,15 @@ Para un inversionista de largo plazo que compra ETFs grandes una vez al mes, la 
 2. Revisa la **cantidad** disponible en la mejor postura.
 3. Revisa la **hora**: ¿está abierto el mercado? ¿es un momento tranquilo?
 4. Revisa el **total estimado** que te muestra la app, con comisión e IVA.
-5. Si algo de lo anterior no te convence, usa una orden limitada.`,
+5. Si algo de lo anterior no te convence, usa una orden limitada.
+
+## Órdenes a mercado y valores del SIC
+
+Con los valores del SIC hay un detalle adicional: su precio en pesos depende del precio en la bolsa de origen y del tipo de cambio. Si los compras a mercado cuando la bolsa de origen está cerrada, la referencia de precio es menos clara y el diferencial local puede ser amplio. En esos casos, el deslizamiento puede ser mayor de lo que imaginas aunque el valor sea muy conocido en su país.
+
+## Un ejercicio mental
+
+Antes de enviar una orden a mercado, pregúntate: «si esta orden se ejecutara 2 % por arriba del precio que veo, ¿estaría de acuerdo?». Si la respuesta es no, usa una orden limitada con ese tope. Esta pregunta sencilla evita la mayoría de las sorpresas desagradables.`,
   clave: "Una **orden a mercado** se ejecuta de inmediato al mejor precio disponible: **garantiza la ejecución, no el precio**. El **deslizamiento** es la diferencia entre el precio esperado y el real. Es razonable en valores **líquidos**, órdenes **pequeñas** y momentos normales; conviene evitarla en valores ilíquidos, antes de la apertura, en alta volatilidad u órdenes grandes.",
   mx: "En las apps de las casas de bolsa en México, la orden a mercado suele aparecer como «a mercado» o «al mejor precio». Algunas casas de bolsa limitan o no permiten ciertas órdenes a mercado fuera de horario o en valores poco líquidos. Revisa las reglas de tu intermediario y de la bolsa. {{v:2026|bmv}}",
   ej: { p: "Una acción poco negociada muestra ventas: 100 a $12.70, 200 a $13.00 y 500 a $13.40. El último precio fue $12.65. Diego compra 600 a mercado.",
@@ -372,7 +388,15 @@ Muchos inversionistas combinan las órdenes limitadas con su análisis: «según
 
 ## Practica
 
-En el simulador **S2**, elige «Limitada», lado «Comprar» y un precio límite por debajo del precio actual. Prueba distintas trayectorias y observa: a veces se ejecuta y a veces no. Luego prueba una venta limitada por arriba del precio actual. En **S1**, observa cómo tu orden limitada que no cruza queda «formada» en el libro.`,
+En el simulador **S2**, elige «Limitada», lado «Comprar» y un precio límite por debajo del precio actual. Prueba distintas trayectorias y observa: a veces se ejecuta y a veces no. Luego prueba una venta limitada por arriba del precio actual. En **S1**, observa cómo tu orden limitada que no cruza queda «formada» en el libro.
+
+## Órdenes limitadas escalonadas
+
+Una técnica útil cuando quieres comprar una cantidad grande, o cuando no sabes si el precio bajará, es **escalonar** varias órdenes limitadas a precios distintos. Por ejemplo, en lugar de una compra de 300 acciones a $32.80, Diego podría dejar 100 a $33.20, 100 a $32.80 y 100 a $32.40. Si el precio baja poco, compra una parte; si baja más, compra más barato el resto; si sube, al menos no se quedó completamente fuera. Hay que considerar que cada ejecución puede generar una comisión, y si tu intermediario cobra un mínimo por operación, muchas órdenes pequeñas pueden salir caras.
+
+## Limitada y precio objetivo de venta
+
+Una venta limitada también sirve para tener un plan de salida: si analizaste que una acción vale unos $40 y la compraste más barata, una venta limitada en ese precio ejecuta tu plan sin que tengas que vigilar el mercado y sin que la euforia del momento te haga cambiar de idea. Lo importante es que el precio salga de un análisis, no de un número redondo o de un deseo.`,
   clave: "Una **orden limitada** fija un precio máximo de compra o mínimo de venta: **garantiza el precio, no la ejecución**. Si cruza, se ejecuta al mejor precio disponible (que puede ser mejor que tu límite); si no, **espera en el libro**. Puede ejecutarse **parcialmente** o no ejecutarse nunca.",
   mx: "Las casas de bolsa en México permiten órdenes limitadas en acciones, ETFs y valores del SIC, normalmente con **vigencia** del día y, en algunos casos, de varios días. Revisa en tu app cómo se llama cada tipo de orden y su vigencia. {{v:2026|bmv}}",
   ej: { p: "Diego coloca una compra limitada de 100 acciones a $32.80. Durante tres días la acción tiene estos mínimos y máximos: día 1 ($33.10–$33.70), día 2 ($32.90–$33.40), día 3 (abre en $32.60, mínimo $32.40, máximo $33.00). Suponiendo vigencia de varios días, ¿cuándo y a qué precio se ejecuta?",
@@ -452,7 +476,11 @@ Algunos criterios usados (ninguno es perfecto):
 
 ## La lección para Diego
 
-El stop no es un seguro perfecto: es una **regla automática** que, en condiciones normales, limita la pérdida de una idea concreta. Si Diego compra acciones individuales volátiles como Volta, un stop puede ayudarle a no quedarse atrapado en una caída grande, sabiendo que en un hueco puede vender más abajo. Si en cambio compra un ETF diversificado para 20 años, probablemente su mejor «stop» sea **la diversificación y el tamaño adecuado de su inversión**, no una orden que lo saque en cada caída.`,
+El stop no es un seguro perfecto: es una **regla automática** que, en condiciones normales, limita la pérdida de una idea concreta. Si Diego compra acciones individuales volátiles como Volta, un stop puede ayudarle a no quedarse atrapado en una caída grande, sabiendo que en un hueco puede vender más abajo. Si en cambio compra un ETF diversificado para 20 años, probablemente su mejor «stop» sea **la diversificación y el tamaño adecuado de su inversión**, no una orden que lo saque en cada caída.
+
+## Stops mentales
+
+Algunos inversionistas prefieren un «stop mental»: deciden de antemano a qué precio venderían, pero no dejan la orden en el sistema. Evita que el ruido o un hueco momentáneo los saque, pero exige mucha disciplina: el riesgo es que, cuando el precio llega, la persona se diga «esperaré un poco más». Si sabes que te cuesta cumplir tus propias reglas, una orden automática puede ser mejor.`,
   clave: "Una **orden stop** se activa al tocar un precio y se convierte en **orden a mercado**: protege en condiciones normales, pero en un **hueco** puede venderse mucho más abajo. Una **stop limitada** se convierte en **orden limitada**: protege el precio, pero puede **no ejecutarse** y dejarte con la posición. Ninguna es un seguro perfecto.",
   mx: "No todas las casas de bolsa en México ofrecen los mismos tipos de órdenes stop, ni con las mismas vigencias, y algunas los gestionan en su propio sistema en lugar de enviarlos a la bolsa. Revisa en el contrato y en tu app qué ofrece tu intermediario y cómo actúa ante huecos o suspensiones. {{v:2026|bmv}}",
   ej: { p: "Diego compró 200 acciones a $18.50 y pone un stop de venta en $16.50. Compara: (a) la acción baja poco a poco y se vende a $16.45; (b) la acción abre con un hueco en $13.00; (c) en lugar de stop, usó stop limitada con stop $16.50 y límite $16.20, y la acción abre en $13.00 y sigue cayendo a $11.",
@@ -524,7 +552,15 @@ Mientras una orden no se ejecute, normalmente puedes **modificarla** (cambiar pr
 
 ## Lo práctico
 
-Para un inversionista que compra ETFs una vez al mes, lo más sencillo es: orden **limitada**, vigencia **del día**, precio límite cercano al ask, y revisar al final del día si se ejecutó. Las órdenes especiales son herramientas útiles, pero cada una agrega reglas que hay que entender, y no todas están disponibles en todos los intermediarios.`,
+Para un inversionista que compra ETFs una vez al mes, lo más sencillo es: orden **limitada**, vigencia **del día**, precio límite cercano al ask, y revisar al final del día si se ejecutó. Las órdenes especiales son herramientas útiles, pero cada una agrega reglas que hay que entender, y no todas están disponibles en todos los intermediarios.
+
+## Órdenes y eventos corporativos
+
+Cuando una empresa paga un dividendo, hace un split o tiene otro evento corporativo, el precio de la acción cambia de forma mecánica. Por ejemplo, el día ex-dividendo el precio suele abrir más abajo, aproximadamente por el monto del dividendo. Una orden limitada de compra o un stop de venta que estaban cerca del precio podrían ejecutarse solo por ese ajuste. Por eso muchos intermediarios cancelan o ajustan órdenes abiertas en esas fechas, y conviene revisar tus órdenes antes de un evento conocido.
+
+## Cancelar también es decidir
+
+Cancelar una orden no es un fracaso: significa que tu información o tu plan cambiaron. Lo que no conviene es cancelar y volver a poner órdenes una y otra vez persiguiendo el precio, porque así terminas comprando más caro por impaciencia.`,
   clave: "La **vigencia** dice cuánto vive una orden: **del día** (la más común), **hasta cancelar**, hasta una fecha, inmediata o cancelar, todo o nada. El **stop móvil** sube con el precio y protege ganancias. Revisa y **cancela** órdenes abiertas que ya no tengan sentido: pueden ejecutarse después de una mala noticia.",
   mx: "Las vigencias disponibles dependen de tu **casa de bolsa** y de las reglas de la bolsa; algunas solo permiten órdenes del día en ciertos valores. Los tipos especiales (stop móvil, OCO) no siempre están disponibles. Consulta el contrato y la sección de ayuda de tu intermediario. {{v:2026|bmv}}",
   ej: { p: "Diego compra a $50 con un stop móvil de 8 %. El precio va: $54, $60, $57, $63, $58. ¿Dónde está el stop en cada momento y se activa?",
@@ -593,7 +629,11 @@ Los valores del SIC se negocian en el horario de la bolsa mexicana, pero su prec
 
 - Puede dejar sus órdenes **limitadas** preparadas antes de la apertura si su intermediario lo permite.
 - Debe evitar órdenes a mercado en la apertura y en momentos de suspensión.
-- Si una acción que tiene está **suspendida**, no podrá venderla hasta que se reanude la cotización: es otra razón para no concentrar mucho dinero en una sola empresa.`,
+- Si una acción que tiene está **suspendida**, no podrá venderla hasta que se reanude la cotización: es otra razón para no concentrar mucho dinero en una sola empresa.
+
+## El precio de cierre y los fondos
+
+Como los fondos de inversión y muchos índices usan el precio de cierre para calcular su valor diario, la subasta de cierre suele concentrar mucho volumen, especialmente en los días en que los índices cambian su composición o se rebalancean. En esos días, las órdenes de grandes fondos pueden mover el precio de cierre de algunas acciones más de lo normal.`,
   clave: "Una sesión tiene **subasta de apertura** (se acumulan órdenes y se fija un precio único), **negociación continua** y **subasta de cierre**. Las bolsas aplican **subastas por volatilidad** y **suspensiones** por eventos relevantes o incumplimientos; mientras una acción está suspendida, no puedes venderla. El horario en México se ajusta para seguir a Nueva York: **verifícalo**.",
   mx: "La **BMV** y **BIVA** publican su **horario de operación**, su **calendario de días inhábiles** y sus reglas de **suspensión y subastas por volatilidad**. Revisa también si tu casa de bolsa acepta órdenes fuera de horario y cómo las maneja. {{v:2026|bmv}}",
   ej: { p: "Una acción cerró ayer en $40. En la noche la empresa anuncia malos resultados. En la subasta de apertura hay muchas ventas y pocas compras, y el sistema fija la apertura en $35. Diego había dejado una venta a mercado y su vecina una venta limitada a $38.",
@@ -672,7 +712,11 @@ Revisarlo cada mes es una costumbre importante: es tu prueba de lo que tienes y 
 
 ## Resumen del recorrido completo
 
-Clic en la app → el intermediario valida tu saldo → la orden va a la bolsa → se ejecuta en el libro de órdenes → la contraparte central la garantiza → Indeval liquida en T+1 → tu intermediario registra los valores a tu nombre → aparece en tu estado de cuenta.`,
+Clic en la app → el intermediario valida tu saldo → la orden va a la bolsa → se ejecuta en el libro de órdenes → la contraparte central la garantiza → Indeval liquida en T+1 → tu intermediario registra los valores a tu nombre → aparece en tu estado de cuenta.
+
+## Qué hacer si encuentras un problema
+
+Si en tu estado de cuenta no aparecen tus valores, ves movimientos que no reconoces o tu intermediario no te deja retirar tu dinero sin explicación, actúa rápido: guarda todos tus documentos, presenta una reclamación por escrito ante la unidad especializada de atención a usuarios del intermediario y, si no te resuelven, acude a la CONDUSEF. Si sospechas de un fraude, verifica de inmediato en el padrón de la CNBV si la institución está autorizada.`,
   clave: "**Ejecutar** es acordar la operación; **liquidar** es entregar acciones y dinero. En México y EE. UU. las acciones se liquidan en **T+1** desde mayo de 2024. Los valores están **desmaterializados** en **Indeval**, en cuentas de cada intermediario, que registra lo de cada cliente. Los valores de los clientes deben estar **separados** del patrimonio del intermediario; el **IPAB no protege** inversiones en valores.",
   mx: "**Indeval** custodia y liquida; la **Contraparte Central de Valores** garantiza las operaciones de acciones; la **CNBV** supervisa a los intermediarios. Revisa tu estado de cuenta mensual y verifica que tu intermediario esté autorizado en el padrón de la CNBV. {{v:2026|indeval}}",
   ej: { p: "Diego vende acciones el jueves por $8,000 (ya con comisión e IVA descontados) y quiere usar el dinero para pagar algo el viernes. El viernes es día hábil. ¿Cuándo tiene el dinero liquidado? ¿Y si el viernes fuera día festivo?",
