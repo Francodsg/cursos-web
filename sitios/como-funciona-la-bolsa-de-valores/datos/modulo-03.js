@@ -65,7 +65,11 @@ Exactamente igual que la cartera: si las acciones y bonos que tiene el fondo sub
 
 ## ¿Es para Diego?
 
-Un fondo puede ser una buena forma de empezar para quien quiere diversificación sin elegir valores, siempre que **entienda en qué invierte el fondo, cuánto cobra y cuándo puede retirar su dinero**. Lo que nunca debe hacer es comprar un fondo solo porque «rindió mucho el año pasado» o porque el ejecutivo dice que «es seguro».`,
+Un fondo puede ser una buena forma de empezar para quien quiere diversificación sin elegir valores, siempre que **entienda en qué invierte el fondo, cuánto cobra y cuándo puede retirar su dinero**. Lo que nunca debe hacer es comprar un fondo solo porque «rindió mucho el año pasado» o porque el ejecutivo dice que «es seguro».
+
+## Una analogía
+
+Un fondo se parece a una cooperativa de compras: cada quien pone una cantidad distinta, el administrador compra al mayoreo y todos reciben su parte proporcional de lo que se compró. Si los productos suben de valor, todos ganan en proporción; si bajan, todos pierden en la misma proporción.`,
   clave: "Un **fondo de inversión** reúne el dinero de muchos inversionistas en una cartera administrada por profesionales. Cada **título** vale (activos − pasivos) ÷ títulos en circulación, calculado diariamente. Ventajas: **diversificación**, administración profesional y montos bajos. Costos: **comisiones** y ninguna garantía de rendimiento.",
   mx: "En México los fondos se rigen por la **Ley de Fondos de Inversión**, los administran **operadoras** autorizadas por la **CNBV** y los venden **distribuidoras** (bancos, casas de bolsa y distribuidoras independientes). Cada fondo publica su **prospecto** y un **documento con información clave**. Revisa comisiones y liquidez en el sitio de la operadora. {{v:2026|cnbv}}",
   ej: { p: "Un fondo tiene activos por $250 millones, pasivos y gastos por $0.5 millones y 50 millones de títulos. Diego invierte $3,000. Un año después los activos valen $270 millones (pasivos $0.6 millones) y hay 52 millones de títulos.",
@@ -143,7 +147,11 @@ Así que sí: **Diego ya es inversionista indirecto en la bolsa** a través de s
 2. ¿Cuál es la comisión de administración de **mi serie**?
 3. ¿Cada cuándo puedo vender y en cuántos días recibo mi dinero?
 4. ¿Cuál ha sido su rendimiento neto frente a su índice de referencia en 5 y 10 años?
-5. ¿Qué riesgo tiene según su calificación o su indicador de riesgo?`,
+5. ¿Qué riesgo tiene según su calificación o su indicador de riesgo?
+
+## Fondos en dólares y del extranjero
+
+Algunos fondos mexicanos invierten en acciones o bonos de otros países. Su rendimiento en pesos depende del desempeño de esos valores y del tipo de cambio. Si el peso se fortalece mucho, un fondo internacional puede rendir poco en pesos aunque sus valores hayan subido en dólares; si el peso se debilita, ocurre lo contrario.`,
   clave: "Los fondos en México se dividen en **deuda** (corto, mediano y largo plazo, corporativa), **renta variable**, **mixtos** y otros. Un mismo fondo tiene varias **series** con comisiones distintas. Las **Afores** invierten tu ahorro para el retiro a través de **Siefores generacionales** según tu año de nacimiento: ya eres inversionista indirecto en la bolsa.",
   mx: "La **CONSAR** publica las comisiones y el **indicador de rendimiento neto** de cada Afore. Puedes consultar tu estado de cuenta, hacer aportaciones voluntarias y cambiarte de Afore conforme a las reglas vigentes. Verifica en el sitio oficial los topes de comisión y las reglas actuales. {{v:2026|consar}}",
   ej: { p: "Dos series del mismo fondo de renta variable tienen el mismo rendimiento bruto de 10 % anual. La serie para montos chicos cobra 2.0 % de comisión y la de montos mayores 1.0 %. Diego invierte $50,000 durante 10 años.",
@@ -222,7 +230,15 @@ En ambos casos, se compran con una casa de bolsa usando órdenes como las de las
 
 ## El ETF y Diego
 
-Para alguien como Diego, un ETF de un índice amplio y barato puede ser una forma sencilla de diversificar. Pero debe preguntarse: ¿qué índice replica?, ¿qué tan diversificado es?, ¿cuánto cobra (gasto total anual)?, ¿en qué moneda está?, ¿qué tan líquido es? Y sobre todo: ¿puedo aguantar caídas de 30 % o más sin vender?`,
+Para alguien como Diego, un ETF de un índice amplio y barato puede ser una forma sencilla de diversificar. Pero debe preguntarse: ¿qué índice replica?, ¿qué tan diversificado es?, ¿cuánto cobra (gasto total anual)?, ¿en qué moneda está?, ¿qué tan líquido es? Y sobre todo: ¿puedo aguantar caídas de 30 % o más sin vender?
+
+## El gasto total de un ETF
+
+Los ETFs de índices amplios y muy grandes suelen tener gastos totales anuales de décimas de punto porcentual, a veces de apenas centésimas. Los ETFs temáticos o de estrategias especiales cobran más. Aun así, recuerda sumar la comisión de tu casa de bolsa y el IVA cada vez que compras o vendes.
+
+## Réplica física y sintética
+
+La mayoría de los ETFs compran directamente los valores del índice (réplica **física**), a veces todos y a veces una muestra representativa. Otros usan contratos con bancos para entregar el rendimiento del índice (réplica **sintética**), lo que agrega riesgo de contraparte. Para un principiante, los ETFs de réplica física de índices amplios son los más sencillos de entender.`,
   clave: "Un **ETF** es un fondo que **cotiza en bolsa** y casi siempre **replica un índice**: con una compra tienes una parte de muchas empresas o bonos. Se compra con una casa de bolsa y órdenes como las de una acción. Ventajas: diversificación, bajo costo y transparencia. Riesgos: caídas del mercado, error de réplica, diferencial, tipo de cambio y productos **apalancados o inversos** que no son para principiantes.",
   mx: "En México hay ETFs locales (**TRACs**) y ETFs extranjeros en el **SIC**. Ambos se compran en pesos a través de una casa de bolsa, con comisión más IVA. Los extranjeros tienen riesgo cambiario y reglas fiscales particulares (lección 6.7). Revisa en la BMV o BIVA qué ETFs están listados. {{v:2026|bmv}}",
   ej: { p: "Un índice sube 10 % un día y cae 9.09 % al día siguiente, así que vuelve exactamente a su nivel inicial. Compara un ETF normal con un ETF apalancado 2× diario, ambos empezando en $100.",
@@ -299,7 +315,15 @@ Lo importante es saber que, si pagas por gestión activa, estás apostando a que
 | ¿Crees haber encontrado un gestor excepcional, con historial largo, costos razonables y una filosofía que entiendes? | Gestión activa, quizá para una parte de tu cartera |
 | ¿Te ofrecen un fondo activo caro solo por su rendimiento del último año? | Desconfía |
 
-Recuerda: un fondo indexado no evita las caídas del mercado; solo evita quedarse muy por debajo de él por costos o malas decisiones.`,
+Recuerda: un fondo indexado no evita las caídas del mercado; solo evita quedarse muy por debajo de él por costos o malas decisiones.
+
+## Cómo evaluar a un fondo activo
+
+Si aun así consideras un fondo activo, compáralo siempre con su **índice de referencia** y con un fondo indexado equivalente, **después de comisiones**, en periodos de al menos 5 a 10 años, y revisa si el gestor que logró esos resultados sigue a cargo. Un buen año aislado dice muy poco: el azar explica muchos resultados de corto plazo.
+
+## La paradoja de la indexación
+
+Si todos invirtieran de forma pasiva, nadie analizaría las empresas y los precios dejarían de reflejar información. Por eso siempre habrá espacio para inversionistas activos que hacen ese trabajo. La pregunta para ti no es si la gestión activa debe existir, sino si vale la pena que **tú** pagues por ella.`,
   clave: "La **gestión activa** intenta superar a un índice; la **pasiva** lo replica al menor costo. Según la **aritmética de Sharpe**, en promedio y **después de costos**, los activos deben rendir menos que los pasivos. Los reportes **SPIVA** muestran que la mayoría de los fondos activos rinde menos que su índice en periodos largos. **Los costos** son decisivos.",
   mx: "S&P Dow Jones Indices publica el reporte **SPIVA América Latina**, que incluye a los fondos de acciones mexicanas comparados con el **S&P/BMV IPC**. En México hay fondos indexados y ETFs (TRACs) que replican al IPC y a índices extranjeros vía el SIC. Compara siempre la comisión de cada opción. {{v:2025}}",
   ej: { p: "Un índice rinde 8 % anual durante 25 años. Un fondo indexado cobra 0.1 % y un fondo activo cobra 1.8 % y, antes de costos, rinde igual que el índice. Diego invierte $100,000.",
@@ -375,7 +399,11 @@ Con un ETF pagas un gasto anual bajo, pero también la comisión de tu casa de b
 2. ¿Hay comisiones por **entrar, salir** o por **desempeño**?
 3. ¿Cuánto me cobra mi **casa de bolsa** por operación (con IVA)?
 4. ¿Hay **cuotas** mensuales o por custodia en mi cuenta?
-5. ¿Cuánto costaría lo mismo con una alternativa más barata?`,
+5. ¿Cuánto costaría lo mismo con una alternativa más barata?
+
+## Ejemplo de lectura de un documento
+
+En el documento con información clave de un fondo podrías leer algo como: «Serie BF: comisión de administración 1.20 % anual; comisión por servicios de distribución incluida; otras comisiones: 0.05 %». Eso significa que, aunque nunca veas un cobro en tu estado de cuenta, el precio del título ya trae descontado cerca de 1.25 % al año, más IVA según corresponda.`,
   clave: "Los costos de un fondo incluyen la **comisión de administración**, otros gastos (juntos, el **gasto total anual**), posibles comisiones por **entrada, salida o desempeño**, y en los ETFs la **comisión de la casa de bolsa**, el **diferencial** y el **IVA**. Las comisiones se **componen**: 2 % al año puede costar más de 40 % de tu patrimonio en 30 años.",
   mx: "En México, sobre las comisiones se cobra **IVA (16 %)**. El prospecto de cada fondo muestra las comisiones por serie, y la **CONDUSEF** y la **CONSAR** publican comparativos de algunas comisiones (por ejemplo, de Afores). Verifica siempre la comisión vigente en el documento oficial. {{v:2026|condusef}}",
   ej: { p: "Diego invierte $1,000 al mes durante 25 años en un fondo que rinde 8 % bruto. Compara una comisión de 0.3 % contra una de 2.1 %.",
@@ -458,7 +486,11 @@ Además, parte de la distribución puede ser **reembolso de capital** (te devuel
 | Control | Ninguno | Total |
 | Volatilidad visible | Alta (precio diario) | Baja (no hay precio diario, pero el valor sí cambia) |
 
-Un punto interesante: un local propio también cambia de valor, pero como no ves su precio cada día, parece más estable. La volatilidad que ves en la bolsa es el precio de la liquidez.`,
+Un punto interesante: un local propio también cambia de valor, pero como no ves su precio cada día, parece más estable. La volatilidad que ves en la bolsa es el precio de la liquidez.
+
+## Cómo leer un reporte de una FIBRA
+
+Las FIBRAs publican reportes trimestrales con indicadores propios del negocio inmobiliario: **tasa de ocupación** (qué porcentaje del área está rentada), **renta promedio por metro cuadrado**, **plazo promedio de los contratos**, concentración en los principales inquilinos, nivel de deuda sobre activos y el flujo disponible para distribución. Revisar cómo cambian estos indicadores de un trimestre a otro dice más que el rendimiento por distribución aislado.`,
   clave: "Una **FIBRA** es un fideicomiso que compra y renta inmuebles y emite **CBFI** que cotizan en bolsa. Debe distribuir al menos el **95 % de su resultado fiscal**. Ganas con **distribuciones** y cambios de **precio**. Riesgos: **tasas de interés**, ocupación, deuda, tipo de cambio, conflictos de interés y caídas de precio en bolsa.",
   mx: "Las FIBRAs son un vehículo mexicano creado en la Ley del ISR; la primera se colocó en la BMV en **2011**. Hoy hay FIBRAs industriales, comerciales, de oficinas, hoteleras y diversificadas en la **BMV** y **BIVA**. Sus avisos de distribución detallan cuánto es resultado fiscal y cuánto reembolso de capital. {{v:2026|bmv}}",
   ej: { p: "Fibra Naves Industriales (ficticia) cotiza a $28 y repartió $2.20 por CBFI en el último año. Diego compra 100 CBFI. Un año después recibió $2.10 por CBFI y el precio bajó a $26 porque subieron las tasas.",
@@ -536,7 +568,11 @@ En internet abundan plataformas que ofrecen **CFDs** (contratos por diferencia) 
 4. Requieren vigilancia constante.
 5. Los costos y diferenciales pueden ser altos.
 
-Esto no significa que sean «malos»: son herramientas profesionales. Un principiante primero debe dominar los conceptos de este curso, y aun después, usarlos solo con una razón clara (como cubrir un riesgo) y con dinero que puede perder.`,
+Esto no significa que sean «malos»: son herramientas profesionales. Un principiante primero debe dominar los conceptos de este curso, y aun después, usarlos solo con una razón clara (como cubrir un riesgo) y con dinero que puede perder.
+
+## Un ejemplo de opción como seguro
+
+Supón que tienes acciones que valen $100 cada una y compras una opción de venta con precio de ejercicio de $90 que cuesta $3. Si la acción cae a $60, puedes vender a $90: tu pérdida se limita a $10 más los $3 de la prima. Si la acción sube a $120, no usas la opción y solo pierdes los $3 que pagaste. Es exactamente como un seguro: pagas una prima por protegerte de un evento malo.`,
   clave: "Un **derivado** es un contrato cuyo valor depende de un **subyacente**. **Futuros**: obligación de comprar o vender a un precio fijado. **Opciones**: derecho (no obligación) a comprar (**call**) o vender (**put**), pagando una **prima**. Sirven para **cubrir** riesgos o para **especular**. Su **apalancamiento** multiplica ganancias y pérdidas: no son para principiantes.",
   mx: "En México, los futuros y opciones listados se negocian en **MexDer** (Mercado Mexicano de Derivados, parte del Grupo BMV), con una cámara de compensación que garantiza las operaciones. La CNBV regula a los participantes. Desconfía de plataformas que ofrecen CFDs con alto apalancamiento sin autorización en México. {{v:2026|cnbv}}",
   ej: { p: "Diego (en un ejemplo hipotético) deposita $20,000 de garantía para un futuro sobre un índice cuyo contrato vale $200,000 (apalancamiento 10×). Compara tres escenarios del índice en un mes: +4 %, −4 % y −12 %.",
