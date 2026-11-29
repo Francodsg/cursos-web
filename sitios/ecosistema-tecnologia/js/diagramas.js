@@ -105,10 +105,10 @@
   D.segmentos = { t: "Ingresos de NVIDIA por segmento, año fiscal 2025 (terminó en enero de 2025), en miles de millones de USD. Fuente: informe 10-K de NVIDIA.",
     svg: svg(620, 230, [["Data Center", 115.2], ["Gaming", 11.4], ["Prof. Visualization", 1.9], ["Automotive", 1.7], ["OEM y otros", 0.4]].map(function (r, i) {
       var w = r[1] / 115.2 * 380; return txt(150, 38 + i * 40, r[0], 12, "end") + '<rect x="160" y="' + (22 + i * 40) + '" width="' + Math.max(3, w) + '" height="24" class="c4"/>' + txt(170 + Math.max(3, w), 39 + i * 40, String(r[1]).replace(".", ","), 12, "start"); }).join(""), "Ingresos por segmento") };
-  D.ecosistema = { t: "Relaciones simplificadas: las flechas indican quién vende a quién; las líneas punteadas, competencia.",
-    svg: svg(640, 330, caja(250, 130, 140, 50, "c4", "NVIDIA", null, 15) + caja(20, 20, 120, 40, "c6", "ASML") + caja(20, 130, 120, 40, "c3", "TSMC") + caja(20, 240, 120, 40, "c2", "SK hynix,\nSamsung, Micron", null, 11) +
+  D.ecosistema = { zonas: { nvidia: "NVIDIA", asml: "ASML", tsmc: "TSMC", memoria: "Fabricantes de memoria", rivales: "AMD e Intel", marcas: "Marcas de tarjetas" }, t: "Relaciones simplificadas: las flechas indican quién vende a quién; las líneas punteadas, competencia.",
+    svg: svg(640, 330, caja(250, 130, 140, 50, "c4", "NVIDIA", "nvidia", 15) + caja(20, 20, 120, 40, "c6", "ASML", "asml") + caja(20, 130, 120, 40, "c3", "TSMC", "tsmc") + caja(20, 240, 120, 40, "c2", "SK hynix,\nSamsung, Micron", "memoria", 11) +
       caja(500, 20, 120, 40, "c1", "Microsoft") + caja(500, 80, 120, 40, "c1", "Amazon") + caja(500, 140, 120, 40, "c1", "Google") + caja(500, 200, 120, 40, "c1", "Meta") + caja(500, 260, 120, 40, "c1", "Tesla, OpenAI…", null, 12) +
-      caja(250, 20, 140, 40, "c5", "AMD, Intel") + caja(250, 260, 140, 40, "c5", "ASUS, MSI, Gigabyte…", null, 11) +
+      caja(250, 20, 140, 40, "c5", "AMD, Intel", "rivales") + caja(250, 260, 140, 40, "c5", "ASUS, MSI, Gigabyte…", "marcas", 11) +
       flecha(80, 60, 80, 128) + flecha(140, 150, 248, 150) + flecha(140, 255, 248, 170) + [40, 100, 160, 220, 280].map(function (y) { return flecha(390, 155, 498, y); }).join("") +
       '<line x1="320" y1="60" x2="320" y2="128" class="ln" stroke-dasharray="5 4"/>' + flecha(320, 180, 320, 258) + txt(320, 322, "Muchos clientes de NVIDIA también diseñan sus propios chips: son clientes y competidores a la vez.", 11), "Mapa del ecosistema") };
   D.flujo = { t: "Flujo de dinero simplificado: cada eslabón cobra un margen al siguiente.",
