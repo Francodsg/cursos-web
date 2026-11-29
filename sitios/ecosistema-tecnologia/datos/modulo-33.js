@@ -123,7 +123,7 @@ N: Si una tarjeta cuesta 863 USD antes de IVA y el IVA es 16 %, ¿cuál es el pr
 > Explicar por qué invierten tanto en IA.
 > Analizar el debate sobre una posible burbuja.
 ## La inversión de capital
-La **inversión de capital** (*capex*, lección 27.5) es el dinero que una empresa gasta en bienes duraderos: terrenos, edificios, servidores, GPU, redes y equipos eléctricos. Desde **2023**, la de las grandes tecnológicas se disparó por la IA.
+La **inversión de capital** (*capex*, lección 27.2) es el dinero que una empresa gasta en bienes duraderos: terrenos, edificios, servidores, GPU, redes y equipos eléctricos. Desde **2023**, la de las grandes tecnológicas se disparó por la IA.
 - **Microsoft:** unos 55.700 millones de dólares en su año fiscal 2024 (que terminó en junio) y unos 88.000 millones en el AF2025, incluidos arrendamientos.
 - **Amazon:** unos 83.000 millones en 2024 y más de 100.000 millones previstos para 2025.
 - **Alphabet:** unos 52.500 millones en 2024 y una previsión de unos 91.000–93.000 millones para 2025.
@@ -132,7 +132,7 @@ En conjunto, las cuatro superaron los **230.000 millones** de dólares en 2024 y
 ## Otros grandes proyectos
 - **Stargate:** proyecto anunciado en enero de 2025 por OpenAI, SoftBank, Oracle y MGX para invertir hasta 500.000 millones de dólares en centros de datos en EE. UU.
 - **xAI:** su supercomputadora Colossus en Memphis.
-- **Gobiernos:** programas de «IA soberana» en Europa, Medio Oriente, India y Japón (lección 26.6).
+- **Gobiernos:** programas de «IA soberana» en Europa, Medio Oriente, India y Japón (lección 26.1).
 ## Por qué invierten tanto
 - **Demanda:** clientes que quieren entrenar y usar modelos de IA; la nube crece.
 - **Miedo a quedarse atrás:** los directivos dicen que el riesgo de invertir poco es mayor que el de invertir de más.
