@@ -520,7 +520,11 @@ Para quien invierte en índices amplios con un horizonte largo, la estrategia qu
 
 ## Ciclos sectoriales
 
-Además del ciclo general, cada sector tiene sus propios ciclos: las mineras siguen a los precios de los metales; las aerolíneas, al turismo y al combustible; las constructoras, a la vivienda y la infraestructura. Saber que un sector es muy cíclico te ayuda a no extrapolar unos años buenos como si fueran a durar para siempre.`,
+Además del ciclo general, cada sector tiene sus propios ciclos: las mineras siguen a los precios de los metales; las aerolíneas, al turismo y al combustible; las constructoras, a la vivienda y la infraestructura. Saber que un sector es muy cíclico te ayuda a no extrapolar unos años buenos como si fueran a durar para siempre.
+
+## Una perspectiva de largo plazo
+
+Si alguien hubiera invertido en un índice amplio de Estados Unidos justo antes de cualquiera de las grandes caídas del último siglo y hubiera mantenido su inversión, con los dividendos reinvertidos, en la mayoría de los casos habría recuperado lo perdido después de algunos años, aunque en el caso de 1929 la espera fue muy larga. Eso no garantiza el futuro, pero muestra por qué el horizonte es tan importante.`,
   clave: "**Corrección**: caída de 10 % a 20 %; **mercado bajista**: 20 % o más; **mercado alcista**: subida de 20 % o más desde un mínimo. Las caídas son **frecuentes y normales**; históricamente los periodos alcistas han durado más, sin garantía. Las fases (recuperación, expansión, euforia, caída, pánico) **solo se reconocen con claridad después**.",
   mx: "El **S&P/BMV IPC** también ha vivido varios mercados bajistas, por ejemplo en 1987, 1994–1995, 2008 y 2020, a menudo acompañados de movimientos fuertes del **tipo de cambio**. Puedes revisar su historia en los datos de la BMV y S&P Dow Jones Indices. {{v:2025|bmv}}",
   ej: { p: "Un índice alcanza un máximo de 50,000 puntos. Luego baja a 44,000, sube a 47,000 y cae a 38,500. Después sube hasta 52,000. Clasifica cada movimiento.",
