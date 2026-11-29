@@ -46,7 +46,25 @@ En el simulador **S5** puedes activar las medias de 20 y 50 días sobre una seri
 
 ## Uso prudente
 
-Las medias móviles son una forma **objetiva** de describir la tendencia, útil para evitar autoengaños («yo creo que sube»). Pero no predicen: describen. Muchos inversionistas de largo plazo las usan solo como referencia del contexto general, y algunos estudios han examinado reglas basadas en ellas para reducir caídas en mercados bajistas, con resultados que dependen mucho del periodo, del mercado y de los costos (lección 10.2).`,
+Las medias móviles son una forma **objetiva** de describir la tendencia, útil para evitar autoengaños («yo creo que sube»). Pero no predicen: describen. Muchos inversionistas de largo plazo las usan solo como referencia del contexto general, y algunos estudios han examinado reglas basadas en ellas para reducir caídas en mercados bajistas, con resultados que dependen mucho del periodo, del mercado y de los costos (lección 10.2).
+
+## Medias móviles en la práctica del inversionista de largo plazo
+
+Algunas personas usan la media de 200 días como un simple termómetro: si su ETF está por encima de esa media, el mercado está en una fase tranquila o alcista; si está por debajo, está en una fase de corrección o bajista. Esa información no les dice qué hacer, pero les ayuda a **prepararse emocionalmente**: saber que el mercado está en una fase bajista hace menos sorprendentes las caídas y recuerda la importancia de seguir el plan.
+
+## Medias de otros datos
+
+Las medias móviles no solo se calculan sobre precios. También se usan sobre el **volumen** (volumen promedio de 20 o 50 días), sobre las **utilidades** trimestrales (suma de los últimos cuatro trimestres) o sobre indicadores económicos. La idea es siempre la misma: suavizar el ruido para ver la tendencia.
+
+## Medias y diferentes activos
+
+Una media de 50 días en una acción muy volátil se mueve mucho más que en un ETF de bonos. No compares la distancia entre precio y media de activos distintos sin considerar su volatilidad: un 5 % de distancia puede ser normal en una acción y extraordinario en un bono.
+
+## Calcularla a mano una vez
+
+Calcular una media móvil a mano con unos cuantos datos, como en el ejemplo resuelto, te ayuda a entender que no hay nada mágico detrás de esas líneas: son simples promedios. Esa comprensión es tu mejor defensa contra quien las presenta como un secreto.
+
+Con ese entendimiento, podrás usarlas o ignorarlas con criterio propio.`,
   clave: "Una **media móvil** promedia los últimos n cierres y se recalcula cada periodo. **SMA** = suma ÷ n; la **EMA** pesa más lo reciente (k = 2 ÷ (n + 1)). Precio por encima de su media y media ascendente sugieren tendencia alcista. Todas las medias tienen **retraso**: las cortas reaccionan antes con más señales falsas; las largas, después con menos.",
   mx: "Las plataformas de las casas de bolsa en México incluyen medias móviles simples y exponenciales en sus gráficas. Los noticieros financieros mencionan con frecuencia si el S&P/BMV IPC o el S&P 500 están por encima o por debajo de su media de 200 días.",
   ej: { p: "Cierres de 6 días: $50, $52, $51, $53, $55, $54. Calcula la SMA de 5 días del día 5 y del día 6.",
@@ -116,7 +134,23 @@ Las reglas de medias móviles han sido de las más estudiadas. Algunos trabajos 
 
 ## Para Diego
 
-Un titular de «cruce de la muerte» no es una orden de vender. Si Diego invierte en un ETF diversificado a largo plazo y tiene un plan, lo más probable es que la mejor decisión sea seguir su plan. Si quisiera usar una regla de cruces, debería probarla en muchos periodos, incluir todos los costos e impuestos, y aceptar que habrá años en que le irá peor que a comprar y mantener.`,
+Un titular de «cruce de la muerte» no es una orden de vender. Si Diego invierte en un ETF diversificado a largo plazo y tiene un plan, lo más probable es que la mejor decisión sea seguir su plan. Si quisiera usar una regla de cruces, debería probarla en muchos periodos, incluir todos los costos e impuestos, y aceptar que habrá años en que le irá peor que a comprar y mantener.
+
+## Variantes de la regla
+
+Existen muchas variantes: usar medias exponenciales en lugar de simples, exigir que el cruce se mantenga varios días antes de actuar, combinar el cruce con el volumen o con el RSI, o usar solo la posición del precio respecto a su media de 200 días (comprar si está por encima, salir si cierra por debajo). Cada variante cambia el número de operaciones y los resultados, y cada una puede sobreajustarse.
+
+## Cruces e impuestos
+
+Un detalle que suele olvidarse: cada vez que la regla vende con ganancia, en México se genera ISR sobre esa ganancia (lección 6.6), mientras que comprar y mantener difiere el impuesto hasta que vendes. Ese impuesto anticipado reduce el dinero que sigue trabajando para ti, y es otra desventaja de las estrategias que operan con frecuencia.
+
+## La pregunta correcta
+
+En lugar de preguntar «¿funciona el cruce dorado?», pregunta: ¿en qué mercados y periodos funcionó, después de costos e impuestos, frente a qué alternativa y con qué caídas? Y sobre todo: ¿podría seguir esa regla con disciplina durante años en los que le va peor que al mercado? Muchas personas abandonan una regla justo antes de que vuelva a funcionar.
+
+## Para practicar
+
+En el probador de S5, compara la regla 20/50 con una regla más lenta, como 50/200 (si la serie tiene suficientes datos). Verás que la lenta opera menos y tiene menos señales falsas, pero reacciona más tarde.`,
   clave: "**Cruce dorado**: la media corta cruza hacia arriba a la larga; **cruce de la muerte**: hacia abajo. Son reglas objetivas, pero llegan **tarde** y en mercados laterales generan **señales falsas** que cuestan comisiones e impuestos. Pruébalas contra **comprar y mantener**, en muchas series y con costos: la evidencia no es concluyente.",
   mx: "En México, cada operación de compra o venta paga comisión más IVA y, si hay ganancia, ISR. Una regla con muchas operaciones puede perder buena parte de su ventaja por estos costos. Incluye siempre la comisión de tu intermediario al probar una regla. {{v:2026|sat}}",
   ej: { p: "Una regla de cruces hace 12 operaciones al año (6 compras y 6 ventas) con una comisión de 0.29 % con IVA cada una. Comprar y mantener hace solo la compra inicial.",
@@ -190,7 +224,27 @@ Las divergencias son advertencias, no señales seguras: pueden durar mucho antes
 
 ## Volviendo al foro
 
-Un RSI de 78 dice que el precio subió con fuerza en las últimas semanas. Puede seguir subiendo (si hay una tendencia fuerte) o corregir. Para Diego, como inversionista de largo plazo, un RSI muy alto puede ser, como mucho, una razón para **no perseguir** el precio con una compra impulsiva y esperar un mejor momento dentro de su plan; nunca una razón para vender todo.`,
+Un RSI de 78 dice que el precio subió con fuerza en las últimas semanas. Puede seguir subiendo (si hay una tendencia fuerte) o corregir. Para Diego, como inversionista de largo plazo, un RSI muy alto puede ser, como mucho, una razón para **no perseguir** el precio con una compra impulsiva y esperar un mejor momento dentro de su plan; nunca una razón para vender todo.
+
+## Otros osciladores
+
+El RSI es uno de varios **osciladores** que se mueven entre límites, como el **estocástico** (que compara el cierre con el rango de máximos y mínimos recientes) o el **Williams %R**. Todos intentan medir si el precio está en un extremo de su rango reciente, y todos comparten las mismas limitaciones: funcionan mejor en rangos que en tendencias y generan señales falsas.
+
+## El RSI como filtro, no como gatillo
+
+Una forma más prudente de usar el RSI es como **filtro**: por ejemplo, un inversionista de largo plazo que ya decidió comprar una empresa por su valor podría preferir no comprar el día en que el RSI marca 85 tras una subida vertical, y esperar unos días. No está usando el RSI para decidir **qué** comprar, sino para evitar comprar en un momento de euforia extrema. Aun así, debe aceptar que a veces el precio seguirá subiendo sin él.
+
+## Periodos distintos
+
+Con un periodo más corto (por ejemplo, 7 días) el RSI se mueve más y toca los extremos con frecuencia; con uno más largo (21 o 30 días) se mueve menos. Cambiar el periodo hasta que el indicador «acierte» en el pasado es otra forma de sobreajuste (lección 10.7).
+
+## RSI y noticias
+
+Un RSI muy bajo después de una mala noticia importante (por ejemplo, la pérdida del cliente principal) no significa que el precio «deba» rebotar: la noticia puede haber cambiado el valor de la empresa. Siempre combina la lectura técnica con lo que sabes del negocio.
+
+## Un resumen práctico
+
+Piensa en el RSI como en un velocímetro: dice qué tan rápido se movió el precio recientemente, no hacia dónde irá. Un auto puede ir muy rápido y seguir acelerando, o frenar en cualquier momento.`,
   clave: "El **RSI** (Wilder, 1978) va de 0 a 100 y compara subidas y bajadas recientes: RSI = 100 − 100 ÷ (1 + ganancia media ÷ pérdida media), con 14 periodos. Por encima de 70: **sobrecompra**; por debajo de 30: **sobreventa**. En **tendencias fuertes** puede quedarse en esas zonas mucho tiempo. Las **divergencias** son advertencias, no certezas.",
   mx: "El RSI está disponible en las gráficas de casi todas las casas de bolsa en México. Recuerda que en emisoras de baja bursatilidad, unos pocos días con operaciones aisladas pueden mover mucho el RSI sin que signifique nada.",
   ej: { p: "En los últimos 14 días, la ganancia media diaria de una acción fue $0.30 y la pérdida media $0.60.",
@@ -248,7 +302,27 @@ Muchas personas combinan el MACD (más orientado a la **tendencia** y su impulso
 
 ## Para Diego
 
-El MACD es una herramienta útil para **visualizar** el impulso de la tendencia y sus cambios. Lo que no es, es una máquina de señales de compra y venta: «cuando cruza hacia arriba, compras» funciona en algunos periodos y falla en otros, y cada operación cuesta. Si alguna vez usa el MACD, debe hacerlo dentro de un plan, con stops, tamaño de posición y un registro honesto de resultados.`,
+El MACD es una herramienta útil para **visualizar** el impulso de la tendencia y sus cambios. Lo que no es, es una máquina de señales de compra y venta: «cuando cruza hacia arriba, compras» funciona en algunos periodos y falla en otros, y cada operación cuesta. Si alguna vez usa el MACD, debe hacerlo dentro de un plan, con stops, tamaño de posición y un registro honesto de resultados.
+
+## El MACD en distintas temporalidades
+
+Como todos los indicadores, el MACD cambia según la temporalidad: un MACD diario responde al impulso de las últimas semanas, uno semanal al de los últimos meses. Muchas personas que usan el MACD lo revisan en dos temporalidades: la de su horizonte y una mayor, para no ir en contra de la tendencia de fondo.
+
+## Por qué tantos indicadores dicen lo mismo
+
+Medias móviles, cruces, MACD, RSI y Bandas de Bollinger se calculan **todos con los mismos precios de cierre**. Por eso, en muchos momentos, coinciden: cuando el precio sube con fuerza, las medias suben, el MACD es positivo, el RSI está alto y el precio toca la banda superior. Ver cuatro indicadores «de acuerdo» puede dar una falsa sensación de certeza, cuando en realidad es una sola información (el precio subió) vista de cuatro maneras.
+
+## Simplicidad
+
+Si decides usar indicadores, elige **pocos**, entiende cómo se calculan y úsalos siempre de la misma forma. Una gráfica llena de líneas no da más información: da más oportunidades de encontrar lo que quieres ver.
+
+## El MACD y el inversionista pasivo
+
+Para alguien que invierte en un ETF diversificado con aportaciones mensuales, el MACD probablemente no aporte nada a su estrategia. Puede ser interesante conocerlo para entender las conversaciones y noticias, pero no hay que sentirse obligado a usarlo.
+
+## Para recordar
+
+El MACD resume el impulso de la tendencia en un número y una gráfica. Úsalo, si quieres, para describir; no lo uses para adivinar.`,
   clave: "**MACD** = EMA(12) − EMA(26); **línea de señal** = EMA(9) del MACD; **histograma** = MACD − señal. Cruces del MACD con su señal o con cero se leen como cambios de impulso, y el histograma muestra si el impulso se acelera o se frena. Es otra forma de ver cruces de medias: tiene **retraso** y **señales falsas** en mercados laterales.",
   mx: "El MACD está disponible en las plataformas de las casas de bolsa mexicanas con la configuración estándar 12, 26, 9. Al usarlo en valores del SIC, recuerda que el precio local en pesos incluye el efecto del tipo de cambio.",
   ej: { p: "Durante tres días, una acción ficticia tiene: Día 1: MACD 0.40, señal 0.55. Día 2: MACD 0.58, señal 0.56. Día 3: MACD 0.70, señal 0.59.",
@@ -310,7 +384,32 @@ En el simulador **S5** activa «Bollinger» y observa: en tramos laterales, el p
 
 ## Para Diego
 
-Las bandas no le dicen a Diego si su ETF está «caro» o «barato» en un sentido fundamental: solo le dicen si el precio está alto o bajo respecto a sus últimas cuatro semanas. Para decidir si una inversión vale la pena, necesita el análisis fundamental y su plan. Las bandas pueden, como mucho, ayudarle a no comprar en el pico de un movimiento muy brusco.`,
+Las bandas no le dicen a Diego si su ETF está «caro» o «barato» en un sentido fundamental: solo le dicen si el precio está alto o bajo respecto a sus últimas cuatro semanas. Para decidir si una inversión vale la pena, necesita el análisis fundamental y su plan. Las bandas pueden, como mucho, ayudarle a no comprar en el pico de un movimiento muy brusco.
+
+## %B y anchura de banda
+
+John Bollinger propuso dos medidas derivadas de sus bandas:
+
+- **%B**: indica dónde está el precio dentro de las bandas. 1 significa que está en la banda superior, 0 en la inferior y 0.5 en la media. Valores mayores a 1 o menores a 0 indican que el precio salió de las bandas.
+- **Anchura de banda**: (banda superior − banda inferior) ÷ banda media. Permite comparar la volatilidad de distintos momentos y detectar los «apretones».
+
+## Bandas y volatilidad de tu cartera
+
+La idea detrás de las bandas, que la volatilidad cambia con el tiempo, también importa para tu cartera: hay periodos tranquilos en los que el mercado sube despacio y periodos nerviosos con movimientos enormes en ambas direcciones. Saber que la volatilidad viene en «rachas» ayuda a no asustarse cuando llega un periodo agitado y a no confiarse demasiado en los periodos tranquilos.
+
+## Bandas y stops
+
+Algunas personas colocan sus stops considerando la anchura de las bandas o la volatilidad reciente: cuando la volatilidad es alta, alejan el stop para no ser sacados por el ruido, y reducen el tamaño de la posición para que el riesgo total en pesos sea el mismo. Es una forma razonable de adaptar el riesgo a las condiciones del mercado.
+
+## Probar la idea en el simulador
+
+En S5, activa las bandas y busca un periodo en que se estrechen mucho. Observa qué pasa después: a veces viene un movimiento fuerte hacia arriba, a veces hacia abajo, y a veces nada. El apretón dice que la volatilidad está baja, no hacia dónde irá el precio.
+
+## En resumen
+
+Las bandas son, ante todo, una herramienta para **ver la volatilidad**. Usarlas así, y no como semáforo de compra y venta, es la forma más útil y honesta de aprovecharlas.
+
+Recuérdalo siempre.`,
   clave: "Las **Bandas de Bollinger** son una media de 20 periodos ± 2 desviaciones estándar. Se **ensanchan** con más volatilidad y se **estrechan** con menos. Un precio cerca de una banda está alto o bajo **respecto a su rango reciente**; en tendencias fuertes puede «caminar» por la banda. Tocar una banda **no es una señal** por sí misma.",
   mx: "Las Bandas de Bollinger están disponibles en las plataformas de las casas de bolsa en México. Son útiles para ver cuándo una emisora o un índice entra en periodos de alta volatilidad, por ejemplo alrededor de decisiones de Banxico o publicaciones de resultados.",
   ej: { p: "La media de 20 días de una acción es $80 y la desviación estándar de esos 20 cierres es $2.50. Hoy cierra en $86.",
@@ -380,7 +479,37 @@ Existen muchos más (acumulación/distribución, flujo de dinero, precio promedi
 
 ## Para el inversionista de largo plazo
 
-Lo más útil del volumen para Diego es práctico: saber si una acción o ETF es **líquido** (volumen promedio), y detectar días anormales (volumen relativo alto) que merecen buscar la noticia. Los indicadores más elaborados son herramientas de quienes operan con más frecuencia.`,
+Lo más útil del volumen para Diego es práctico: saber si una acción o ETF es **líquido** (volumen promedio), y detectar días anormales (volumen relativo alto) que merecen buscar la noticia. Los indicadores más elaborados son herramientas de quienes operan con más frecuencia.
+
+## Precio promedio ponderado por volumen (VWAP)
+
+El **VWAP** se calcula sumando, para cada operación del día, precio × cantidad, y dividiendo entre el volumen total del día. Si compraste por debajo del VWAP, compraste más barato que el promedio del mercado ese día; si compraste por arriba, más caro. Los fondos y las instituciones lo usan para evaluar la calidad de la ejecución de sus órdenes grandes. Para un inversionista individual que compra una vez al mes, la diferencia suele ser pequeña, pero entender el concepto ayuda a no obsesionarse con comprar en el precio exacto del día.
+
+## Acumulación y distribución
+
+En la tradición técnica se habla de **acumulación** cuando grandes inversionistas compran poco a poco sin hacer subir mucho el precio, y de **distribución** cuando venden poco a poco. Los indicadores de volumen intentan detectar estas fases, pero en la práctica es muy difícil saber quién está detrás del volumen. Toma estas interpretaciones como hipótesis, no como hechos.
+
+## El volumen en tu proceso
+
+Para la mayoría de los inversionistas, basta con tres preguntas sobre el volumen:
+
+1. ¿El volumen promedio es suficiente para comprar y vender sin problema la cantidad que quiero?
+2. ¿Hoy hay un volumen anormal? Si es así, ¿cuál es la noticia?
+3. ¿El volumen acompaña o contradice el movimiento que estoy viendo?
+
+Con eso cubres lo esencial sin complicarte con indicadores que pueden dar falsas certezas.
+
+## Un ejercicio
+
+Toma cinco días de cualquier acción y calcula su OBV a mano, como en el ejemplo resuelto. Luego compara su dirección con la del precio. Con tres o cuatro ejercicios así entenderás perfectamente qué mide este indicador y qué no.
+
+## Volumen en los ETFs
+
+En los ETFs, el volumen en bolsa no siempre refleja su liquidez real, porque los participantes autorizados pueden crear o cancelar títulos. Para un ETF, mira también el diferencial y la liquidez de las acciones que contiene.
+
+## Una advertencia final
+
+El volumen es información valiosa, pero también puede ser ruido: no persigas cada día de volumen alto.`,
   clave: "El **OBV** suma el volumen de los días de subida y resta el de los días de bajada; importa su **dirección**: si acompaña al precio o diverge. El **volumen relativo** (hoy ÷ promedio) detecta días anormales. El **VWAP** es el precio promedio ponderado por volumen. Son indicadores descriptivos, poco confiables en valores ilíquidos.",
   mx: "En la BMV y BIVA puedes ver el volumen y el importe negociado de cada emisora. Muchas plataformas mexicanas calculan el VWAP y el volumen promedio; úsalos para saber si un día es normal o excepcional antes de operar.",
   ej: { p: "Cierres y volúmenes: Día 1 $20.00; Día 2 $20.40 (200,000); Día 3 $20.20 (80,000); Día 4 $20.60 (150,000); Día 5 $20.80 (50,000). El volumen promedio es 150,000.",
@@ -450,7 +579,21 @@ Reconocer estos límites no significa que todo el análisis técnico sea inútil
 
 ## Volviendo a Diego
 
-Antes de usar su regla 13/37 con dinero real, Diego debería probarla en muchas otras series sin cambiarla, incluir todos los costos e impuestos, y compararla con comprar y mantener. Lo más probable es que descubra que su ventaja desaparece. Y eso, descubierto en el simulador y no con su ahorro, es una gran lección.`,
+Antes de usar su regla 13/37 con dinero real, Diego debería probarla en muchas otras series sin cambiarla, incluir todos los costos e impuestos, y compararla con comprar y mantener. Lo más probable es que descubra que su ventaja desaparece. Y eso, descubierto en el simulador y no con su ahorro, es una gran lección.
+
+## Probar como un científico
+
+Una buena prueba de una regla se parece a un experimento: defines la hipótesis **antes** de mirar los datos («comprar cuando el precio cierra por encima de su media de 200 días y vender cuando cierra por debajo reduce las caídas sin sacrificar mucho rendimiento»), eliges el periodo y los costos, y aceptas el resultado aunque no te guste. Si cambias la regla cada vez que el resultado no te convence, ya no estás probando: estás sobreajustando.
+
+## La suerte en el corto plazo
+
+En periodos cortos, la suerte domina. Una persona que operó 10 veces y ganó 8 puede creer que tiene un método, pero con tan pocas operaciones es muy posible que haya sido azar. Se necesitan cientos de decisiones para distinguir habilidad de suerte, y aun así es difícil. Por eso los resultados de unos meses de cualquier «gurú» no prueban nada.
+
+## Lo que sí puedes controlar
+
+No controlas los precios ni las noticias. Sí controlas: tus costos, el tamaño de tus posiciones, tu diversificación, tu horizonte y tu conducta. Los inversionistas que mejor resultados obtienen a largo plazo suelen concentrarse en esas variables y no en encontrar el indicador perfecto.
+
+Concéntrate en ellas.`,
   clave: "El **sobreajuste** es ajustar una regla al pasado hasta que funcione por azar; se combate con datos **fuera de muestra**, muchos periodos y reglas simples. Los **costos** crecen con cada operación y destruyen las estrategias de alta frecuencia. Los **sesgos** (confirmación, retrospectivo, exceso de confianza, supervivencia) son especialmente peligrosos en el análisis técnico.",
   mx: "Para un inversionista en México, cada operación paga comisión más IVA y el diferencial, y las ganancias pagan ISR. La CONDUSEF ha advertido sobre cursos y plataformas que prometen ganancias con operación frecuente. Antes de operar con frecuencia, calcula tus costos reales anuales. {{v:2026|condusef}}",
   ej: { p: "Diego quiere operar 50 veces al año con $50,000. Comisión 0.25 % + IVA y diferencial promedio de 0.10 % por operación.",
@@ -518,7 +661,19 @@ Un buen proceso puede dar un mal resultado por mala suerte, y uno malo puede dar
 
 ## El papel de los ETFs
 
-Recuerda que, para la mayoría, la base de la cartera puede ser un conjunto de ETFs diversificados, comprados con aportaciones periódicas y rebalanceados, sin necesidad de gráficas. Este taller es para la parte de la cartera que decidas manejar de forma activa, si es que decides tenerla.`,
+Recuerda que, para la mayoría, la base de la cartera puede ser un conjunto de ETFs diversificados, comprados con aportaciones periódicas y rebalanceados, sin necesidad de gráficas. Este taller es para la parte de la cartera que decidas manejar de forma activa, si es que decides tenerla.
+
+## Un ejemplo de registro
+
+Una entrada de registro podría verse así: «15 de marzo. Compré 140 acciones de Tortas del Bajío (ficticia) a $35.50. Razón fundamental: valor estimado $48, margen 26 %. Contexto técnico: caída general del mercado, soporte cerca de $34 con volumen alto. Riesgo: stop al cierre debajo de $31.50 (pérdida máxima ≈ $560). Revisaré tras el reporte trimestral. Vendería si los márgenes caen dos trimestres seguidos o si la deuda neta supera 2 veces el EBITDA». Con un registro así, cualquier decisión futura parte de razones claras, no de emociones.
+
+## La parte más difícil: no hacer nada
+
+La mayor parte del tiempo, este proceso termina en «esperar»: el precio no está por debajo de tu máximo, o la empresa no pasa tu análisis. Eso es normal y sano. Los inversionistas que operan poco y solo cuando se cumplen sus criterios suelen evitar muchos errores costosos.
+
+## Fin del Nivel 3
+
+Con este taller terminas el Nivel 3. Ya puedes leer estados financieros, estimar valores, leer gráficas e indicadores y, lo más importante, reconocer los límites de cada herramienta. En el Nivel 4 verás cómo llevar todo esto a la práctica en México: elegir un intermediario, diversificar, manejar el riesgo y controlar tus emociones.`,
   clave: "Usa cada herramienta para su pregunta: **plan** (cuánto en acciones individuales), **fundamental** (qué y a qué precio), **técnico** (contexto, niveles), **riesgo** (cuánto comprar y dónde salir) y **registro** (qué te haría cambiar de opinión). Define todo **antes** de operar y evalúa el **proceso**, no solo el resultado.",
   mx: "Si combinas análisis fundamental y técnico con acciones de la BMV o BIVA, recuerda los costos (comisión con IVA, diferencial e ISR), las suspensiones y la liquidez de cada emisora. Para la base de la cartera, los ETFs locales y del SIC ofrecen diversificación sin necesidad de análisis individual. {{v:2026|bmv}}",
   ej: { p: "Cartera de $60,000. Límite de 5 % por empresa y riesgo máximo de 1 % por idea. Una acción ficticia que cumple el análisis fundamental cotiza en $24 con un soporte en $21; Diego pone el stop en $20.40.",
