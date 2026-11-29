@@ -159,7 +159,9 @@ textarea{width:100%}
 /* Herramientas */
 .calc{max-width:820px;margin:0 auto}
 .campos{display:grid;gap:.6rem;grid-template-columns:1fr}
-.campos label{display:flex;flex-direction:column;gap:.2rem;font-size:.92rem;color:var(--muted)}
+.campos label{display:flex;flex-direction:column;gap:.2rem;font-size:.92rem;color:var(--muted);min-width:0}
+.campos label input,.campos label select{width:100%;min-width:0}
+select{max-width:100%}
 .campos label input,.campos label select{color:var(--ink)}
 .salida{border:1px solid var(--line);background:var(--acero-soft);border-radius:10px;padding:.8rem 1rem;margin:.8rem 0}
 .salida .grande{font-size:1.35rem;font-family:var(--serif);font-weight:700}
