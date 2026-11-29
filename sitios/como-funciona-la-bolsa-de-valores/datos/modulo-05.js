@@ -65,7 +65,11 @@ Ni el precio por acción ni el valor de mercado dicen, por sí solos, si una acc
 
 ## Por qué importa a Diego
 
-Saber calcular el valor de mercado le permite a Diego dejar de comparar precios por acción, entender por qué una empresa pesa más que otra en un índice (lección 5.5) y empezar a hacerse la pregunta correcta: **¿cuánto vale todo el negocio y cuánto gana?**`,
+Saber calcular el valor de mercado le permite a Diego dejar de comparar precios por acción, entender por qué una empresa pesa más que otra en un índice (lección 5.5) y empezar a hacerse la pregunta correcta: **¿cuánto vale todo el negocio y cuánto gana?**
+
+## Valor de mercado de todo el mercado
+
+Si sumas el valor de mercado de todas las empresas que cotizan en una bolsa, obtienes el tamaño de ese mercado. Comparar esa suma con el tamaño de la economía del país (su producto interno bruto) da una idea de qué tan desarrollado está su mercado de valores. En Estados Unidos, el valor de las empresas listadas es mayor que todo lo que produce su economía en un año; en México es una fracción mucho menor, lo cual refleja que muchas empresas mexicanas grandes no cotizan.`,
   clave: "**Valor de mercado = precio × acciones en circulación**: lo que valen en bolsa todas las acciones. **Valor de la empresa = valor de mercado + deuda − efectivo**: lo que costaría todo el negocio. El precio por acción, solo, no dice si una empresa es grande, ni si está cara o barata.",
   mx: "En los sitios de la **BMV** y **BIVA** y en los reportes de las emisoras encontrarás el número de acciones en circulación de cada empresa. Muchas empresas mexicanas tienen un **accionista de control** y poca flotación, lo que reduce su liquidez y su peso en los índices. {{v:2026|bmv}}",
   ej: { p: "Aguas Purificadas Manantial (ficticia) tiene 250 millones de acciones a $75, deuda de $2,000 millones y efectivo de $800 millones.",
@@ -147,7 +151,15 @@ Para el inversionista, más liquidez significa menos costos y más flexibilidad.
 - Prefiere emisoras de **alta bursatilidad** y ETFs grandes.
 - Usa **órdenes limitadas** en valores menos líquidos.
 - No inviertas en instrumentos con liquidez limitada el dinero que podrías necesitar pronto.
-- Mantén tu **fondo de emergencia** en instrumentos de liquidez diaria y bajo riesgo.`,
+- Mantén tu **fondo de emergencia** en instrumentos de liquidez diaria y bajo riesgo.
+
+## La liquidez de tu propio patrimonio
+
+La liquidez no es solo una característica de cada valor: también lo es de tu patrimonio completo. Si casi todo lo que tienes es una casa, un terreno o un negocio, tienes un patrimonio poco líquido: en una emergencia no podrías convertirlo en efectivo rápido sin malbaratarlo. Por eso se recomienda tener siempre una parte en instrumentos líquidos, aunque rindan menos. Esa parte es tu colchón para no verte obligado a vender lo demás en mal momento.
+
+## Liquidez de los ETFs
+
+Un ETF puede tener poco volumen en la bolsa y aun así ser razonablemente líquido, porque los participantes autorizados pueden crear o cancelar títulos según la liquidez de las acciones que contiene. Aun así, para el inversionista lo que cuenta es el diferencial y la profundidad que ve en su pantalla: en ETFs con poco volumen local, conviene usar órdenes limitadas.`,
   clave: "La **liquidez** es la facilidad de comprar o vender rápido, en la cantidad deseada y sin mover mucho el precio. Se mide con **volumen, importe negociado, diferencial y profundidad**; en México, con el **índice de bursatilidad** de la BMV. El **riesgo de liquidez** es no poder vender cuando lo necesitas, o hacerlo a un precio mucho peor.",
   mx: "La **BMV** publica el índice y la clasificación de **bursatilidad** de sus emisoras. Muchas emisoras fuera del IPC tienen bursatilidad baja o mínima. En los valores del **SIC**, la liquidez local puede ser menor que en su bolsa de origen. {{v:2026|bmv}}",
   ej: { p: "Dos acciones ficticias: A negocia en promedio 2 millones de acciones al día a $40 con diferencial de $0.02; B negocia 3,000 acciones al día a $40 con diferencial de $0.80. Diego quiere vender 5,000 acciones.",
@@ -330,7 +342,15 @@ Para un inversionista de largo plazo, la mayoría de las noticias diarias son ru
 2. **¿Cuál era la expectativa?** Una cifra «récord» puede ser decepcionante.
 3. **¿Cambia el valor de largo plazo?** Una multa pequeña no cambia el negocio; perder a su principal cliente, sí.
 4. **¿Quién lo dice y qué gana?** Un influencer que tiene la acción, un analista cuyo banco coloca sus bonos…
-5. **¿Ya pasó en el precio?** Si la noticia es de ayer, probablemente ya.`,
+5. **¿Ya pasó en el precio?** Si la noticia es de ayer, probablemente ya.
+
+## El papel de las utilidades a largo plazo
+
+Si miras décadas de datos de un índice amplio, notarás que su precio sube y baja mucho más que las utilidades de sus empresas, pero que, en periodos largos, ambos tienden a crecer juntos. Los años de euforia llevan al precio muy por encima de lo que justifican las utilidades, y los de pánico, muy por debajo. Por eso los inversionistas de largo plazo prestan más atención a cómo evolucionan las utilidades y los flujos de las empresas que a los movimientos de cada semana.
+
+## La trampa de las explicaciones
+
+Nuestro cerebro busca historias que expliquen todo, y los medios nos las dan. Pero una historia convincente no significa que la causa sea cierta, ni que sirva para predecir el siguiente movimiento. Cuando te descubras pensando «ya sé por qué subió, así que va a seguir subiendo», detente y pregúntate qué evidencia tienes.`,
   clave: "A largo plazo, los precios siguen a las **utilidades y flujos** de las empresas y a lo que el mercado paga por ellos; a corto plazo, los mueven **noticias, tasas, flujos de dinero y emociones**. Lo que mueve los precios es la **sorpresa** frente a lo esperado. En el corto plazo el mercado «vota»; en el largo plazo «pesa» (Graham).",
   mx: "En México, además de los resultados de las empresas, mueven a la bolsa: las decisiones de **Banxico**, la **inflación** (INPC del INEGI), el **tipo de cambio**, la relación comercial con **Estados Unidos**, el precio del **petróleo** y los cambios **políticos y regulatorios**. Las emisoras publican sus resultados y eventos relevantes en la BMV y BIVA. {{v:2026|banxico}}",
   ej: { p: "Tortas del Bajío (ficticia) reporta utilidades 12 % mayores que el año pasado. Los analistas esperaban +18 %. Ese mismo día Banxico baja su tasa 0.25 puntos, como todos esperaban.",
@@ -406,7 +426,15 @@ Los índices **cambian sus integrantes** periódicamente: entran empresas que cr
 
 ## Un índice no es una inversión
 
-No puedes comprar «el IPC» directamente: puedes comprar un **ETF o fondo** que lo replique, con sus costos y su error de réplica. Y recuerda que un índice concentrado (como el IPC, donde unas pocas empresas pesan mucho) es menos diversificado de lo que parece.`,
+No puedes comprar «el IPC» directamente: puedes comprar un **ETF o fondo** que lo replique, con sus costos y su error de réplica. Y recuerda que un índice concentrado (como el IPC, donde unas pocas empresas pesan mucho) es menos diversificado de lo que parece.
+
+## Índices como referencia personal
+
+Un uso muy práctico de los índices es compararte. Si en los últimos cinco años tus inversiones en acciones mexicanas rindieron menos que el IPC de rendimiento total, después de comisiones, quizá hubieras estado mejor con un fondo o ETF que lo replica. Esa comparación honesta, hecha con los mismos plazos y con dividendos incluidos, es una de las mejores formas de evaluar si tus decisiones están agregando valor o solo costos.
+
+## Concentración en los índices
+
+En los últimos años, unas pocas empresas tecnológicas muy grandes han llegado a representar una parte muy importante del S&P 500, y en el IPC unas cuantas emisoras concentran buena parte del peso. Un ETF de índice sigue siendo mucho más diversificado que una sola acción, pero conviene saber cuáles son sus principales integrantes para entender qué riesgo estás tomando.`,
   clave: "Un **índice** resume el comportamiento de un grupo de acciones; lo que importa es su **cambio porcentual**, no sus puntos. Puede ponderarse por **valor de mercado** (S&P 500, IPC), por **precio** (Dow Jones) o de forma **igualitaria**. Los índices de noticias suelen ser de **precio**; los de **rendimiento total** incluyen dividendos. No se compra un índice: se compra un ETF o fondo que lo replica.",
   mx: "El **S&P/BMV IPC** reúne a unas 35 de las emisoras más grandes y negociadas de la BMV; el **FTSE BIVA** es el índice principal de BIVA. Las metodologías, integrantes y pesos se publican en los sitios de S&P Dow Jones Indices, BMV y BIVA. En México puedes invertir en estos índices mediante **TRACs** y fondos indexados. {{v:2026|bmv}}",
   ej: { p: "Un índice ficticio de 3 empresas ponderado por valor de mercado: A vale $600, B $300 y C $100 (millones). En un día, A sube 2 %, B baja 4 % y C sube 10 %. ¿Cuánto cambió el índice? ¿Y si fuera igualitario?",
@@ -484,7 +512,15 @@ En un mercado alcista general, algunas acciones bajan y algunos sectores se qued
 - **Esperar caídas**: si inviertes en acciones durante 20 o 30 años, vivirás varios mercados bajistas. Es parte del precio del rendimiento esperado.
 - **Tener un plan antes**: decide desde ahora qué harás cuando el mercado caiga 20 % o 30 % (por ejemplo, mantener, rebalancear o aportar como siempre).
 - **No confundir el ciclo con tu horizonte**: si vas a necesitar el dinero en un año, un mercado bajista puede obligarte a vender barato. Ese dinero no debería estar en acciones.
-- **Desconfiar de quien «sabe»** cuándo empieza o termina un ciclo.`,
+- **Desconfiar de quien «sabe»** cuándo empieza o termina un ciclo.
+
+## Qué ha funcionado históricamente
+
+Para quien invierte en índices amplios con un horizonte largo, la estrategia que mejor ha resistido los ciclos no ha sido adivinar las fases, sino **mantener un reparto adecuado a su perfil, seguir aportando con regularidad y rebalancear** de vez en cuando. Esa estrategia compra más cuando los precios están bajos (por las aportaciones y el rebalanceo) y evita vender en pánico. No garantiza ganancias, pero quita de la ecuación la parte más difícil: el momento perfecto.
+
+## Ciclos sectoriales
+
+Además del ciclo general, cada sector tiene sus propios ciclos: las mineras siguen a los precios de los metales; las aerolíneas, al turismo y al combustible; las constructoras, a la vivienda y la infraestructura. Saber que un sector es muy cíclico te ayuda a no extrapolar unos años buenos como si fueran a durar para siempre.`,
   clave: "**Corrección**: caída de 10 % a 20 %; **mercado bajista**: 20 % o más; **mercado alcista**: subida de 20 % o más desde un mínimo. Las caídas son **frecuentes y normales**; históricamente los periodos alcistas han durado más, sin garantía. Las fases (recuperación, expansión, euforia, caída, pánico) **solo se reconocen con claridad después**.",
   mx: "El **S&P/BMV IPC** también ha vivido varios mercados bajistas, por ejemplo en 1987, 1994–1995, 2008 y 2020, a menudo acompañados de movimientos fuertes del **tipo de cambio**. Puedes revisar su historia en los datos de la BMV y S&P Dow Jones Indices. {{v:2025|bmv}}",
   ej: { p: "Un índice alcanza un máximo de 50,000 puntos. Luego baja a 44,000, sube a 47,000 y cae a 38,500. Después sube hasta 52,000. Clasifica cada movimiento.",
@@ -566,7 +602,11 @@ Diego no necesita predecir las tasas ni el dólar, cosa que ni los expertos logr
 1. Sus **CETES** rendirán más o menos según la tasa de Banxico.
 2. Sus **bonos de largo plazo** y **FIBRAs** son sensibles a las tasas.
 3. Sus inversiones en **dólares** agregan riesgo cambiario, que puede jugar a favor o en contra.
-4. Tener una parte de su patrimonio en pesos y otra en dólares puede ser una forma de **diversificar** ese riesgo.`,
+4. Tener una parte de su patrimonio en pesos y otra en dólares puede ser una forma de **diversificar** ese riesgo.
+
+## Las expectativas también cuentan
+
+Antes de cada decisión de Banxico o de la Fed, el mercado ya tiene una expectativa, que se refleja en las tasas de los instrumentos de corto plazo. Si el banco central hace lo esperado, el efecto suele ser pequeño; si sorprende, o si su mensaje sobre el futuro cambia, los precios pueden moverse mucho. Por eso los analistas leen con tanto cuidado los comunicados y las minutas de los bancos centrales.`,
   clave: "La **tasa objetivo de Banxico** busca controlar la inflación (meta de 3 % ± 1 punto). Si sube, los **CETES** rinden más y los **bonos largos, acciones y FIBRAs** sufren; si baja, ocurre lo contrario. La **Fed** influye en México por el dólar y los flujos de capital. Rendimiento en pesos de una inversión en dólares = (1 + rendimiento en USD) × (TC final ÷ TC inicial) − 1.",
   mx: "**Banxico** publica su calendario de decisiones de política monetaria, la tasa objetivo vigente, el tipo de cambio **FIX** y sus informes trimestrales. Consulta ahí los datos actuales: este curso no da cifras vigentes de tasas ni de tipo de cambio porque cambian constantemente. {{v:2026|banxico}}",
   ej: { p: "Diego tiene $20,000 en CETES a 28 días con rendimiento de 9 % anual, y $20,000 en un ETF del SIC. En un año, Banxico baja la tasa y los CETES pasan a 7 %; el ETF sube 8 % en dólares y el dólar pasa de $18.00 a $17.10.",
@@ -639,7 +679,15 @@ El entusiasta de redes que promueve una acción pequeña «que va a explotar» p
 - **Desconfía** de acciones pequeñas que de repente están en todos lados, con mensajes urgentes («¡compra antes del lunes!»).
 - **Verifica** la información en las fuentes oficiales (eventos relevantes en la BMV o BIVA, reportes de la empresa).
 - **Revisa la liquidez**: si el volumen era casi nulo y de pronto se dispara sin noticia oficial, ten cuidado.
-- **Reporta**: en México puedes informar posibles irregularidades a la **CNBV**; en Estados Unidos, a la **SEC**.`,
+- **Reporta**: en México puedes informar posibles irregularidades a la **CNBV**; en Estados Unidos, a la **SEC**.
+
+## La información pública sí se puede usar
+
+No toda la información útil es privilegiada. Analizar los reportes publicados, leer los eventos relevantes, visitar las tiendas de una cadena, comparar precios o estudiar la industria es investigación legítima: usas información pública o tu propio trabajo. La diferencia está en el origen: si la información viene de un empleado, consejero o asesor de la empresa y todavía no se ha publicado, no la uses.
+
+## Las redes sociales y la responsabilidad
+
+En redes sociales abundan cuentas que recomiendan acciones. Muchas no tienen ninguna autorización para dar asesoría y no revelan si tienen posiciones en lo que promueven. Antes de hacer caso a cualquier recomendación, pregunta: ¿quién es esta persona?, ¿está registrada como asesor?, ¿gana algo si compro?, ¿qué evidencia verificable presenta?`,
   clave: "Está prohibido **operar, recomendar o revelar** con base en **información privilegiada** (relevante y aún no pública). También está prohibida la **manipulación de mercado**: bombeo y descarga, operaciones ficticias, órdenes falsas y rumores. Los pequeños inversionistas suelen ser las víctimas; ignora los «tips», verifica en fuentes oficiales y reporta a la **CNBV**.",
   mx: "La **Ley del Mercado de Valores** regula la información privilegiada y la manipulación; la **CNBV** investiga y sanciona (y publica sanciones), y algunas conductas graves son delitos. Las emisoras deben publicar sus **eventos relevantes** en la BMV o BIVA para que todos tengan la información al mismo tiempo. {{v:2026|cnbv}}",
   ej: { p: "Una acción ficticia poco negociada vale $2.00. Un grupo compra 1 millón de acciones, la promueve en redes y el precio sube a $5.00. Vende todo a un promedio de $4.50 y el precio cae a $1.80. Diego compró 2,000 acciones a $4.80.",
