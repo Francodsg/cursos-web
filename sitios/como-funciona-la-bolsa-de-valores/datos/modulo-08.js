@@ -323,7 +323,9 @@ Una pregunta útil es: ¿qué tan grande puede llegar a ser esta empresa? Si Nub
 
 Por último, recuerda la lección 8.1: el crecimiento futuro ya está, en buena parte, reflejado en el precio. Ganarás más que el mercado solo si la empresa crece **más de lo que el precio ya supone**.
 
-En resumen: mide bien, revisa la calidad y compara con lo que el precio ya descuenta.`,
+En resumen: mide bien, revisa la calidad y compara con lo que el precio ya descuenta.
+
+Sé escéptico, pero no cínico.`,
   clave: "Mide el crecimiento con la tasa **anual compuesta**: (final ÷ inicial)^(1/años) − 1. Evalúa su **calidad** (orgánico, con márgenes y flujo, con ROIC alto) y su **sostenibilidad** (las tasas altas suelen regresar al promedio). **PEG** = PER ÷ crecimiento esperado de la UPA: útil como filtro, no como respuesta.",
   mx: "Revisa el crecimiento de las emisoras mexicanas en sus reportes anuales de varios años. Muchas reportan su crecimiento por país o segmento y su crecimiento «orgánico» (sin adquisiciones). Compara con el crecimiento de la economía y del sector. {{v:2026|bmv}}",
   ej: { p: "Una empresa ficticia cotiza con PER de 30. Si en 5 años su PER bajara a 18, ¿cuánto debe crecer su UPA al año para que el precio no baje? ¿Y para que el precio suba 8 % anual?",
@@ -680,7 +682,9 @@ Una vez que compras con margen, revisa tus supuestos cada trimestre o cada año,
 
 ## Ejemplo de lista de seguimiento
 
-Diego arma una lista con cinco empresas que le gustan, su valor estimado, su margen elegido y su precio máximo. Cuando alguna llega a ese precio, revisa su ficha antes de comprar. Así decide con calma y no por el titular del día.`,
+Diego arma una lista con cinco empresas que le gustan, su valor estimado, su margen elegido y su precio máximo. Cuando alguna llega a ese precio, revisa su ficha antes de comprar. Así decide con calma y no por el titular del día.
+
+La paciencia también es parte del margen de seguridad.`,
   clave: "**Margen de seguridad** (Graham): comprar solo si el precio está **bastante por debajo** del valor estimado, para protegerte de errores, mala suerte y lo que no sabes. Precio máximo = valor estimado × (1 − margen). Usa márgenes mayores en empresas inciertas. No garantiza ganar y no protege de las **trampas de valor**.",
   mx: "El margen de seguridad también aplica a tus finanzas personales en México: un fondo de emergencia en instrumentos líquidos (como CETES de corto plazo), no endeudarte para invertir y suponer rendimientos prudentes en tu plan de retiro con tu Afore.",
   ej: { p: "Diego estima que Farmacias Salud Total (ficticia) vale entre $26 y $34 por acción (punto medio $30). Por ser una empresa estable, usa un margen de 20 %. Cotiza a $33.",
@@ -772,7 +776,9 @@ La ficha no es un documento que se escribe una vez y se olvida. Cada vez que la 
 
 Un buen ejercicio es pedirle a alguien que critique tu ficha: que busque los puntos débiles de tu razonamiento. Si nadie te contradice, puedes caer en el sesgo de confirmación (módulo 14). Defender tu análisis frente a objeciones razonables te obliga a pensar mejor.
 
-Con la práctica, cada ficha te tomará menos tiempo y será más útil.`,
+Con la práctica, cada ficha te tomará menos tiempo y será más útil.
+
+Y guarda todas tus fichas: con los años serán tu mejor maestro.`,
   clave: "Una **ficha fundamental** de una página integra: negocio, números de 3–5 años, rentabilidad, deuda, calidad, crecimiento, valuación (múltiplos y DCF con rango), **margen de seguridad**, riesgos y **decisión documentada**, incluido qué te haría cambiar de opinión.",
   mx: "Para una empresa real, usa el informe anual y los reportes trimestrales publicados en la **BMV** o **BIVA** y la sección de inversionistas de la empresa. Compara con emisoras mexicanas del mismo sector y, si hay pocas, con empresas extranjeras parecidas. {{v:2026|bmv}}",
   ej: { p: "Diego resume la decisión sobre Tortas del Bajío (ficticia) en tres líneas.",
