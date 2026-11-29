@@ -302,5 +302,414 @@ NubeSoft puede ser una gran empresa, pero su precio ya supone muchos años de cr
     { t: "num", p: "Ventas de 2,000 a 3,200 en 5 años. ¿Crecimiento anual compuesto en %?", r: 9.86, u: "%", tol: 0.01, e: "(3,200 ÷ 2,000)^(1/5) − 1 = 1.6^0.2 − 1 ≈ 9.86 %." }
   ],
   res: ["Mide el crecimiento con la tasa anual compuesta.", "Evalúa ventas, utilidades, UPA y flujo juntos.", "El crecimiento de calidad es orgánico, rentable y con flujo.", "Las tasas altas rara vez se sostienen por muchos años.", "El PEG ayuda a relacionar precio y crecimiento."],
-  g: ["crecimiento", "peg", "per", "upa", "roic"], h: ["C7"] }
-], []);
+  g: ["crecimiento", "peg", "per", "upa", "roic"], h: ["C7"] },
+{ n: "8.5", t: "Ventajas competitivas", min: 45, e: true,
+  sit: "Aguas Purificadas Manantial (ficticia) tiene márgenes altos desde hace 15 años. Diego se pregunta por qué ningún competidor le ha quitado esos márgenes vendiendo más barato. ¿Qué la protege?",
+  obj: ["Explicar qué es una ventaja competitiva duradera («foso»).", "Identificar los principales tipos de ventajas competitivas.", "Evaluar si una ventaja es sostenible o se está erosionando."],
+  exp: `## El foso del castillo
+
+Warren Buffett usa la imagen de un **castillo rodeado por un foso**: el castillo es el negocio rentable, y el foso es lo que impide que los competidores lo ataquen. En una economía competitiva, cuando un negocio gana mucho dinero, aparecen competidores que ofrecen lo mismo más barato hasta que las ganancias bajan a niveles normales. Las empresas que mantienen **rentabilidades altas durante muchos años** (ROIC alto y estable, lección 7.7) suelen tener algún **foso**: una **ventaja competitiva duradera**.
+
+## Los principales tipos de fosos
+
+| Tipo | Qué es | Ejemplos generales |
+|---|---|---|
+| **Marca** | Los clientes prefieren el producto y pagan más por él | Bebidas, productos de consumo, artículos de lujo |
+| **Costos bajos** | Produce o distribuye más barato que nadie por escala, procesos o ubicación | Grandes cadenas de autoservicio, cementeras con canteras cercanas |
+| **Efecto de red** | El producto vale más cuanta más gente lo usa | Redes de pago con tarjeta, bolsas de valores, plataformas de mercado |
+| **Costo de cambio** | Cambiar a otro proveedor es caro, lento o riesgoso para el cliente | Software empresarial, sistemas bancarios, ecosistemas de dispositivos |
+| **Activos intangibles** | Patentes, licencias, concesiones o permisos difíciles de obtener | Farmacéuticas con patentes, concesiones de aeropuertos o autopistas |
+| **Escala eficiente** | El mercado solo da espacio para uno o pocos competidores rentables | Aeropuertos regionales, redes de gasoductos |
+
+Una empresa puede tener varios fosos al mismo tiempo, y eso la hace más resistente.
+
+## Señales de que existe un foso
+
+- **ROIC alto y estable** durante muchos años, por encima del costo de capital.
+- **Márgenes estables** incluso en recesiones o con inflación (poder de precio).
+- **Participación de mercado** estable o creciente.
+- Clientes que **regresan** y pocos que se van.
+- Competidores que intentan entrar y **fracasan**.
+
+## Lo que no es un foso
+
+- **Un buen producto** por sí solo: si es fácil de copiar, no protege.
+- **Un gran director** por sí solo: los directores cambian.
+- **Crecer rápido**: muchas empresas crecen en mercados sin barreras y luego ven caer sus márgenes.
+- **Ser el primero**: muchas empresas pioneras fueron superadas por otras.
+
+## Los fosos se erosionan
+
+Ninguna ventaja es eterna. La tecnología, la regulación y los cambios en los hábitos de los consumidores pueden secar un foso:
+
+- Los periódicos impresos tuvieron durante décadas un foso por sus anuncios clasificados; internet lo eliminó.
+- Las tiendas de discos y de renta de películas perdieron su negocio con la música y el video digitales.
+- Una patente vence y aparecen competidores genéricos.
+- Una nueva regulación puede abrir un mercado protegido.
+
+Por eso hay que preguntarse no solo si hay un foso, sino si se está **ampliando** o **reduciendo**: ¿los márgenes y el ROIC se mantienen?, ¿aparecen nuevos competidores con éxito?, ¿cambia el comportamiento de los clientes?
+
+## Aguas Manantial (ficticia)
+
+¿Qué podría protegerla? Una **marca** reconocida que le permite cobrar más que las marcas propias de los supermercados; una red de **distribución** con camiones y acuerdos con miles de tiendas (costos y escala); y quizá concesiones de manantiales (activos intangibles). Riesgos: cambios en hábitos (purificadores en casa), regulación de envases plásticos y la competencia de marcas más baratas. Si sus márgenes se mantuvieron 15 años, es una señal de que su foso ha funcionado; si empiezan a bajar, Diego debe investigar.
+
+## Por qué importa al valuar
+
+Una empresa con un foso amplio puede **reinvertir** sus utilidades a tasas altas durante mucho tiempo, y eso justifica pagar múltiplos más altos. Una empresa sin foso puede tener un gran año, pero sus utilidades tenderán a regresar a niveles normales. El foso conecta la **calidad** (lección 8.1) con el **valor**.`,
+  clave: "Una **ventaja competitiva duradera** («foso») protege la rentabilidad de la competencia: **marca, costos bajos, efecto de red, costo de cambio, intangibles** (patentes, concesiones) y **escala eficiente**. Señal típica: **ROIC alto y estable** por años. Los fosos **se erosionan**: revisa si se amplían o se reducen.",
+  mx: "En México, algunas ventajas competitivas comunes en emisoras de la BMV son las **concesiones** (aeropuertos, autopistas, telecomunicaciones), las **marcas** de consumo y las **redes de distribución**. La **Comisión Nacional Antimonopolio** (antes Cofece) vigila que esas posiciones no se usen para abusar del mercado, lo que también puede limitar los fosos. {{v:2026|dof}}",
+  ej: { p: "Compara el ROIC de dos empresas ficticias durante 6 años. A: 22 %, 21 %, 23 %, 22 %, 21 %, 22 %. B: 30 %, 25 %, 18 %, 12 %, 9 %, 8 %.",
+    pasos: ["A mantiene un ROIC alto y estable: señal de un foso que funciona.", "B empezó con un ROIC muy alto, pero cae año tras año.", "La caída de B sugiere que competidores están entrando o que su ventaja se erosiona.", "Al valuar, A justifica múltiplos más altos que B, aunque B haya tenido un año inicial espectacular."],
+    r: "A parece tener un foso; B parece estar perdiendo el suyo." },
+  real: { t: "Warren Buffett ha descrito en sus cartas y en las reuniones de accionistas de Berkshire Hathaway su preferencia por negocios con «fosos» amplios y duraderos, y ha citado ejemplos como marcas de consumo y negocios con costos bajos.", f: "Cartas a los accionistas de Berkshire Hathaway; Morningstar, metodología de «economic moat»", u: "https://www.berkshirehathaway.com/letters/letters.html", v: "2025" },
+  err: ["Confundir un buen producto o un gran crecimiento con un foso.", "Creer que los fosos son eternos.", "No revisar si la rentabilidad se mantiene con los años.", "Pagar cualquier precio por una empresa con foso."],
+  act: { p: "Elige dos empresas que conozcas (reales o de la Bolsa Escuela) e identifica qué tipo de foso podrían tener, qué evidencia lo apoyaría y qué podría erosionarlo.", s: "Ejemplo: una red de tarjetas de pago (efecto de red; evidencia: márgenes y ROIC muy altos por años; riesgo: nuevos sistemas de pago y regulación). Una aerolínea (casi sin foso; evidencia: márgenes bajos y variables; riesgo: competencia y combustible)." },
+  q: [
+    ["¿Qué es un «foso» en inversión?", ["Una caída del precio", "Una ventaja competitiva duradera que protege la rentabilidad", "Un tipo de bono", "Un impuesto"], 1, "Imagen de Warren Buffett."],
+    ["¿Qué tipo de foso tiene un producto que vale más cuanta más gente lo usa?", ["Marca", "Efecto de red", "Costos bajos", "Patente"], 1, "Por ejemplo, redes de pago."],
+    ["¿Qué señal sugiere que una empresa tiene foso?", ["ROIC alto y estable por muchos años", "Un año de ventas récord", "Muchos anuncios", "Un director famoso"], 0, "La rentabilidad se sostiene."],
+    ["Los fosos nunca se erosionan.", ["Verdadero", "Falso"], 1, "La tecnología y la regulación pueden secarlos."],
+    ["Una concesión de autopista es un ejemplo de…", ["Activo intangible o escala eficiente", "Efecto de red", "Marca", "Ninguno"], 0, "Difícil de replicar."]
+  ],
+  res: ["Un foso protege la rentabilidad de la competencia.", "Tipos: marca, costos, red, costo de cambio, intangibles y escala eficiente.", "Señal: ROIC alto y estable durante años.", "Los fosos se erosionan: revisa su evolución.", "Un foso amplio justifica más valor, no cualquier precio."],
+  g: ["foso", "roic", "margen-bruto", "valor-intrinseco"], h: [] },
+
+{ n: "8.6", t: "La dirección y el gobierno corporativo", min: 35,
+  sit: "Diego descubre que el director general de una empresa ficticia también es su accionista de control, preside el consejo y le renta los edificios a la empresa a través de otra compañía suya. ¿Es un problema?",
+  obj: ["Evaluar la calidad y los incentivos de la dirección.", "Revisar el gobierno corporativo: consejo, independencia, partes relacionadas.", "Reconocer señales de buena y mala asignación de capital."],
+  exp: `## El jinete y el caballo
+
+Un buen negocio es como un buen caballo; la dirección es el jinete. Un mal jinete puede desperdiciar un gran caballo, y un buen jinete puede sacar lo mejor de uno mediano. Evaluar a la dirección es más difícil que leer números, pero es parte esencial del análisis.
+
+## Qué evaluar de la dirección
+
+1. **Capacidad**: ¿cumple lo que promete? Compara lo que dijeron hace dos o tres años con lo que realmente pasó.
+2. **Honestidad y claridad**: ¿explican los problemas con franqueza o los esconden? ¿Sus cartas y reportes son claros o confusos?
+3. **Asignación de capital**: ¿qué hacen con el dinero que genera la empresa? Es quizá la tarea más importante de un director.
+4. **Incentivos**: ¿cómo se les paga? ¿Su compensación premia crear valor a largo plazo o inflar resultados de corto plazo?
+5. **Alineación**: ¿tienen acciones de la empresa con su propio dinero?
+
+## La asignación de capital
+
+Con el flujo libre, la dirección puede:
+
+| Opción | Cuándo tiene sentido |
+|---|---|
+| **Reinvertir** en el negocio | Si los nuevos proyectos tienen ROIC alto |
+| **Adquirir** otras empresas | Si se compran a buen precio y tienen sentido estratégico |
+| **Pagar deuda** | Si la deuda es alta o cara |
+| **Pagar dividendos** | Si no hay mejores usos y el negocio es maduro |
+| **Recomprar acciones** | Si la acción está por debajo de su valor (lección 2.5) |
+
+Señales de **mala** asignación: adquisiciones caras y frecuentes que no generan rentabilidad («crecer por crecer»), recompras cuando la acción está muy cara, inversiones en negocios ajenos sin explicación, endeudarse para pagar dividendos.
+
+## El gobierno corporativo
+
+El **gobierno corporativo** son las reglas y órganos que controlan cómo se dirige la empresa y protegen a todos los accionistas. En una empresa que cotiza, revisa:
+
+- **Consejo de administración**: ¿cuántos consejeros independientes hay? ¿Tienen experiencia relevante? ¿El presidente del consejo y el director general son la misma persona?
+- **Comités**: de auditoría y de prácticas societarias, presididos por independientes.
+- **Accionista de control**: ¿quién controla la empresa y con qué porcentaje? ¿Hay series de acciones con más votos?
+- **Operaciones con partes relacionadas**: compras, ventas, rentas o préstamos entre la empresa y empresas del accionista de control o de los directivos. No siempre son malas, pero deben hacerse a precios de mercado y con aprobación de independientes.
+- **Remuneración**: cuánto ganan el consejo y los directivos, y cómo se determina.
+- **Historial**: sanciones, litigios, problemas con minoritarios.
+
+## El caso de la situación inicial
+
+Que el director general sea el accionista de control no es malo en sí: muchas empresas familiares mexicanas exitosas funcionan así, y tener a un dueño al frente puede alinear los intereses con el largo plazo. Pero si además preside el consejo y le **renta los edificios a la empresa** a través de otra compañía suya, hay un **conflicto de interés**: podría cobrarle a la empresa rentas altas que lo benefician a él a costa de los demás accionistas. Diego debería revisar si esas rentas están a precio de mercado, si las aprobó el comité de prácticas societarias y cuánto representan.
+
+## Señales positivas y negativas
+
+| Positivas | Negativas |
+|---|---|
+| Directivos con acciones propias, compradas con su dinero | Ventas masivas de acciones de los directivos |
+| Explicaciones claras de los errores | Promesas exageradas y cambios constantes de estrategia |
+| Consejo con independientes reales | Consejo de amigos y familiares sin experiencia |
+| Pocas operaciones con partes relacionadas, bien explicadas | Muchas operaciones relacionadas sin detalle |
+| Remuneración ligada a resultados de largo plazo | Bonos enormes aunque la empresa vaya mal |
+
+## Para Diego
+
+La dirección y el gobierno corporativo no aparecen en una sola razón financiera, pero pueden destruir o crear mucho valor. Diego lee la sección de gobierno corporativo del informe anual, revisa las operaciones con partes relacionadas y compara las promesas de la dirección con los resultados. Si algo le incomoda, puede simplemente elegir otra empresa.`,
+  clave: "Evalúa a la dirección por su **capacidad, honestidad, asignación de capital, incentivos** y **alineación** (¿tiene acciones?). Revisa el **gobierno corporativo**: consejeros independientes, comités, accionista de control y **operaciones con partes relacionadas** (posibles conflictos de interés). Una mala asignación de capital destruye valor aunque el negocio sea bueno.",
+  mx: "La **Ley del Mercado de Valores** exige a las S.A.B. consejeros independientes y comités de auditoría y prácticas societarias, que revisan las operaciones con partes relacionadas. El **Código de Principios y Mejores Prácticas de Gobierno Corporativo** del Consejo Coordinador Empresarial es una referencia en México. Revisa el informe anual de cada emisora. {{v:2026|dof}}",
+  ej: { p: "Una empresa ficticia generó $1,000 millones de flujo libre al año durante 5 años. Usó $3,500 millones en adquisiciones con ROIC de 4 %, $1,000 en dividendos y $500 en recompras cuando su PER era de 40. Su costo de capital es 10 %.",
+    pasos: ["Total usado: 3,500 + 1,000 + 500 = $5,000 millones, igual a su flujo libre acumulado.", "Las adquisiciones rinden 4 %, menos que el costo de capital de 10 %: destruyen valor.", "Las recompras se hicieron con la acción muy cara (PER 40): probablemente pagó de más.", "Solo los dividendos devolvieron dinero sin destruir valor."],
+    r: "Mala asignación de capital: la mayor parte del dinero se invirtió por debajo de su costo." },
+  real: { t: "El Consejo Coordinador Empresarial publica en México el Código de Principios y Mejores Prácticas de Gobierno Corporativo, que recomienda, entre otras cosas, la independencia del consejo, comités de auditoría y la revisión de operaciones con partes relacionadas.", f: "Consejo Coordinador Empresarial, Código de Principios y Mejores Prácticas de Gobierno Corporativo", u: "https://www.cce.org.mx", v: "2018" },
+  err: ["Ignorar las operaciones con partes relacionadas.", "Confiar en la dirección solo por su carisma o por sus presentaciones.", "No comparar lo prometido con lo logrado.", "Aplaudir adquisiciones solo porque hacen crecer las ventas."],
+  act: { p: "En el informe anual de una emisora real, busca la sección de gobierno corporativo y anota: número de consejeros y cuántos son independientes, quién es el accionista de control y si hay operaciones con partes relacionadas.", s: "Respuesta según la empresa. Fíjate si los independientes son mayoría o minoría, si el presidente del consejo es también director general, y qué monto representan las operaciones con partes relacionadas respecto a las ventas." },
+  q: [
+    ["¿Qué es la asignación de capital?", ["Cómo la dirección usa el dinero que genera la empresa", "El número de acciones", "El capital social inicial", "El IVA"], 0, "Reinversión, adquisiciones, deuda, dividendos o recompras."],
+    ["Recomprar acciones cuando están muy caras…", ["Crea valor siempre", "Puede destruir valor", "Es obligatorio", "No tiene efecto"], 1, "Se paga de más con el dinero de los accionistas."],
+    ["¿Qué son las operaciones con partes relacionadas?", ["Ventas a clientes normales", "Operaciones entre la empresa y empresas o personas vinculadas a sus dueños o directivos", "Recompras", "Dividendos"], 1, "Pueden generar conflictos de interés."],
+    ["Que los directivos tengan acciones compradas con su dinero suele ser una señal positiva.", ["Verdadero", "Falso"], 0, "Alinea sus intereses con los de los accionistas."],
+    ["Adquisiciones con ROIC menor que el costo de capital…", ["Crean valor", "Destruyen valor", "No importan", "Bajan los impuestos"], 1, "Rinden menos de lo que cuestan."]
+  ],
+  res: ["La dirección es el jinete: puede desperdiciar o potenciar el negocio.", "Evalúa capacidad, honestidad, asignación de capital, incentivos y alineación.", "Revisa el consejo, los comités y el accionista de control.", "Las operaciones con partes relacionadas pueden esconder conflictos.", "Compara lo prometido con lo logrado."],
+  g: ["gobierno-corporativo", "consejo-administracion", "accionista-control", "recompra", "roic"], h: [] },
+
+{ n: "8.7", t: "Flujos descontados: la idea sencilla", min: 50,
+  sit: "Diego escucha que «una empresa vale lo que generará en efectivo en el futuro, traído a valor de hoy». Le suena lógico pero abstracto. ¿Cómo se hace ese cálculo y qué tan confiable es?",
+  obj: ["Explicar el valor presente y por qué un peso de mañana vale menos que uno de hoy.", "Realizar una valuación por flujos descontados sencilla.", "Evaluar la sensibilidad del resultado a los supuestos."],
+  exp: `## Un peso hoy vale más que un peso mañana
+
+Si te ofrecen $1,000 hoy o $1,000 dentro de un año, eliges hoy: puedes invertirlos y tener más en un año, y además hay incertidumbre sobre el futuro. Por eso los flujos futuros se **descuentan**: se calcula cuánto valen **hoy**.
+
+valor presente = flujo futuro ÷ (1 + tasa)^años
+
+Con una tasa de 10 %, $1,000 dentro de un año valen hoy 1,000 ÷ 1.10 = $909; dentro de 5 años, 1,000 ÷ 1.10⁵ = $621.
+
+## La idea de los flujos descontados
+
+Una empresa vale, en teoría, la suma del valor presente de **todo el efectivo** que generará para sus dueños en el futuro. El método de **flujos descontados** (*DCF*) lo estima así:
+
+1. **Proyectar el flujo libre** de los próximos años (por ejemplo, 5 a 10).
+2. Estimar un **valor terminal**: el valor de todos los flujos después de esos años, suponiendo un crecimiento perpetuo modesto.
+3. **Descontar** todo a una **tasa de descuento** que refleje el riesgo (el rendimiento mínimo que exiges).
+4. Sumar: eso da el **valor de la empresa**. Restar la **deuda neta** da el **valor del capital**; dividir entre las acciones da el **valor por acción**.
+
+## Un ejemplo paso a paso
+
+Con los valores iniciales de la calculadora **C9** (empresa ficticia): flujo libre actual $500 millones, crecimiento de 8 % anual por 5 años, tasa de descuento de 12 %, crecimiento perpetuo de 3 %, deuda neta de $800 millones y 200 millones de acciones.
+
+| Año | Flujo libre | Factor de descuento (1.12^t) | Valor presente |
+|---|---|---|---|
+| 1 | 540.0 | 1.120 | 482.1 |
+| 2 | 583.2 | 1.254 | 464.9 |
+| 3 | 629.9 | 1.405 | 448.3 |
+| 4 | 680.2 | 1.574 | 432.3 |
+| 5 | 734.7 | 1.762 | 416.9 |
+| **Suma** | | | **2,244.6** |
+
+Valor terminal al año 5 = flujo del año 5 × (1 + 3 %) ÷ (12 % − 3 %) = 734.7 × 1.03 ÷ 0.09 ≈ 8,408. Valor presente del terminal = 8,408 ÷ 1.762 ≈ **4,770.8**.
+
+- Valor de la empresa: 2,244.6 + 4,770.8 ≈ **7,015**.
+- Menos deuda neta: 7,015 − 800 = **6,215**.
+- Por acción: 6,215 ÷ 200 ≈ **$31.08**.
+
+## La gran advertencia: sensibilidad
+
+Observa que el valor terminal representa **más de dos terceras partes** del valor total: el resultado depende muchísimo de lo que supongas para el largo plazo. Y pequeños cambios en los supuestos mueven mucho el resultado:
+
+| Cambio | Valor por acción aproximado |
+|---|---|
+| Caso base (12 % de descuento, 8 % de crecimiento) | $31 |
+| Tasa de descuento de 10 % | ≈ $41 |
+| Tasa de descuento de 14 % | ≈ $25 |
+| Crecimiento de 4 % los primeros 5 años | ≈ $26 |
+| Crecimiento de 12 % los primeros 5 años | ≈ $37 |
+
+(Prueba estos casos en la calculadora C9.) Un cambio de solo dos puntos en la tasa de descuento cambia el valor entre 20 % y 35 %. Por eso un DCF **no da «el» valor**, sino un **rango** que depende de supuestos razonables.
+
+## Cómo elegir los supuestos
+
+- **Flujo libre inicial**: usa un promedio de varios años, no un año excepcional.
+- **Crecimiento**: sé conservador; recuerda que las tasas altas tienden a regresar al promedio (lección 8.4).
+- **Tasa de descuento**: debe reflejar el riesgo; mayor para empresas más riesgosas, endeudadas o en mercados volátiles. Muchos usan el rendimiento de los bonos del gobierno más una prima por riesgo.
+- **Crecimiento perpetuo**: modesto, no mayor que el crecimiento de largo plazo de la economía.
+
+## Para qué sirve, entonces
+
+Aunque sea imperfecto, el DCF obliga a pensar en lo que realmente importa: **cuánto efectivo generará la empresa, cuánto crecerá, qué riesgo tiene y cuánto vale el dinero en el tiempo**. También sirve al revés: puedes preguntar qué crecimiento necesita una empresa para justificar su precio actual. Combinado con múltiplos y con un **margen de seguridad** (lección 8.8), es una herramienta poderosa.`,
+  clave: "**Valor presente** = flujo futuro ÷ (1 + tasa)^años. Un **DCF** suma el valor presente de los **flujos libres** proyectados más un **valor terminal**, descontados a una **tasa** que refleja el riesgo; se resta la deuda neta y se divide entre las acciones. El resultado es **muy sensible** a los supuestos: da un rango, no un número exacto.",
+  mx: "Para estimar la tasa de descuento en México, muchos analistas parten del rendimiento de los **Bonos M** de largo plazo (que publica Banxico) y le suman una prima por el riesgo de las acciones. Verifica las tasas vigentes; el curso usa tasas supuestas. {{v:2026|banxico}}",
+  ej: { p: "Tortas del Bajío (ficticia): flujo libre 2,700; crecimiento 6 % por 5 años; tasa de descuento 11 %; crecimiento perpetuo 3 %; deuda neta 700; 800 millones de acciones. (Usa la calculadora C9.)",
+    pasos: ["Valor presente de los flujos de 5 años: ≈ 11,782.", "Valor presente del valor terminal: ≈ 27,607.", "Valor de la empresa: ≈ 39,389; menos deuda neta 700 ≈ 38,689.", "Valor por acción: 38,689 ÷ 800 ≈ $48.36.", "Con margen de seguridad de 25 %: precio máximo ≈ $36.27; cotiza a $42."],
+    r: "Valor estimado ≈ $48 por acción; a $42 cotiza algo por debajo de ese valor, pero sin el margen de seguridad de 25 % que pidió Diego." },
+  real: { t: "El profesor Aswath Damodaran (NYU Stern), uno de los referentes en valuación, publica gratuitamente modelos de flujos descontados, primas de riesgo por país (incluido México) y tasas de descuento por sector, y enfatiza que toda valuación es una historia traducida a números con incertidumbre.", f: "Aswath Damodaran, «Damodaran Online»", u: "https://pages.stern.nyu.edu/~adamodar/", v: "2025" },
+  err: ["Creer que un DCF da el valor exacto.", "Usar crecimientos altos durante muchos años.", "Elegir la tasa de descuento para obtener el resultado que se quería.", "Ignorar que el valor terminal domina el resultado."],
+  act: { p: "En la calculadora C9, usa los valores iniciales y cambia la tasa de descuento a 10 %, 12 % y 14 %, y el crecimiento a 4 % y 12 %. Anota el valor por acción de cada caso.", s: "Con 10 % ≈ $41; con 12 % ≈ $31; con 14 % ≈ $25. Con crecimiento de 4 % ≈ $26; con 12 % ≈ $37 (aproximaciones). Conclusión: el rango razonable es amplio y depende de supuestos." },
+  q: [
+    ["¿Cuánto vale hoy $1,000 que recibirás en un año si la tasa es 10 %?", ["$1,100", "$909", "$1,000", "$900"], 1, "1,000 ÷ 1.10."],
+    ["En un DCF, ¿qué se descuenta?", ["Las ventas", "Los flujos libres futuros", "Los dividendos pasados", "El precio de ayer"], 1, "El efectivo que generará la empresa."],
+    ["¿Qué parte suele dominar el valor en un DCF?", ["El primer año", "El valor terminal", "La deuda", "Los impuestos"], 1, "Por eso los supuestos de largo plazo importan tanto."],
+    ["Un DCF da el valor exacto de una empresa.", ["Verdadero", "Falso"], 1, "Da un rango sensible a los supuestos."],
+    { t: "num", p: "¿Cuál es el valor presente de $2,000 a recibir en 2 años con tasa de 10 %?", r: 1652.89, u: "$", tol: 0.001, e: "2,000 ÷ 1.21 ≈ $1,652.89." }
+  ],
+  res: ["Un peso futuro vale menos hoy: se descuenta.", "DCF: flujos libres proyectados + valor terminal, descontados.", "Restar la deuda neta y dividir entre acciones da el valor por acción.", "El resultado es muy sensible a los supuestos.", "Úsalo como rango, junto con múltiplos y margen de seguridad."],
+  g: ["dcf", "valor-presente", "tasa-descuento", "flujo-libre", "valor-intrinseco"], h: ["C9"] },
+
+{ n: "8.8", t: "Margen de seguridad", min: 35,
+  sit: "Diego estimó que Tortas del Bajío (ficticia) vale unos $48 por acción y cotiza a $42. «¡Está barata, compro!», piensa. Su prima le pregunta: «¿Y si te equivocaste en tus supuestos?».",
+  obj: ["Explicar el concepto de margen de seguridad de Benjamin Graham.", "Calcular el precio máximo de compra con un margen de seguridad.", "Aplicar la idea del margen de seguridad más allá de la valuación."],
+  exp: `## La idea de Graham
+
+Benjamin Graham perdió gran parte de su fondo de inversión en el crac de 1929–1932. De esa experiencia sacó la idea que consideraba la más importante de la inversión: el **margen de seguridad**. Si estimas que una acción vale $48, **no la compres a $47**: cómprala solo si está **bastante por debajo** de tu estimación, por ejemplo a $36. Esa diferencia te protege de:
+
+- **Errores en tus supuestos**: crecimiento, márgenes o tasa de descuento equivocados.
+- **Mala suerte**: una recesión, un nuevo competidor, una pandemia.
+- **Lo que no sabes**: siempre hay información que te falta.
+
+Graham lo comparó con un ingeniero que construye un puente para que soporte 30 toneladas aunque solo vayan a pasar camiones de 10.
+
+## El cálculo
+
+precio máximo de compra = valor estimado × (1 − margen de seguridad)
+
+| Valor estimado | Margen de seguridad | Precio máximo |
+|---|---|---|
+| $48 | 10 % | $43.20 |
+| $48 | 25 % | $36.00 |
+| $48 | 40 % | $28.80 |
+
+¿Qué margen usar? Depende de **qué tan seguro** estés de tu estimación:
+
+- Empresas estables, predecibles y con foso: un margen menor (por ejemplo, 15–25 %).
+- Empresas cíclicas, endeudadas, en cambio o difíciles de entender: un margen mayor (40 % o más), o mejor no invertir.
+
+Con Tortas a $42 y un valor estimado de $48, el margen es solo (48 − 42) ÷ 48 = **12.5 %**. Si Diego pidió 25 %, debería **esperar** a que el precio baje a unos $36, o revisar si su valuación es demasiado conservadora.
+
+## Comprar con margen no garantiza ganar
+
+El margen de seguridad **reduce** el riesgo de perder por errores de valuación, pero no lo elimina:
+
+- Puedes estar equivocado por más que tu margen.
+- El precio puede seguir bajando durante mucho tiempo antes de subir.
+- El valor de la empresa puede deteriorarse (por ejemplo, si pierde su foso).
+
+Por eso el margen de seguridad se combina con **diversificación** y con **revisión** periódica de tus supuestos.
+
+## El margen de seguridad más allá de las acciones
+
+La idea se aplica a toda tu vida financiera:
+
+- **Fondo de emergencia**: es un margen de seguridad contra imprevistos.
+- **No usar apalancamiento**: evita que una caída temporal te obligue a vender.
+- **Supuestos prudentes** en tu plan de retiro: suponer rendimientos moderados y no los mejores posibles.
+- **Diversificación**: si una inversión falla, las demás te sostienen.
+- **No invertir el dinero que necesitarás pronto**.
+
+## Trampas de valor
+
+Una acción que parece muy barata frente a su valor estimado puede ser una **trampa de valor**: está barata porque el negocio está en declive, y su valor sigue bajando con el tiempo. Un margen de seguridad sobre un valor que se derrite no protege. Por eso Graham combinaba el margen con un análisis de la solidez del negocio (deuda baja, utilidades estables), y Buffett lo combina con la búsqueda de empresas de calidad.
+
+## Paciencia
+
+El margen de seguridad exige **paciencia**: las buenas empresas rara vez están baratas, y cuando lo están, suele ser en momentos de pánico, cuando cuesta más trabajo comprar. Tener una lista de empresas que te gustan, con su precio máximo de compra calculado de antemano, te permite actuar con calma cuando el Señor Mercado (lección 8.1) se deprime.`,
+  clave: "**Margen de seguridad** (Graham): comprar solo si el precio está **bastante por debajo** del valor estimado, para protegerte de errores, mala suerte y lo que no sabes. Precio máximo = valor estimado × (1 − margen). Usa márgenes mayores en empresas inciertas. No garantiza ganar y no protege de las **trampas de valor**.",
+  mx: "El margen de seguridad también aplica a tus finanzas personales en México: un fondo de emergencia en instrumentos líquidos (como CETES de corto plazo), no endeudarte para invertir y suponer rendimientos prudentes en tu plan de retiro con tu Afore.",
+  ej: { p: "Diego estima que Farmacias Salud Total (ficticia) vale entre $26 y $34 por acción (punto medio $30). Por ser una empresa estable, usa un margen de 20 %. Cotiza a $33.",
+    pasos: ["Valor central: $30.", "Precio máximo con 20 %: 30 × 0.80 = $24.", "Precio actual: $33, por encima incluso del valor central.", "Decisión: no comprar; agregarla a una lista con precio objetivo de $24."],
+    r: "Con su margen de seguridad, Diego no compra a $33; solo lo consideraría cerca de $24." },
+  real: { t: "Benjamin Graham escribió en el capítulo 20 de «El inversor inteligente» que, si tuviera que resumir en tres palabras el secreto de la inversión sólida, sería «margen de seguridad». Warren Buffett ha citado ese capítulo como uno de los más importantes que ha leído.", f: "Graham, B. «The Intelligent Investor», capítulo 20", u: "", v: "1949" },
+  err: ["Comprar cuando el precio está apenas por debajo del valor estimado.", "Usar el mismo margen para todas las empresas.", "Creer que el margen garantiza ganancias.", "Caer en trampas de valor de negocios en declive."],
+  act: { p: "Con la calculadora C9 y tus propios supuestos para una empresa de la Bolsa Escuela, calcula su valor por acción y el precio máximo con márgenes de 15 %, 25 % y 40 %. ¿Cuál usarías y por qué?", s: "Respuesta según los supuestos. El margen debería ser mayor cuanto más incierta sea la empresa: por ejemplo, 15–25 % para Aguas Manantial (estable) y 40 % o más para Volta Energía (endeudada y sin utilidades)." },
+  q: [
+    ["¿Qué es el margen de seguridad?", ["Comprar solo si el precio está bastante por debajo del valor estimado", "Vender cuando sube 10 %", "Un seguro bancario", "Una comisión"], 0, "Idea de Benjamin Graham."],
+    ["Precio máximo con valor estimado de $50 y margen de 30 % = …", ["$35", "$45", "$65", "$50"], 0, "50 × 0.70 = $35."],
+    ["¿Qué empresas requieren un margen de seguridad mayor?", ["Las estables y predecibles", "Las inciertas, cíclicas o endeudadas", "Todas igual", "Ninguna"], 1, "Más incertidumbre, más margen."],
+    ["El margen de seguridad garantiza que ganarás.", ["Verdadero", "Falso"], 1, "Reduce el riesgo, no lo elimina."],
+    ["¿Qué es una trampa de valor?", ["Una acción barata porque su negocio está en declive", "Un fraude", "Un tipo de orden", "Un dividendo alto"], 0, "Su valor sigue bajando."]
+  ],
+  res: ["Compra con margen: precio bastante por debajo del valor estimado.", "Precio máximo = valor × (1 − margen).", "Más incertidumbre exige más margen.", "No garantiza ganar ni protege de trampas de valor.", "La idea aplica a toda tu vida financiera."],
+  g: ["margen-seguridad", "valor-intrinseco", "dcf", "fondo-emergencia", "apalancamiento"], h: ["C9"] },
+
+{ n: "8.9", t: "Taller: ficha fundamental", min: 50, e: true,
+  sit: "Diego ya sabe leer estados financieros, calcular razones, múltiplos y flujos descontados. Ahora quiere juntarlo todo en una sola hoja para Tortas del Bajío (ficticia) y luego hacer lo mismo con una empresa real.",
+  obj: ["Integrar el análisis fundamental en una ficha de una página.", "Llegar a un rango de valor y a una decisión razonada.", "Documentar los supuestos y lo que haría cambiar de opinión."],
+  exp: `## Para qué sirve una ficha
+
+Una **ficha fundamental** resume en una página lo esencial de una empresa: qué hace, cómo están sus números, cuánto vale y qué decides. Te obliga a ordenar tu pensamiento, a separar hechos de supuestos y a dejar por escrito **por qué** compras o no compras. Meses después, podrás revisarla para aprender de tus aciertos y errores.
+
+## La plantilla
+
+| Sección | Qué escribir |
+|---|---|
+| 1. Negocio | Qué vende, a quién, por qué la eligen (3 frases) |
+| 2. Números clave (3–5 años) | Ventas, márgenes, utilidad, UPA, flujo libre |
+| 3. Rentabilidad | ROE, ROIC y su tendencia |
+| 4. Deuda | Deuda neta / EBITDA, cobertura, vencimientos y moneda |
+| 5. Calidad | Foso, dirección, gobierno corporativo, señales de alerta |
+| 6. Crecimiento | Histórico, esperado y su calidad |
+| 7. Valuación | PER, VE/EBITDA, rendimiento del flujo libre vs. pares; DCF con rango |
+| 8. Margen de seguridad | Valor central, margen elegido, precio máximo |
+| 9. Riesgos | Los 3–5 más importantes |
+| 10. Decisión | Comprar, esperar o descartar; qué te haría cambiar de opinión |
+
+## Ficha de Tortas del Bajío (ficticia)
+
+**1. Negocio.** Cadena de 1,200 tiendas de tortas y bebidas para trabajadores y estudiantes. La eligen por ubicación, precio y rapidez.
+
+**2. Números clave (último año).** Ventas 30,000; margen bruto 40 %; margen operativo 11 %; margen neto 8 %; UPA $3.00; flujo libre 2,700 (mayor que la utilidad: buena conversión a efectivo).
+
+**3. Rentabilidad.** ROE ≈ 17 %; ROIC ≈ 17 % (por encima de un costo de capital supuesto de ~11 %).
+
+**4. Deuda.** Deuda neta 700; deuda neta / EBITDA ≈ 0.17; cobertura de intereses 22 veces. Muy sólida.
+
+**5. Calidad.** Foso moderado: marca y ubicaciones; sin grandes barreras tecnológicas. Gobierno corporativo: revisar operaciones con partes relacionadas (por ejemplo, si renta locales a los fundadores).
+
+**6. Crecimiento.** Supuesto: 6 % anual (abre tiendas y sube precios con la inflación). Riesgo de saturación en algunas ciudades.
+
+**7. Valuación.** PER 14; VE/EBITDA ≈ 8.2; rendimiento del flujo libre ≈ 8 %; rendimiento por dividendo ≈ 2.9 %. DCF (lección 8.7): valor central ≈ $48; rango razonable $40–$56 según supuestos.
+
+**8. Margen de seguridad.** Margen de 25 % sobre $48 → precio máximo ≈ $36. Precio actual: $42 (margen de solo 12.5 %).
+
+**9. Riesgos.** Competencia de otras cadenas y de comida a domicilio; costos de insumos y salarios; dependencia del consumo; posibles operaciones con partes relacionadas.
+
+**10. Decisión.** Empresa sólida, pero el precio actual no ofrece el margen de seguridad deseado. **Esperar**; precio objetivo de compra ≈ $36. Cambiaría de opinión si: el crecimiento supera 10 % sostenido con márgenes estables (subiría mi valuación), o si los márgenes caen dos años seguidos (la bajaría).
+
+## Del ejemplo ficticio a una empresa real
+
+Para hacer la ficha de una empresa real que cotice en la BMV o BIVA:
+
+1. Descarga el informe anual y los últimos cuatro reportes trimestrales (lección 7.2).
+2. Arma una tabla con 3–5 años de ventas, márgenes, utilidad, flujo y deuda.
+3. Calcula las razones con la calculadora **C8** y los múltiplos con **C7** y **C12**.
+4. Busca 2 o 3 empresas comparables (mexicanas o extranjeras) y compara múltiplos.
+5. Haz un DCF con **C9** con tres escenarios (pesimista, central, optimista).
+6. Define tu margen de seguridad y tu precio máximo.
+7. Escribe tu decisión y guárdala en tus notas o en el **diario de inversión**.
+
+## Errores típicos al hacer la ficha
+
+- **Copiar** opiniones de analistas en lugar de pensar por tu cuenta.
+- **Ajustar supuestos** hasta que el resultado diga lo que querías.
+- **Olvidar los riesgos** porque te enamoraste de la empresa.
+- **No escribir** qué te haría cambiar de opinión.
+
+Recuerda: esta ficha es un **ejercicio educativo**. Incluso un buen análisis puede fallar, y nada de esto es una recomendación. La base de una cartera sensata sigue siendo la diversificación.`,
+  clave: "Una **ficha fundamental** de una página integra: negocio, números de 3–5 años, rentabilidad, deuda, calidad, crecimiento, valuación (múltiplos y DCF con rango), **margen de seguridad**, riesgos y **decisión documentada**, incluido qué te haría cambiar de opinión.",
+  mx: "Para una empresa real, usa el informe anual y los reportes trimestrales publicados en la **BMV** o **BIVA** y la sección de inversionistas de la empresa. Compara con emisoras mexicanas del mismo sector y, si hay pocas, con empresas extranjeras parecidas. {{v:2026|bmv}}",
+  ej: { p: "Diego resume la decisión sobre Tortas del Bajío (ficticia) en tres líneas.",
+    pasos: ["Calidad: negocio rentable (ROIC ≈ 17 %), poca deuda y buen flujo de efectivo.", "Valor: rango $40–$56, central $48; precio actual $42.", "Margen de seguridad deseado de 25 % → precio máximo $36.", "Decisión: esperar; revisar cada trimestre y comprar cerca de $36 si los fundamentales no cambian."],
+    r: "Buena empresa, precio todavía sin margen suficiente: esperar con un precio objetivo definido." },
+  real: { t: "Benjamin Graham y David Dodd sistematizaron en «Security Analysis» (1934) el análisis detallado de estados financieros, la estimación del valor y el margen de seguridad; su enfoque sigue siendo la base de muchos métodos de análisis fundamental.", f: "Graham, B. y Dodd, D. (1934). «Security Analysis»", u: "", v: "1934" },
+  err: ["Saltarse la sección de riesgos.", "Ajustar los supuestos hasta obtener el valor deseado.", "No dejar por escrito qué haría cambiar la decisión.", "Confundir el ejercicio con una recomendación."],
+  act: { p: "Haz la ficha completa de Aguas Purificadas Manantial (ficticia) con sus datos de la Bolsa Escuela: precio $75, 250 millones de acciones, ventas 9,000, utilidad neta 800, flujo de operación 1,600, capex 500, deuda 2,000, efectivo 800, capital 6,000, dividendo $2.60.", s: "Valor de mercado 18,750; UPA 3.20; PER ≈ 23.4; margen neto 8.9 %; ROE ≈ 13.3 %; flujo libre 1,100 (rendimiento ≈ 5.9 %); deuda neta 1,200; DN/EBITDA ≈ 0.67; rendimiento por dividendo ≈ 3.5 % (reparto ≈ 81 %). Empresa estable pero no barata; un DCF con flujo libre de 1,100, crecimiento de 4 %, descuento de 10 % y crecimiento perpetuo de 3 % da unos $63 por acción, por debajo del precio de $75. Decisión probable: esperar." },
+  q: [
+    ["¿Para qué sirve una ficha fundamental?", ["Para ordenar el análisis y documentar la decisión", "Para predecir el precio de mañana", "Para pagar impuestos", "Para abrir una cuenta"], 0, "Resume y documenta."],
+    ["¿Qué debe incluir la sección de decisión?", ["Solo «comprar»", "La decisión y qué te haría cambiar de opinión", "Opiniones de redes", "El precio de ayer"], 1, "Así podrás revisarla después."],
+    ["En la ficha de Tortas, ¿por qué Diego decide esperar?", ["Porque la empresa es mala", "Porque el precio no ofrece el margen de seguridad deseado", "Porque no paga dividendos", "Porque tiene mucha deuda"], 1, "Margen de 12.5 % contra 25 % deseado."],
+    ["Ajustar los supuestos hasta obtener el valor que querías es una buena práctica.", ["Verdadero", "Falso"], 1, "Es un sesgo de confirmación."],
+    ["¿Qué herramientas del curso ayudan a calcular razones, múltiplos y DCF?", ["C8, C7, C12 y C9", "S1 y S2", "C3 y C4", "Ninguna"], 0, "Calculadoras de análisis fundamental."]
+  ],
+  res: ["Una ficha de una página integra todo el análisis.", "Incluye negocio, números, rentabilidad, deuda, calidad, crecimiento y valuación.", "Define un margen de seguridad y un precio máximo.", "Escribe los riesgos y qué te haría cambiar de opinión.", "Es un ejercicio educativo, no una recomendación."],
+  g: ["analisis-fundamental", "margen-seguridad", "dcf", "per", "roic", "foso"], h: ["C7", "C8", "C9", "C12"] }
+], [
+  ["Calidad del negocio y precio de la acción son…", ["Lo mismo", "Preguntas distintas", "Irrelevantes", "Iguales si la empresa es grande"], 1, "Una gran empresa puede estar cara."],
+  ["Según Graham, el Señor Mercado está para…", ["Guiarte", "Servirte", "Asustarte", "Pagarte dividendos"], 1, "Usa sus precios, no su humor."],
+  { t: "gen", g: "per" },
+  ["El rendimiento de la utilidad es…", ["1 ÷ PER", "PER × 100", "El dividendo", "La tasa de Banxico"], 0, "UPA ÷ precio."],
+  ["¿Por qué el PER puede engañar en empresas cíclicas?", ["Porque en el mejor momento del ciclo las utilidades son anormalmente altas", "Porque no tienen acciones", "Porque no pagan impuestos", "No engaña"], 0, "El PER parece bajo justo antes de que caigan las utilidades."],
+  ["¿Qué múltiplo es más útil en bancos?", ["P/VL", "Precio/ventas", "VE/EBITDA", "PEG"], 0, "Junto con el ROE."],
+  ["¿Qué ventaja tiene el VE/EBITDA sobre el PER?", ["Incluye la deuda", "Es más alto", "Ignora las ventas", "No usa números"], 0, "Compara todo el negocio."],
+  { t: "num", p: "Valor de mercado 40,000; deuda 12,000; efectivo 2,000; EBITDA 5,000. ¿VE/EBITDA?", r: 10, u: "veces", tol: 0.001, e: "(40,000 + 12,000 − 2,000) ÷ 5,000 = 10." },
+  { t: "num", p: "Flujo libre de 1,800 y valor de mercado de 30,000. ¿Rendimiento del flujo libre en %?", r: 6, u: "%", tol: 0.001, e: "1,800 ÷ 30,000 = 6 %." },
+  { t: "num", p: "La UPA pasó de $4 a $6 en 4 años. ¿Crecimiento anual compuesto en %?", r: 10.67, u: "%", tol: 0.01, e: "(6 ÷ 4)^(1/4) − 1 ≈ 10.67 %." },
+  ["PEG = …", ["PER ÷ crecimiento esperado de la UPA", "Precio ÷ ventas", "Deuda ÷ capital", "Dividendo ÷ UPA"], 0, "Relaciona valuación y crecimiento."],
+  ["Las tasas de crecimiento muy altas tienden a…", ["Mantenerse siempre", "Regresar hacia el promedio", "Duplicarse", "No cambiar"], 1, "Por competencia y saturación."],
+  ["¿Qué es un «foso»?", ["Una ventaja competitiva duradera", "Una caída del precio", "Un tipo de deuda", "Un impuesto"], 0, "Protege la rentabilidad."],
+  ["¿Qué tipo de foso es el efecto de red?", ["El producto vale más cuanta más gente lo usa", "Costos bajos", "Patentes", "Marca"], 0, "Por ejemplo, redes de pago."],
+  ["Señal típica de un foso: …", ["ROIC alto y estable por años", "Un año récord", "Muchos anuncios", "Un director famoso"], 0, "La rentabilidad se sostiene."],
+  ["Las operaciones con partes relacionadas pueden…", ["Generar conflictos de interés", "Eliminar el riesgo", "Bajar impuestos siempre", "Aumentar el foso"], 0, "Deben ser a precios de mercado y aprobadas por independientes."],
+  ["Adquisiciones con ROIC menor que el costo de capital…", ["Destruyen valor", "Crean valor", "No importan", "Son obligatorias"], 0, "Rinden menos de lo que cuestan."],
+  { t: "num", p: "¿Valor presente de $1,331 a recibir en 3 años con tasa de 10 %?", r: 1000, u: "$", tol: 0.001, e: "1,331 ÷ 1.1³ = 1,331 ÷ 1.331 = $1,000." },
+  ["En un DCF, ¿qué parte suele dominar el valor?", ["El valor terminal", "El primer año", "Los impuestos", "Las comisiones"], 0, "Por eso importan los supuestos de largo plazo."],
+  ["Si subes la tasa de descuento en un DCF, el valor estimado…", ["Sube", "Baja", "No cambia", "Se duplica"], 1, "Los flujos futuros valen menos hoy."],
+  { t: "num", p: "Valor estimado $60 y margen de seguridad de 25 %. ¿Precio máximo de compra?", r: 45, u: "$", tol: 0.001, e: "60 × 0.75 = $45." },
+  ["El margen de seguridad garantiza ganancias.", ["Verdadero", "Falso"], 1, "Reduce el riesgo de error, no lo elimina."],
+  ["¿Qué es una trampa de valor?", ["Una acción barata porque su negocio está en declive", "Un fraude contable", "Una orden stop", "Un split"], 0, "El valor sigue bajando."],
+  ["¿Qué debe incluir una ficha fundamental en su decisión?", ["Qué te haría cambiar de opinión", "Solo el precio objetivo", "La opinión de un influencer", "Nada"], 0, "Para poder revisarla después."],
+  ["Ajustar los supuestos hasta obtener el valor deseado es…", ["Un sesgo que conviene evitar", "La mejor práctica", "Obligatorio", "Irrelevante"], 0, "Sesgo de confirmación."]
+]);
