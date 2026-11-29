@@ -64,7 +64,9 @@ Una media de 50 días en una acción muy volátil se mueve mucho más que en un 
 
 Calcular una media móvil a mano con unos cuantos datos, como en el ejemplo resuelto, te ayuda a entender que no hay nada mágico detrás de esas líneas: son simples promedios. Esa comprensión es tu mejor defensa contra quien las presenta como un secreto.
 
-Con ese entendimiento, podrás usarlas o ignorarlas con criterio propio.`,
+Con ese entendimiento, podrás usarlas o ignorarlas con criterio propio.
+
+Y recuerda: describir no es predecir.`,
   clave: "Una **media móvil** promedia los últimos n cierres y se recalcula cada periodo. **SMA** = suma ÷ n; la **EMA** pesa más lo reciente (k = 2 ÷ (n + 1)). Precio por encima de su media y media ascendente sugieren tendencia alcista. Todas las medias tienen **retraso**: las cortas reaccionan antes con más señales falsas; las largas, después con menos.",
   mx: "Las plataformas de las casas de bolsa en México incluyen medias móviles simples y exponenciales en sus gráficas. Los noticieros financieros mencionan con frecuencia si el S&P/BMV IPC o el S&P 500 están por encima o por debajo de su media de 200 días.",
   ej: { p: "Cierres de 6 días: $50, $52, $51, $53, $55, $54. Calcula la SMA de 5 días del día 5 y del día 6.",
@@ -322,7 +324,9 @@ Para alguien que invierte en un ETF diversificado con aportaciones mensuales, el
 
 ## Para recordar
 
-El MACD resume el impulso de la tendencia en un número y una gráfica. Úsalo, si quieres, para describir; no lo uses para adivinar.`,
+El MACD resume el impulso de la tendencia en un número y una gráfica. Úsalo, si quieres, para describir; no lo uses para adivinar.
+
+Ese es su mejor uso.`,
   clave: "**MACD** = EMA(12) − EMA(26); **línea de señal** = EMA(9) del MACD; **histograma** = MACD − señal. Cruces del MACD con su señal o con cero se leen como cambios de impulso, y el histograma muestra si el impulso se acelera o se frena. Es otra forma de ver cruces de medias: tiene **retraso** y **señales falsas** en mercados laterales.",
   mx: "El MACD está disponible en las plataformas de las casas de bolsa mexicanas con la configuración estándar 12, 26, 9. Al usarlo en valores del SIC, recuerda que el precio local en pesos incluye el efecto del tipo de cambio.",
   ej: { p: "Durante tres días, una acción ficticia tiene: Día 1: MACD 0.40, señal 0.55. Día 2: MACD 0.58, señal 0.56. Día 3: MACD 0.70, señal 0.59.",
@@ -409,7 +413,9 @@ En S5, activa las bandas y busca un periodo en que se estrechen mucho. Observa q
 
 Las bandas son, ante todo, una herramienta para **ver la volatilidad**. Usarlas así, y no como semáforo de compra y venta, es la forma más útil y honesta de aprovecharlas.
 
-Recuérdalo siempre.`,
+Recuérdalo siempre.
+
+Es su uso más honesto.`,
   clave: "Las **Bandas de Bollinger** son una media de 20 periodos ± 2 desviaciones estándar. Se **ensanchan** con más volatilidad y se **estrechan** con menos. Un precio cerca de una banda está alto o bajo **respecto a su rango reciente**; en tendencias fuertes puede «caminar» por la banda. Tocar una banda **no es una señal** por sí misma.",
   mx: "Las Bandas de Bollinger están disponibles en las plataformas de las casas de bolsa en México. Son útiles para ver cuándo una emisora o un índice entra en periodos de alta volatilidad, por ejemplo alrededor de decisiones de Banxico o publicaciones de resultados.",
   ej: { p: "La media de 20 días de una acción es $80 y la desviación estándar de esos 20 cierres es $2.50. Hoy cierra en $86.",
@@ -509,7 +515,9 @@ En los ETFs, el volumen en bolsa no siempre refleja su liquidez real, porque los
 
 ## Una advertencia final
 
-El volumen es información valiosa, pero también puede ser ruido: no persigas cada día de volumen alto.`,
+El volumen es información valiosa, pero también puede ser ruido: no persigas cada día de volumen alto.
+
+Busca primero la noticia; después decide con tu plan, no con la prisa del momento ni con la presión de los demás.`,
   clave: "El **OBV** suma el volumen de los días de subida y resta el de los días de bajada; importa su **dirección**: si acompaña al precio o diverge. El **volumen relativo** (hoy ÷ promedio) detecta días anormales. El **VWAP** es el precio promedio ponderado por volumen. Son indicadores descriptivos, poco confiables en valores ilíquidos.",
   mx: "En la BMV y BIVA puedes ver el volumen y el importe negociado de cada emisora. Muchas plataformas mexicanas calculan el VWAP y el volumen promedio; úsalos para saber si un día es normal o excepcional antes de operar.",
   ej: { p: "Cierres y volúmenes: Día 1 $20.00; Día 2 $20.40 (200,000); Día 3 $20.20 (80,000); Día 4 $20.60 (150,000); Día 5 $20.80 (50,000). El volumen promedio es 150,000.",
