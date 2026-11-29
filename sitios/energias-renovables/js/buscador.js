@@ -6,21 +6,29 @@
   var SINONIMOS = [
     ["cd", "cc", "directa", "continua"],
     ["ca", "alterna"],
-    ["enchufe", "contacto", "tomacorriente", "toma", "clavija"],
-    ["tablero", "centro de carga", "cuadro", "caja de breakers"],
-    ["foco", "bombilla", "ampolleta", "bombillo", "lampara", "lámpara"],
-    ["pastilla", "breaker", "termomagnetico", "termomagnético", "interruptor automatico"],
-    ["voltaje", "tension", "tensión", "diferencia de potencial"],
-    ["diferencial", "id", "rcd", "gfci", "disyuntor"],
-    ["tierra", "aterrizaje", "puesta a tierra"],
-    ["pila", "bateria", "batería", "acumulador"],
-    ["condensador", "capacitor"],
-    ["corriente", "amperaje", "intensidad"],
-    ["electrocutado", "electrocucion", "electrocución", "choque", "descarga"],
-    ["luz", "electricidad", "energia electrica"],
-    ["cable", "conductor", "alambre"],
+    ["panel", "modulo", "módulo", "placa", "fotovoltaico", "celda"],
+    ["recibo", "factura", "boleta", "cuenta de luz"],
+    ["medicion neta", "medición neta", "net metering", "neteo"],
+    ["aerogenerador", "turbina eolica", "turbina eólica", "molino", "eolica", "eólica"],
+    ["hidroelectrica", "hidroeléctrica", "presa", "hidraulica", "hidráulica"],
+    ["geotermia", "geotermica", "geotérmica", "vapor"],
+    ["bateria", "batería", "pila", "acumulador", "almacenamiento"],
+    ["inversor", "convertidor", "microinversor"],
     ["kwh", "kilowatt hora", "kilovatio hora"],
-    ["watt", "vatio", "watts", "vatios"]
+    ["watt", "vatio", "watts", "vatios"],
+    ["kwp", "kilowatt pico", "potencia pico"],
+    ["hsp", "horas solares pico", "horas sol pico", "irradiacion", "irradiación"],
+    ["cfe", "comision federal de electricidad", "comisión federal de electricidad"],
+    ["cre", "cne", "comision nacional de energia", "comisión nacional de energía", "regulador"],
+    ["dac", "domestica de alto consumo", "doméstica de alto consumo", "tarifa alta"],
+    ["interconexion", "interconexión", "contrato", "tramite", "trámite"],
+    ["costo", "precio", "cuanto cuesta", "cuánto cuesta", "inversion", "inversión"],
+    ["retorno", "recuperacion", "recuperación", "roi", "payback", "tir", "vpn"],
+    ["hidrogeno", "hidrógeno", "h2", "electrolisis", "electrólisis"],
+    ["biogas", "biogás", "biodigestor", "biomasa"],
+    ["calentador", "boiler", "termotanque", "calentador solar"],
+    ["sombra", "sombras", "sombreado"],
+    ["clima", "cambio climatico", "cambio climático", "calentamiento global", "efecto invernadero"]
   ];
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ\s]/g, " "); }
   function tokens(s) { return norm(s).split(/\s+/).filter(function (w) { return w && VACIAS.indexOf(w) < 0; }); }
@@ -64,9 +72,12 @@
     (window.EXPERIMENTOS || []).forEach(function (e) { agregar({ tipo: "experimento", titulo: e.t, clave: "experimento " + (e.mat || []).join(" "), texto: e.obj + " " + (e.expl || ""), ruta: "#/experimento/" + e.id, desc: e.obj }); });
     (window.GLOSARIO || []).forEach(function (g) { agregar({ tipo: "glosario", titulo: g.t, clave: (g.sin || []).join(" "), texto: g.d, ruta: "#/glosario/" + encodeURIComponent(norm(g.t).replace(/\s+/g, "-")), desc: g.d }); });
     (window.PERSONAJES || []).forEach(function (p) { agregar({ tipo: "personaje", titulo: p.n, clave: p.aporte, texto: p.txt, ruta: "#/personajes/" + p.id, desc: p.aporte }); });
-    [["Mapa del curso", "#/curso", "niveles módulos rutas"], ["Mi progreso", "#/progreso", "avance insignias exportar"], ["Hoja de fórmulas", "#/formulas", "formulas ecuaciones"],
+    (window.CENTRALES || []).forEach(function (c) { agregar({ tipo: "central", titulo: c.n, clave: c.tipo + " " + c.lugar, texto: c.txt, ruta: "#/centrales/" + c.id, desc: c.tipo + " · " + c.lugar }); });
+    ((window.FUENTES || {}).lista || []).forEach(function (f) { agregar({ tipo: "fuente", titulo: f.n, clave: f.g, texto: f.d, ruta: "#/fuentes", desc: f.d }); });
+    ((window.FUENTES || {}).faq || []).forEach(function (f, k) { agregar({ tipo: "pregunta", titulo: f.p, clave: "pregunta frecuente", texto: f.r, ruta: "#/preguntas?k=" + k, desc: String(f.r).slice(0, 160) }); });
+    [["Mapa del curso", "#/curso", "niveles módulos rutas"], ["Centrales de México", "#/centrales", "centrales parques presas plantas"], ["Fuentes oficiales y vigencia", "#/fuentes", "fuentes oficiales vigencia cfe sener cne dof sat"], ["Antes de contratar", "#/antes-de-contratar", "contratar proveedor instalador fraude cotizacion"], ["Preguntas frecuentes", "#/preguntas", "preguntas dudas"], ["Certificado de avance", "#/certificado/avance", "certificado avance constancia"], ["Mi progreso", "#/progreso", "avance insignias exportar"], ["Hoja de fórmulas", "#/formulas", "formulas ecuaciones"],
      ["Examen final", "#/examen-final", "examen evaluación"], ["Certificado", "#/certificado", "certificado diploma"], ["Línea de tiempo", "#/linea-de-tiempo", "historia fechas"],
-     ["Ajustes", "#/ajustes", "configuración red 127 230 moneda tarifa"], ["Laboratorio virtual", "#/laboratorio", "laboratorio simulaciones calculadoras"]].forEach(function (s) {
+     ["Ajustes", "#/ajustes", "configuración estado tema"], ["Laboratorio virtual", "#/laboratorio", "laboratorio simulaciones calculadoras"]].forEach(function (s) {
       agregar({ tipo: "seccion", titulo: s[0], clave: s[2], texto: "", ruta: s[1] });
     });
   }

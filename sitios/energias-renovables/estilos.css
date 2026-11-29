@@ -217,3 +217,8 @@ svg.sim-lienzo{height:auto}
   .panel,.tarjeta,.quiz,.sim,.certificado{box-shadow:none}
   details{border:0}details>*{display:block}
 }
+/* Energías renovables: recuadros propios */
+.recuadro.mexico{border-left:5px solid #15803d;background:var(--accent-soft)}
+.recuadro.mexico h3,.recuadro.mexico h4{margin-top:.2rem}
+.recuadro.vigencia{font-size:.95rem}
+.certificado .tabla table{font-size:.85rem}

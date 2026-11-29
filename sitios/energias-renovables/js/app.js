@@ -202,6 +202,7 @@
 
   R.quiz = function (id) {
     var m = modulo(id); if (!m) return R.noEncontrado();
+    if (m.final) return R["examen-final"]();
     titulo("Quiz M" + m.n); var diag = m.n === 0;
     app.innerHTML = migas([["Inicio", "#/"], ["Curso", "#/curso"], ["M" + m.n, "#/modulo/" + m.id], ["Quiz"]]) + "<h1>" + (diag ? "Quiz diagnóstico" : "Quiz del módulo M" + m.n) + "</h1><p class=\"lead\">" + esc(m.titulo) + " · " + (m.quizN || 15) + " preguntas · " + m.quizMin + " min" + (diag ? " · sin calificación" : " · se aprueba con el " + (m.aprobar || 70) + " %") + (m.criticas ? " · las preguntas críticas deben acertarse todas" : "") + '.</p><p class="sim-nota">Las preguntas se eligen al azar y algunas tienen valores distintos en cada intento. Responde todas y pulsa «Calificar» para ver la retroalimentación.</p><div id="qz"></div>';
     var crear = function () { return { id: "m-" + m.id, preguntas: Q.quizModulo(m), modo: "final", aprobar: diag ? 0 : (m.aprobar || 70), criticas: !!m.criticas, enlaceLeccion: true, regenerar: crear,
@@ -214,30 +215,70 @@
 
   R["examen-final"] = function () {
     titulo("Examen final");
-    app.innerHTML = migas([["Inicio", "#/"], ["Examen final"]]) + '<h1>Examen final</h1><p class="lead">40 preguntas de todos los módulos · 60 minutos · se aprueba con el 75 %. Al aprobar obtienes el certificado del curso.</p><div id="qz"></div>';
+    app.innerHTML = migas([["Inicio", "#/"], ["Examen final"]]) + '<h1>Examen final</h1><p class="lead">40 preguntas de todos los módulos · 60 minutos · se aprueba con el 75 %. Al aprobar obtienes el certificado del curso; los proyectos finales de M14 se autoevalúan con su rúbrica.</p><div id="qz"></div>';
     var crear = function () { return { id: "examen-final", preguntas: Q.examenFinal(), modo: "final", aprobar: 75, enlaceLeccion: true, regenerar: crear, alTerminar: function (pct, apr) { P.registrarQuiz("examen-final", pct); if (apr) document.querySelector("#qz .pie-quiz").insertAdjacentHTML("beforeend", '<div class="recuadro bien"><p>¡Felicidades! <a href="#/certificado">Obtén tu certificado</a>.</p></div>'); } }; };
     Q.montar(document.getElementById("qz"), crear());
   };
 
   R.certificado = function (cual) {
     titulo("Certificado"); var d = P.datos(), nivel = cual && /^nivel-\d$/.test(cual) ? +cual.slice(6) : null;
+    if (cual === "avance") return certificadoAvance(d);
     var ok, que, f = P.quiz("examen-final");
     if (nivel !== null) { var a = P.avanceNivel(nivel); ok = a.completo; que = "el Nivel " + nivel + ": " + C.niveles[nivel].nombre; }
-    else { ok = !!(f && f.mejor >= 75); que = "el curso completo «Cómo funciona la electricidad» (" + hm(C.modulos.reduce(function (s, m) { return s + minModulo(m); }, 0)) + ")"; }
+    else { ok = !!(f && f.mejor >= 75); que = "el curso completo «Energías renovables y paneles solares» (" + hm(C.modulos.reduce(function (s, m) { return s + minModulo(m); }, 0)) + ")"; }
     var h = migas([["Inicio", "#/"], ["Certificado"]]) + "<h1>Certificado</h1>";
     var niveles = C.niveles.filter(function (n) { return n.n > 0; }).map(function (n) { var a = P.avanceNivel(n.n); return '<li><a href="#/certificado/nivel-' + n.n + '">Nivel ' + n.n + ": " + esc(n.nombre) + "</a> " + (a.completo ? '<span class="hecho">✓ disponible</span>' : '<span class="estado">(' + a.aprobados + " de " + a.modulos + " quizzes aprobados)</span>") + "</li>"; }).join("");
-    h += '<div class="no-imp"><p>Certificados disponibles:</p><ul><li><a href="#/certificado">Curso completo</a> ' + (f && f.mejor >= 75 ? '<span class="hecho">✓ disponible</span>' : '<span class="estado">(aprueba el examen final)</span>') + "</li>" + niveles + "</ul></div>";
+    h += '<div class="no-imp"><p>Certificados disponibles:</p><ul><li><a href="#/certificado/avance">Certificado de avance</a> <span class="hecho">✓ disponible en cualquier momento</span></li><li><a href="#/certificado">Curso completo</a> ' + (f && f.mejor >= 75 ? '<span class="hecho">✓ disponible</span>' : '<span class="estado">(aprueba el examen final)</span>') + "</li>" + niveles + "</ul></div>";
     if (!ok) { h += '<div class="recuadro aviso"><p>Todavía no está disponible el certificado de ' + esc(que) + ". " + (nivel !== null ? "Aprueba los quizzes de todos los módulos del nivel." : '<a href="#/examen-final">Aprueba el examen final</a> con el 75 % o más.') + "</p></div>"; app.innerHTML = h; return; }
     var fecha = new Date().toLocaleDateString("es", { year: "numeric", month: "long", day: "numeric" });
     h += '<div class="no-imp"><label for="nombre-cert">Tu nombre (se guarda solo en este navegador)</label><input id="nombre-cert" type="text" value="' + esc(d.certNombre) + '" style="width:100%;max-width:28rem"></div>' +
-      '<div class="certificado" id="cert"><p>Certificado de finalización</p><h1>Cómo funciona la electricidad</h1><p>Se otorga a</p><p style="font-size:1.6rem;font-family:var(--serif)" id="cert-nombre">' + esc(d.certNombre || "—") + "</p><p>por completar " + esc(que) + (nivel === null && f ? ", con un " + f.mejor + " % en el examen final" : "") + ".</p><p>" + fecha + '</p><p class="sim-nota">Certificado de autoaprendizaje sin valor oficial.</p></div><div class="botones no-imp"><button class="btn" onclick="window.print()">' + T.btn.imprimir + "</button></div>";
+      '<div class="certificado" id="cert"><p>Certificado de finalización</p><h1>Energías renovables y paneles solares</h1><p>Se otorga a</p><p style="font-size:1.6rem;font-family:var(--serif)" id="cert-nombre">' + esc(d.certNombre || "—") + "</p><p>por completar " + esc(que) + (nivel === null && f ? ", con un " + f.mejor + " % en el examen final" : "") + ".</p><p>" + fecha + '</p><p class="sim-nota">Certificado de autoaprendizaje sin valor oficial.</p></div><div class="botones no-imp"><button class="btn" onclick="window.print()">' + T.btn.imprimir + "</button></div>";
     app.innerHTML = h;
     document.getElementById("nombre-cert").addEventListener("input", function (e) { P.set("certNombre", e.target.value); document.getElementById("cert-nombre").textContent = e.target.value || "—"; });
   };
 
+  function certificadoAvance(d) {
+    var tot = P.avanceTotal(), fecha = new Date().toLocaleDateString("es", { year: "numeric", month: "long", day: "numeric" });
+    var filas = C.modulos.map(function (m) { var a = P.avanceModulo(m); return "<tr><td>M" + m.n + ". " + esc(m.titulo) + "</td><td>" + a.hechas + " / " + a.tot + "</td><td>" + (a.quiz ? a.quiz.mejor + " %" : "—") + "</td><td>" + (a.aprobado ? "✓" : "") + "</td></tr>"; }).join("");
+    var h = migas([["Inicio", "#/"], ["Certificados", "#/certificado"], ["Avance"]]) + "<h1>Certificado de avance</h1>" +
+      '<div class="no-imp"><label for="nombre-cert">Tu nombre (se guarda solo en este navegador)</label><input id="nombre-cert" type="text" value="' + esc(d.certNombre) + '" style="width:100%;max-width:28rem"></div>' +
+      '<div class="certificado" id="cert"><p>Constancia de avance</p><h1>Energías renovables y paneles solares</h1><p>Estudiante: <b id="cert-nombre">' + esc(d.certNombre || "—") + "</b></p><p>Lecciones completadas: <b>" + tot.hechas + " de " + tot.tot + " (" + tot.pct + " %)</b> · Horas estudiadas (estimadas): <b>" + hm(tot.min) + "</b> · Insignias: <b>" + P.insignias().length + "</b></p>" +
+      '<div class="tabla"><table><thead><tr><th>Módulo</th><th>Lecciones</th><th>Mejor quiz</th><th>Aprobado</th></tr></thead><tbody>' + filas + "</tbody></table></div><p>" + fecha + '</p><p class="sim-nota">Constancia de autoaprendizaje sin valor oficial.</p></div><div class="botones no-imp"><button class="btn" onclick="window.print()">' + T.btn.imprimir + "</button></div>";
+    app.innerHTML = h;
+    document.getElementById("nombre-cert").addEventListener("input", function (e) { P.set("certNombre", e.target.value); document.getElementById("cert-nombre").textContent = e.target.value || "—"; });
+  }
+
+  // ---------- Páginas de México ----------
+  R.centrales = function (id) {
+    titulo("Centrales de México"); var L = window.CENTRALES || [], tipo = parseQS(location.hash).tipo || "";
+    var tipos = []; L.forEach(function (c) { if (tipos.indexOf(c.tipo) < 0) tipos.push(c.tipo); });
+    var h = migas([["Inicio", "#/"], ["Centrales de México"]]) + '<h1>Centrales de energía limpia en México</h1><p class="lead">' + L.length + " fichas de centrales reales. Las capacidades son aproximadas y cambian con ampliaciones o retiros.</p>" + vigencia() +
+      '<div class="chip-grupo" role="group" aria-label="Filtrar por tipo"><a class="chip' + (!tipo ? " on" : "") + '" href="#/centrales">Todas</a>' + tipos.map(function (t) { return '<a class="chip' + (t === tipo ? " on" : "") + '" href="#/centrales?tipo=' + encodeURIComponent(t) + '">' + esc(t) + "</a>"; }).join("") + "</div>";
+    h += L.filter(function (c) { return !tipo || c.tipo === tipo; }).map(function (c) { return '<article class="panel" id="c-' + c.id + '"><h2 style="margin-top:0">' + esc(c.n) + ' <small class="estado">· ' + esc(c.tipo) + "</small></h2><p><b>Ubicación:</b> " + esc(c.lugar) + " · <b>Capacidad aproximada:</b> " + esc(c.cap) + (c.anio ? " · <b>Inicio de operación:</b> " + esc(c.anio) : "") + "</p>" + md(c.txt) + '<p class="sim-nota"><b>Fuente:</b> ' + esc(c.fuente) + (c.lec ? ' · Se estudia en: ' + c.lec.map(function (l) { var x = leccion(l); return x ? '<a href="#/leccion/' + l + '">' + l.replace("-", ".") + " " + esc(x.l.t) + "</a>" : ""; }).join(" · ") : "") + "</p></article>"; }).join("");
+    app.innerHTML = h; if (id) irA("c-" + id);
+  };
+  R.fuentes = function () {
+    titulo("Fuentes oficiales y vigencia"); var F = window.FUENTES || { lista: [] };
+    var h = migas([["Inicio", "#/"], ["Fuentes oficiales"]]) + "<h1>Fuentes oficiales y vigencia</h1>" + md(F.intro || "") + vigencia();
+    var grupos = {}; F.lista.forEach(function (x) { (grupos[x.g] = grupos[x.g] || []).push(x); });
+    Object.keys(grupos).forEach(function (g) { h += "<h2>" + esc(g) + '</h2><div class="tabla"><table><thead><tr><th>Institución</th><th>Qué consultar ahí</th><th>Dirección</th></tr></thead><tbody>' + grupos[g].map(function (x) { return "<tr><td><b>" + esc(x.n) + "</b></td><td>" + inline(x.d) + '</td><td class="mono">' + esc(x.url) + "</td></tr>"; }).join("") + "</tbody></table></div>"; });
+    h += "<h2>Datos del curso con fecha de revisión</h2><p>Estos datos del curso dependen de decisiones oficiales y deben revisarse periódicamente:</p><ul>" + (F.datos || []).map(function (x) { return "<li><b>" + esc(x.t) + "</b> — revisado en " + esc(x.fecha) + ". Verifica en: " + esc(x.verificarEn) + "</li>"; }).join("") + "</ul>";
+    app.innerHTML = h;
+  };
+  R["antes-de-contratar"] = function () {
+    titulo("Antes de contratar"); var F = window.FUENTES || {};
+    app.innerHTML = migas([["Inicio", "#/"], ["Antes de contratar"]]) + "<h1>Antes de contratar paneles solares</h1>" + vigencia() + "<h2>Lista de verificación</h2><ul class="lista-check">" + (F.checklist || []).map(function (x, k) { return '<li><label style="font-weight:400"><input type="checkbox" class="chk-contratar" data-k="' + k + '"' + (P.datos().proyectos["checklist"] && P.datos().proyectos["checklist"][k] ? " checked" : "") + "> " + inline(x) + "</label></li>"; }).join("") + "</ul><h2>Alertas de fraude</h2>" + (F.fraudes || []).map(function (x) { return '<div class="recuadro peligro"><p><b>' + esc(x[0]) + ":</b> " + inline(x[1]) + "</p></div>"; }).join("") + '<p>Más detalle en la lección <a href="#/leccion/10-10">10.10 Cotizar y comparar proveedores</a> y en <a href="#/leccion/11-7">11.7 Seguridad</a>.</p>';
+    app.querySelectorAll(".chk-contratar").forEach(function (c) { c.addEventListener("change", function () { var d = P.proyecto("checklist"); d[c.getAttribute("data-k")] = c.checked; P.proyecto("checklist", d); }); });
+  };
+  R.preguntas = function () {
+    titulo("Preguntas frecuentes"); var F = window.FUENTES || {};
+    app.innerHTML = migas([["Inicio", "#/"], ["Preguntas frecuentes"]]) + "<h1>Preguntas frecuentes</h1>" + (F.faq || []).map(function (x, k) { return '<details class="mod-det" id="faq-' + k + '"><summary>' + esc(x.p) + "</summary>" + md(x.r) + (x.lec ? '<p>Lección relacionada: <a href="#/leccion/' + x.lec + '">' + x.lec.replace("-", ".") + "</a></p>" : "") + "</details>"; }).join("");
+    var k = parseQS(location.hash).k; if (k) { var el = document.getElementById("faq-" + k); if (el) { el.open = true; irA("faq-" + k); } }
+  };
+
   R.laboratorio = function () {
     titulo("Laboratorio virtual");
-    app.innerHTML = migas([["Inicio", "#/"], ["Laboratorio"]]) + '<h1>Laboratorio virtual</h1><p class="lead">' + Object.keys(C.sims).length + " simulaciones, " + Object.keys(C.calcs).length + " calculadoras y " + (window.EXPERIMENTOS || []).length + ' experimentos seguros.</p><div class="botones"><a class="btn sec" href="#/simulaciones">Todas las simulaciones</a><a class="btn sec" href="#/calculadoras">Todas las calculadoras</a><a class="btn sec" href="#/experimentos">Catálogo de experimentos</a></div>' +
+    app.innerHTML = migas([["Inicio", "#/"], ["Laboratorio"]]) + '<h1>Laboratorio virtual</h1><p class="lead">' + Object.keys(C.sims).length + " simulaciones, " + Object.keys(C.calcs).length + " calculadoras y " + (window.EXPERIMENTOS || []).length + ' experimentos seguros (12 V o menos).</p><div class="botones"><a class="btn sec" href="#/simulaciones">Todas las simulaciones</a><a class="btn sec" href="#/calculadoras">Todas las calculadoras</a><a class="btn sec" href="#/experimentos">Catálogo de experimentos</a></div>' +
       "<h2>Simulaciones</h2>" + tarjetasSims() + "<h2>Calculadoras</h2>" + tarjetasCalcs();
   };
   function tarjetasSims() { return '<div class="rejilla">' + Object.keys(C.sims).map(function (k) { var s = C.sims[k], m = modulo(s.m); return '<a class="tarjeta" href="#/simulacion/' + k + '"><span class="etq">' + (k === "CASA" ? "Extra" : k) + "</span><h3>" + esc(s.t) + "</h3><p>" + esc(s.d) + "</p>" + (m ? "<p>M" + m.n + "</p>" : "") + "</a>"; }).join("") + "</div>"; }
@@ -260,7 +301,7 @@
   R.experimentos = function (_, qs) {
     titulo("Experimentos seguros"); var lista = window.EXPERIMENTOS || [], seg = qs.seg || "", mod = qs.mod || "";
     var f = lista.filter(function (e) { return (!seg || e.seg === seg) && (!mod || e.mod === mod); });
-    var h = migas([["Inicio", "#/"], ["Experimentos"]]) + '<h1>Experimentos seguros</h1><div class="recuadro aviso"><p><b>Regla de oro:</b> solo pilas o baterías de 9 V o menos. Los experimentos 🔴 nunca se hacen en casa: se presentan como simulación.</p></div>';
+    var h = migas([["Inicio", "#/"], ["Experimentos"]]) + '<h1>Experimentos seguros</h1><div class="recuadro aviso"><p><b>Regla de oro:</b> solo minipaneles de 12 V o menos (10 W o menos), pilas y motores pequeños. Los experimentos 🔴 nunca se hacen en casa: se presentan como simulación.</p></div>';
     h += '<div class="campos no-imp"><div class="campo"><label for="f-seg">Seguridad</label><select id="f-seg"><option value="">Todos</option><option value="verde"' + (seg === "verde" ? " selected" : "") + '>🟢 Sin riesgo</option><option value="amarillo"' + (seg === "amarillo" ? " selected" : "") + '>🟡 Precaución</option><option value="rojo"' + (seg === "rojo" ? " selected" : "") + '>🔴 Solo simulación</option></select></div><div class="campo"><label for="f-mod">Módulo</label><select id="f-mod"><option value="">Todos</option>' + C.modulos.map(function (m) { return '<option value="' + m.id + '"' + (mod === m.id ? " selected" : "") + ">M" + m.n + ". " + esc(m.titulo) + "</option>"; }).join("") + "</select></div></div>";
     h += '<p class="estado">' + f.length + " experimentos</p>" + f.map(function (e) { return htmlExperimento(e, true); }).join("");
     app.innerHTML = h;
@@ -272,7 +313,7 @@
   R.glosario = function (term) {
     titulo("Glosario"); var g = (window.GLOSARIO || []).slice().sort(function (a, b) { return a.t.localeCompare(b.t, "es"); });
     var letras = {}; g.forEach(function (x) { var L = B.norm(x.t)[0].toUpperCase(); (letras[L] = letras[L] || []).push(x); });
-    var h = migas([["Inicio", "#/"], ["Glosario"]]) + "<h1>Glosario</h1><p class=\"lead\">" + g.length + ' términos de electricidad y electrónica.</p><label for="filtro-glos">Filtrar términos</label><input id="filtro-glos" type="search" style="width:100%;max-width:28rem" placeholder="Escribe para filtrar…"><p class="chip-grupo">' + Object.keys(letras).map(function (L) { return '<a class="chip" href="#/glosario?l=' + L + '">' + L + "</a>"; }).join("") + "</p>";
+    var h = migas([["Inicio", "#/"], ["Glosario"]]) + "<h1>Glosario</h1><p class=\"lead\">" + g.length + ' términos de energía, electricidad y energías renovables.</p><label for="filtro-glos">Filtrar términos</label><input id="filtro-glos" type="search" style="width:100%;max-width:28rem" placeholder="Escribe para filtrar…"><p class="chip-grupo">' + Object.keys(letras).map(function (L) { return '<a class="chip" href="#/glosario?l=' + L + '">' + L + "</a>"; }).join("") + "</p>";
     h += Object.keys(letras).map(function (L) { return '<h2 id="letra-' + L + '">' + L + '</h2><dl class="glos-lista">' + letras[L].map(function (x) { return '<div class="glos-item" id="g-' + slug(x.t) + '"><dt><b>' + esc(x.t) + "</b>" + (x.sin && x.sin.length ? ' <span class="estado">(también: ' + esc(x.sin.join(", ")) + ")</span>" : "") + "</dt><dd>" + inline(x.d) + "</dd></div>"; }).join("") + "</dl>"; }).join("");
     app.innerHTML = h;
     document.getElementById("filtro-glos").addEventListener("input", function (e) { var q = B.norm(e.target.value); app.querySelectorAll(".glos-item").forEach(function (it) { it.hidden = q && B.norm(it.textContent).indexOf(q) < 0; }); });
@@ -286,12 +327,12 @@
   };
   R.personajes = function (id) {
     titulo("Personajes"); var ps = window.PERSONAJES || [];
-    app.innerHTML = migas([["Inicio", "#/"], ["Personajes"]]) + "<h1>Personajes de la electricidad</h1><p class=\"lead\">" + ps.length + ' personas que descubrieron cómo funciona la electricidad. <a href="#/linea-de-tiempo">Ver la línea de tiempo</a>.</p>' + ps.map(function (p) { return '<article class="panel" id="p-' + p.id + '"><h2 style="margin-top:0">' + esc(p.n) + ' <small class="estado">(' + esc(p.a) + ")</small></h2><p><b>" + esc(p.aporte) + "</b></p>" + md(p.txt) + (p.lec ? '<p>Se estudia en: ' + p.lec.map(function (l) { var x = leccion(l); return x ? '<a href="#/leccion/' + l + '">' + l.replace("-", ".") + " " + esc(x.l.t) + "</a>" : ""; }).join(" · ") + "</p>" : "") + "</article>"; }).join("");
+    app.innerHTML = migas([["Inicio", "#/"], ["Personajes"]]) + "<h1>Personajes de las energías renovables</h1><p class=\"lead\">" + ps.length + ' personas que hicieron posible la energía limpia. <a href="#/linea-de-tiempo">Ver la línea de tiempo</a>.</p>' + ps.map(function (p) { return '<article class="panel" id="p-' + p.id + '"><h2 style="margin-top:0">' + esc(p.n) + ' <small class="estado">(' + esc(p.a) + ")</small></h2><p><b>" + esc(p.aporte) + "</b></p>" + md(p.txt) + (p.lec ? '<p>Se estudia en: ' + p.lec.map(function (l) { var x = leccion(l); return x ? '<a href="#/leccion/' + l + '">' + l.replace("-", ".") + " " + esc(x.l.t) + "</a>" : ""; }).join(" · ") + "</p>" : "") + "</article>"; }).join("");
     if (id) irA("p-" + id);
   };
   R["linea-de-tiempo"] = function () {
     titulo("Línea de tiempo"); var L = window.LINEA || [];
-    app.innerHTML = migas([["Inicio", "#/"], ["Línea de tiempo"]]) + '<h1>Línea de tiempo de la electricidad</h1><ol class="lista-check linea">' + L.map(function (x) { return '<li><b class="mono">' + esc(x.a) + "</b> · <b>" + esc(x.t) + "</b><br>" + inline(x.d) + "</li>"; }).join("") + "</ol>";
+    app.innerHTML = migas([["Inicio", "#/"], ["Línea de tiempo"]]) + '<h1>Línea de tiempo de las energías renovables</h1><ol class="lista-check linea">' + L.map(function (x) { return '<li><b class="mono">' + esc(x.a) + "</b> · <b>" + esc(x.t) + "</b><br>" + inline(x.d) + "</li>"; }).join("") + "</ol>";
   };
 
   R.progreso = function () {
@@ -303,36 +344,34 @@
     var nexp = Object.keys(P.datos().experimentos).length; h += "<p>Experimentos realizados: <b>" + nexp + "</b>.</p>";
     h += '<h2>Copia de seguridad</h2><p>Exporta tu progreso a un archivo para pasarlo a otro dispositivo o navegador.</p><div class="botones"><button class="btn sec" id="exp">' + T.btn.exportar + '</button><label class="btn sec" for="imp" style="margin:0">' + T.btn.importar + '</label><input id="imp" type="file" accept=".json,application/json" hidden><button class="btn peligro" id="reini">' + T.btn.reiniciar + '</button></div><p id="msg-prog" class="estado" aria-live="polite"></p>';
     app.innerHTML = h;
-    document.getElementById("exp").onclick = function () { var b = new Blob([P.exportar()], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "progreso-electricidad.json"; document.body.appendChild(a); a.click(); a.remove(); document.getElementById("msg-prog").textContent = "Archivo exportado."; };
+    document.getElementById("exp").onclick = function () { var b = new Blob([P.exportar()], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "progreso-energias-renovables.json"; document.body.appendChild(a); a.click(); a.remove(); document.getElementById("msg-prog").textContent = "Archivo exportado."; };
     document.getElementById("imp").onchange = function (e) { var fl = e.target.files[0]; if (!fl) return; var r = new FileReader(); r.onload = function () { try { P.importar(r.result); document.getElementById("msg-prog").textContent = "Progreso importado correctamente."; R.progreso(); } catch (er) { document.getElementById("msg-prog").textContent = "No se pudo importar: " + er.message; } }; r.readAsText(fl); };
     document.getElementById("reini").onclick = function () { if (confirm("¿Seguro que quieres borrar todo tu progreso? No se puede deshacer.")) { P.reiniciar(); R.progreso(); } };
   };
 
   R.ajustes = function () {
-    titulo("Ajustes"); var d = P.datos();
-    app.innerHTML = migas([["Inicio", "#/"], ["Ajustes"]]) + '<h1>Ajustes</h1><div class="panel campos"><div class="campo"><label for="aj-red">Red eléctrica de tu país</label><select id="aj-red"><option value="127"' + (d.prefs.red !== "230" ? " selected" : "") + '>120/127 V – 60 Hz (México y gran parte de América)</option><option value="230"' + (d.prefs.red === "230" ? " selected" : "") + '>220/230 V – 50 Hz (España, gran parte de Sudamérica)</option></select></div><div class="campo"><label for="aj-mon">Símbolo de moneda</label><input id="aj-mon" type="text" value="' + esc(d.prefs.moneda) + '"></div><div class="campo"><label for="aj-tar">Tarifa por kWh (para las calculadoras)</label><input id="aj-tar" type="text" inputmode="decimal" value="' + N.fmt(+d.prefs.tarifa) + '"></div><div class="campo"><label for="aj-tema">Tema</label><select id="aj-tema"><option value="">Automático (según el sistema)</option><option value="light">Claro</option><option value="dark">Oscuro</option></select></div></div><p class="sim-nota" id="aj-msg" aria-live="polite">Los cambios se guardan al momento. Los ejemplos marcados de las lecciones usan la red que elijas.</p>';
-    var tm = document.getElementById("aj-tema"); try { tm.value = localStorage.getItem("electricidad-tema") || ""; } catch (e) { }
-    document.getElementById("aj-red").onchange = function (e) { P.pref("red", e.target.value); msg(); };
-    document.getElementById("aj-mon").oninput = function (e) { P.pref("moneda", e.target.value.slice(0, 5) || "$"); msg(); };
-    document.getElementById("aj-tar").oninput = function (e) { var v = N.parse(e.target.value); if (v >= 0) { P.pref("tarifa", v); msg(); } };
+    titulo("Ajustes"); var d = P.datos(), est = (window.ESTADOS_HSP || { lista: [] }).lista;
+    app.innerHTML = migas([["Inicio", "#/"], ["Ajustes"]]) + '<h1>Ajustes</h1><div class="panel campos"><div class="campo"><label for="aj-est">Tu estado (para las horas solares pico de las calculadoras)</label><select id="aj-est">' + est.map(function (e) { return '<option value="' + esc(e[0]) + '"' + (e[0] === d.prefs.estado ? " selected" : "") + ">" + esc(e[0]) + " (" + N.fmt(e[1], 1) + " HSP)</option>"; }).join("") + '</select></div><div class="campo"><label for="aj-tema">Tema</label><select id="aj-tema"><option value="">Automático (según el sistema)</option><option value="light">Claro</option><option value="dark">Oscuro</option></select></div></div><p class="sim-nota" id="aj-msg" aria-live="polite">Los cambios se guardan al momento.</p>';
+    var tm = document.getElementById("aj-tema"); try { tm.value = localStorage.getItem("energias-renovables-tema") || ""; } catch (e) { }
+    document.getElementById("aj-est").onchange = function (e) { P.pref("estado", e.target.value); msg(); };
     tm.onchange = function (e) { ponerTema(e.target.value || null); msg(); };
     function msg() { document.getElementById("aj-msg").textContent = "Guardado."; }
   };
   R.acerca = function () {
     titulo("Acerca del curso"); var lecs = todas().length;
-    app.innerHTML = migas([["Inicio", "#/"], ["Acerca"]]) + "<h1>Acerca del curso</h1>" + md("Curso de autoaprendizaje en español sobre cómo funciona la electricidad: " + C.modulos.length + (C.modulos.length === 1 ? " módulo, " : " módulos, ") + lecs + " lecciones, " + nSims() + " simulaciones propias y " + Object.keys(C.calcs).length + " calculadoras.\n\nEl sitio funciona sin internet: abre `index.html` en cualquier navegador. Tu progreso se guarda solo en tu navegador; no se envía a ningún servidor.\n\n### Convenciones\n- Coma decimal (1,5 V) y unidades del Sistema Internacional.\n- **CD** (corriente directa, también llamada CC o corriente continua) y **CA** (corriente alterna).\n- Ejemplos con las dos redes más comunes: 120/127 V a 60 Hz y 220/230 V a 50 Hz. Elige la tuya en [Ajustes](#/ajustes).\n- Normas citadas como referencia: NOM-001-SEDE (México), REBT (España) y NEC (EE. UU.). Consulta siempre la de tu país.\n\n### Aviso de seguridad\n!> Este curso es educativo. No te capacita para trabajar en instalaciones eléctricas. Cualquier trabajo en la red de tu casa debe hacerlo un electricista calificado. En una emergencia llama al 911 o al 112.\n\n### Accesibilidad\nEl sitio se puede usar con teclado, respeta la preferencia de movimiento reducido del sistema y tiene modo claro y oscuro. Pulsa la tecla «/» para ir al buscador.");
+    app.innerHTML = migas([["Inicio", "#/"], ["Acerca"]]) + "<h1>Acerca del curso</h1>" + md("Curso de autoaprendizaje en español sobre energías renovables y paneles solares, con enfoque en México: " + C.modulos.length + " módulos, " + lecs + " lecciones, " + nSims() + " simulaciones y " + Object.keys(C.calcs).length + " calculadoras.\n\nEl sitio funciona sin internet: abre `index.html` en cualquier navegador. Tu progreso se guarda solo en tu navegador; no se envía a ningún servidor.\n\n### Convenciones\n- Coma decimal (5,5 kWh) y unidades del Sistema Internacional.\n- **CD** (corriente directa o continua, también CC) y **CA** (corriente alterna).\n- Montos en pesos mexicanos ($) como ejemplos orientativos con fecha de revisión.\n\n### Aviso de vigencia\n?> Costos, tarifas, trámites, límites legales y cifras de la matriz energética cambian. Los datos del curso se revisaron en " + C.revision + ". Antes de decidir, verifica en CFE, SENER, la CNE (antes CRE), CENACE, el DOF y el SAT. Consulta la página [Fuentes oficiales y vigencia](#/fuentes).\n\n### Aviso de seguridad\n!> Este curso es educativo. No te capacita ni te certifica para instalar sistemas fotovoltaicos. Una instalación real debe hacerla un instalador calificado y, cuando aplique, verificarla una unidad de verificación (UVIE). En una emergencia llama al 911.\n\n### Pendiente\nRevisión del contenido por un instalador o ingeniero fotovoltaico certificado y revisión semestral de tarifas, trámites y costos.\n\n### Accesibilidad\nEl sitio se puede usar con teclado, respeta la preferencia de movimiento reducido del sistema y tiene modo claro y oscuro. Pulsa la tecla «/» para ir al buscador.");
   };
 
   R.buscar = function (_, qs) {
     var q = qs.q || "", tipo = qs.tipo || ""; titulo("Buscar");
     var h = migas([["Inicio", "#/"], ["Buscar"]]) + '<h1>Buscar</h1><form id="bform" role="search"><label for="bq">Buscar lecciones y temas</label><div class="entrada-num"><input id="bq" type="search" value="' + esc(q) + '" style="flex:1;min-width:12rem"><button class="btn" type="submit">Buscar</button></div></form>';
-    var tipos = ["", "leccion", "modulo", "calculadora", "simulacion", "experimento", "glosario", "personaje"];
+    var tipos = ["", "leccion", "modulo", "calculadora", "simulacion", "experimento", "glosario", "central", "pregunta"];
     h += '<div class="chip-grupo" role="group" aria-label="Filtrar por tipo">' + tipos.map(function (t) { return '<a class="chip' + (t === tipo ? " on" : "") + '" href="#/buscar?q=' + encodeURIComponent(q) + "&tipo=" + t + '">' + (t ? T.tipos[t] : "Todo") + "</a>"; }).join("") + "</div>";
     if (q) {
       var r = B.buscar(q, tipo ? { tipo: tipo } : null);
       if (r.length) h += '<p class="estado">' + r.length + " " + T.varios.resultados + '</p><div class="resultados">' + r.slice(0, 60).map(function (it) { return '<a class="tarjeta" href="' + it.ruta + '" style="margin:.5rem 0"><span class="etq">' + T.tipos[it.tipo] + "</span>" + (it.sub ? '<span class="estado">' + esc(it.sub) + "</span>" : "") + "<h3>" + B.resaltar(it.titulo, q) + "</h3>" + (it.desc ? "<p>" + B.resaltar(String(it.desc).slice(0, 180), q) + "</p>" : "") + "</a>"; }).join("") + "</div>";
       else { var s = B.sugerir(q); h += "<p>" + T.varios.sinResultados + " «" + esc(q) + "».</p>" + (s.length ? "<p>" + T.varios.quizas + " " + s.map(function (w) { return '<a href="#/buscar?q=' + encodeURIComponent(w) + '">' + esc(w) + "</a>"; }).join(", ") + "</p>" : ""); }
-    } else h += "<p>Prueba con: " + ["ley de Ohm", "diferencial", "kWh", "enchufe", "transformador", "multímetro", "LED"].map(function (w) { return '<a href="#/buscar?q=' + encodeURIComponent(w) + '">' + w + "</a>"; }).join(", ") + ".</p>";
+    } else h += "<p>Prueba con: " + ["inversor", "medición neta", "kWh", "DAC", "horas solares pico", "aerogenerador", "batería de litio"].map(function (w) { return '<a href="#/buscar?q=' + encodeURIComponent(w) + '">' + w + "</a>"; }).join(", ") + ".</p>";
     app.innerHTML = h;
     document.getElementById("bform").onsubmit = function (e) { e.preventDefault(); location.hash = "#/buscar?q=" + encodeURIComponent(document.getElementById("bq").value) + "&tipo=" + tipo; };
     if (!q) document.getElementById("bq").focus();
@@ -358,7 +397,7 @@
   // ---------- Tema ----------
   var btnTema = document.getElementById("tema");
   function temaActual() { return document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
-  function ponerTema(t) { if (t) document.documentElement.setAttribute("data-theme", t); else document.documentElement.removeAttribute("data-theme"); try { if (t) localStorage.setItem("electricidad-tema", t); else localStorage.removeItem("electricidad-tema"); } catch (e) { } actualizarBtnTema(); window.dispatchEvent(new Event("cambio-tema")); }
+  function ponerTema(t) { if (t) document.documentElement.setAttribute("data-theme", t); else document.documentElement.removeAttribute("data-theme"); try { if (t) localStorage.setItem("energias-renovables-tema", t); else localStorage.removeItem("energias-renovables-tema"); } catch (e) { } actualizarBtnTema(); window.dispatchEvent(new Event("cambio-tema")); }
   function actualizarBtnTema() { var d = temaActual() === "dark"; btnTema.textContent = d ? "☀" : "☾"; btnTema.setAttribute("aria-label", d ? "Cambiar a modo claro" : "Cambiar a modo oscuro"); }
   btnTema.onclick = function () { ponerTema(temaActual() === "dark" ? "light" : "dark"); };
   try { matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () { actualizarBtnTema(); window.dispatchEvent(new Event("cambio-tema")); }); } catch (e) { }
