@@ -63,4 +63,52 @@
     U.boton(bt, "Reparar todos los enlaces", function () { enlaces.forEach(function (e) { e.roto = false; }); g.pintar(); lec.textContent = "Todos los enlaces funcionan."; }, true);
     lec = U.lectura(c); lec.textContent = "Toca una línea para cortar o reparar un enlace. Luego envía el mensaje.";
   };
+  // ---------- S2. Texto e imagen a bits ----------
+  function utf8(ch) { var cp = ch.codePointAt(0), b = []; if (cp < 0x80) b = [cp]; else if (cp < 0x800) b = [0xc0 | cp >> 6, 0x80 | cp & 63]; else if (cp < 0x10000) b = [0xe0 | cp >> 12, 0x80 | cp >> 6 & 63, 0x80 | cp & 63]; else b = [0xf0 | cp >> 18, 0x80 | cp >> 12 & 63, 0x80 | cp >> 6 & 63, 0x80 | cp & 63]; return { cp: cp, bytes: b }; }
+  S._utf8 = utf8;
+  S.S2 = function (c) {
+    var d = U.el("div"); c.appendChild(d);
+    d.innerHTML = '<label for="s2-t">Escribe un texto (prueba con tu nombre, una ñ o un emoji)</label><input id="s2-t" type="text" value="Hola, ñandú 🙂" maxlength="40" style="width:100%"><div class="tabla"><table><thead><tr><th>Carácter</th><th>Unicode</th><th>Bytes en UTF-8 (binario)</th></tr></thead><tbody id="s2-tb"></tbody></table></div><div class="sim-lectura" id="s2-r" aria-live="polite"></div><h4>Una imagen de 8 × 8 píxeles en blanco y negro</h4><p class="sim-nota">Toca los cuadros para pintarlos. Cada píxel es 1 bit (negro = 1, blanco = 0).</p><div class="pixeles" id="s2-p" role="group" aria-label="Cuadrícula de 8 por 8 píxeles"></div><div class="bits" id="s2-b"></div>';
+    var inp = d.querySelector("#s2-t"), px = d.querySelector("#s2-p"), cara = [0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0];
+    function texto() {
+      var filas = "", tot = 0; Array.from(inp.value).forEach(function (ch) { var u = utf8(ch); tot += u.bytes.length; filas += "<tr><td>" + (ch === " " ? "(espacio)" : esc(ch)) + "</td><td>U+" + u.cp.toString(16).toUpperCase().padStart(4, "0") + " (" + u.cp + ")</td><td class=\"mono\">" + u.bytes.map(function (b) { return ("0000000" + b.toString(2)).slice(-8); }).join(" ") + "</td></tr>"; });
+      d.querySelector("#s2-tb").innerHTML = filas;
+      d.querySelector("#s2-r").textContent = Array.from(inp.value).length + " caracteres → " + tot + " bytes → " + tot * 8 + " bits. Las letras básicas usan 1 byte; la ñ y los acentos, 2; los emojis, 4.";
+    }
+    function imagen() {
+      px.innerHTML = cara.map(function (v, i) { return '<button type="button" data-i="' + i + '" class="' + (v ? "on" : "") + '" aria-label="Píxel ' + (i + 1) + (v ? " negro" : " blanco") + '" aria-pressed="' + (v ? "true" : "false") + '"></button>'; }).join("");
+      var filas = []; for (var r = 0; r < 8; r++) filas.push(cara.slice(r * 8, r * 8 + 8).join(""));
+      d.querySelector("#s2-b").textContent = filas.join(" ") + "\n= 64 bits = 8 bytes. Con color RGB (3 bytes por píxel) serían 192 bytes = 1 536 bits.";
+    }
+    inp.addEventListener("input", texto);
+    px.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var i = +b.getAttribute("data-i"); cara[i] = cara[i] ? 0 : 1; imagen(); px.querySelector('[data-i="' + i + '"]').focus(); });
+    texto(); imagen();
+  };
+
+  // ---------- S3. Ancho de banda y latencia ----------
+  S.S3 = function (c) {
+    var ctrl = U.el("div", { "class": "sim-controles" }), dib = U.el("div"), lec;
+    c.appendChild(dib); c.appendChild(ctrl);
+    var bw = U.rango(ctrl, "s3-bw", "Ancho de banda (carriles)", 1, 1000, 1, 100, function (v) { return v + " Mbps"; }, act);
+    var km = U.rango(ctrl, "s3-km", "Distancia al servidor", 10, 20000, 10, 2000, function (v) { return U.fmt(v) + " km"; }, act);
+    var tam = U.seleccion(ctrl, "s3-tam", "Qué descargas", [["0.1", "Una página web (≈ 100 kB)"], ["5", "Una foto grande (5 MB)"], ["50", "Una app (50 MB)"], ["4000", "Una película (4 GB)"]], "0.1", act);
+    lec = U.lectura(c);
+    function act() {
+      var b = bw.valor(), d = km.valor(), mb = +tam.value;
+      var rtt = 2 * d / 200 + 10;            // ms: fibra a 200 000 km/s + 10 ms de equipos
+      var inicio = 3 * rtt;                  // DNS + conexión + cifrado ≈ 3 viajes de ida y vuelta
+      var trans = mb * 8 / b * 1000;         // ms
+      var tot = inicio + trans, wI = Math.max(2, 460 * inicio / tot), wT = Math.max(2, 460 * trans / tot);
+      var carriles = Math.min(10, Math.max(1, Math.round(Math.log10(b) * 3.3)));
+      var s = U.svg("0 0 520 170", "Carretera con carriles y distancia");
+      for (var i = 0; i < carriles; i++) s += '<rect x="30" y="' + (20 + i * 7) + '" width="' + (60 + 400 * Math.min(1, d / 20000)) + '" height="5" rx="2" fill="var(--panel2)" stroke="var(--line)"/>';
+      s += '<text x="30" y="14" font-size="11">' + carriles + " carril(es) ≈ ancho de banda · largo ≈ distancia</text>";
+      s += '<text x="30" y="112" font-size="12" font-weight="600">Tiempo total: ' + window.NUM.duracion(tot / 1000) + "</text>";
+      s += '<rect x="30" y="122" width="' + wI.toFixed(1) + '" height="22" fill="var(--paq)"/><rect x="' + (30 + wI).toFixed(1) + '" y="122" width="' + wT.toFixed(1) + '" height="22" fill="var(--accent)"/>';
+      s += '<text x="30" y="162" font-size="11" fill="var(--paq)">■ esperar respuestas (latencia)</text><text x="260" y="162" font-size="11" fill="var(--accent)">■ transferir los datos (ancho de banda)</text></svg>';
+      dib.innerHTML = s;
+      lec.textContent = "Ping estimado: " + U.fmt(rtt, 0) + " ms · inicio de la conexión (≈ 3 idas y vueltas): " + U.fmt(inicio, 0) + " ms · transferencia: " + window.NUM.duracion(trans / 1000) + ".\n" + (inicio > trans ? "Aquí manda la LATENCIA: aunque pongas más carriles, casi no mejora. Acercar el servidor (CDN) ayuda más." : "Aquí manda el ANCHO DE BANDA: más carriles reducen el tiempo; la distancia casi no importa.");
+    }
+    act();
+  };
 })();
