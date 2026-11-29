@@ -66,5 +66,16 @@ igual("riesgo alto", K.riesgoProveedor([4, 4]).nivel, "alto");
 igual("riesgo bajo", K.riesgoProveedor([1]).nivel, "bajo");
 // Costo real descuenta el IVA acreditable
 igual("costo real = desembolso − IVA", c1.costoReal, c1.desembolso - c1.iva, 0.02);
+// Cifras de los casos del módulo 26 presentes en su texto
+{ const { cargar } = require("./cargar.js"); const W = cargar();
+  (W.CASOS || []).forEach(c => { const crudo = JSON.stringify(W.FORMATO.leccion(c.id) || {});
+    Object.keys(c.cifras).forEach(k => igual("caso " + c.id + " " + k + " en el texto", crudo.indexOf(c.cifras[k]) >= 0, true)); }); }
+// Ejemplo de la lección 27.5
+const c275 = K.costoImportacion({ mercancia: 3200, flete: 380, seguro: 20, tc: 18.5, igi: 10, dtaModo: "advalorem", dtaMillar: 8, iva: 16, prevalidacion: 350, honorarios: 14000, piezas: 1000, margen: 40 });
+igual("27.5 valor en aduana", c275.va.mxn, 66600, 0.01);
+igual("27.5 IVA", c275.iva, 11806.85, 0.01);
+igual("27.5 contribuciones", c275.contribuciones, 19349.65, 0.01);
+igual("27.5 costo por pieza", c275.porPieza, 88.14, 0.01);
+igual("27.5 precio", c275.precio, 146.9, 0.01);
 console.log((mal ? "✘ " : "✔ ") + ok + " pruebas de cálculo correctas, " + mal + " con error.");
 process.exit(mal ? 1 : 0);
