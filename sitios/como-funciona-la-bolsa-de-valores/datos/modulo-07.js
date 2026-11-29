@@ -378,5 +378,341 @@ La empresa que «gana» y no tiene dinero probablemente vende a crédito y no co
     { t: "num", p: "Flujo de operación de 2,600 y capex de 1,100 (millones). ¿Flujo libre?", r: 1500, u: "millones", tol: 0.001, e: "2,600 − 1,100 = 1,500." }
   ],
   res: ["Utilidad contable y efectivo pueden ser muy distintos.", "El flujo tiene tres secciones: operación, inversión y financiamiento.", "Flujo libre = operación − capex.", "Utilidades sin flujo de operación son una señal de alerta.", "Siempre lee el flujo junto con los otros dos estados."],
-  g: ["flujo-efectivo", "flujo-libre", "capex", "utilidad-neta", "dividendo"], h: ["C8", "C9"] }
-], []);
+  g: ["flujo-efectivo", "flujo-libre", "capex", "utilidad-neta", "dividendo"], h: ["C8", "C9"] },
+{ n: "7.6", t: "Márgenes", min: 40,
+  sit: "Tortas del Bajío vende $30,000 millones al año y Aguas Purificadas Manantial (ambas ficticias) solo $9,000 millones. Diego piensa que la tortería es «mejor negocio». Su prima le pide que compare cuánto les queda de cada peso vendido.",
+  obj: ["Calcular el margen bruto, operativo, EBITDA y neto.", "Interpretar los márgenes y su evolución.", "Comparar márgenes solo entre empresas del mismo sector."],
+  exp: `## Cuánto se queda de cada peso
+
+Los **márgenes** dicen qué parte de cada peso de ventas se convierte en utilidad en cada nivel del estado de resultados:
+
+| Margen | Fórmula | Qué mide |
+|---|---|---|
+| **Bruto** | Utilidad bruta ÷ ventas | Poder de precio y costo de producción o compra |
+| **Operativo** | Utilidad de operación ÷ ventas | Eficiencia del negocio completo |
+| **EBITDA** | EBITDA ÷ ventas | Generación operativa antes de depreciación |
+| **Neto** | Utilidad neta ÷ ventas | Lo que queda para el accionista |
+
+## Las dos empresas ficticias
+
+| | Tortas del Bajío | Aguas Manantial |
+|---|---|---|
+| Ventas | 30,000 | 9,000 |
+| Utilidad bruta | 12,000 → **40.0 %** | 4,500 → **50.0 %** |
+| Utilidad de operación | 3,300 → **11.0 %** | 1,350 → **15.0 %** |
+| EBITDA | 4,200 → **14.0 %** | 1,800 → **20.0 %** |
+| Utilidad neta | 2,400 → **8.0 %** | 800 → **8.9 %** |
+
+(Para Aguas: utilidad de operación = 4,500 − 2,700 − 450 = 1,350; neta = 1,350 − 150 − 400 = 800.)
+
+Tortas vende más del triple, pero **Aguas se queda con más de cada peso vendido** en todos los niveles. Tamaño no es lo mismo que rentabilidad.
+
+## Qué dicen los márgenes
+
+- **Margen bruto alto**: la empresa puede cobrar más de lo que le cuesta producir; suele indicar marca fuerte, producto diferenciado o tecnología. El software, por ejemplo, suele tener márgenes brutos muy altos; los supermercados, bajos.
+- **Margen operativo**: muestra si los gastos de venta, administración y publicidad están bajo control. Dos empresas con el mismo margen bruto pueden tener márgenes operativos muy distintos.
+- **Margen neto**: incluye el efecto de la deuda (intereses) y los impuestos. Una empresa muy endeudada puede tener buen margen operativo y mal margen neto.
+
+## La tendencia importa más que el número
+
+Un margen de 8 % no es bueno ni malo en sí. Lo útil es:
+
+- **Compararlo con años anteriores**: ¿sube, baja o se mantiene? Márgenes que bajan año tras año pueden indicar más competencia, costos que suben o pérdida de poder de precio.
+- **Compararlo con empresas del mismo sector**: un supermercado con margen neto de 4 % puede ser excelente; un fabricante de software con 4 %, malo.
+
+| Sector (ejemplos generales) | Márgenes típicos |
+|---|---|
+| Supermercados y comercio de volumen | Bajos (venden mucho con poco margen) |
+| Alimentos y bebidas con marca | Medios a altos |
+| Software y plataformas | Muy altos en lo bruto |
+| Aerolíneas | Bajos y muy variables |
+| Cemento y materiales | Variables según el ciclo |
+
+Estas son generalidades; siempre compara con datos reales del sector.
+
+## Apalancamiento operativo
+
+Las empresas con muchos **costos fijos** (aerolíneas, cementeras, telecomunicaciones) tienen **apalancamiento operativo**: cuando las ventas suben, su margen operativo mejora mucho porque los costos fijos ya están cubiertos; cuando bajan, su margen se desploma. Por eso sus utilidades son muy cíclicas. Las empresas con costos más variables tienen márgenes más estables.
+
+## Cuidado con…
+
+- **Márgenes inflados por partidas extraordinarias**: revisa si la utilidad incluye una venta de activos o un beneficio fiscal que no se repetirá.
+- **Comparar márgenes de distinto tipo**: el EBITDA ignora depreciación; en empresas con mucha inversión en equipos (telecomunicaciones, aerolíneas), el margen EBITDA se ve alto pero el neto puede ser bajo.
+- **Márgenes demasiado altos y estables frente a la competencia**: pueden reflejar una gran ventaja competitiva… o contabilidad agresiva.
+
+## Para Diego
+
+La pregunta correcta no es «¿quién vende más?», sino «¿quién convierte mejor sus ventas en utilidad, de forma sostenible, y por qué?». Esa última parte, el **por qué**, conecta los márgenes con las **ventajas competitivas** que estudiarás en la lección 8.5.`,
+  clave: "**Margen bruto** = utilidad bruta ÷ ventas; **operativo** = utilidad de operación ÷ ventas; **EBITDA** = EBITDA ÷ ventas; **neto** = utilidad neta ÷ ventas. Los márgenes muestran cuánto se queda de cada peso vendido. Compáralos con la **historia** de la empresa y con empresas del **mismo sector**; el tamaño no es rentabilidad.",
+  mx: "En los reportes de las emisoras mexicanas verás márgenes por trimestre y, muchas veces, por segmento o país. En sectores como el comercio de autoservicio, los márgenes netos típicos son bajos; en bebidas con marca, más altos. Compara siempre dentro del mismo sector. {{v:2026|bmv}}",
+  ej: { p: "Moda Rápida Norte (ficticia): ventas 12,000; costo 6,600; gastos de operación 4,300; depreciación 400; intereses 200; impuestos 150.",
+    pasos: ["Utilidad bruta: 5,400 → margen bruto 45 %.", "Utilidad de operación: 5,400 − 4,300 − 400 = 700 → margen operativo 5.8 %.", "EBITDA: 1,100 → margen EBITDA 9.2 %.", "Utilidad neta: 700 − 200 − 150 = 350 → margen neto 2.9 %."],
+    r: "Buen margen bruto (45 %), pero sus gastos de tiendas se comen casi todo: margen neto de solo 2.9 %." },
+  real: { t: "Las bases de datos del profesor Aswath Damodaran (NYU Stern) publican cada año los márgenes promedio por industria en Estados Unidos y en mercados emergentes, y muestran diferencias enormes entre sectores, por ejemplo entre el comercio minorista de alimentos y el software.", f: "Aswath Damodaran, «Margins by Sector»", u: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html", v: "2025" },
+  err: ["Confundir tamaño de ventas con rentabilidad.", "Comparar márgenes de sectores distintos.", "Mirar un solo año.", "Olvidar que el margen EBITDA ignora la inversión en activos."],
+  act: { p: "Con la calculadora C8, calcula los márgenes de Cementos Altiplano (ficticia): ventas 40,000; utilidad bruta 12,000; utilidad de operación 3,500; EBITDA 6,000; utilidad neta 1,400. ¿Qué te dicen comparados con Aguas Manantial?", s: "Bruto 30 %, operativo 8.75 %, EBITDA 15 %, neto 3.5 %. Márgenes menores que los de Aguas (50 %, 15 %, 20 %, 8.9 %): negocio más pesado en costos y más cíclico." },
+  q: [
+    ["Margen neto = …", ["Utilidad neta ÷ ventas", "Ventas ÷ activos", "Utilidad bruta ÷ costo", "Precio ÷ utilidad"], 0, "Lo que queda para el accionista de cada peso vendido."],
+    ["Una empresa que vende más siempre es más rentable.", ["Verdadero", "Falso"], 1, "Importa cuánto se queda de cada peso."],
+    ["¿Con quién conviene comparar los márgenes de un supermercado?", ["Con una empresa de software", "Con otros supermercados", "Con una aerolínea", "Con un banco"], 1, "Mismo sector."],
+    ["Un margen bruto alto suele indicar…", ["Mucha deuda", "Poder de precio o producto diferenciado", "Bajo volumen", "Pérdidas"], 1, "Puede cobrar más de lo que le cuesta producir."],
+    { t: "num", p: "Ventas de 8,000 y utilidad de operación de 1,200. ¿Margen operativo en %?", r: 15, u: "%", tol: 0.001, e: "1,200 ÷ 8,000 = 15 %." }
+  ],
+  res: ["Los márgenes miden cuánto se queda de cada peso vendido.", "Bruto, operativo, EBITDA y neto miden niveles distintos.", "Compara con la historia y con el mismo sector.", "Los costos fijos generan apalancamiento operativo.", "Pregunta siempre por qué una empresa tiene buenos márgenes."],
+  g: ["margen-bruto", "margen-operativo", "margen-neto", "ebitda", "sector"], h: ["C8"] },
+
+{ n: "7.7", t: "Rentabilidad: ROE, ROA y ROIC", min: 40,
+  sit: "Diego compara dos empresas ficticias con la misma utilidad neta de $2,400 millones. Una necesitó $14,000 millones de capital para lograrla y la otra $45,000 millones. ¿Cuál usa mejor el dinero de sus accionistas?",
+  obj: ["Calcular el ROE, el ROA y el ROIC.", "Interpretar la rentabilidad y su relación con la deuda.", "Usar la descomposición DuPont para entender de dónde viene el ROE."],
+  exp: `## Ganar mucho o ganar bien
+
+La utilidad dice **cuánto** gana una empresa; la **rentabilidad** dice **qué tan bien** usa el dinero que tiene invertido para ganarla. Una empresa que gana $2,400 millones con $14,000 millones de capital es mucho más eficiente que otra que gana lo mismo con $45,000 millones.
+
+## Las tres razones principales
+
+| Razón | Fórmula | Qué mide |
+|---|---|---|
+| **ROE** (rentabilidad sobre el capital) | Utilidad neta ÷ capital contable | Cuánto gana por cada peso de los accionistas |
+| **ROA** (rentabilidad sobre activos) | Utilidad neta ÷ activos totales | Cuánto gana por cada peso de activos, sin importar cómo se financiaron |
+| **ROIC** (rentabilidad sobre el capital invertido) | Utilidad de operación después de impuestos ÷ (deuda + capital, menos efectivo excedente) | Cuánto gana el negocio por cada peso invertido en él, sea de deuda o de capital |
+
+## Tortas del Bajío (ficticia)
+
+- ROE = 2,400 ÷ 14,000 ≈ **17.1 %**
+- ROA = 2,400 ÷ 22,000 ≈ **10.9 %**
+- ROIC (aproximado): utilidad de operación 3,300 × (1 − 0.24 de tasa efectiva aproximada) ≈ 2,508; capital invertido ≈ deuda 2,500 + capital 14,000 − efectivo 1,800 = 14,700 → ROIC ≈ **17.1 %**.
+
+## Qué es una rentabilidad «buena»
+
+Depende del sector y de las tasas de interés, pero una idea clave es comparar el **ROIC** con el **costo del capital**: lo que les cuesta a la empresa la deuda y lo que esperan ganar sus accionistas. Si una empresa gana un ROIC de 17 % y su capital le cuesta, digamos, 11 %, **crea valor** con cada peso que reinvierte. Si su ROIC es 6 % y su capital le cuesta 11 %, **destruye valor** aunque tenga utilidades: le convendría más devolver el dinero a los accionistas que reinvertirlo.
+
+Las empresas con **ROIC alto y sostenido durante muchos años** suelen tener **ventajas competitivas** (lección 8.5): algo que impide que los competidores les quiten esa rentabilidad.
+
+## El ROE y la deuda: la descomposición DuPont
+
+El ROE puede subir por razones muy distintas. La **descomposición DuPont** lo separa en tres partes:
+
+ROE = margen neto × rotación de activos × apalancamiento
+
+- **Margen neto** = utilidad neta ÷ ventas (¿qué tanto gana por peso vendido?).
+- **Rotación de activos** = ventas ÷ activos (¿cuánto vende por cada peso de activos?).
+- **Apalancamiento** = activos ÷ capital (¿cuánto de los activos se financió con deuda?).
+
+Para Tortas del Bajío: 8.0 % × (30,000 ÷ 22,000 = 1.36) × (22,000 ÷ 14,000 = 1.57) ≈ 17.1 %. ✔
+
+¿Por qué importa? Porque un ROE alto **logrado con mucha deuda** es más frágil que uno logrado con buenos márgenes o alta rotación. Un banco, por ejemplo, tiene un apalancamiento natural muy alto; una empresa industrial con apalancamiento de 6 veces puede tener un ROE espectacular en años buenos y quebrar en años malos.
+
+## Trampas del ROE
+
+- **Capital contable muy pequeño o negativo**: si una empresa recompró muchas acciones o acumuló pérdidas, su capital puede ser pequeño y el ROE verse enorme sin significar nada. Con capital negativo, el ROE no tiene sentido.
+- **Utilidades extraordinarias**: inflan el ROE de un año.
+- **Deuda creciente**: puede subir el ROE mientras aumenta el riesgo.
+
+Por eso muchos analistas prefieren el **ROIC**, que mide el desempeño del negocio sin importar cómo se financia.
+
+## Cómo usar estas razones
+
+1. Calcula ROE, ROA y ROIC de **varios años**.
+2. Compáralos con **empresas del mismo sector**.
+3. Revisa con DuPont **de dónde viene** el ROE.
+4. Pregúntate si la rentabilidad es **sostenible**: ¿qué la protege de la competencia?
+
+Volviendo a Diego: con la misma utilidad, la empresa que necesitó $14,000 millones tiene un ROE de 17 % y la que necesitó $45,000 millones, de 5.3 %. La primera usa mucho mejor el dinero de sus accionistas.`,
+  clave: "**ROE** = utilidad neta ÷ capital; **ROA** = utilidad neta ÷ activos; **ROIC** = utilidad de operación después de impuestos ÷ capital invertido. Una empresa **crea valor** si su ROIC supera su costo de capital. **DuPont**: ROE = margen neto × rotación de activos × apalancamiento: un ROE alto por mucha deuda es frágil.",
+  mx: "Puedes calcular ROE, ROA y ROIC de las emisoras mexicanas con sus estados financieros publicados en la BMV y BIVA. En el sector financiero (bancos), el ROE y el ROA se interpretan distinto, porque su apalancamiento es naturalmente alto y está regulado. {{v:2026|bmv}}",
+  ej: { p: "Dos empresas ficticias tienen ROE de 20 %. A: margen neto 10 %, rotación 1.0, apalancamiento 2.0. B: margen neto 2.5 %, rotación 1.0, apalancamiento 8.0.",
+    pasos: ["A: 10 % × 1.0 × 2.0 = 20 %.", "B: 2.5 % × 1.0 × 8.0 = 20 %.", "A logra su ROE con buenos márgenes y poca deuda.", "B lo logra con márgenes bajos y mucha deuda: una pequeña caída de ventas puede borrar su utilidad."],
+    r: "Mismo ROE, riesgos muy distintos: A es mucho más sólida que B." },
+  real: { t: "La descomposición del ROE en margen, rotación y apalancamiento se conoce como análisis DuPont porque fue desarrollada por la empresa estadounidense DuPont a principios del siglo XX para evaluar sus divisiones.", f: "Literatura de análisis financiero (por ejemplo, CFA Institute, materiales de análisis de estados financieros)", u: "https://www.cfainstitute.org", v: "2025" },
+  err: ["Comparar el ROE de un banco con el de una empresa industrial.", "Aplaudir un ROE alto sin revisar la deuda.", "Interpretar el ROE de una empresa con capital negativo.", "Mirar la rentabilidad de un solo año."],
+  act: { p: "Calcula el ROE, el ROA y la descomposición DuPont de Farmacias Salud Total (ficticia): ventas 22,000; utilidad neta 1,030; activos 15,000; capital 7,000.", s: "ROE = 1,030 ÷ 7,000 ≈ 14.7 %. ROA = 1,030 ÷ 15,000 ≈ 6.9 %. DuPont: margen 4.68 % × rotación 1.47 × apalancamiento 2.14 ≈ 14.7 %. Margen bajo, rotación alta (como comercio) y apalancamiento moderado." },
+  q: [
+    ["ROE = …", ["Utilidad neta ÷ capital contable", "Ventas ÷ activos", "Deuda ÷ capital", "Precio ÷ utilidad"], 0, "Rentabilidad para el accionista."],
+    ["Una empresa crea valor cuando…", ["Su ROIC supera su costo de capital", "Vende mucho", "Tiene mucha deuda", "Paga muchos dividendos"], 0, "Cada peso reinvertido rinde más de lo que cuesta."],
+    ["En la descomposición DuPont, ¿qué factor refleja la deuda?", ["Margen neto", "Rotación de activos", "Apalancamiento (activos ÷ capital)", "Ninguno"], 2, "Más deuda, más apalancamiento."],
+    ["Un ROE alto siempre indica una empresa sólida.", ["Verdadero", "Falso"], 1, "Puede venir de mucha deuda o de un capital muy pequeño."],
+    { t: "num", p: "Utilidad neta 900 y capital contable 6,000. ¿ROE en %?", r: 15, u: "%", tol: 0.001, e: "900 ÷ 6,000 = 15 %." }
+  ],
+  res: ["La rentabilidad mide qué tan bien se usa el dinero invertido.", "ROE, ROA y ROIC miden cosas distintas.", "Crear valor: ROIC mayor que el costo de capital.", "DuPont separa margen, rotación y apalancamiento.", "Un ROE alto con mucha deuda es frágil."],
+  g: ["roe", "roa", "roic", "apalancamiento", "capital-contable"], h: ["C8"] },
+
+{ n: "7.8", t: "Deuda y liquidez", min: 45,
+  sit: "Volta Energía (ficticia) crece rápido y su presentación a inversionistas es muy optimista. Pero Diego nota que sus intereses son mayores que su utilidad de operación. ¿Qué tan peligroso es y cómo se mide?",
+  obj: ["Calcular deuda neta/EBITDA, cobertura de intereses y razón circulante.", "Revisar vencimientos y moneda de la deuda.", "Identificar cuándo la deuda de una empresa se vuelve peligrosa."],
+  exp: `## La deuda no es mala, el exceso sí
+
+Casi todas las empresas usan deuda: es una forma de financiar el crecimiento que, bien usada, aumenta la rentabilidad de los accionistas. El problema aparece cuando la deuda es **demasiado grande para lo que la empresa genera**, cuando **vence pronto** y no hay efectivo, o cuando está en **otra moneda** y el tipo de cambio se mueve en contra. Muchas quiebras empiezan así, aunque el negocio en sí no sea malo.
+
+## Las razones principales
+
+| Razón | Fórmula | Qué indica | Referencia orientativa |
+|---|---|---|---|
+| **Deuda neta / EBITDA** | (Deuda − efectivo) ÷ EBITDA | Cuántos años de EBITDA se necesitarían para pagar la deuda neta | Menos de 2 suele ser cómodo; más de 3–4 merece cuidado (depende del sector) |
+| **Cobertura de intereses** | Utilidad de operación ÷ gasto por intereses | Cuántas veces alcanza lo que gana para pagar intereses | Más de 5 suele ser cómodo; menos de 2–3, riesgoso |
+| **Razón circulante** | Activo circulante ÷ pasivo circulante | Capacidad de pagar deudas de corto plazo | Alrededor de 1 o más, según el sector |
+| **Prueba del ácido** | (Activo circulante − inventarios) ÷ pasivo circulante | Igual, sin contar inventarios difíciles de vender | |
+| **Deuda / capital** | Deuda ÷ capital contable | Cuánto se financia con deuda frente a capital propio | Depende mucho del sector |
+
+Las referencias son **orientativas**: una empresa de servicios públicos con ingresos muy estables puede manejar más deuda que una empresa cíclica.
+
+## Tres empresas ficticias
+
+| | Tortas del Bajío | Telecom Conecta | Volta Energía |
+|---|---|---|---|
+| Deuda | 2,500 | 50,000 | 9,500 |
+| Efectivo | 1,800 | 8,000 | 900 |
+| EBITDA | 4,200 | 18,000 | 600 |
+| Utilidad de operación | 3,300 | 9,000 | 250 |
+| Intereses | 150 | 3,000 | 420 |
+| **Deuda neta / EBITDA** | **0.17** | **2.33** | **14.3** |
+| **Cobertura de intereses** | **22.0** | **3.0** | **0.6** |
+
+(Telecom: utilidad de operación = 60,000 − 30,000 − 12,000 − 9,000 de depreciación = 9,000; EBITDA = 9,000 + 9,000 = 18,000.)
+
+- **Tortas** casi no tiene deuda neta: muy sólida.
+- **Telecom** tiene mucha deuda y una cobertura de solo 3 veces: es manejable mientras su EBITDA siga estable, pero no tiene mucho margen si suben las tasas o bajan sus ingresos.
+- **Volta** necesitaría **más de 14 años** de EBITDA para pagar su deuda y **no le alcanza** para pagar los intereses (cobertura menor a 1): **muy peligrosa**. Si no consigue refinanciar, podría entrar en problemas graves (como en una de las noticias del simulador S10).
+
+## Revisa los vencimientos
+
+No basta con saber cuánto debe una empresa; hay que saber **cuándo** vence. En las notas de los estados financieros hay una tabla de vencimientos. Una empresa con poca deuda pero con un gran vencimiento el próximo año y poco efectivo puede tener problemas si los mercados de crédito están cerrados en ese momento (como pasó en 2008 y por momentos en 2020).
+
+## Revisa la moneda
+
+Si una empresa mexicana tiene ingresos en pesos y deuda en **dólares**, una devaluación del peso aumenta su deuda en pesos de golpe. Muchas crisis de empresas mexicanas (por ejemplo, en 1994–1995) tuvieron que ver con deudas en dólares. Revisa en las notas en qué moneda está la deuda y si la empresa tiene **coberturas cambiarias**.
+
+## Revisa la tasa
+
+¿La deuda es a **tasa fija** o **variable**? Con tasa variable, si suben las tasas de interés, los intereses de la empresa suben y su cobertura empeora.
+
+## Señales de alerta de deuda
+
+1. Deuda neta / EBITDA creciendo año tras año.
+2. Cobertura de intereses bajando hacia 2 o menos.
+3. Vencimientos grandes en los próximos 12–24 meses sin efectivo suficiente.
+4. Deuda en dólares con ingresos en pesos, sin cobertura.
+5. Rebajas de calificación crediticia.
+6. La empresa emite acciones o vende activos con urgencia para pagar deuda.
+
+## Para Diego
+
+Antes de comprar una acción, Diego revisa siempre dos números: **deuda neta / EBITDA** y **cobertura de intereses**. Si están en zona de peligro, necesita una razón muy buena para invertir, y aun así lo haría con una parte muy pequeña de su dinero. La deuda excesiva es una de las formas más comunes de que una acción vaya a cero.`,
+  clave: "**Deuda neta / EBITDA** = (deuda − efectivo) ÷ EBITDA: menos de 2 suele ser cómodo, más de 3–4 merece cuidado. **Cobertura de intereses** = utilidad de operación ÷ intereses: menos de 2–3 es riesgoso. Revisa también **razón circulante**, **vencimientos**, **moneda** (deuda en dólares) y **tasa** (fija o variable). Las referencias dependen del sector.",
+  mx: "Las notas de los estados financieros de las emisoras mexicanas detallan la **deuda por moneda, tasa y vencimiento**. Las calificaciones crediticias de sus emisiones de deuda se publican en la BMV, BIVA y en los sitios de las calificadoras. {{v:2026|bmv}}",
+  ej: { p: "Minera Sierra Plata (ficticia): deuda 5,000; efectivo 4,000; ventas 16,000; costo 9,000; gastos de operación 1,500; depreciación 1,800; intereses 300; activo circulante 7,000; pasivo circulante 3,000.",
+    pasos: ["Utilidad de operación: 16,000 − 9,000 − 1,500 − 1,800 = 3,700; EBITDA = 5,500.", "Deuda neta / EBITDA: (5,000 − 4,000) ÷ 5,500 ≈ 0.18.", "Cobertura de intereses: 3,700 ÷ 300 ≈ 12.3 veces.", "Razón circulante: 7,000 ÷ 3,000 ≈ 2.33."],
+    r: "Deuda muy manejable hoy; aun así, como minera, su EBITDA puede caer mucho si bajan los precios de los metales." },
+  real: { t: "Durante la crisis de 1994–1995, la fuerte devaluación del peso mexicano multiplicó en pesos las deudas en dólares de muchas empresas y bancos mexicanos, lo que provocó reestructuras y quiebras.", f: "Banco de México, informes anuales de 1995; literatura sobre la crisis del «efecto tequila»", u: "https://www.banxico.org.mx", v: "1995" },
+  err: ["Mirar el monto de la deuda sin compararlo con lo que genera la empresa.", "Ignorar los vencimientos de corto plazo.", "Olvidar la moneda de la deuda.", "Usar las mismas referencias para todos los sectores."],
+  act: { p: "Con la calculadora C8, calcula las razones de deuda de Aerolíneas Colibrí (ficticia): deuda 18,000; efectivo 2,500; EBITDA 1,900; utilidad de operación 400; intereses 900; activo circulante 5,000; pasivo circulante 8,000. ¿Cómo la calificarías?", s: "Deuda neta / EBITDA = 15,500 ÷ 1,900 ≈ 8.2 (muy alta). Cobertura = 400 ÷ 900 ≈ 0.44 (no alcanza para pagar intereses). Razón circulante = 0.63 (menos de 1). Empresa muy apalancada y frágil ante una caída de ventas o un aumento del combustible." },
+  q: [
+    ["Deuda neta / EBITDA mide…", ["Cuántos años de EBITDA se necesitarían para pagar la deuda neta", "El margen neto", "El dividendo", "La liquidez de la acción"], 0, "Menos es más cómodo."],
+    ["Una cobertura de intereses de 0.6 significa…", ["Que gana 6 veces sus intereses", "Que su utilidad de operación no alcanza para pagar sus intereses", "Que no tiene deuda", "Que tiene mucho efectivo"], 1, "Situación muy peligrosa."],
+    ["¿Por qué importa la moneda de la deuda?", ["No importa", "Porque una devaluación encarece la deuda en dólares de una empresa con ingresos en pesos", "Porque cambia el IVA", "Porque cambia el número de acciones"], 1, "Riesgo cambiario."],
+    ["Las referencias de deuda son iguales para todos los sectores.", ["Verdadero", "Falso"], 1, "Depende de la estabilidad de los ingresos."],
+    { t: "num", p: "Deuda 6,000, efectivo 1,000 y EBITDA 2,500. ¿Deuda neta / EBITDA?", r: 2, u: "veces", tol: 0.001, e: "(6,000 − 1,000) ÷ 2,500 = 2." }
+  ],
+  res: ["La deuda es útil, el exceso es peligroso.", "Deuda neta / EBITDA y cobertura de intereses son las razones clave.", "Revisa vencimientos, moneda y tipo de tasa.", "Las referencias dependen del sector.", "La deuda excesiva es una causa frecuente de que una acción vaya a cero."],
+  g: ["deuda-neta", "deuda-neta-ebitda", "cobertura-intereses", "razon-circulante", "riesgo-cambiario", "ebitda"], h: ["C8"] },
+
+{ n: "7.9", t: "Señales de alerta contables", min: 35,
+  sit: "Moda Rápida Norte (ficticia) reporta ventas récord, pero Diego nota que sus cuentas por cobrar crecieron mucho más que las ventas, cambió de auditor y su director de finanzas renunció. ¿Debería preocuparse?",
+  obj: ["Reconocer señales de alerta en los estados financieros y en el gobierno corporativo.", "Comparar el crecimiento de utilidades, flujo, cuentas por cobrar e inventarios.", "Saber qué hacer cuando aparecen varias señales a la vez."],
+  exp: `## La contabilidad tiene margen de interpretación
+
+Las normas contables permiten cierto **juicio**: cuándo reconocer una venta, cuánto durará un equipo, cuánto de las cuentas por cobrar no se cobrará. La mayoría de las empresas usan ese juicio de buena fe, pero algunas lo usan para **mostrar resultados mejores** de los reales y, en casos extremos, cometen **fraude**. Ningún análisis detecta todo, pero hay señales que conviene revisar siempre.
+
+## Señales en los números
+
+| Señal | Por qué preocupa |
+|---|---|
+| **Utilidades que crecen pero el flujo de operación no** | Las utilidades no se convierten en efectivo (lección 7.5) |
+| **Cuentas por cobrar que crecen mucho más rápido que las ventas** | Ventas que no se cobran, crédito demasiado flexible o ventas ficticias |
+| **Inventarios que crecen mucho más rápido que las ventas** | Mercancía que no se vende y podría tener que rebajarse |
+| **Márgenes muy superiores a la competencia sin explicación clara** | Pueden reflejar una gran ventaja… o contabilidad agresiva |
+| **Cambios frecuentes en políticas contables** | Pueden mover utilidades de un año a otro |
+| **Muchas partidas «extraordinarias» que se repiten** | Gastos recurrentes presentados como excepcionales |
+| **Cifras «ajustadas» muy distintas de las oficiales** | El maquillaje suele estar en lo que se excluye |
+| **Deuda que crece mientras se pagan grandes dividendos** | Dividendos pagados con deuda |
+| **Crédito mercantil enorme por adquisiciones** | Riesgo de deterioro si las compras salen mal |
+| **Operaciones fuera de balance** | Obligaciones que no se ven en el balance |
+
+## Señales en el gobierno corporativo
+
+- **Cambio de auditor** sin explicación clara, o una opinión del auditor con **salvedades**.
+- **Renuncia** repentina del director de finanzas o del director general.
+- **Retrasos** en la entrega de reportes a la bolsa (incluso pueden llevar a la suspensión de la acción).
+- **Operaciones con partes relacionadas** importantes: la empresa compra, vende o presta a empresas del accionista de control.
+- **Consejo poco independiente** o el mismo grupo controlando todo.
+- **Directivos que venden muchas acciones** mientras hablan con optimismo.
+- **Promoción excesiva** de la acción por la propia empresa o por personas relacionadas.
+
+## Señales en el negocio
+
+- Crecimiento **mucho más rápido** que el de toda la industria sin una razón convincente.
+- Dependencia de **un solo cliente** o un solo contrato.
+- Explicaciones **confusas** del modelo de negocio.
+- Investigaciones de reguladores o demandas importantes.
+
+## Un indicador sencillo: compara crecimientos
+
+| Año | Ventas | Cuentas por cobrar | Utilidad neta | Flujo de operación |
+|---|---|---|---|---|
+| 1 | 10,000 | 1,000 | 500 | 550 |
+| 2 | 11,000 (+10 %) | 1,600 (+60 %) | 650 (+30 %) | 300 (−45 %) |
+
+En el año 2, las ventas crecen 10 %, pero las cuentas por cobrar crecen 60 %, la utilidad 30 % y el flujo de operación **cae** 45 %. Algo no cuadra: la empresa «gana» más pero cobra menos. No prueba un fraude, pero exige investigar.
+
+## Qué hacer con las señales
+
+1. **Una sola señal** no prueba nada: puede tener una explicación legítima (por ejemplo, un nuevo cliente grande que paga a 90 días). Busca la explicación en las notas y en los comentarios de la dirección.
+2. **Varias señales a la vez** (como en el caso de Diego: cuentas por cobrar disparadas, cambio de auditor y renuncia del director de finanzas) son motivo para **mucha cautela**. Muchos inversionistas profesionales simplemente se alejan: hay miles de empresas para elegir.
+3. **Diversifica**: incluso los profesionales fallan al detectar fraudes; la diversificación limita el daño cuando aparece uno.
+
+## Casos reales
+
+Los grandes fraudes contables, como **Enron** (2001) y **Wirecard** (2020), mostraron varias de estas señales antes de colapsar: utilidades que no se convertían en efectivo, estructuras complejas, partes relacionadas, auditorías cuestionadas y directivos muy promocionales. Los estudiarás en el módulo 15.`,
+  clave: "Señales de alerta: **utilidades sin flujo de efectivo**, **cuentas por cobrar o inventarios** que crecen mucho más que las ventas, márgenes inexplicablemente altos, partidas «extraordinarias» repetidas, cifras ajustadas muy distintas, **cambio de auditor**, renuncias, **partes relacionadas** y retrasos en los reportes. Una señal se investiga; varias juntas piden cautela.",
+  mx: "En México, las emisoras publican el **informe del auditor**, las **operaciones con partes relacionadas** (revisadas por el comité de prácticas societarias) y sus **eventos relevantes** (como renuncias o cambios de auditor) en la BMV y BIVA. La CNBV puede sancionar a emisoras que no entreguen información a tiempo. {{v:2026|cnbv}}",
+  ej: { p: "Moda Rápida Norte (ficticia): ventas pasan de 12,000 a 13,200 (+10 %); cuentas por cobrar de 1,500 a 2,700; inventarios de 2,000 a 3,000; utilidad neta de 350 a 480; flujo de operación de 900 a 200. Además cambió de auditor.",
+    pasos: ["Cuentas por cobrar: +80 % contra ventas +10 %.", "Inventarios: +50 % contra ventas +10 %.", "Utilidad: +37 % mientras el flujo de operación cae 78 %.", "Cambio de auditor sin explicación.", "Varias señales a la vez."],
+    r: "Las utilidades crecen pero el efectivo se desploma y suben cobranza e inventarios: hay que investigar a fondo o mantenerse al margen." },
+  real: { t: "Wirecard, empresa alemana de pagos que llegó a formar parte del índice DAX, se declaró en insolvencia en junio de 2020 después de reconocer que unos 1,900 millones de euros que supuestamente tenía en cuentas fiduciarias probablemente no existían; durante años hubo reportajes periodísticos y señales de alerta sobre su contabilidad.", f: "Financial Times, investigaciones sobre Wirecard (2019–2020); comunicado de Wirecard AG (junio de 2020)", u: "https://www.ft.com", v: "2020" },
+  err: ["Ignorar el flujo de efectivo cuando la utilidad se ve bien.", "Descartar una señal sin buscar su explicación, o exagerar una sola señal.", "Confiar en las cifras ajustadas sin compararlas con las oficiales.", "Concentrar mucho dinero en una empresa con varias señales de alerta."],
+  act: { p: "Con los datos de la tabla de la explicación (años 1 y 2), calcula el crecimiento de cada concepto y escribe tres preguntas que harías a la empresa.", s: "Ventas +10 %; cuentas por cobrar +60 %; utilidad +30 %; flujo de operación −45 %. Preguntas: ¿por qué crecen tanto las cuentas por cobrar?, ¿cambiaron los plazos de crédito a clientes?, ¿por qué la utilidad crece y el flujo cae?, ¿hay ventas a partes relacionadas?" },
+  q: [
+    ["¿Qué señal sugiere que las utilidades no se convierten en efectivo?", ["Flujo de operación consistentemente menor que la utilidad", "Dividendos estables", "Ventas que crecen igual que la cobranza", "Poca deuda"], 0, "Revisa el flujo de efectivo."],
+    ["Las cuentas por cobrar que crecen mucho más que las ventas pueden indicar…", ["Mejor cobranza", "Ventas que no se cobran o crédito demasiado flexible", "Menos deuda", "Más dividendos"], 1, "Hay que investigar."],
+    ["El cambio repentino de auditor sin explicación es una señal de alerta.", ["Verdadero", "Falso"], 0, "Sobre todo junto con otras señales."],
+    ["¿Qué hacer si aparecen varias señales de alerta a la vez?", ["Comprar más", "Investigar a fondo o mantenerse al margen", "Ignorarlas", "Usar apalancamiento"], 1, "Hay miles de empresas para elegir."],
+    ["¿Qué protege mejor contra el daño de un fraude no detectado?", ["La diversificación", "Una sola acción grande", "El apalancamiento", "Las cifras ajustadas"], 0, "Limita el daño."]
+  ],
+  res: ["La contabilidad permite juicio; algunas empresas lo usan para maquillar.", "Compara crecimiento de ventas, cobranza, inventarios, utilidad y flujo.", "Revisa auditor, renuncias, partes relacionadas y retrasos.", "Una señal se investiga; varias juntas piden cautela.", "La diversificación limita el daño de un fraude."],
+  g: ["flujo-efectivo", "estado-resultados", "gobierno-corporativo", "informe-anual", "fraude"], h: [] }
+], [
+  ["¿Qué busca el análisis fundamental?", ["Estimar el valor de una empresa y compararlo con su precio", "Predecir el precio de mañana", "Dibujar tendencias", "Calcular comisiones"], 0, "Valor contra precio."],
+  ["¿Cuál es el primer paso de un análisis fundamental?", ["Calcular el PER", "Entender el negocio", "Ver la gráfica", "Preguntar a un amigo"], 1, "Si no lo entiendes, detente."],
+  ["¿Dónde publican sus reportes las emisoras de la BMV?", ["Emisnet y su sección de inversionistas", "Redes sociales", "El SAT", "El IMSS"], 0, "Fuentes oficiales."],
+  ["¿Qué sección del informe anual describe lo que podría salir mal?", ["Factores de riesgo", "Portada", "Glosario", "Índice"], 0, "Léela siempre."],
+  ["Utilidad bruta = …", ["Ventas − costo de ventas", "Ventas − impuestos", "Utilidad neta + intereses", "Activos − pasivos"], 0, "Primer nivel."],
+  ["EBITDA = …", ["Utilidad de operación + depreciación y amortización", "Utilidad neta", "Ventas", "Flujo libre"], 0, "Aproximación operativa."],
+  { t: "gen", g: "per" },
+  ["La ecuación contable es…", ["Activos = Pasivos + Capital contable", "Ventas = Costos + Utilidad", "Pasivos = Activos + Capital", "Capital = Ventas"], 0, "Siempre cuadra."],
+  ["El balance general es…", ["Una foto en una fecha", "Lo ocurrido en un año", "Solo el efectivo", "El precio de la acción"], 0, "Activos, pasivos y capital."],
+  { t: "num", p: "Activo circulante 6,000 y pasivo circulante 4,000. ¿Razón circulante?", r: 1.5, u: "veces", tol: 0.001, e: "6,000 ÷ 4,000 = 1.5." },
+  ["Flujo libre de efectivo = …", ["Flujo de operación − capex", "Ventas − costos", "Utilidad + dividendos", "Efectivo − deuda"], 0, "Lo que queda tras invertir."],
+  ["Si las cuentas por cobrar suben mucho, el flujo de operación…", ["Baja", "Sube", "No cambia", "Se duplica"], 0, "Vendiste sin cobrar."],
+  { t: "num", p: "Flujo de operación 3,000 y capex 1,200. ¿Flujo libre?", r: 1800, u: "millones", tol: 0.001, e: "3,000 − 1,200 = 1,800." },
+  { t: "num", p: "Ventas 20,000 y utilidad neta 1,600. ¿Margen neto en %?", r: 8, u: "%", tol: 0.001, e: "1,600 ÷ 20,000 = 8 %." },
+  ["¿Con quién conviene comparar los márgenes de una empresa?", ["Con empresas del mismo sector y con su historia", "Con cualquier empresa", "Con el IPC", "Con la inflación"], 0, "Mismo sector."],
+  { t: "num", p: "Utilidad neta 1,200 y capital contable 8,000. ¿ROE en %?", r: 15, u: "%", tol: 0.001, e: "1,200 ÷ 8,000 = 15 %." },
+  ["Una empresa crea valor cuando…", ["Su ROIC supera su costo de capital", "Tiene mucha deuda", "Vende mucho", "Paga muchos dividendos"], 0, "Cada peso reinvertido rinde más de lo que cuesta."],
+  ["En DuPont, ROE = …", ["Margen neto × rotación de activos × apalancamiento", "Ventas ÷ capital", "Precio ÷ UPA", "Deuda ÷ EBITDA"], 0, "Tres factores."],
+  ["Un ROE alto logrado con mucha deuda es…", ["Más sólido", "Más frágil", "Igual de sólido", "Imposible"], 1, "Depende del apalancamiento."],
+  { t: "num", p: "Deuda 8,000, efectivo 2,000 y EBITDA 3,000. ¿Deuda neta / EBITDA?", r: 2, u: "veces", tol: 0.001, e: "(8,000 − 2,000) ÷ 3,000 = 2." },
+  { t: "num", p: "Utilidad de operación 2,400 e intereses 600. ¿Cobertura de intereses?", r: 4, u: "veces", tol: 0.001, e: "2,400 ÷ 600 = 4." },
+  ["¿Por qué es riesgosa la deuda en dólares para una empresa con ingresos en pesos?", ["Porque una devaluación la encarece en pesos", "Porque paga menos intereses", "Porque no vence", "No es riesgosa"], 0, "Riesgo cambiario."],
+  ["Utilidades que crecen con flujo de operación que cae es…", ["Una señal de alerta", "Una buena señal", "Normal siempre", "Irrelevante"], 0, "Hay que investigar."],
+  ["El cambio de auditor sin explicación, junto con la renuncia del director de finanzas, sugiere…", ["Mucha cautela", "Comprar más", "Nada", "Apalancarse"], 0, "Varias señales juntas."],
+  ["El valor en libros por acción siempre es igual al precio.", ["Verdadero", "Falso"], 1, "El balance no capta todo el valor."]
+]);
