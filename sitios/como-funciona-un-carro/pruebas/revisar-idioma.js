@@ -2,7 +2,7 @@
 const fs = require("fs"), path = require("path"), { RAIZ } = require("./cargar");
 const PROHIBIDAS = ["the", "and", "with", "without", "from", "your", "you", "click", "here", "next", "previous", "back", "search", "loading", "settings", "home", "page", "lesson", "lessons", "module", "score", "submit", "cancel", "reset", "progress", "answer", "question", "level", "start", "finish", "done", "true", "false", "warning", "free", "learn", "engine", "brake", "brakes", "tire", "tires", "wheel", "oil", "car", "cars", "gear", "light", "battery", "fuel", "water", "speed"];
 // Términos técnicos o nombres propios permitidos en contexto.
-const PERMITIDOS = [/check engine/gi, /start-stop/gi, /run-flat/gi, /push-start/gi, /pro-touring/gi, /limp mode/gi, /freeze frame/gi, /lift kits?/gi, /off-road/gi, /power ?split/gi, /common rail/gi, /Android Auto/g, /CarPlay/g, /AdBlue/g, /Hot Rod/gi, /Muscle cars?/gi, /Ford Model T/g, /Car of the Century/g];
+const PERMITIDOS = [/«BRAKE»/g, /«OFF»/g, /«ON»/g, /check engine/gi, /start-stop/gi, /run-flat/gi, /push-start/gi, /pro-touring/gi, /limp mode/gi, /freeze frame/gi, /lift kits?/gi, /off-road/gi, /power ?split/gi, /common rail/gi, /Android Auto/g, /CarPlay/g, /AdBlue/g, /Hot Rod/gi, /Muscle cars?/gi, /Ford Model T/g, /Car of the Century/g];
 let errores = 0;
 function revisarTexto(texto, donde) {
   let t = texto; PERMITIDOS.forEach(r => { t = t.replace(r, " "); });
