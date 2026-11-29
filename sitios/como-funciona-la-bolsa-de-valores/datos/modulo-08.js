@@ -684,7 +684,9 @@ Una vez que compras con margen, revisa tus supuestos cada trimestre o cada año,
 
 Diego arma una lista con cinco empresas que le gustan, su valor estimado, su margen elegido y su precio máximo. Cuando alguna llega a ese precio, revisa su ficha antes de comprar. Así decide con calma y no por el titular del día.
 
-La paciencia también es parte del margen de seguridad.`,
+La paciencia también es parte del margen de seguridad.
+
+Esperar el precio correcto es parte del método.`,
   clave: "**Margen de seguridad** (Graham): comprar solo si el precio está **bastante por debajo** del valor estimado, para protegerte de errores, mala suerte y lo que no sabes. Precio máximo = valor estimado × (1 − margen). Usa márgenes mayores en empresas inciertas. No garantiza ganar y no protege de las **trampas de valor**.",
   mx: "El margen de seguridad también aplica a tus finanzas personales en México: un fondo de emergencia en instrumentos líquidos (como CETES de corto plazo), no endeudarte para invertir y suponer rendimientos prudentes en tu plan de retiro con tu Afore.",
   ej: { p: "Diego estima que Farmacias Salud Total (ficticia) vale entre $26 y $34 por acción (punto medio $30). Por ser una empresa estable, usa un margen de 20 %. Cotiza a $33.",
