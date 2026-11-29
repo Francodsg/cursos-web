@@ -59,7 +59,17 @@ Muchos inversionistas de largo plazo usan casi solo el fundamental; algunos oper
 
 ## Diego empieza
 
-Diego elige a **Tortas del Bajío** (ficticia) para practicar, porque entiende el negocio: tiendas de tortas y bebidas. En las siguientes lecciones leerá sus estados financieros con los datos de la Bolsa Escuela y calculará sus razones. Más adelante hará lo mismo con una empresa real, usando sus reportes oficiales.`,
+Diego elige a **Tortas del Bajío** (ficticia) para practicar, porque entiende el negocio: tiendas de tortas y bebidas. En las siguientes lecciones leerá sus estados financieros con los datos de la Bolsa Escuela y calculará sus razones. Más adelante hará lo mismo con una empresa real, usando sus reportes oficiales.
+
+## Círculo de competencia
+
+Warren Buffett y Charlie Munger hablan del **círculo de competencia**: el conjunto de negocios que una persona entiende de verdad. No tiene que ser grande; lo importante es conocer sus límites. Diego entiende bien una cadena de tiendas de comida porque es cliente y conoce el barrio; entiende mucho menos una empresa de biotecnología o una minera. Analizar dentro de tu círculo reduce la probabilidad de errores graves. Con el tiempo y el estudio, el círculo puede crecer, pero conviene empezar por lo que conoces.
+
+## Un registro de tu análisis
+
+Una buena práctica es guardar una ficha de cada empresa que analices, con la fecha, los números principales, tu estimación de valor y tus razones. Meses o años después podrás revisar qué acertaste y en qué te equivocaste. En la lección 8.9 armarás una ficha completa y en el módulo 14 aprenderás a llevar un diario de inversión.
+
+Recuerda: el objetivo no es encontrar la empresa perfecta, sino evitar los errores graves y comprar negocios que entiendes a precios razonables.`,
   clave: "El **análisis fundamental** estima el **valor** de una empresa estudiando su negocio y sus números (cualitativo + cuantitativo) y lo compara con su **precio**. Pasos: entender el negocio, leer estados financieros, calcular razones, buscar alertas, evaluar calidad, estimar valor con margen de seguridad y documentar la decisión.",
   mx: "Las empresas que cotizan en la **BMV** y **BIVA** publican sus reportes trimestrales y su informe anual. En la lección 7.2 verás dónde encontrarlos (Emisnet, sitios de las bolsas y relación con inversionistas de cada emisora). {{v:2026|bmv}}",
   ej: { p: "Diego describe a Tortas del Bajío (ficticia) con el paso 1 del análisis: ¿qué vende, a quién y por qué la eligen?",
@@ -131,7 +141,21 @@ Muchas empresas publican, además de las cifras oficiales, cifras «ajustadas» 
 - Descarga el informe anual y **busca** (Ctrl+F) palabras clave: «riesgo», «deuda», «partes relacionadas», «contingencias», «litigio».
 - Compara varios **años**: una sola foto no dice mucho; la tendencia sí.
 - Anota tus preguntas y busca las respuestas en las notas o en la llamada de resultados.
-- Desconfía de cualquier fuente que te pida pago o datos personales para «darte los resultados»: la información oficial es pública y gratuita.`,
+- Desconfía de cualquier fuente que te pida pago o datos personales para «darte los resultados»: la información oficial es pública y gratuita.
+
+## La llamada de resultados
+
+Muchas empresas organizan cada trimestre una **llamada de resultados** (conferencia telefónica o transmisión en línea) en la que el director general y el director de finanzas comentan las cifras y responden preguntas de analistas. Suelen publicarse grabaciones o transcripciones en la sección de inversionistas. Escucharlas o leerlas ayuda a entender qué le preocupa al mercado y cómo explica la dirección los resultados. Presta atención a las preguntas incómodas y a cómo se responden: a veces lo que no se contesta dice tanto como lo que se dice.
+
+## Información de terceros
+
+También hay información útil fuera de la empresa: reportes de calificadoras, estadísticas del sector (por ejemplo, de cámaras industriales o del INEGI), datos de reguladores y noticias de medios serios. Úsala para contrastar lo que dice la empresa, sin olvidar que los reportes de analistas de bancos y casas de bolsa pueden tener conflictos de interés.
+
+## Calendario
+
+Las emisoras suelen publicar sus resultados trimestrales unas semanas después del cierre de cada trimestre y su informe anual en los primeros meses del año siguiente. Muchas anuncian sus fechas con anticipación en su sección de inversionistas.
+
+Todo esto está a tu alcance sin pagar nada: lo que hace falta es tiempo y método.`,
   clave: "La información oficial está en **Emisnet (BMV)**, el sistema de **BIVA** y la sección de **inversionistas** de cada empresa; en EE. UU., en **EDGAR** de la SEC (10-K, 10-Q, 8-K). Lee primero: descripción del negocio, **factores de riesgo**, comentarios de la dirección, estados financieros con **notas**, **informe del auditor** y gobierno corporativo.",
   mx: "Las emisoras mexicanas presentan su información con **NIIF** y la publican en los sistemas de la **BMV** y **BIVA**. Los **eventos relevantes** deben publicarse de inmediato para todos los inversionistas. Toda esta información es **pública y gratuita**. {{v:2026|bmv}}",
   ej: { p: "Diego quiere revisar a una empresa real del IPC. Planea su lectura.",
@@ -212,7 +236,15 @@ Por eso hay que leer los tres estados juntos.
 
 ## Practica
 
-En la calculadora **C8** puedes capturar los datos de cualquier estado de resultados para calcular los márgenes; y en la ficha de cada empresa de la Bolsa Escuela tienes datos para practicar.`,
+En la calculadora **C8** puedes capturar los datos de cualquier estado de resultados para calcular los márgenes; y en la ficha de cada empresa de la Bolsa Escuela tienes datos para practicar.
+
+## Estacionalidad
+
+Muchos negocios venden más en ciertas épocas: el comercio en diciembre, el turismo en vacaciones, las bebidas en temporada de calor. Por eso, al comparar trimestres, conviene comparar cada trimestre con **el mismo trimestre del año anterior** (por ejemplo, el cuarto trimestre de este año contra el cuarto del año pasado), y no contra el trimestre inmediato anterior. También es útil sumar los últimos cuatro trimestres para tener una cifra anual actualizada.
+
+## Ventas mismas tiendas
+
+En cadenas comerciales se usa mucho el indicador de **ventas mismas tiendas**: cuánto crecieron las ventas de las tiendas que ya existían hace un año, sin contar las nuevas. Si una cadena crece 15 % en ventas totales pero sus ventas mismas tiendas caen, su crecimiento viene solo de abrir más tiendas, y sus tiendas existentes podrían estar perdiendo clientes.`,
   clave: "El **estado de resultados** muestra ventas, costos y utilidad de un periodo: ventas − costo = **utilidad bruta**; − gastos de operación y depreciación = **utilidad de operación (EBIT)**; + depreciación = **EBITDA**; − intereses = utilidad antes de impuestos; − impuestos = **utilidad neta**. UPA = utilidad neta ÷ acciones. Distingue partidas **recurrentes** de extraordinarias.",
   mx: "Las emisoras mexicanas presentan el estado de resultados (estado de resultados integral) con **NIIF** en sus reportes trimestrales y anuales en la BMV y BIVA. Muchas incluyen información por **segmento** (país o línea de negocio) en las notas. {{v:2026|bmv}}",
   ej: { p: "Farmacias Salud Total (ficticia): ventas 22,000; costo 15,400; gastos de operación 4,300; depreciación 600; intereses 250; impuestos 420; 900 millones de acciones.",
@@ -285,7 +317,21 @@ Las empresas no suelen quebrar por tener pérdidas un año, sino por **no poder 
 
 ## Arrendamientos
 
-Desde la adopción de la norma NIIF 16 (2019), las empresas registran la mayoría de sus arrendamientos (por ejemplo, las rentas de sus tiendas) como un activo y un pasivo en el balance. Para cadenas de tiendas, restaurantes o aerolíneas, esos pasivos por arrendamiento pueden ser muy grandes y conviene tenerlos en cuenta al evaluar su endeudamiento.`,
+Desde la adopción de la norma NIIF 16 (2019), las empresas registran la mayoría de sus arrendamientos (por ejemplo, las rentas de sus tiendas) como un activo y un pasivo en el balance. Para cadenas de tiendas, restaurantes o aerolíneas, esos pasivos por arrendamiento pueden ser muy grandes y conviene tenerlos en cuenta al evaluar su endeudamiento.
+
+## Inventarios y cuentas por cobrar en días
+
+Una forma útil de leer el capital de trabajo es convertirlo en días:
+
+- **Días de cuentas por cobrar** = cuentas por cobrar ÷ ventas × 365: cuántos días tarda en cobrar.
+- **Días de inventario** = inventario ÷ costo de ventas × 365: cuántos días tarda en vender su mercancía.
+- **Días de proveedores** = proveedores ÷ costo de ventas × 365: cuántos días tarda en pagar.
+
+Si los días de cobro o de inventario aumentan año tras año, la empresa está inmovilizando más dinero para vender lo mismo, lo cual reduce su flujo de efectivo.
+
+## Activos intangibles
+
+Las marcas, patentes, licencias y el crédito mercantil son activos intangibles. Algunas de las empresas más valiosas del mundo tienen gran parte de su valor en intangibles que ni siquiera aparecen en el balance (como una marca creada internamente). Por eso el valor en libros puede ser una mala guía para empresas de tecnología o de consumo con marcas fuertes, y una mejor guía para bancos o empresas con activos tangibles.`,
   clave: "El **balance general** es una foto en una fecha: **Activos = Pasivos + Capital contable**. Distingue **circulante** (menos de un año) y **no circulante**. Revisa **liquidez** (razón circulante), **deuda neta**, proporción de deuda, calidad de los activos (crédito mercantil), cuentas por cobrar e inventarios, y el **valor en libros** por acción.",
   mx: "Las emisoras mexicanas presentan el **estado de situación financiera** con NIIF; las notas detallan los **vencimientos de la deuda**, la moneda en que está (pesos o dólares) y los **arrendamientos**. Revisa en particular la deuda en dólares de empresas con ingresos en pesos. {{v:2026|bmv}}",
   ej: { p: "Aerolíneas Colibrí (ficticia): activos 32,000; activo circulante 5,000; pasivo circulante 8,000; deuda 18,000; efectivo 2,500; capital 3,000; 1,200 millones de acciones.",
@@ -361,7 +407,19 @@ Para Tortas del Bajío (ficticia): flujo de operación 4,200 − capex 1,500 = *
 
 ## Volviendo al caso de Diego
 
-La empresa que «gana» y no tiene dinero probablemente vende a crédito y no cobra, o acumula inventario, o invirtió todo su efectivo en una expansión. Su estado de resultados se ve bien, pero su flujo de operación es bajo o negativo. Por eso un análisis serio **nunca** se queda solo con la utilidad: siempre revisa el flujo de efectivo.`,
+La empresa que «gana» y no tiene dinero probablemente vende a crédito y no cobra, o acumula inventario, o invirtió todo su efectivo en una expansión. Su estado de resultados se ve bien, pero su flujo de operación es bajo o negativo. Por eso un análisis serio **nunca** se queda solo con la utilidad: siempre revisa el flujo de efectivo.
+
+## Los tres estados juntos
+
+Los tres estados financieros están conectados: la utilidad neta del estado de resultados aumenta el capital contable del balance (si no se reparte como dividendo); el flujo de efectivo explica cómo cambió el efectivo del balance de un año a otro; y la depreciación del estado de resultados reduce el valor de los activos fijos del balance. Cuando algo no cuadra entre los tres, hay que investigar.
+
+## El capex de mantenimiento y de crecimiento
+
+No todo el capex es igual. Una parte sirve para **mantener** el negocio (reemplazar hornos viejos, remodelar tiendas) y otra para **crecer** (abrir tiendas nuevas). Las empresas no siempre separan ambos, pero algunas lo explican en sus reportes. Un capex alto por crecimiento puede ser una buena inversión si las nuevas tiendas son rentables; un capex alto solo para mantenerse a flote indica un negocio que consume mucho dinero.
+
+## Flujo libre por acción
+
+Al dividir el flujo libre entre el número de acciones obtienes el **flujo libre por acción**, que muchos inversionistas comparan con el precio, igual que la UPA con el PER (lección 8.3).`,
   clave: "El **flujo de efectivo** muestra el dinero que **realmente** entró y salió, en tres secciones: **operación, inversión y financiamiento**. **Flujo libre = flujo de operación − capex**: lo que queda para deuda, dividendos y recompras. Si el flujo de operación es consistentemente menor que la utilidad, hay que investigar.",
   mx: "El estado de flujos de efectivo forma parte de los reportes trimestrales y anuales que las emisoras mexicanas publican en la BMV y BIVA con NIIF. Revisa varios años seguidos: un solo trimestre puede estar afectado por la estacionalidad (por ejemplo, ventas de diciembre). {{v:2026|bmv}}",
   ej: { p: "Una empresa ficticia reporta utilidad neta de 1,000; depreciación de 300; sus cuentas por cobrar subieron 900 e inventarios 400; proveedores subieron 100. Su capex fue de 500.",
@@ -442,7 +500,19 @@ Las empresas con muchos **costos fijos** (aerolíneas, cementeras, telecomunicac
 
 ## Para Diego
 
-La pregunta correcta no es «¿quién vende más?», sino «¿quién convierte mejor sus ventas en utilidad, de forma sostenible, y por qué?». Esa última parte, el **por qué**, conecta los márgenes con las **ventajas competitivas** que estudiarás en la lección 8.5.`,
+La pregunta correcta no es «¿quién vende más?», sino «¿quién convierte mejor sus ventas en utilidad, de forma sostenible, y por qué?». Esa última parte, el **por qué**, conecta los márgenes con las **ventajas competitivas** que estudiarás en la lección 8.5.
+
+## Márgenes y crecimiento
+
+Una empresa puede sacrificar margen para crecer (bajar precios para ganar clientes) o sacrificar crecimiento para proteger su margen (subir precios aunque pierda algunos clientes). Ninguna estrategia es siempre correcta. Lo importante es entender cuál está siguiendo la empresa y si tiene sentido para su posición competitiva. Si los márgenes bajan sin que el crecimiento compense, es una mala señal.
+
+## Márgenes en la inflación
+
+En épocas de inflación alta, las empresas con poder de precio pueden trasladar el aumento de sus costos a sus clientes y conservar sus márgenes; las que no tienen ese poder ven cómo sus márgenes se comprimen. Revisar qué pasó con los márgenes de una empresa en años de inflación alta, como 2022, es una buena prueba de su fortaleza.
+
+## Un ejercicio rápido
+
+Toma los últimos cinco años de una empresa y anota sus cuatro márgenes en una tabla. Solo con ver si suben, bajan o se mantienen, ya sabrás mucho sobre la salud de su negocio.`,
   clave: "**Margen bruto** = utilidad bruta ÷ ventas; **operativo** = utilidad de operación ÷ ventas; **EBITDA** = EBITDA ÷ ventas; **neto** = utilidad neta ÷ ventas. Los márgenes muestran cuánto se queda de cada peso vendido. Compáralos con la **historia** de la empresa y con empresas del **mismo sector**; el tamaño no es rentabilidad.",
   mx: "En los reportes de las emisoras mexicanas verás márgenes por trimestre y, muchas veces, por segmento o país. En sectores como el comercio de autoservicio, los márgenes netos típicos son bajos; en bebidas con marca, más altos. Compara siempre dentro del mismo sector. {{v:2026|bmv}}",
   ej: { p: "Moda Rápida Norte (ficticia): ventas 12,000; costo 6,600; gastos de operación 4,300; depreciación 400; intereses 200; impuestos 150.",
@@ -517,7 +587,19 @@ Por eso muchos analistas prefieren el **ROIC**, que mide el desempeño del negoc
 3. Revisa con DuPont **de dónde viene** el ROE.
 4. Pregúntate si la rentabilidad es **sostenible**: ¿qué la protege de la competencia?
 
-Volviendo a Diego: con la misma utilidad, la empresa que necesitó $14,000 millones tiene un ROE de 17 % y la que necesitó $45,000 millones, de 5.3 %. La primera usa mucho mejor el dinero de sus accionistas.`,
+Volviendo a Diego: con la misma utilidad, la empresa que necesitó $14,000 millones tiene un ROE de 17 % y la que necesitó $45,000 millones, de 5.3 %. La primera usa mucho mejor el dinero de sus accionistas.
+
+## La rentabilidad incremental
+
+Además del ROIC promedio, importa la rentabilidad de las **nuevas inversiones**. Una empresa puede tener un ROIC promedio alto por negocios antiguos muy rentables, pero estar invirtiendo hoy en proyectos de baja rentabilidad. Si el ROIC baja año tras año mientras la empresa invierte mucho, puede ser señal de que las nuevas inversiones rinden menos que las antiguas.
+
+## Rentabilidad y precio
+
+Una empresa con ROE de 25 % no es automáticamente una buena inversión: si el mercado ya paga un precio muy alto por ella, el rendimiento para quien compra hoy puede ser bajo. La rentabilidad del negocio y la rentabilidad para el inversionista son cosas distintas; la segunda depende también del precio que pagas, como verás en el módulo 8.
+
+## Un recordatorio
+
+Calcula estas razones con cifras de un año completo (o los últimos cuatro trimestres), no de un solo trimestre, para evitar distorsiones por estacionalidad.`,
   clave: "**ROE** = utilidad neta ÷ capital; **ROA** = utilidad neta ÷ activos; **ROIC** = utilidad de operación después de impuestos ÷ capital invertido. Una empresa **crea valor** si su ROIC supera su costo de capital. **DuPont**: ROE = margen neto × rotación de activos × apalancamiento: un ROE alto por mucha deuda es frágil.",
   mx: "Puedes calcular ROE, ROA y ROIC de las emisoras mexicanas con sus estados financieros publicados en la BMV y BIVA. En el sector financiero (bancos), el ROE y el ROA se interpretan distinto, porque su apalancamiento es naturalmente alto y está regulado. {{v:2026|bmv}}",
   ej: { p: "Dos empresas ficticias tienen ROE de 20 %. A: margen neto 10 %, rotación 1.0, apalancamiento 2.0. B: margen neto 2.5 %, rotación 1.0, apalancamiento 8.0.",
@@ -596,7 +678,11 @@ Si una empresa mexicana tiene ingresos en pesos y deuda en **dólares**, una dev
 
 ## Para Diego
 
-Antes de comprar una acción, Diego revisa siempre dos números: **deuda neta / EBITDA** y **cobertura de intereses**. Si están en zona de peligro, necesita una razón muy buena para invertir, y aun así lo haría con una parte muy pequeña de su dinero. La deuda excesiva es una de las formas más comunes de que una acción vaya a cero.`,
+Antes de comprar una acción, Diego revisa siempre dos números: **deuda neta / EBITDA** y **cobertura de intereses**. Si están en zona de peligro, necesita una razón muy buena para invertir, y aun así lo haría con una parte muy pequeña de su dinero. La deuda excesiva es una de las formas más comunes de que una acción vaya a cero.
+
+## La deuda en las crisis
+
+En épocas normales, refinanciar una deuda que vence suele ser sencillo. En una crisis, los bancos y los inversionistas se vuelven cautelosos y pueden negarse a prestar, o hacerlo a tasas muy altas, justo cuando las empresas más lo necesitan. Por eso las empresas con poca deuda y buenos plazos sobreviven mejor las crisis y a veces aprovechan para comprar competidores debilitados.`,
   clave: "**Deuda neta / EBITDA** = (deuda − efectivo) ÷ EBITDA: menos de 2 suele ser cómodo, más de 3–4 merece cuidado. **Cobertura de intereses** = utilidad de operación ÷ intereses: menos de 2–3 es riesgoso. Revisa también **razón circulante**, **vencimientos**, **moneda** (deuda en dólares) y **tasa** (fija o variable). Las referencias dependen del sector.",
   mx: "Las notas de los estados financieros de las emisoras mexicanas detallan la **deuda por moneda, tasa y vencimiento**. Las calificaciones crediticias de sus emisiones de deuda se publican en la BMV, BIVA y en los sitios de las calificadoras. {{v:2026|bmv}}",
   ej: { p: "Minera Sierra Plata (ficticia): deuda 5,000; efectivo 4,000; ventas 16,000; costo 9,000; gastos de operación 1,500; depreciación 1,800; intereses 300; activo circulante 7,000; pasivo circulante 3,000.",
@@ -671,7 +757,17 @@ En el año 2, las ventas crecen 10 %, pero las cuentas por cobrar crecen 60 %, l
 
 ## Casos reales
 
-Los grandes fraudes contables, como **Enron** (2001) y **Wirecard** (2020), mostraron varias de estas señales antes de colapsar: utilidades que no se convertían en efectivo, estructuras complejas, partes relacionadas, auditorías cuestionadas y directivos muy promocionales. Los estudiarás en el módulo 15.`,
+Los grandes fraudes contables, como **Enron** (2001) y **Wirecard** (2020), mostraron varias de estas señales antes de colapsar: utilidades que no se convertían en efectivo, estructuras complejas, partes relacionadas, auditorías cuestionadas y directivos muy promocionales. Los estudiarás en el módulo 15.
+
+## Vendedores en corto y periodistas
+
+En varios mercados, inversionistas que apuestan a la baja (vendedores en corto) y periodistas de investigación han sido los primeros en señalar fraudes contables, como en los casos de Wirecard o de algunas empresas chinas que cotizaban en Estados Unidos. Sus reportes no siempre aciertan y tienen sus propios intereses, pero si una empresa que te interesa recibe acusaciones serias, lee las acusaciones y las respuestas de la empresa con espíritu crítico.
+
+## Escepticismo sano
+
+No se trata de desconfiar de todas las empresas, sino de no aceptar cifras extraordinarias sin preguntar de dónde vienen. Un buen análisis combina curiosidad y escepticismo: entiende el negocio, compara las cifras entre sí y con la competencia, y pregunta por qué cuando algo no cuadra.
+
+Y recuerda que ninguna señal sustituye a la diversificación: ni los mejores analistas detectan todos los problemas a tiempo.`,
   clave: "Señales de alerta: **utilidades sin flujo de efectivo**, **cuentas por cobrar o inventarios** que crecen mucho más que las ventas, márgenes inexplicablemente altos, partidas «extraordinarias» repetidas, cifras ajustadas muy distintas, **cambio de auditor**, renuncias, **partes relacionadas** y retrasos en los reportes. Una señal se investiga; varias juntas piden cautela.",
   mx: "En México, las emisoras publican el **informe del auditor**, las **operaciones con partes relacionadas** (revisadas por el comité de prácticas societarias) y sus **eventos relevantes** (como renuncias o cambios de auditor) en la BMV y BIVA. La CNBV puede sancionar a emisoras que no entreguen información a tiempo. {{v:2026|cnbv}}",
   ej: { p: "Moda Rápida Norte (ficticia): ventas pasan de 12,000 a 13,200 (+10 %); cuentas por cobrar de 1,500 a 2,700; inventarios de 2,000 a 3,000; utilidad neta de 350 a 480; flujo de operación de 900 a 200. Además cambió de auditor.",
