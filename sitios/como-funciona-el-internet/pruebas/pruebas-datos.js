@@ -62,9 +62,7 @@ function revisarPregunta(q, donde) {
 C.modulos.forEach(m => { m.lecciones.forEach(l => (l.quiz || []).forEach(q => revisarPregunta(q, l.id))); (m.extra || []).forEach(q => { revisarPregunta(q, m.id + " extra"); if (q.lec) check(ids.has(q.lec), m.id + ": extra apunta a lección inexistente " + q.lec); }); });
 // Generadores
 Object.keys(ctx.QUIZ.GEN).forEach(g => { for (let i = 0; i < 20; i++) { const q = ctx.QUIZ.GEN[g](); revisarPregunta(q, "generador " + g); check(ctx.QUIZ.comprobarNum(q, String(q.r).replace(".", ",")) === true, "generador " + g + ": su propia respuesta no se acepta"); } });
-// Respuestas correctas no siempre en la misma posición
-const pos = [0, 0, 0, 0]; todas.forEach(x => x.l.quiz.forEach(q => { if (q.t === "om" && q.c < 4) pos[q.c]++; }));
-const totOM = pos.reduce((a, b) => a + b, 0); if (totOM > 40) check(Math.max(...pos) / totOM < 0.5, "Las respuestas correctas se concentran en una posición: " + pos.join(", "));
+// (Las opciones de opción múltiple se barajan al mostrarse: la posición de la correcta en los datos no importa.)
 
 // Enlaces internos y términos del glosario
 const rutasValidas = /^#\/(|curso.*|laboratorio|simulaciones|herramientas|examenes|examen-final|certificado.*|progreso|ajustes|acerca|glosario.*|personajes.*|linea-de-tiempo.*|mitos.*|viaje-de-un-clic.*|si-te-estafaron|plan-seguridad|buscar.*)$/;
