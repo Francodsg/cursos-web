@@ -60,7 +60,17 @@ Recuerda la lección 1.8: perder 50 % exige ganar 100 % para recuperarte. Por es
 
 ## Lo que Diego debería responder
 
-«No, hermana: tengo $250 de ganancia **no realizada**. Si vendo, se convierte en realizada, pero tendría que pagar comisión de venta e impuestos. Si no vendo, el precio puede seguir subiendo o bajar». Y, más importante, la decisión de vender o no debería depender de su plan y de lo que vale la empresa, no de si está «en ganancia» o «en pérdida».`,
+«No, hermana: tengo $250 de ganancia **no realizada**. Si vendo, se convierte en realizada, pero tendría que pagar comisión de venta e impuestos. Si no vendo, el precio puede seguir subiendo o bajar». Y, más importante, la decisión de vender o no debería depender de su plan y de lo que vale la empresa, no de si está «en ganancia» o «en pérdida».
+
+## Registros propios
+
+Aunque tu casa de bolsa lleva el registro oficial, conviene que tengas tus propias notas: fecha, cantidad, precio, comisiones y razón de cada compra. Te sirven para revisar tu constancia fiscal, para entender tus resultados reales y, sobre todo, para aprender de tus decisiones. Muchas personas recuerdan sus ganancias y olvidan sus pérdidas; un registro honesto evita ese autoengaño.
+
+## Ganancias en varios activos
+
+Si tienes varias inversiones, mira también el resultado del conjunto. Puede que una acción esté en pérdida y otra en ganancia, y que tu cartera completa vaya bien. Lo que importa es si el conjunto avanza hacia tu meta, no si cada pieza está «en verde». Una cartera diversificada casi siempre tendrá algunas posiciones en pérdida; eso es normal y no significa que haya que venderlas.
+
+Recuerda también que el valor que ves en tu app a media sesión es una valuación con el último precio; al cierre puede ser otro. Para seguir tu progreso basta con revisarlo de vez en cuando, por ejemplo una vez al mes.`,
   clave: "**Plusvalía**: el precio subió sobre tu costo; **minusvalía**: bajó. Es **no realizada** mientras no vendas (puede cambiar) y **realizada** cuando vendes (se vuelve efectivo y genera impuesto). El **costo promedio** = lo pagado (con comisiones) ÷ acciones. Una pérdida no realizada también reduce tu patrimonio hoy.",
   mx: "Tu casa de bolsa calcula el **costo fiscal** de tus acciones (actualizado por inflación según las reglas) y la **ganancia o pérdida realizada** de cada venta, y te lo reporta en tu **constancia anual**. Revísala al preparar tu declaración. {{v:2026|sat}}",
   ej: { p: "Diego compra 40 acciones a $25 (comisión con IVA $12), luego 60 a $20 (comisión $12). Después vende las 100 a $24 (comisión $14).",
@@ -140,7 +150,15 @@ La empresa tiene varias opciones para usar sus utilidades: reinvertir en el nego
 
 ## Impuestos
 
-En México, los dividendos que pagan las empresas a personas físicas tienen una **retención adicional de ISR** (de 10 % sobre dividendos de utilidades generadas a partir de 2014, según la regla vigente), y además deben considerarse en la declaración anual. Lo verás en la lección 6.7. {{v:2026|sat}}`,
+En México, los dividendos que pagan las empresas a personas físicas tienen una **retención adicional de ISR** (de 10 % sobre dividendos de utilidades generadas a partir de 2014, según la regla vigente), y además deben considerarse en la declaración anual. Lo verás en la lección 6.7. {{v:2026|sat}}
+
+## Dividendos y fase de vida
+
+Para quien está acumulando patrimonio, como Diego, lo más común es **reinvertir** los dividendos para aprovechar el interés compuesto. Para quien ya está retirado, los dividendos pueden ser una fuente de ingreso periódico. Pero conviene recordar que un ingreso por dividendos no está garantizado: en crisis, muchas empresas los reducen. Por eso, incluso quien vive de dividendos suele combinarlos con otras fuentes de ingreso y con una reserva de liquidez.
+
+## Dividendos crecientes
+
+Algunas empresas tienen un historial largo de aumentar sus dividendos cada año. Ese historial puede ser una señal de un negocio estable y de una dirección disciplinada, aunque no garantiza que el aumento continúe. Una empresa que aumenta su dividendo mientras sus utilidades bajan y su deuda sube puede estar sacrificando su futuro.`,
   clave: "Un **dividendo** es el reparto de utilidades que decreta la **asamblea**. Para cobrarlo debes comprar **antes de la fecha ex-dividendo**; ese día el precio suele bajar más o menos el monto del dividendo, así que **no es dinero gratis**. Rendimiento por dividendo = dividendo anual ÷ precio; tasa de reparto = dividendos ÷ utilidad.",
   mx: "Las emisoras publican los **avisos de derechos** (decreto, fechas y monto del dividendo) en la **BMV** y **BIVA**. Los dividendos a personas físicas tienen una retención adicional de ISR según la regla vigente y la empresa o tu intermediario te dan la constancia. {{v:2026|sat}}",
   ej: { p: "Diego tiene 120 acciones de Tortas del Bajío (ficticia) a $42. La empresa gana $3.00 por acción y paga $1.20 anual en cuatro pagos trimestrales.",
@@ -225,7 +243,17 @@ Varios estudios han encontrado que, en promedio, los inversionistas obtienen men
 2. **Anualízalo** con la fórmula compuesta.
 3. Usa **el mismo periodo** para todas.
 4. Resta **comisiones e impuestos**.
-5. Considera la **inflación** (lección 6.8) y el **riesgo** que tomaste para lograrlo.`,
+5. Considera la **inflación** (lección 6.8) y el **riesgo** que tomaste para lograrlo.
+
+## Comparar con lo que podías haber hecho
+
+Un rendimiento de 7 % anual puede ser excelente o decepcionante según el contexto. Si en el mismo periodo los CETES pagaron 9 % sin riesgo, un 7 % en acciones es pobre; si el índice de referencia ganó 4 %, es bueno. Por eso los profesionales comparan cada inversión con una **referencia**: la alternativa razonable que tenías. Para un fondo de acciones mexicanas, el IPC de rendimiento total; para un fondo de deuda de corto plazo, la tasa de los CETES.
+
+## Rendimiento y riesgo juntos
+
+Dos inversiones con el mismo rendimiento anualizado no son iguales si una tuvo caídas de 40 % en el camino y la otra nunca bajó más de 5 %. Al comparar, mira también la peor caída (llamada *drawdown*) y la volatilidad. Un rendimiento ligeramente menor con mucho menos riesgo puede ser mejor para tu tranquilidad y para que no vendas en pánico.
+
+Por último, desconfía de las cifras de rendimiento sin fecha ni periodo: un «rendimiento de 40 %» puede ser de un año excepcional elegido a conveniencia.`,
   clave: "**Rendimiento total** = (valor final + dividendos − inicial) ÷ inicial. **Rendimiento anualizado** = (1 + total)^(1/años) − 1: permite comparar plazos distintos. El promedio aritmético engaña: +50 % y −50 % es una **pérdida** de 25 %. Compara siempre en el mismo periodo, con costos e inflación.",
   mx: "Los fondos de inversión en México publican sus rendimientos por serie en distintos plazos, normalmente **anualizados** y **después de comisiones**. La **CONSAR** publica el rendimiento neto de las Afores. Compara siempre plazos iguales y verifica cómo se calcula cada cifra. {{v:2026|consar}}",
   ej: { p: "Inversión A: $20,000 se vuelven $26,000 en 3 años, sin dividendos. Inversión B: $20,000 se vuelven $24,000 en 2 años y cobró $600 de dividendos que no reinvirtió.",
@@ -316,7 +344,17 @@ Si cobras dividendos y los gastas, tu inversión crece solo por el precio. Si lo
 - **No funciona** si retiras las ganancias o vendes en pánico y te quedas fuera.
 - **No protege** contra pérdidas permanentes (una empresa que quiebra).
 
-Albert Einstein no dijo, hasta donde se sabe, que el interés compuesto es «la fuerza más poderosa del universo»: es una frase que se le atribuye sin pruebas. Pero el principio es real y es una de las ideas más importantes de este curso: **tiempo + reinversión + costos bajos**.`,
+Albert Einstein no dijo, hasta donde se sabe, que el interés compuesto es «la fuerza más poderosa del universo»: es una frase que se le atribuye sin pruebas. Pero el principio es real y es una de las ideas más importantes de este curso: **tiempo + reinversión + costos bajos**.
+
+## Aportaciones automáticas
+
+Una forma práctica de aprovechar el compuesto es **automatizar** las aportaciones: programar que cada quincena o cada mes una cantidad fija se transfiera a tu inversión. Así no dependes de la fuerza de voluntad ni de adivinar el mejor momento. Muchas personas descubren que lo que más les ayudó no fue elegir el instrumento perfecto, sino haber aportado de forma constante durante muchos años.
+
+## Calcula tu propio caso
+
+Usa la calculadora C2 con tus números: lo que puedes aportar, el plazo hasta tu meta y una tasa supuesta prudente (por ejemplo, el rendimiento real esperado y no el nominal). Prueba varias tasas: así verás un rango de resultados posibles en lugar de una sola cifra que podría no cumplirse.
+
+Y no olvides que el compuesto premia la paciencia: los primeros años parecen lentos y desanimantes, y es justo cuando más personas abandonan.`,
   clave: "El **interés compuesto** reinvierte las ganancias para que generen más ganancias: valor final = inicial × (1 + tasa)^años. El **tiempo** es su ingrediente más poderoso: empezar antes puede importar más que aportar más. **Regla del 72**: años para duplicar ≈ 72 ÷ tasa. El compuesto también actúa contra ti en comisiones, deudas e inflación.",
   mx: "Puedes aprovechar el compuesto en México con la **reinversión automática de CETES** en Cetesdirecto, con **aportaciones voluntarias** a tu Afore o con ETFs y fondos que reinvierten dividendos. Las tasas usadas en los ejemplos son supuestos; verifica las tasas reales vigentes. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego invierte $5,000 hoy y $500 al mes durante 25 años con un rendimiento supuesto de 7 % anual (capitalización mensual).",
@@ -409,7 +447,17 @@ costo total ≈ comisión de compra + diferencial + gasto anual del ETF o fondo 
 
 ## La lección para Diego
 
-Lo barato puede salir caro: invertir $500 cada semana parece disciplinado, pero con una comisión mínima de $10 + IVA es muy ineficiente. Diego puede ahorrar cada semana en una cuenta o en CETES y comprar el ETF una vez al mes o al trimestre, o buscar un intermediario cuyo esquema de comisiones se ajuste mejor a montos pequeños.`,
+Lo barato puede salir caro: invertir $500 cada semana parece disciplinado, pero con una comisión mínima de $10 + IVA es muy ineficiente. Diego puede ahorrar cada semana en una cuenta o en CETES y comprar el ETF una vez al mes o al trimestre, o buscar un intermediario cuyo esquema de comisiones se ajuste mejor a montos pequeños.
+
+## Costos ocultos en las promociones
+
+Algunas plataformas anuncian «cero comisiones». Antes de entusiasmarte, revisa cómo ganan dinero: puede ser con un diferencial más amplio, con un tipo de cambio menos favorable, con cuotas de cuenta, con intereses sobre tu efectivo no invertido o vendiendo el flujo de tus órdenes a otros participantes. No siempre es malo, pero conviene entender el costo total, no solo el titular de la publicidad.
+
+## Costos y horizonte
+
+Para quien compra y mantiene durante años, la comisión de compra pesa poco comparada con el gasto anual de un fondo; para quien opera con frecuencia, la comisión por operación y el diferencial pesan mucho más. Por eso no hay un intermediario «más barato» para todos: depende de cómo inviertes.
+
+Haz el cálculo una vez al año: suma todas las comisiones, cuotas e IVA que pagaste y divídelo entre tu saldo promedio. Ese porcentaje es tu costo real de invertir.`,
   clave: "Comisión = máximo(monto × porcentaje, mínimo); en México se suma **IVA de 16 %**. Con comisión **mínima**, las compras pequeñas y frecuentes salen caras en porcentaje: conviene juntar y comprar menos veces. Considera también diferencial, cuotas de la cuenta, transferencias y tipo de cambio, y que pagas comisión al **comprar y al vender**.",
   mx: "Las casas de bolsa y bancos publican sus **comisiones** (con y sin IVA) en sus sitios y contratos; la **CONDUSEF** ofrece información comparativa de algunos productos. Usa la calculadora **C3** y el **Comparador de costos** del curso con los datos vigentes que encuentres. {{v:2026|condusef}}",
   ej: { p: "Diego compra $3,000 de un ETF y lo vende un año después en $3,240. Comisión: 0.25 % con mínimo de $10, más IVA, en la compra y en la venta.",
@@ -483,7 +531,15 @@ Si inviertes directamente con un intermediario **extranjero**, las ganancias pue
 
 ## Lo que Diego hace
 
-Diego descarga su constancia, revisa que coincida con sus registros, entra al portal del SAT para su declaración anual, verifica la ganancia neta de $5,000 y el impuesto de $500, y guarda todos sus documentos. Como no está seguro de un detalle, consulta a un contador. Esa es la actitud correcta: **entender la lógica, pero verificar los detalles en fuentes oficiales**.`,
+Diego descarga su constancia, revisa que coincida con sus registros, entra al portal del SAT para su declaración anual, verifica la ganancia neta de $5,000 y el impuesto de $500, y guarda todos sus documentos. Como no está seguro de un detalle, consulta a un contador. Esa es la actitud correcta: **entender la lógica, pero verificar los detalles en fuentes oficiales**.
+
+## Planear sin obsesionarse
+
+Los impuestos son parte del costo de invertir y conviene planearlos, pero no deberían dominar tus decisiones. Mantener una acción que ya no te convence solo para no pagar impuesto puede costarte más que el impuesto mismo si la acción sigue bajando. Y vender algo que sí te conviene mantener solo para «aprovechar» una pérdida fiscal tiene costos de comisión y diferencial. La regla práctica: decide primero qué es mejor para tu inversión, y después considera el efecto fiscal.
+
+## Calendario fiscal
+
+La declaración anual de personas físicas se presenta normalmente en abril del año siguiente, y las constancias de los intermediarios suelen llegar entre enero y marzo. Verifica las fechas vigentes en el SAT y prepara tus documentos con anticipación.`,
   clave: "En la regla general vigente al elaborar el curso, las personas físicas pagan **ISR de 10 %** sobre la **ganancia neta anual** por venta de acciones en bolsas mexicanas (incluido el SIC, con intermediarios mexicanos). Se restan las pérdidas del año y, en general, pueden compensarse pérdidas en años siguientes. Se paga en la **declaración anual** con la **constancia** del intermediario. **⚠ Verifica las reglas vigentes.**",
   mx: "Las reglas están en la **Ley del ISR** y en la **Resolución Miscelánea Fiscal**, que cambian con frecuencia. Consulta el portal del **SAT**, el texto vigente en el **DOF** y, si tienes dudas, a un contador. {{v:2026|sat}}",
   ej: { p: "Diego vendió en el año: acción A con ganancia fiscal de $6,500; acción B con pérdida de $4,000; ETF C con ganancia de $2,500. Además arrastra una pérdida pendiente de $1,000 de un año anterior que, según las reglas, puede compensar. Usa la tasa de 10 % del curso.",
@@ -559,7 +615,11 @@ Las aportaciones voluntarias a tu Afore y algunos planes personales de retiro pu
 1. Guarda todas tus **constancias** y estados de cuenta.
 2. Revisa la **declaración precargada** del SAT y compárala con tus constancias.
 3. No tomes decisiones de inversión **solo** por los impuestos, pero inclúyelos en tus cálculos: lo que cuenta es lo que te queda después de impuestos.
-4. Si tienes varias cuentas, inversiones extranjeras o montos importantes, consulta a un **contador**.`,
+4. Si tienes varias cuentas, inversiones extranjeras o montos importantes, consulta a un **contador**.
+
+## Pregunta a tu intermediario
+
+Tu casa de bolsa o tu banco deben explicarte qué retenciones aplican y entregarte constancias claras. Si algo no cuadra (por ejemplo, una retención que no entiendes o un dividendo que no aparece), pide la aclaración por escrito. Es parte del servicio que pagas.`,
   clave: "En la regla general explicada en el curso: **dividendos mexicanos** con retención adicional de 10 % y acumulación con acreditamiento; **intereses** con retención provisional sobre el capital (tasa anual fijada por el Congreso) y acumulación del **interés real**; **dividendos extranjeros** con retención en el país de origen y efectos en México. **⚠ Las reglas cambian: verifica con el SAT o un contador.**",
   mx: "Consulta en el **SAT** las reglas vigentes de dividendos, intereses y la tasa de retención del año; en el **DOF**, la Ley del ISR y la Ley de Ingresos; y en la **CONSAR**, los beneficios fiscales de las aportaciones voluntarias. {{v:2026|sat}}",
   ej: { p: "Diego tuvo $50,000 en CETES todo el año, cobró $4,000 de intereses nominales y la inflación del año fue de 4.5 %. Además cobró $500 de dividendos de una empresa mexicana. (Cálculo simplificado y educativo.)",
@@ -644,7 +704,15 @@ El INPC mide el promedio de una canasta de bienes y servicios. Tu inflación per
 
 ## La lección para Diego
 
-Cuando alguien te diga cuánto rindió una inversión, pregunta: **¿cuánto fue después de comisiones, impuestos e inflación?** La respuesta suele ser mucho menos impresionante, y es la única que importa para tu poder de compra.`,
+Cuando alguien te diga cuánto rindió una inversión, pregunta: **¿cuánto fue después de comisiones, impuestos e inflación?** La respuesta suele ser mucho menos impresionante, y es la única que importa para tu poder de compra.
+
+## Inflación y metas de largo plazo
+
+Si Diego quiere juntar el equivalente a $1,000,000 de hoy para dentro de 25 años, con una inflación supuesta de 4 % anual, necesitará en pesos de ese momento alrededor de 1,000,000 × 1.04²⁵ ≈ $2.67 millones. Por eso, al planear metas lejanas, conviene pensar en **rendimientos reales** y en **pesos de hoy**: si supones un rendimiento real de 4 % anual y haces tus cálculos con él, el resultado ya está expresado en poder de compra actual.
+
+## La ilusión monetaria
+
+Nuestro cerebro tiende a fijarse en las cifras nominales: un aumento de sueldo de 5 % se siente bien aunque la inflación sea de 6 %. Los economistas llaman a esto ilusión monetaria. Como inversionista, entrenarte para pensar en términos reales te protege de decisiones que parecen buenas solo en apariencia.`,
   clave: "La **inflación** reduce el poder de compra; en México se mide con el **INPC** del INEGI y Banxico busca 3 % ± 1. **Rendimiento real = (1 + nominal) ÷ (1 + inflación) − 1** (aprox.: nominal − inflación). Importa el rendimiento real **después de costos e impuestos**. Los **Udibonos** se ajustan por inflación.",
   mx: "El **INEGI** publica el INPC; **Banxico**, la meta y las expectativas de inflación y el valor diario de la **UDI**. Usa la calculadora **C5** para pasar de rendimiento nominal a real con la inflación vigente que encuentres. {{v:2026|inegi}}",
   ej: { p: "Diego invierte $30,000 en un fondo que rinde 9.5 % nominal en un año. Comisiones ya descontadas. Impuestos estimados: reducen su rendimiento a 8.9 %. La inflación del año fue 4.2 %.",
@@ -720,7 +788,19 @@ Algunos fondos y ETFs ofrecen versiones **con cobertura** (*hedged*): usan deriv
 
 ## El error de «comprar dólares porque van a subir»
 
-Mucha gente compra dólares cuando el peso ya se depreció mucho, por miedo, y los vende cuando el peso se fortalece, por frustración. Es el mismo error de comprar caro y vender barato con cualquier activo. Si decides tener una parte en dólares, define un **porcentaje objetivo** según tus metas y rebalancea de vez en cuando, en lugar de intentar adivinar el tipo de cambio.`,
+Mucha gente compra dólares cuando el peso ya se depreció mucho, por miedo, y los vende cuando el peso se fortalece, por frustración. Es el mismo error de comprar caro y vender barato con cualquier activo. Si decides tener una parte en dólares, define un **porcentaje objetivo** según tus metas y rebalancea de vez en cuando, en lugar de intentar adivinar el tipo de cambio.
+
+## ¿Qué porcentaje en dólares?
+
+No hay una cifra correcta para todos. Depende de tus gastos futuros (¿pagarás cosas en dólares?), de tu horizonte y de tu tolerancia a ver tu patrimonio moverse con el tipo de cambio. Muchas carteras de mexicanos combinan una parte en pesos (deuda gubernamental, acciones mexicanas) con otra en activos internacionales. Lo importante es elegir el porcentaje con calma, escribirlo en tu plan y mantenerlo con rebalanceos, en lugar de cambiarlo cada vez que el peso se mueve.
+
+## Ingresos en dólares
+
+Si tu trabajo te paga en dólares o vas a vivir en el extranjero, tu situación es distinta: para ti, invertir en pesos agrega riesgo cambiario. Cada persona debe pensar en la moneda en la que va a gastar.
+
+## Un ejemplo de rebalanceo cambiario
+
+Si Diego decide tener 30 % de su cartera en dólares y, tras un año de dólar caro, esa parte sube a 38 %, al rebalancear vendería una parte de lo que está en dólares (caro) para comprar lo que está en pesos. Si el dólar se abarata y la parte baja a 24 %, haría lo contrario. Así, sin adivinar, compra dólares baratos y vende dólares caros de forma disciplinada.`,
   clave: "Rendimiento en pesos = (1 + rendimiento en dólares) × (TC final ÷ TC inicial) − 1. Si el peso se fortalece, tu ganancia en pesos baja; si se debilita, sube. El dólar es un **riesgo** y también una **diversificación** (suele subir en crisis). Considera los **costos de cambiar** y define un porcentaje objetivo en lugar de adivinar el tipo de cambio.",
   mx: "El tipo de cambio de referencia (**FIX**) lo publica **Banxico** cada día hábil. Los valores del **SIC** se compran en pesos, con el tipo de cambio implícito en su precio local. Verifica el tipo de cambio y los costos que aplica tu intermediario. {{v:2026|banxico}}",
   ej: { p: "Diego invierte $40,000 en un ETF del SIC cuando el dólar está en $20.00. Un año después el ETF sube 6 % en dólares y el dólar está en $18.40.",
@@ -800,7 +880,13 @@ Tener tu empleo, tus ahorros y tus acciones en la misma empresa o sector: si esa
 
 ## El objetivo
 
-No se trata de no perder nunca: quien invierte en acciones **va a ver pérdidas temporales**, a veces grandes. El objetivo es que ninguna pérdida sea tan grande o tan permanente que te saque del juego. Como resumió Warren Buffett, la primera regla es no perder dinero, y la segunda, no olvidar la primera; una frase que, más que una regla literal, recuerda que **evitar las pérdidas permanentes** es la base de todo lo demás.`,
+No se trata de no perder nunca: quien invierte en acciones **va a ver pérdidas temporales**, a veces grandes. El objetivo es que ninguna pérdida sea tan grande o tan permanente que te saque del juego. Como resumió Warren Buffett, la primera regla es no perder dinero, y la segunda, no olvidar la primera; una frase que, más que una regla literal, recuerda que **evitar las pérdidas permanentes** es la base de todo lo demás.
+
+## Pérdidas y aprendizaje
+
+Casi todos los inversionistas experimentados tienen historias de pérdidas. La diferencia está en que convirtieron esas pérdidas en reglas: «no vuelvo a usar apalancamiento», «no compro nada que no entienda», «no pongo más de 5 % en una sola acción». Si algún día pierdes dinero, escribe qué pasó, qué sabías en ese momento y qué regla te habría protegido. Ese ejercicio, que verás en el diario de inversión del módulo 14, convierte un mal momento en aprendizaje.
+
+Y recuerda que el miedo a perder también tiene un costo: quien nunca invierte por temor a las caídas pierde, en silencio, frente a la inflación.`,
   clave: "Distingue pérdidas **temporales** (el precio baja pero puede recuperarse) de **permanentes** (quiebra, fraude, apalancamiento, vender en pánico). Las principales formas de perder: caídas del mercado, quiebras, pagar demasiado, **apalancamiento**, **pánico y euforia**, costos, inflación, fraudes, tipo de cambio, liquidez y concentración. El objetivo es que ninguna pérdida te saque del juego.",
   mx: "En México, además de los riesgos de mercado, conviene cuidar el **riesgo de concentración** (pocas emisoras pesan mucho en el IPC), verificar intermediarios en la **CNBV** y la **CONDUSEF**, y revisar los **eventos relevantes** de las emisoras en la BMV y BIVA. {{v:2026|condusef}}",
   ej: { p: "Compara a tres inversionistas ficticios que empiezan con $100,000 antes de una caída de 40 % del mercado seguida de una recuperación de 80 % desde el mínimo.",
