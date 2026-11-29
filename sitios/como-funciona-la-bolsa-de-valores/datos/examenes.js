@@ -57,3 +57,31 @@ BOLSA.examenes["nivel-2"] = [
   { t: "num", p: "Rendimiento nominal 7 % e inflación 5 %. ¿Rendimiento real exacto?", r: 1.905, u: "%", tol: 0.01, e: "1.07 ÷ 1.05 − 1 ≈ 1.905 %." },
   ["¿Qué convierte una pérdida temporal en permanente?", ["Mantener un índice diversificado", "Vender en pánico o ser obligado a cerrar por apalancamiento", "Reinvertir dividendos", "Rebalancear"], 1, "La conducta y la deuda."]
 ];
+
+BOLSA.examenes["nivel-3"] = [
+  ["¿Qué busca el análisis fundamental?", ["Estimar el valor de una empresa y compararlo con su precio", "Adivinar el precio de mañana", "Trazar líneas", "Calcular comisiones"], 0, "Valor contra precio."],
+  ["¿Dónde publican sus reportes oficiales las emisoras mexicanas?", ["En Emisnet (BMV), BIVA y su sección de inversionistas", "En redes sociales", "En el SAT", "En la CONDUSEF"], 0, "Fuentes oficiales y gratuitas."],
+  { t: "num", p: "Ventas 12,000; costo de ventas 7,200; gastos de operación 2,400; depreciación 600. ¿Utilidad de operación?", r: 1800, u: "millones", tol: 0.001, e: "12,000 − 7,200 − 2,400 − 600 = 1,800." },
+  ["El EBITDA es efectivo disponible para los accionistas.", ["Verdadero", "Falso"], 1, "No considera capex ni capital de trabajo."],
+  ["La ecuación contable es…", ["Activos = Pasivos + Capital contable", "Ventas = Utilidad", "Pasivos = Capital", "Activos = Ventas"], 0, "Siempre cuadra."],
+  { t: "num", p: "Flujo de operación 5,000 y capex 2,200. ¿Flujo libre?", r: 2800, u: "millones", tol: 0.001, e: "5,000 − 2,200 = 2,800." },
+  ["Utilidades crecientes con flujo de operación que cae es…", ["Una señal de alerta", "Una buena señal", "Normal siempre", "Irrelevante"], 0, "Hay que investigar."],
+  { t: "num", p: "Utilidad neta 1,500 y capital contable 10,000. ¿ROE en %?", r: 15, u: "%", tol: 0.001, e: "1,500 ÷ 10,000 = 15 %." },
+  ["Un ROE alto logrado con mucha deuda es…", ["Más frágil", "Más sólido", "Igual", "Imposible"], 0, "Depende del apalancamiento."],
+  { t: "num", p: "Deuda 9,000, efectivo 1,500, EBITDA 2,500. ¿Deuda neta / EBITDA?", r: 3, u: "veces", tol: 0.001, e: "7,500 ÷ 2,500 = 3." },
+  ["Una cobertura de intereses menor a 1 significa…", ["Que la utilidad de operación no alcanza para pagar los intereses", "Que no hay deuda", "Que hay mucho efectivo", "Que paga muchos dividendos"], 0, "Situación muy peligrosa."],
+  ["Una gran empresa es siempre una buena inversión a cualquier precio.", ["Verdadero", "Falso"], 1, "El precio siempre importa."],
+  { t: "num", p: "Precio $90 y UPA $6. ¿PER?", r: 15, u: "veces", tol: 0.001, e: "90 ÷ 6 = 15." },
+  ["¿Por qué el PER engaña en empresas cíclicas?", ["Porque en el mejor momento del ciclo las utilidades son anormalmente altas", "Porque no tienen acciones", "Porque no tienen ventas", "No engaña"], 0, "El PER parece bajo justo antes de que caigan las utilidades."],
+  ["¿Qué múltiplo incluye la deuda?", ["VE/EBITDA", "PER", "Rendimiento por dividendo", "P/VL"], 0, "Valor de la empresa = valor de mercado + deuda neta."],
+  ["¿Qué es un foso?", ["Una ventaja competitiva duradera", "Una caída del precio", "Una deuda", "Un impuesto"], 0, "Protege la rentabilidad."],
+  { t: "num", p: "Valor estimado $80 y margen de seguridad de 30 %. ¿Precio máximo de compra?", r: 56, u: "$", tol: 0.001, e: "80 × 0.70 = $56." },
+  ["En un DCF, si subes la tasa de descuento, el valor…", ["Baja", "Sube", "No cambia", "Se duplica"], 0, "Los flujos futuros valen menos hoy."],
+  ["La evidencia sobre operar con mucha frecuencia sugiere que…", ["En promedio empeora el rendimiento neto", "Garantiza ganancias", "No tiene costos", "Siempre gana al índice"], 0, "Barber y Odean, entre otros."],
+  ["Una vela es alcista cuando…", ["El cierre es mayor que la apertura", "Tiene mecha larga", "Es roja", "No tiene volumen"], 0, "Dominaron los compradores."],
+  ["Una línea de tendencia alcista une…", ["Mínimos crecientes", "Máximos decrecientes", "Volúmenes", "Dividendos"], 0, "Queda por debajo del precio."],
+  ["Cuando una resistencia se rompe con claridad, suele convertirse en…", ["Soporte", "Resistencia más fuerte", "Nada", "Dividendo"], 0, "Cambio de papel."],
+  { t: "num", p: "Ganancia media 0.6 y pérdida media 0.2. ¿RSI?", r: 75, u: "", tol: 0.001, e: "RS = 3; RSI = 100 − 25 = 75." },
+  ["¿Qué es el sobreajuste?", ["Ajustar una regla al pasado hasta que funciona por azar", "Diversificar", "Comprar y mantener", "Pagar comisiones"], 0, "Falla con datos nuevos."],
+  { t: "num", p: "Cartera de $50,000, riesgo máximo 1 %, entrada $25 y stop $22.50. ¿Cuántas acciones según el riesgo?", r: 200, u: "acciones", tol: 0.001, e: "500 ÷ 2.50 = 200." }
+];

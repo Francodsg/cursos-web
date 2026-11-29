@@ -326,7 +326,9 @@ Para alguien que invierte en un ETF diversificado con aportaciones mensuales, el
 
 El MACD resume el impulso de la tendencia en un número y una gráfica. Úsalo, si quieres, para describir; no lo uses para adivinar.
 
-Ese es su mejor uso.`,
+Ese es su mejor uso.
+
+No le pidas más de lo que puede dar.`,
   clave: "**MACD** = EMA(12) − EMA(26); **línea de señal** = EMA(9) del MACD; **histograma** = MACD − señal. Cruces del MACD con su señal o con cero se leen como cambios de impulso, y el histograma muestra si el impulso se acelera o se frena. Es otra forma de ver cruces de medias: tiene **retraso** y **señales falsas** en mercados laterales.",
   mx: "El MACD está disponible en las plataformas de las casas de bolsa mexicanas con la configuración estándar 12, 26, 9. Al usarlo en valores del SIC, recuerda que el precio local en pesos incluye el efecto del tipo de cambio.",
   ej: { p: "Durante tres días, una acción ficticia tiene: Día 1: MACD 0.40, señal 0.55. Día 2: MACD 0.58, señal 0.56. Día 3: MACD 0.70, señal 0.59.",
