@@ -155,7 +155,9 @@ También hay información útil fuera de la empresa: reportes de calificadoras, 
 
 Las emisoras suelen publicar sus resultados trimestrales unas semanas después del cierre de cada trimestre y su informe anual en los primeros meses del año siguiente. Muchas anuncian sus fechas con anticipación en su sección de inversionistas.
 
-Todo esto está a tu alcance sin pagar nada: lo que hace falta es tiempo y método.`,
+Todo esto está a tu alcance sin pagar nada: lo que hace falta es tiempo y método.
+
+Empieza con una empresa que conozcas y ve sumando poco a poco el hábito de leer sus reportes cada trimestre.`,
   clave: "La información oficial está en **Emisnet (BMV)**, el sistema de **BIVA** y la sección de **inversionistas** de cada empresa; en EE. UU., en **EDGAR** de la SEC (10-K, 10-Q, 8-K). Lee primero: descripción del negocio, **factores de riesgo**, comentarios de la dirección, estados financieros con **notas**, **informe del auditor** y gobierno corporativo.",
   mx: "Las emisoras mexicanas presentan su información con **NIIF** y la publican en los sistemas de la **BMV** y **BIVA**. Los **eventos relevantes** deben publicarse de inmediato para todos los inversionistas. Toda esta información es **pública y gratuita**. {{v:2026|bmv}}",
   ej: { p: "Diego quiere revisar a una empresa real del IPC. Planea su lectura.",
@@ -599,7 +601,9 @@ Una empresa con ROE de 25 % no es automáticamente una buena inversión: si el m
 
 ## Un recordatorio
 
-Calcula estas razones con cifras de un año completo (o los últimos cuatro trimestres), no de un solo trimestre, para evitar distorsiones por estacionalidad.`,
+Calcula estas razones con cifras de un año completo (o los últimos cuatro trimestres), no de un solo trimestre, para evitar distorsiones por estacionalidad.
+
+Así evitarás conclusiones equivocadas.`,
   clave: "**ROE** = utilidad neta ÷ capital; **ROA** = utilidad neta ÷ activos; **ROIC** = utilidad de operación después de impuestos ÷ capital invertido. Una empresa **crea valor** si su ROIC supera su costo de capital. **DuPont**: ROE = margen neto × rotación de activos × apalancamiento: un ROE alto por mucha deuda es frágil.",
   mx: "Puedes calcular ROE, ROA y ROIC de las emisoras mexicanas con sus estados financieros publicados en la BMV y BIVA. En el sector financiero (bancos), el ROE y el ROA se interpretan distinto, porque su apalancamiento es naturalmente alto y está regulado. {{v:2026|bmv}}",
   ej: { p: "Dos empresas ficticias tienen ROE de 20 %. A: margen neto 10 %, rotación 1.0, apalancamiento 2.0. B: margen neto 2.5 %, rotación 1.0, apalancamiento 8.0.",
