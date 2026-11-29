@@ -1,2 +1,382 @@
-// M7 (en construcción)
-registrarModulo("M7", [], []);
+// M7. Análisis fundamental I: los estados financieros
+registrarModulo("M7", [
+{ n: "7.1", t: "Qué es el análisis fundamental", min: 35, e: true,
+  sit: "Diego quiere dejar de comprar acciones «porque suenan bien». Su prima, que estudió contabilidad, le dice: «Antes de ser dueño de una empresa, revisa cómo gana dinero, cuánto debe y cuánto vale». ¿Por dónde empieza?",
+  obj: ["Definir el análisis fundamental y su objetivo.", "Distinguir el análisis cualitativo del cuantitativo.", "Describir los pasos de un análisis fundamental básico."],
+  exp: `## Analizar el negocio, no la gráfica
+
+El **análisis fundamental** busca estimar **cuánto vale una empresa** a partir de su negocio: qué vende, a quién, con qué márgenes, cuánto crece, cuánto debe, qué tan bien la dirigen y qué ventajas tiene frente a sus competidores. Después compara ese valor estimado con el **precio** de la acción. Si el precio está muy por debajo del valor estimado, la acción podría ser una oportunidad; si está muy por encima, podría estar cara.
+
+La idea de fondo es la de la lección 5.4: a largo plazo, el precio tiende a seguir a lo que la empresa gana y genera en efectivo. El analista fundamental intenta adelantarse a ese «pesaje».
+
+## Las dos caras del análisis
+
+| Análisis cualitativo | Análisis cuantitativo |
+|---|---|
+| ¿Qué hace la empresa y cómo gana dinero? | Ventas, márgenes, utilidades |
+| ¿Quiénes son sus clientes y competidores? | Deuda, liquidez, flujo de efectivo |
+| ¿Tiene ventajas competitivas duraderas? | Rentabilidad (ROE, ROIC) |
+| ¿Es confiable y capaz su dirección? | Crecimiento histórico |
+| ¿Qué riesgos tiene el sector? | Múltiplos de valuación (PER, VE/EBITDA) |
+
+Los números sin contexto engañan, y las historias sin números también. Un buen análisis combina ambos.
+
+## Los pasos básicos
+
+1. **Entender el negocio**: explica en tres frases qué vende la empresa, a quién y por qué la eligen. Si no puedes, detente.
+2. **Leer los estados financieros**: estado de resultados, balance general y flujo de efectivo (lecciones 7.3 a 7.5).
+3. **Calcular razones**: márgenes, rentabilidad, deuda y liquidez (lecciones 7.6 a 7.8), y compararlas con su historia y con competidores.
+4. **Buscar señales de alerta** contables o de gobierno corporativo (lección 7.9).
+5. **Evaluar la calidad**: ventajas competitivas, crecimiento sostenible, dirección (módulo 8).
+6. **Estimar el valor** y compararlo con el precio, con un **margen de seguridad** (módulo 8).
+7. **Decidir y documentar**: escribir por qué comprarías, qué tendría que pasar para cambiar de opinión, y revisarlo con el tiempo.
+
+## Ventajas del análisis fundamental
+
+- Te obliga a entender **qué compras**.
+- Te ayuda a **evitar empresas frágiles** (con mucha deuda o sin flujo de efectivo).
+- Te da **convicción** para no vender en pánico una buena empresa en una caída del mercado.
+- Es la base del enfoque de inversionistas como Benjamin Graham, Warren Buffett o Peter Lynch.
+
+## Límites
+
+- **Lleva tiempo** y requiere práctica.
+- **Usa información pasada** para estimar un futuro incierto.
+- **El mercado puede tardar** años en reconocer el valor, o nunca hacerlo.
+- **Competencia**: miles de profesionales analizan las mismas empresas grandes; encontrar algo que el mercado no sabe es difícil.
+- **Riesgo de exceso de confianza**: después de analizar mucho una empresa es fácil enamorarse de ella.
+
+Por eso, incluso si te gusta analizar empresas, para la mayoría de las personas tiene sentido que la **base** de su cartera sea diversificada (fondos o ETFs) y que las acciones individuales sean una parte menor.
+
+## Fundamental contra técnico
+
+En el Nivel 3 verás también el **análisis técnico** (módulos 9 y 10), que estudia precios y volúmenes en gráficas. Son enfoques distintos:
+
+- El fundamental pregunta **qué** comprar (¿vale la pena esta empresa?, ¿a qué precio?).
+- El técnico suele usarse para preguntar **cuándo** (¿qué hace el precio?, ¿dónde están los niveles importantes?).
+
+Muchos inversionistas de largo plazo usan casi solo el fundamental; algunos operadores de corto plazo usan casi solo el técnico; otros combinan ambos (lección 10.8).
+
+## Diego empieza
+
+Diego elige a **Tortas del Bajío** (ficticia) para practicar, porque entiende el negocio: tiendas de tortas y bebidas. En las siguientes lecciones leerá sus estados financieros con los datos de la Bolsa Escuela y calculará sus razones. Más adelante hará lo mismo con una empresa real, usando sus reportes oficiales.`,
+  clave: "El **análisis fundamental** estima el **valor** de una empresa estudiando su negocio y sus números (cualitativo + cuantitativo) y lo compara con su **precio**. Pasos: entender el negocio, leer estados financieros, calcular razones, buscar alertas, evaluar calidad, estimar valor con margen de seguridad y documentar la decisión.",
+  mx: "Las empresas que cotizan en la **BMV** y **BIVA** publican sus reportes trimestrales y su informe anual. En la lección 7.2 verás dónde encontrarlos (Emisnet, sitios de las bolsas y relación con inversionistas de cada emisora). {{v:2026|bmv}}",
+  ej: { p: "Diego describe a Tortas del Bajío (ficticia) con el paso 1 del análisis: ¿qué vende, a quién y por qué la eligen?",
+    pasos: ["Qué vende: tortas, bebidas y combos en 1,200 sucursales propias.", "A quién: trabajadores y estudiantes que comen rápido y barato cerca de su trabajo o escuela.", "Por qué la eligen: ubicación, precio accesible, rapidez y una marca conocida.", "Riesgos: competencia de otras cadenas y de puestos callejeros, costo de insumos, salarios."],
+    r: "Diego puede explicar el negocio en pocas frases: es el primer filtro antes de mirar los números." },
+  real: { t: "Peter Lynch, administrador del fondo Fidelity Magellan entre 1977 y 1990, recomendaba poder explicar en un par de minutos, en palabras sencillas, por qué se tiene una acción y cómo gana dinero la empresa.", f: "Lynch, P. (1989). «One Up on Wall Street» («Un paso por delante de Wall Street»)", u: "", v: "1989" },
+  err: ["Comprar una acción sin poder explicar qué hace la empresa.", "Analizar solo números sin entender el negocio.", "Enamorarse de una empresa después de analizarla mucho.", "Creer que un buen análisis garantiza que el mercado te dará la razón pronto."],
+  act: { p: "Elige una empresa real que cotice en la BMV y cuyos productos uses. Escribe en tres frases qué vende, a quién y por qué la eligen sus clientes, y dos riesgos de su negocio.", s: "Respuesta personal. Comprueba que sean frases concretas (no «es una buena empresa») y que los riesgos sean específicos del negocio (competencia, regulación, costos, tipo de cambio, deuda)." },
+  q: [
+    ["¿Qué busca el análisis fundamental?", ["Predecir el precio de mañana", "Estimar el valor de una empresa y compararlo con su precio", "Dibujar tendencias en gráficas", "Calcular comisiones"], 1, "Valor contra precio."],
+    ["¿Cuál es un aspecto cualitativo?", ["El margen neto", "Las ventajas competitivas", "La razón circulante", "El PER"], 1, "Se evalúa con juicio, no solo con números."],
+    ["¿Cuál es el primer paso del análisis?", ["Calcular el PER", "Entender el negocio", "Ver la gráfica", "Preguntar en redes"], 1, "Si no lo entiendes, detente."],
+    ["Un buen análisis fundamental garantiza que el precio subirá pronto.", ["Verdadero", "Falso"], 1, "El mercado puede tardar o no reconocer el valor."],
+    ["El análisis técnico suele responder…", ["Qué empresa comprar", "Qué hace el precio y cuándo", "Cuánto debe la empresa", "Quién la dirige"], 1, "Se basa en precios y volúmenes."]
+  ],
+  res: ["El análisis fundamental estima el valor y lo compara con el precio.", "Combina lo cualitativo (negocio) y lo cuantitativo (números).", "Pasos: entender, leer, calcular, alertas, calidad, valor y documentar.", "Tiene límites: tiempo, incertidumbre, competencia y sesgos.", "Para muchos, la base de la cartera sigue siendo diversificada."],
+  g: ["analisis-fundamental", "valor-intrinseco", "foso", "margen-seguridad", "analisis-tecnico"], h: ["C8"] },
+
+{ n: "7.2", t: "Dónde están los reportes", min: 35, e: true,
+  sit: "Diego busca en internet «resultados de una empresa mexicana» y encuentra noticias, videos y opiniones, pero no los números oficiales. ¿Dónde publican las empresas su información y qué documento debe leer primero?",
+  obj: ["Identificar las fuentes oficiales de información de las emisoras mexicanas y estadounidenses.", "Distinguir los tipos de reportes: trimestral, anual, eventos relevantes y presentaciones.", "Saber qué leer primero en un informe."],
+  exp: `## La información viene de la empresa
+
+Las empresas que cotizan en bolsa están **obligadas** a publicar información periódica y a hacerlo para **todos al mismo tiempo**. Las fuentes oficiales son siempre preferibles a las noticias y a las opiniones: las noticias resumen (a veces mal) y las opiniones interpretan.
+
+## Fuentes en México
+
+- **Emisnet (BMV)** y el sistema de información de **BIVA**: ahí las emisoras publican sus **reportes trimestrales**, **reportes anuales**, **eventos relevantes**, avisos de asambleas y de derechos (dividendos).
+- **Relación con inversionistas** de cada empresa: casi todas tienen una sección en su sitio web («Inversionistas» o «Investor Relations») con reportes, presentaciones, grabaciones de llamadas con analistas y calendarios.
+- **CNBV**: publica información de entidades supervisadas y estadísticas del sector.
+
+## Fuentes en Estados Unidos
+
+- **EDGAR**, el sistema de la **SEC**, donde las empresas publican el **10-K** (reporte anual), el **10-Q** (trimestral) y el **8-K** (eventos relevantes), entre otros.
+- Las secciones de inversionistas de cada empresa.
+
+## Los tipos de reportes
+
+| Documento | Cada cuándo | Qué contiene |
+|---|---|---|
+| **Reporte trimestral** | Cada trimestre | Estados financieros del trimestre (a veces no auditados), comentarios de la dirección |
+| **Reporte o informe anual** | Cada año | Estados financieros **auditados**, descripción del negocio, riesgos, gobierno corporativo, operaciones con partes relacionadas |
+| **Eventos relevantes** | Cuando ocurren | Fusiones, adquisiciones, cambios de director, demandas, emisiones |
+| **Presentación a inversionistas** | Periódica | Resumen visual de resultados y estrategia (es material promocional: útil, pero optimista) |
+| **Llamada de resultados** | Cada trimestre | La dirección comenta resultados y responde preguntas de analistas |
+| **Prospecto** | En emisiones | Información completa al emitir acciones o deuda |
+
+## Qué leer primero
+
+Para empezar a conocer una empresa, este orden funciona bien:
+
+1. **Descripción del negocio** en el informe anual: qué hace, en qué países, cuáles son sus segmentos.
+2. **Factores de riesgo**: la empresa misma te dice qué podría salir mal. Léelos aunque sean largos.
+3. **Comentarios y análisis de la dirección**: cómo explican sus resultados.
+4. **Estados financieros** y sus **notas**: las notas explican las cifras (deuda, arrendamientos, contingencias).
+5. **Informe del auditor**: si el auditor tiene «salvedades» o dudas sobre la capacidad de la empresa de seguir operando, es una señal de alerta seria.
+6. **Gobierno corporativo**: consejo, consejeros independientes, accionistas principales, operaciones con partes relacionadas.
+
+## Normas contables
+
+Las emisoras en México presentan sus estados financieros con las **Normas Internacionales de Información Financiera (NIIF/IFRS)**. Las empresas de Estados Unidos usan los **US GAAP**. Ambos sistemas son parecidos en lo esencial, pero tienen diferencias; al comparar empresas de distintos países, conviene revisar las notas.
+
+## Cifras ajustadas
+
+Muchas empresas publican, además de las cifras oficiales, cifras «ajustadas» (por ejemplo, «EBITDA ajustado» o «utilidad ajustada»), que excluyen partidas que la dirección considera extraordinarias. Pueden ser útiles, pero también pueden **maquillar** resultados si se excluyen gastos que en realidad se repiten cada año. Compara siempre con las cifras oficiales y lee qué se excluyó.
+
+## Consejos prácticos
+
+- Descarga el informe anual y **busca** (Ctrl+F) palabras clave: «riesgo», «deuda», «partes relacionadas», «contingencias», «litigio».
+- Compara varios **años**: una sola foto no dice mucho; la tendencia sí.
+- Anota tus preguntas y busca las respuestas en las notas o en la llamada de resultados.
+- Desconfía de cualquier fuente que te pida pago o datos personales para «darte los resultados»: la información oficial es pública y gratuita.`,
+  clave: "La información oficial está en **Emisnet (BMV)**, el sistema de **BIVA** y la sección de **inversionistas** de cada empresa; en EE. UU., en **EDGAR** de la SEC (10-K, 10-Q, 8-K). Lee primero: descripción del negocio, **factores de riesgo**, comentarios de la dirección, estados financieros con **notas**, **informe del auditor** y gobierno corporativo.",
+  mx: "Las emisoras mexicanas presentan su información con **NIIF** y la publican en los sistemas de la **BMV** y **BIVA**. Los **eventos relevantes** deben publicarse de inmediato para todos los inversionistas. Toda esta información es **pública y gratuita**. {{v:2026|bmv}}",
+  ej: { p: "Diego quiere revisar a una empresa real del IPC. Planea su lectura.",
+    pasos: ["Entra a la sección de inversionistas de la empresa y descarga el último informe anual y el último reporte trimestral.", "Lee la descripción del negocio y los factores de riesgo del informe anual.", "Revisa los estados financieros de los últimos tres años y lee las notas sobre deuda.", "Lee el informe del auditor y la sección de gobierno corporativo.", "Revisa en la BMV o BIVA los eventos relevantes del último año."],
+    r: "En una o dos tardes, Diego tiene una visión completa de la empresa desde fuentes oficiales." },
+  real: { t: "El sistema EDGAR de la SEC permite consultar gratuitamente los reportes anuales (10-K), trimestrales (10-Q) y de eventos (8-K) de las empresas que cotizan en Estados Unidos desde la década de 1990.", f: "SEC, EDGAR Full Text Search", u: "https://www.sec.gov/edgar/search/", v: "2026" },
+  err: ["Basar el análisis en noticias y videos en lugar de reportes oficiales.", "No leer los factores de riesgo ni las notas.", "Tomar las cifras «ajustadas» como si fueran las oficiales.", "Analizar un solo año en lugar de la tendencia."],
+  act: { p: "Busca el último reporte trimestral de una emisora de la BMV o BIVA y anota: ventas del trimestre, utilidad neta, deuda total y efectivo. ¿Dónde encontraste cada cifra?", s: "Respuesta según la empresa. Las ventas y la utilidad están en el estado de resultados; la deuda y el efectivo, en el balance general (y la deuda se detalla en las notas)." },
+  q: [
+    ["¿Dónde publican sus reportes las emisoras de la BMV?", ["En redes sociales", "En Emisnet y en su sección de inversionistas", "En el SAT", "Solo en periódicos"], 1, "Fuentes oficiales y gratuitas."],
+    ["¿Qué es el 10-K en Estados Unidos?", ["Un impuesto", "El reporte anual que se publica en la SEC", "Un índice", "Un tipo de orden"], 1, "Se consulta en EDGAR."],
+    ["¿Qué documento tiene estados financieros auditados?", ["La presentación a inversionistas", "El informe anual", "Un tuit del director", "Una nota de prensa"], 1, "El informe anual incluye la opinión del auditor."],
+    ["Las cifras «ajustadas» siempre son mejores que las oficiales para analizar.", ["Verdadero", "Falso"], 1, "Pueden excluir gastos recurrentes; compáralas con las oficiales."],
+    ["¿Qué sección del informe te dice qué podría salir mal?", ["Factores de riesgo", "Portada", "Índice", "Glosario"], 0, "Léela siempre."]
+  ],
+  res: ["Usa fuentes oficiales: Emisnet, BIVA, EDGAR y relación con inversionistas.", "Hay reportes trimestrales, anuales, eventos relevantes y presentaciones.", "Lee el negocio, los riesgos, la dirección, las notas y el auditor.", "Las emisoras mexicanas usan NIIF; desconfía de cifras «ajustadas».", "Compara varios años: la tendencia dice más que una foto."],
+  g: ["informe-anual", "emisnet", "edgar", "sec", "gobierno-corporativo", "emisora"], h: [] },
+
+{ n: "7.3", t: "El estado de resultados", min: 45, e: true,
+  sit: "Diego abre el reporte de Tortas del Bajío (ficticia) y ve: «Ventas 30,000; costo de ventas 18,000; gastos de operación 7,800…». Quiere saber, al final, cuánto ganó la empresa y de dónde salió esa ganancia.",
+  obj: ["Leer un estado de resultados de arriba hacia abajo.", "Calcular utilidad bruta, de operación, EBITDA, antes de impuestos y neta.", "Distinguir partidas recurrentes de extraordinarias."],
+  exp: `## Qué muestra
+
+El **estado de resultados** (también llamado estado de pérdidas y ganancias) muestra lo que la empresa **vendió** y lo que **gastó** en un periodo (un trimestre o un año), y por lo tanto cuánto **ganó o perdió**. Se lee de arriba hacia abajo: empieza con las ventas y va restando costos hasta llegar a la utilidad neta.
+
+## La estructura
+
+Con los datos ficticios de Tortas del Bajío (millones de pesos, un año):
+
+| Concepto | Monto | Cómo se obtiene |
+|---|---|---|
+| **Ventas** (ingresos) | 30,000 | Todo lo que vendió |
+| − Costo de ventas | 18,000 | Ingredientes, empaques, costo directo de lo vendido |
+| **= Utilidad bruta** | 12,000 | Ventas − costo de ventas |
+| − Gastos de operación | 7,800 | Rentas, sueldos de tiendas y oficinas, publicidad |
+| − Depreciación y amortización | 900 | Desgaste de equipos y locales |
+| **= Utilidad de operación** | 3,300 | Lo que gana el negocio en sí |
+| − Gastos por intereses (netos) | 150 | Costo de su deuda |
+| **= Utilidad antes de impuestos** | 3,150 | |
+| − Impuestos | 750 | ISR y otros |
+| **= Utilidad neta** | 2,400 | Lo que queda para los accionistas |
+
+Con 800 millones de acciones, la **utilidad por acción (UPA)** es 2,400 ÷ 800 = **$3.00**.
+
+## Los niveles de utilidad y qué dice cada uno
+
+- **Utilidad bruta**: cuánto queda después del costo directo de lo vendido. Refleja el poder de precio y la eficiencia en producción o compras.
+- **Utilidad de operación** (también llamada **EBIT**): lo que gana el negocio principal antes de pensar en cómo se financia (deuda) y en impuestos. Permite comparar empresas con distinta deuda.
+- **EBITDA**: utilidad de operación + depreciación y amortización = 3,300 + 900 = **4,200**. Es una aproximación a la generación de efectivo de la operación, muy usada en valuación y en razones de deuda. Pero **no es efectivo**: no considera la inversión necesaria para reemplazar equipos ni los cambios en el capital de trabajo. Warren Buffett ha criticado el uso del EBITDA porque ignora que la depreciación es un costo real.
+- **Utilidad neta**: la ganancia final para los accionistas, después de intereses e impuestos.
+
+## Depreciación: un gasto que no sale de la caja este año
+
+Cuando la empresa compra un horno de $1 millón que durará 10 años, no registra todo el gasto el año de la compra: lo reparte, registrando una **depreciación** de $100,000 cada año. Por eso la depreciación reduce la utilidad, pero **no es una salida de efectivo** en ese año (el efectivo salió cuando compró el horno). Lo verás en el flujo de efectivo (lección 7.5).
+
+## Partidas extraordinarias
+
+A veces aparecen partidas que no se repiten: venta de un edificio, una multa, un deterioro de activos, una ganancia cambiaria grande. Pueden inflar o desinflar la utilidad de un año. Al analizar, conviene preguntarse: **¿qué parte de la utilidad es recurrente?** Una empresa que «gana» mucho un año porque vendió una planta no ganó más en su negocio.
+
+## Leer tendencias
+
+Un solo año dice poco. Compara al menos **tres a cinco años**:
+
+- ¿Crecen las ventas? ¿A qué ritmo?
+- ¿Se mantienen, suben o bajan los márgenes?
+- ¿Crece la utilidad más o menos que las ventas? ¿Por qué?
+- ¿Hay años con partidas extraordinarias?
+
+También conviene leer el estado de resultados por **segmento** (por país, por tipo de producto), que suele venir en las notas: puede que un segmento crezca mucho y otro esté perdiendo dinero.
+
+## Lo que el estado de resultados no te dice
+
+- Cuánto **debe** la empresa (eso está en el balance).
+- Si las ventas ya se **cobraron** (eso se ve en el flujo de efectivo y en las cuentas por cobrar).
+- Cuánto tuvo que **invertir** para lograr esas ventas.
+
+Por eso hay que leer los tres estados juntos.
+
+## Practica
+
+En la calculadora **C8** puedes capturar los datos de cualquier estado de resultados para calcular los márgenes; y en la ficha de cada empresa de la Bolsa Escuela tienes datos para practicar.`,
+  clave: "El **estado de resultados** muestra ventas, costos y utilidad de un periodo: ventas − costo = **utilidad bruta**; − gastos de operación y depreciación = **utilidad de operación (EBIT)**; + depreciación = **EBITDA**; − intereses = utilidad antes de impuestos; − impuestos = **utilidad neta**. UPA = utilidad neta ÷ acciones. Distingue partidas **recurrentes** de extraordinarias.",
+  mx: "Las emisoras mexicanas presentan el estado de resultados (estado de resultados integral) con **NIIF** en sus reportes trimestrales y anuales en la BMV y BIVA. Muchas incluyen información por **segmento** (país o línea de negocio) en las notas. {{v:2026|bmv}}",
+  ej: { p: "Farmacias Salud Total (ficticia): ventas 22,000; costo 15,400; gastos de operación 4,300; depreciación 600; intereses 250; impuestos 420; 900 millones de acciones.",
+    pasos: ["Utilidad bruta: 22,000 − 15,400 = 6,600.", "Utilidad de operación: 6,600 − 4,300 − 600 = 1,700.", "EBITDA: 1,700 + 600 = 2,300.", "Utilidad antes de impuestos: 1,700 − 250 = 1,450.", "Utilidad neta: 1,450 − 420 = 1,030; UPA: 1,030 ÷ 900 ≈ $1.14."],
+    r: "Utilidad neta de 1,030 millones y UPA de unos $1.14." },
+  real: { t: "Warren Buffett ha criticado en sus cartas a los accionistas el uso del EBITDA como medida de desempeño, señalando que la depreciación es un costo real porque los activos deben reemplazarse.", f: "Cartas de Warren Buffett a los accionistas de Berkshire Hathaway (por ejemplo, 2000 y 2002)", u: "https://www.berkshirehathaway.com/letters/letters.html", v: "2002" },
+  err: ["Confundir ventas con utilidad.", "Tratar el EBITDA como si fuera efectivo disponible.", "No distinguir ganancias extraordinarias de las recurrentes.", "Analizar un solo año."],
+  act: { p: "Con los datos ficticios de Volta Energía (ventas 6,000; costo 4,300; gastos de operación 1,100; depreciación 350; intereses 420; impuestos 20; 1,500 millones de acciones), calcula utilidad bruta, de operación, EBITDA, neta y UPA.", s: "Bruta: 1,700. Operación: 1,700 − 1,100 − 350 = 250. EBITDA: 600. Antes de impuestos: 250 − 420 = −170. Neta: −170 − 20 = −190 (pérdida). UPA: −190 ÷ 1,500 ≈ −$0.13. Sus intereses superan su utilidad de operación: señal de deuda excesiva." },
+  q: [
+    ["Utilidad bruta = …", ["Ventas − costo de ventas", "Ventas − impuestos", "Utilidad neta + intereses", "Activos − pasivos"], 0, "Primer nivel de utilidad."],
+    ["¿Qué es el EBITDA?", ["Utilidad neta", "Utilidad de operación + depreciación y amortización", "Ventas totales", "Efectivo en caja"], 1, "Aproximación a la generación operativa."],
+    ["La depreciación es una salida de efectivo en el año en que se registra.", ["Verdadero", "Falso"], 1, "El efectivo salió al comprar el activo."],
+    ["¿Qué utilidad permite comparar empresas sin importar cómo se financian?", ["Utilidad neta", "Utilidad de operación", "Utilidad después de dividendos", "Ninguna"], 1, "Es antes de intereses e impuestos."],
+    { t: "num", p: "Una empresa tiene utilidad neta de $600 millones y 240 millones de acciones. ¿UPA?", r: 2.5, u: "$", tol: 0.001, e: "600 ÷ 240 = $2.50." }
+  ],
+  res: ["El estado de resultados muestra ventas, costos y utilidad de un periodo.", "Niveles: bruta, de operación, EBITDA, antes de impuestos y neta.", "UPA = utilidad neta ÷ acciones.", "El EBITDA no es efectivo; la depreciación es un costo real.", "Separa lo recurrente de lo extraordinario y analiza tendencias."],
+  g: ["estado-resultados", "utilidad-bruta", "utilidad-operacion", "ebitda", "utilidad-neta", "upa", "amortizacion"], h: ["C8"] },
+
+{ n: "7.4", t: "El balance general", min: 45, e: true,
+  sit: "Diego ya sabe cuánto ganó Tortas del Bajío (ficticia), pero se pregunta: ¿cuánto tiene la empresa?, ¿cuánto debe?, ¿le alcanza para pagar sus deudas del próximo año?",
+  obj: ["Leer el balance general: activos, pasivos y capital contable.", "Aplicar la ecuación contable.", "Identificar señales de solidez o fragilidad en el balance."],
+  exp: `## Una foto en una fecha
+
+El **balance general** (o estado de situación financiera) es una **foto** de la empresa en una fecha: muestra lo que **tiene** (activos), lo que **debe** (pasivos) y lo que **pertenece a los accionistas** (capital contable). A diferencia del estado de resultados, que cubre un periodo, el balance se refiere a un día concreto (por ejemplo, el 31 de diciembre).
+
+## La ecuación contable
+
+**Activos = Pasivos + Capital contable**
+
+Todo lo que tiene la empresa se financió con dinero prestado (pasivos) o con dinero de los dueños y sus utilidades acumuladas (capital). La ecuación siempre cuadra.
+
+## Las partes
+
+| Activos (lo que tiene) | Pasivos y capital (cómo se financió) |
+|---|---|
+| **Activo circulante** (se convierte en efectivo en menos de un año): efectivo, inversiones temporales, cuentas por cobrar, inventarios | **Pasivo circulante** (se paga en menos de un año): proveedores, deuda de corto plazo, impuestos por pagar |
+| **Activo no circulante**: terrenos, edificios, maquinaria, equipo, intangibles (marcas, patentes, crédito mercantil) | **Pasivo no circulante**: deuda de largo plazo, arrendamientos, otras obligaciones |
+| | **Capital contable**: capital aportado por los accionistas + utilidades retenidas acumuladas |
+
+## Tortas del Bajío (ficticia)
+
+| Concepto | Millones |
+|---|---|
+| Activo circulante (incluye efectivo de 1,800) | 5,000 |
+| Activo no circulante | 17,000 |
+| **Activos totales** | **22,000** |
+| Pasivo circulante | 3,200 |
+| Pasivo no circulante (incluye parte de la deuda) | 4,800 |
+| **Pasivos totales** | **8,000** |
+| **Capital contable** | **14,000** |
+
+Comprobación: 8,000 + 14,000 = 22,000. ✔ De su deuda con costo (préstamos y bonos), que suma 2,500, una parte vence en el corto plazo y otra en el largo.
+
+## Qué mirar en el balance
+
+1. **Liquidez de corto plazo**: ¿el activo circulante alcanza para el pasivo circulante? La **razón circulante** = 5,000 ÷ 3,200 ≈ **1.56**. Más de 1 suele ser cómodo, aunque depende del sector (lección 7.8).
+2. **Deuda**: ¿cuánta deuda con costo tiene y cuándo vence? **Deuda neta** = deuda − efectivo = 2,500 − 1,800 = **700**.
+3. **Proporción deuda / capital**: 2,500 ÷ 14,000 ≈ 0.18. Tortas del Bajío usa poca deuda.
+4. **Calidad de los activos**: ¿son activos reales que generan dinero o intangibles difíciles de valuar? Un **crédito mercantil** (*goodwill*) muy grande, que surge al comprar otras empresas por encima de su valor contable, puede perder valor si esas compras salen mal.
+5. **Cuentas por cobrar e inventarios**: si crecen mucho más rápido que las ventas, puede haber problemas de cobranza o mercancía que no se vende (lección 7.9).
+6. **Valor en libros**: el capital contable entre el número de acciones = 14,000 ÷ 800 = **$17.50** por acción. El precio de la acción ($42) es muy superior: es normal en empresas rentables, porque el balance registra los activos a su costo y no capta marcas, clientes ni capacidad de generar utilidades.
+
+## Capital de trabajo
+
+El **capital de trabajo** es activo circulante − pasivo circulante = 5,000 − 3,200 = 1,800. Es el «colchón» de corto plazo con el que la empresa opera. Las empresas que cobran rápido a sus clientes y pagan después a sus proveedores (como muchas cadenas de tiendas) pueden operar con poco capital de trabajo o incluso negativo; las que dan crédito a sus clientes necesitan más.
+
+## El balance y la quiebra
+
+Las empresas no suelen quebrar por tener pérdidas un año, sino por **no poder pagar sus deudas** cuando vencen. Un balance con mucha deuda de corto plazo, poco efectivo y activos difíciles de vender es frágil, aunque el estado de resultados muestre utilidades. Revisar el balance es la mejor defensa contra comprar acciones de empresas que podrían quebrar.
+
+## Arrendamientos
+
+Desde la adopción de la norma NIIF 16 (2019), las empresas registran la mayoría de sus arrendamientos (por ejemplo, las rentas de sus tiendas) como un activo y un pasivo en el balance. Para cadenas de tiendas, restaurantes o aerolíneas, esos pasivos por arrendamiento pueden ser muy grandes y conviene tenerlos en cuenta al evaluar su endeudamiento.`,
+  clave: "El **balance general** es una foto en una fecha: **Activos = Pasivos + Capital contable**. Distingue **circulante** (menos de un año) y **no circulante**. Revisa **liquidez** (razón circulante), **deuda neta**, proporción de deuda, calidad de los activos (crédito mercantil), cuentas por cobrar e inventarios, y el **valor en libros** por acción.",
+  mx: "Las emisoras mexicanas presentan el **estado de situación financiera** con NIIF; las notas detallan los **vencimientos de la deuda**, la moneda en que está (pesos o dólares) y los **arrendamientos**. Revisa en particular la deuda en dólares de empresas con ingresos en pesos. {{v:2026|bmv}}",
+  ej: { p: "Aerolíneas Colibrí (ficticia): activos 32,000; activo circulante 5,000; pasivo circulante 8,000; deuda 18,000; efectivo 2,500; capital 3,000; 1,200 millones de acciones.",
+    pasos: ["Pasivos totales: 32,000 − 3,000 = 29,000.", "Razón circulante: 5,000 ÷ 8,000 = 0.63 (menos de 1).", "Deuda neta: 18,000 − 2,500 = 15,500.", "Deuda ÷ capital: 18,000 ÷ 3,000 = 6 veces.", "Valor en libros por acción: 3,000 ÷ 1,200 = $2.50."],
+    r: "Balance frágil: poca liquidez de corto plazo y deuda seis veces mayor que su capital." },
+  real: { t: "La norma NIIF 16, vigente desde 2019, obligó a la mayoría de las empresas que reportan bajo NIIF a reconocer en el balance los arrendamientos como activos por derecho de uso y pasivos por arrendamiento, lo que aumentó los pasivos reportados de cadenas comerciales y aerolíneas.", f: "IFRS Foundation, NIIF 16 Arrendamientos", u: "https://www.ifrs.org", v: "2019" },
+  err: ["Olvidar que el balance es una foto de un solo día.", "Ignorar los vencimientos de la deuda.", "Confundir valor en libros con valor de mercado.", "No revisar si la deuda está en otra moneda."],
+  act: { p: "Con los datos ficticios de NubeSoft (activos 7,000; activo circulante 4,200; pasivo circulante 1,300; deuda 200; efectivo 3,200; capital 5,100; 300 millones de acciones), calcula pasivos totales, razón circulante, deuda neta y valor en libros por acción.", s: "Pasivos: 7,000 − 5,100 = 1,900. Razón circulante: 4,200 ÷ 1,300 ≈ 3.23. Deuda neta: 200 − 3,200 = −3,000 (tiene más efectivo que deuda: «caja neta»). Valor en libros: 5,100 ÷ 300 = $17 por acción." },
+  q: [
+    ["¿Cuál es la ecuación contable?", ["Ventas = Costos + Utilidad", "Activos = Pasivos + Capital contable", "Capital = Ventas − Gastos", "Pasivos = Activos + Capital"], 1, "Siempre cuadra."],
+    ["El balance general muestra…", ["Lo ocurrido en un periodo", "Una foto en una fecha de activos, pasivos y capital", "Solo el efectivo", "Las ventas del año"], 1, "Es una foto, no una película."],
+    ["Una razón circulante menor a 1 indica…", ["Mucha liquidez", "Que el activo circulante no alcanza para el pasivo circulante", "Que no hay deuda", "Utilidades altas"], 1, "Posible estrechez de corto plazo."],
+    ["El valor en libros por acción siempre es igual al precio de la acción.", ["Verdadero", "Falso"], 1, "El balance no capta marcas ni capacidad de generar utilidades."],
+    { t: "num", p: "Deuda de $9,500 millones y efectivo de $900 millones. ¿Deuda neta en millones?", r: 8600, u: "millones", tol: 0.001, e: "9,500 − 900 = 8,600." }
+  ],
+  res: ["El balance es una foto: activos, pasivos y capital.", "Activos = Pasivos + Capital contable.", "Revisa liquidez, deuda neta y vencimientos.", "Cuida el crédito mercantil, las cuentas por cobrar y los inventarios.", "Las empresas quiebran por no pagar deudas, no solo por perder dinero."],
+  g: ["balance-general", "activo", "pasivo", "capital-contable", "activo-circulante", "pasivo-circulante", "razon-circulante", "deuda-neta", "valor-libros"], h: ["C8"] },
+
+{ n: "7.5", t: "El flujo de efectivo", min: 45, e: true,
+  sit: "Una empresa ficticia reporta utilidades récord, pero tiene que pedir préstamos para pagar la nómina. Diego no entiende cómo puede «ganar» y quedarse sin dinero al mismo tiempo.",
+  obj: ["Leer el estado de flujo de efectivo y sus tres secciones.", "Calcular el flujo libre de efectivo.", "Explicar por qué utilidad y efectivo pueden ser muy distintos."],
+  exp: `## Utilidad no es efectivo
+
+La **utilidad** del estado de resultados se calcula con reglas contables: registra una venta cuando se entrega el producto, aunque el cliente pague en 90 días; registra la depreciación aunque no salga dinero; y no registra como gasto la compra de un edificio. Por eso una empresa puede **ganar en el papel y no tener efectivo**: si vende mucho a crédito y no cobra, o si invierte mucho en inventarios.
+
+El **estado de flujo de efectivo** muestra el dinero que **realmente entró y salió** de la empresa en un periodo. Muchos analistas lo consideran el estado más difícil de maquillar.
+
+## Las tres secciones
+
+| Sección | Qué incluye | Ejemplos |
+|---|---|---|
+| **Actividades de operación** | Efectivo generado por el negocio principal | Cobros a clientes, pagos a proveedores y empleados, impuestos pagados |
+| **Actividades de inversión** | Compra y venta de activos de largo plazo | Compra de maquinaria y locales (*capex*), adquisiciones, venta de activos |
+| **Actividades de financiamiento** | Relación con prestamistas y accionistas | Préstamos recibidos o pagados, emisión de acciones, dividendos, recompras |
+
+La suma de las tres es el cambio en el efectivo de la empresa durante el periodo.
+
+## Del resultado al flujo de operación
+
+El flujo de operación suele presentarse partiendo de la utilidad neta y ajustándola:
+
+utilidad neta + depreciación y amortización ± cambios en capital de trabajo ± otros ajustes = **flujo de operación**
+
+- **+ Depreciación**: se restó como gasto pero no salió dinero.
+- **− Aumento de cuentas por cobrar**: vendiste pero no cobraste.
+- **− Aumento de inventarios**: pagaste mercancía que aún no vendes.
+- **+ Aumento de proveedores**: compraste pero todavía no pagas.
+
+## El flujo libre de efectivo
+
+El indicador más importante para el accionista es el **flujo libre de efectivo** (*free cash flow*):
+
+flujo libre = flujo de operación − inversión en activos fijos (capex)
+
+Es el efectivo que queda **después** de mantener y hacer crecer el negocio, y que la empresa puede usar para pagar deuda, pagar dividendos, recomprar acciones o acumular efectivo.
+
+Para Tortas del Bajío (ficticia): flujo de operación 4,200 − capex 1,500 = **2,700 millones**. Comparado con su utilidad neta (2,400), el flujo libre es incluso mayor: buena señal de que sus utilidades se convierten en efectivo.
+
+## Señales que da el flujo de efectivo
+
+- **Flujo de operación consistentemente menor que la utilidad neta**: las utilidades no se convierten en efectivo; puede haber problemas de cobranza, inventarios inflados o contabilidad agresiva (lección 7.9).
+- **Flujo libre negativo por muchos años**: la empresa necesita financiarse con deuda o acciones nuevas. Puede ser razonable en una empresa que crece rápido e invierte, pero es riesgoso si dura mucho.
+- **Dividendos mayores que el flujo libre**: la empresa paga dividendos con deuda; no es sostenible.
+- **Grandes ventas de activos** para cubrir el déficit: puede ser señal de problemas.
+
+## Empresas en distintas etapas
+
+| Etapa | Flujo de operación | Flujo de inversión | Flujo de financiamiento |
+|---|---|---|---|
+| Arranque y crecimiento rápido | Bajo o negativo | Muy negativo (invierte mucho) | Positivo (pide prestado o emite acciones) |
+| Madurez | Positivo y estable | Negativo moderado | Negativo (paga dividendos y deuda) |
+| Declive o problemas | Bajando | Puede ser positivo (vende activos) | Variable |
+
+## Volviendo al caso de Diego
+
+La empresa que «gana» y no tiene dinero probablemente vende a crédito y no cobra, o acumula inventario, o invirtió todo su efectivo en una expansión. Su estado de resultados se ve bien, pero su flujo de operación es bajo o negativo. Por eso un análisis serio **nunca** se queda solo con la utilidad: siempre revisa el flujo de efectivo.`,
+  clave: "El **flujo de efectivo** muestra el dinero que **realmente** entró y salió, en tres secciones: **operación, inversión y financiamiento**. **Flujo libre = flujo de operación − capex**: lo que queda para deuda, dividendos y recompras. Si el flujo de operación es consistentemente menor que la utilidad, hay que investigar.",
+  mx: "El estado de flujos de efectivo forma parte de los reportes trimestrales y anuales que las emisoras mexicanas publican en la BMV y BIVA con NIIF. Revisa varios años seguidos: un solo trimestre puede estar afectado por la estacionalidad (por ejemplo, ventas de diciembre). {{v:2026|bmv}}",
+  ej: { p: "Una empresa ficticia reporta utilidad neta de 1,000; depreciación de 300; sus cuentas por cobrar subieron 900 e inventarios 400; proveedores subieron 100. Su capex fue de 500.",
+    pasos: ["Flujo de operación: 1,000 + 300 − 900 − 400 + 100 = 100.", "Flujo libre: 100 − 500 = −400.", "Gana 1,000 en el papel, pero genera solo 100 de efectivo en la operación.", "Y después de invertir, le faltan 400: tendrá que pedir prestado o usar su efectivo."],
+    r: "Utilidad de 1,000 pero flujo libre de −400: «gana» y se queda sin dinero, como en la situación de Diego." },
+  real: { t: "En el caso Enron (2001), la empresa reportaba utilidades crecientes mientras su flujo de efectivo de operación no las respaldaba de forma consistente; analistas que revisaron el flujo de efectivo y la deuda fuera de balance detectaron señales de alerta antes del colapso.", f: "McLean, B. y Elkind, P. (2003). «The Smartest Guys in the Room»; reportes de la SEC sobre Enron", u: "https://www.sec.gov/spotlight/enron.htm", v: "2003" },
+  err: ["Creer que una empresa con utilidades siempre tiene efectivo.", "Ignorar el capex al evaluar el efectivo disponible.", "No sospechar cuando las cuentas por cobrar crecen mucho más que las ventas.", "Aplaudir dividendos que se pagan con deuda."],
+  act: { p: "Calcula el flujo libre de tres empresas ficticias con sus datos de la Bolsa Escuela: Tortas del Bajío (flujo de operación 4,200; capex 1,500), Volta (500; 1,800) y Telecom Conecta (18,000; 11,000). ¿Qué te dice cada uno?", s: "Tortas: 2,700 (genera efectivo de sobra). Volta: −1,300 (quema efectivo; depende de financiamiento, riesgoso con su deuda). Telecom: 7,000 (genera mucho efectivo, aunque invierte mucho en su red)." },
+  q: [
+    ["¿Qué muestra el estado de flujo de efectivo?", ["La utilidad contable", "El dinero que realmente entró y salió", "Solo los dividendos", "El precio de la acción"], 1, "Es más difícil de maquillar."],
+    ["¿Cómo se calcula el flujo libre de efectivo?", ["Ventas − costos", "Flujo de operación − capex", "Utilidad neta + dividendos", "Efectivo − deuda"], 1, "Lo que queda tras invertir en el negocio."],
+    ["Si las cuentas por cobrar suben mucho, el flujo de operación…", ["Sube", "Baja", "No cambia", "Se duplica"], 1, "Vendiste sin cobrar."],
+    ["Pagar dividendos mayores que el flujo libre durante años es sostenible.", ["Verdadero", "Falso"], 1, "Se estarían pagando con deuda."],
+    { t: "num", p: "Flujo de operación de 2,600 y capex de 1,100 (millones). ¿Flujo libre?", r: 1500, u: "millones", tol: 0.001, e: "2,600 − 1,100 = 1,500." }
+  ],
+  res: ["Utilidad contable y efectivo pueden ser muy distintos.", "El flujo tiene tres secciones: operación, inversión y financiamiento.", "Flujo libre = operación − capex.", "Utilidades sin flujo de operación son una señal de alerta.", "Siempre lee el flujo junto con los otros dos estados."],
+  g: ["flujo-efectivo", "flujo-libre", "capex", "utilidad-neta", "dividendo"], h: ["C8", "C9"] }
+], []);

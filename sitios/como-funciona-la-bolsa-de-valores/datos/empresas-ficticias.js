@@ -4,7 +4,7 @@ window.BOLSA = window.BOLSA || {};
 BOLSA.empresas = [
   { id: "TORTA", nombre: "Tortas del Bajío, S.A.B.", sector: "Consumo básico", precio: 42.0, acciones: 800, vol: 0.18, mu: 0.08, div: 1.2,
     desc: "Cadena ficticia de tiendas de tortas y bebidas con 1,200 sucursales. Crecimiento estable, poca deuda.",
-    ef: { ventas: 18000, costo: 10800, gastosOp: 4900, depreciacion: 700, intereses: 120, impuestos: 450, activos: 14000, activoCirc: 3500, pasivoCirc: 2200, deuda: 1800, efectivo: 1500, capital: 9000, flujoOp: 2600, capex: 1100 } },
+    ef: { ventas: 30000, costo: 18000, gastosOp: 7800, depreciacion: 900, intereses: 150, impuestos: 750, activos: 22000, activoCirc: 5000, pasivoCirc: 3200, deuda: 2500, efectivo: 1800, capital: 14000, flujoOp: 4200, capex: 1500 } },
   { id: "VOLTA", nombre: "Volta Energía Solar, S.A.B.", sector: "Energía", precio: 18.5, acciones: 1500, vol: 0.45, mu: 0.12, div: 0,
     desc: "Instaladora ficticia de paneles solares. Crece rápido, aún gana poco y tiene deuda alta.",
     ef: { ventas: 6000, costo: 4300, gastosOp: 1100, depreciacion: 350, intereses: 420, impuestos: 20, activos: 16000, activoCirc: 2500, pasivoCirc: 2600, deuda: 9500, efectivo: 900, capital: 4200, flujoOp: 500, capex: 1800 } },
