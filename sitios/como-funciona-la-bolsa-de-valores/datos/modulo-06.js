@@ -426,5 +426,422 @@ Lo barato puede salir caro: invertir $500 cada semana parece disciplinado, pero 
     { t: "gen", g: "comision" }
   ],
   res: ["Pagas comisión por operación, IVA, diferencial y posibles cuotas.", "Comisión = máximo(monto × %, mínimo), más 16 % de IVA.", "Las compras pequeñas con mínimo fijo salen caras en porcentaje.", "Considera la comisión de compra y la de venta.", "Compara intermediarios con datos oficiales vigentes."],
-  g: ["comision", "iva", "diferencial", "broker", "costo-promedio"], h: ["C3", "comparador"] }
-], []);
+  g: ["comision", "iva", "diferencial", "broker", "costo-promedio"], h: ["C3", "comparador"] },
+{ n: "6.6", t: "Impuestos en México I: ganancias en bolsa", min: 45, e: true,
+  sit: "Diego vendió en el año acciones con una ganancia de $8,000 y otras con una pérdida de $3,000. En febrero su casa de bolsa le manda una «constancia fiscal» con muchos números. ¿Cuánto impuesto le toca pagar y cómo lo declara?",
+  obj: ["Explicar cómo funciona en general el ISR sobre la ganancia por venta de acciones en bolsa en México.", "Calcular la ganancia neta del año compensando pérdidas, con la tasa usada en el curso.", "Identificar los documentos y fuentes oficiales para cumplir y verificar las reglas vigentes."],
+  exp: `## Aviso antes de empezar
+
+Esta lección explica **en términos generales** cómo funciona el impuesto sobre las ganancias en bolsa para **personas físicas residentes en México**, según las reglas conocidas al elaborar el curso. **Las leyes fiscales cambian**, tienen excepciones y dependen de tu situación. Antes de declarar, verifica las reglas vigentes en el **SAT** o con un **contador**. {{v:2026|sat}}
+
+## La regla general
+
+Desde **2014**, las personas físicas pagan un **ISR de 10 %** sobre la **ganancia neta** que obtengan en el año por la venta de **acciones** (y otros títulos) que coticen en **bolsas de valores concesionadas** en México (BMV y BIVA), incluidas las acciones y ETFs del **SIC**, a través de intermediarios del sistema financiero mexicano. Es un **impuesto definitivo**, que se calcula por separado de tus otros ingresos y se paga en la **declaración anual**. (Las reglas están en la Ley del ISR; existen casos especiales, por ejemplo para quienes venden paquetes importantes de una empresa, que no aplican al inversionista típico.)
+
+## Paso a paso
+
+1. **Ganancia o pérdida por cada venta**: precio de venta menos **costo fiscal** (el costo de compra **actualizado por inflación**), menos comisiones. Tu casa de bolsa hace este cálculo.
+2. **Ganancia neta del año**: sumas las ganancias y restas las pérdidas de todas las ventas del año.
+3. **Impuesto**: si el resultado es positivo, pagas el 10 % sobre esa ganancia neta.
+4. **Pérdidas**: si el resultado es negativo, la pérdida, en general, puede **compensarse** contra ganancias de este mismo tipo en los años siguientes, dentro de los plazos y reglas de la ley.
+
+## Ejemplo de Diego
+
+| Concepto | Monto |
+|---|---|
+| Ganancias de las ventas con utilidad | $8,000 |
+| Pérdidas de las ventas con pérdida | −$3,000 |
+| **Ganancia neta del año** | **$5,000** |
+| ISR al 10 % | **$500** |
+
+Diego no paga 10 % sobre $8,000 ($800), sino sobre la ganancia **neta** de $5,000. Por eso es importante incluir todas las operaciones del año.
+
+## La constancia fiscal
+
+A principios de cada año, tu intermediario te entrega una **constancia** (a veces llamada constancia anual de ganancias y pérdidas) con:
+
+- Las ganancias y pérdidas por enajenación de acciones del año.
+- Los **dividendos** cobrados y su retención (lección 6.7).
+- Los **intereses** reales y las retenciones (lección 6.7).
+
+Con esa información presentas tu **declaración anual** en el portal del SAT. En muchos casos, la declaración ya viene **precargada** con datos que reportaron las instituciones financieras, pero **tú eres responsable** de revisarla. Si tienes cuentas en varios intermediarios, debes considerar las constancias de todos.
+
+## ¿Qué pasa si no vendo?
+
+En general, **no hay impuesto sobre ganancias no realizadas**: si tus acciones subieron pero no las vendiste, no pagas el 10 % por esa subida (sí podrías pagar por dividendos cobrados). El impuesto aparece al **vender**. Esto tiene una consecuencia interesante: comprar y mantener a largo plazo **difiere** el impuesto, y ese dinero sigue trabajando para ti.
+
+## Errores fiscales frecuentes
+
+- **No declarar** porque «la ganancia fue poca»: las reglas de obligación dependen de tu situación; verifica.
+- **Olvidar las pérdidas**, que reducen el impuesto.
+- **Calcular sobre el costo sin actualizar**: la actualización por inflación reduce la ganancia fiscal; por eso conviene usar la constancia.
+- **Confundir reglas**: no es lo mismo vender acciones en bolsa mexicana que vender acciones en un broker extranjero, criptomonedas o inmuebles; cada caso tiene reglas distintas.
+
+## Brokers extranjeros
+
+Si inviertes directamente con un intermediario **extranjero**, las ganancias pueden tener un tratamiento fiscal **distinto** (por ejemplo, acumularse a tus demás ingresos y calcularse con otras reglas), no recibirás una constancia mexicana y tendrás que hacer los cálculos tú o con un contador. Es una de las razones para pensarlo bien (lección 11.3).
+
+## Lo que Diego hace
+
+Diego descarga su constancia, revisa que coincida con sus registros, entra al portal del SAT para su declaración anual, verifica la ganancia neta de $5,000 y el impuesto de $500, y guarda todos sus documentos. Como no está seguro de un detalle, consulta a un contador. Esa es la actitud correcta: **entender la lógica, pero verificar los detalles en fuentes oficiales**.`,
+  clave: "En la regla general vigente al elaborar el curso, las personas físicas pagan **ISR de 10 %** sobre la **ganancia neta anual** por venta de acciones en bolsas mexicanas (incluido el SIC, con intermediarios mexicanos). Se restan las pérdidas del año y, en general, pueden compensarse pérdidas en años siguientes. Se paga en la **declaración anual** con la **constancia** del intermediario. **⚠ Verifica las reglas vigentes.**",
+  mx: "Las reglas están en la **Ley del ISR** y en la **Resolución Miscelánea Fiscal**, que cambian con frecuencia. Consulta el portal del **SAT**, el texto vigente en el **DOF** y, si tienes dudas, a un contador. {{v:2026|sat}}",
+  ej: { p: "Diego vendió en el año: acción A con ganancia fiscal de $6,500; acción B con pérdida de $4,000; ETF C con ganancia de $2,500. Además arrastra una pérdida pendiente de $1,000 de un año anterior que, según las reglas, puede compensar. Usa la tasa de 10 % del curso.",
+    pasos: ["Ganancias del año: 6,500 + 2,500 = $9,000.", "Pérdidas del año: −$4,000.", "Ganancia neta del año: 9,000 − 4,000 = $5,000.", "Menos pérdida pendiente de años anteriores: 5,000 − 1,000 = $4,000.", "ISR: 4,000 × 10 % = $400."],
+    r: "ISR de unos $400 (con las reglas y tasa del ejemplo). Verifica las reglas vigentes antes de declarar." },
+  real: { t: "La reforma fiscal de 2014 estableció en México un impuesto de 10 % sobre las ganancias obtenidas por personas físicas en la enajenación de acciones en bolsas de valores concesionadas, así como un impuesto adicional de 10 % sobre dividendos pagados con utilidades generadas a partir de ese año.", f: "Ley del Impuesto sobre la Renta (2014), artículos 129 y 140; SAT", u: "https://www.sat.gob.mx", v: "2014" },
+  err: ["Pagar sobre las ganancias sin restar las pérdidas del año.", "No revisar la declaración precargada.", "Creer que las reglas de bolsa mexicana aplican igual a un broker extranjero.", "No guardar las constancias y estados de cuenta."],
+  act: { p: "Con la calculadora C4, calcula el ISR de una venta: compraste en $30,000, vendiste en $34,500, comisiones con IVA $150, sin dividendos, tasa 10 %. ¿Qué pasaría si en otra venta del año perdiste $2,000?", s: "Ganancia: 34,500 − 30,000 − 150 = $4,350 → ISR $435. Con la pérdida de $2,000 en otra venta: ganancia neta $2,350 → ISR $235. (Sin actualización por inflación, como simplificación.)" },
+  q: [
+    ["Según la regla general explicada en el curso, ¿qué tasa de ISR pagan las personas físicas sobre la ganancia neta en bolsa mexicana?", ["0 %", "10 %", "16 %", "35 %"], 1, "Verifica la regla vigente con el SAT."],
+    ["¿Sobre qué se calcula el impuesto?", ["Sobre cada venta con ganancia, sin restar pérdidas", "Sobre la ganancia neta del año (ganancias menos pérdidas)", "Sobre el valor total de la cartera", "Sobre los depósitos"], 1, "Se compensan las pérdidas del año."],
+    ["¿Qué documento te da tu casa de bolsa para declarar?", ["El contrato", "La constancia fiscal anual", "El perfil de inversionista", "La factura de la app"], 1, "Resume ganancias, pérdidas, dividendos e intereses."],
+    ["En general, una ganancia no realizada (sin vender) no paga ISR por enajenación.", ["Verdadero", "Falso"], 0, "El impuesto aparece al vender."],
+    { t: "gen", g: "isr" }
+  ],
+  res: ["Regla general del curso: ISR de 10 % sobre la ganancia neta anual en bolsa mexicana.", "Se restan las pérdidas del año y se pueden compensar pérdidas en años siguientes, según las reglas.", "La constancia del intermediario es la base de la declaración anual.", "Sin vender, en general no hay ISR por enajenación.", "Las reglas cambian: verifica en el SAT o con un contador."],
+  g: ["isr", "plusvalia", "minusvalia", "compensacion-perdidas", "sic", "estado-cuenta"], h: ["C4"] },
+
+{ n: "6.7", t: "Impuestos en México II: dividendos, intereses y el extranjero", min: 45,
+  sit: "Además de vender acciones, Diego cobró dividendos de una empresa mexicana, intereses de sus CETES y dividendos de un ETF estadounidense del SIC. Cada uno trae una retención distinta en su constancia. ¿Por qué?",
+  obj: ["Explicar de forma general el tratamiento de los dividendos de empresas mexicanas.", "Explicar la retención sobre intereses y el concepto de interés real.", "Reconocer que las inversiones extranjeras pueden tener retenciones en el país de origen."],
+  exp: `## Aviso
+
+Igual que en la lección anterior: esto es una explicación **general y educativa**. Las reglas fiscales cambian cada año y tienen excepciones. Para tu caso, verifica con el **SAT** o con un **contador**. {{v:2026|sat}}
+
+## Dividendos de empresas mexicanas
+
+Cuando una empresa mexicana paga dividendos a una persona física, ocurren dos cosas en la regla general:
+
+1. **Retención adicional de 10 %**: sobre dividendos pagados con utilidades generadas **a partir de 2014**, la empresa (o el intermediario) retiene un 10 %. Esta retención es un pago **definitivo** de ese impuesto adicional.
+2. **Acumulación en la declaración anual**: además, los dividendos se consideran ingresos de la persona física. En general, se **acumulan** a tus demás ingresos y se puede **acreditar** el impuesto que la empresa ya pagó sobre esas utilidades (el mecanismo de «piramidación» o *gross-up*). El resultado final depende de tu nivel de ingresos.
+
+La constancia de tu intermediario te dice cuánto cobraste y cuánto te retuvieron. En la práctica, muchos pequeños inversionistas ven que la retención de 10 % es lo principal, pero conviene revisar su efecto en la declaración.
+
+## Intereses: CETES, bonos y pagarés
+
+Los intereses que pagan los CETES, bonos, pagarés bancarios y fondos de deuda también pagan ISR:
+
+- **Retención provisional**: la institución retiene cada año un porcentaje **sobre el capital** invertido (no sobre los intereses). La tasa de esta retención la fija el Congreso cada año en la Ley de Ingresos de la Federación. {{v:2026|sat}}
+- **Interés real**: para la declaración anual lo que cuenta es el **interés real**, es decir, los intereses ganados **menos el efecto de la inflación** sobre tu capital. Si tus intereses fueron menores que la inflación, el interés real puede ser negativo (una pérdida).
+- **Declaración anual**: el interés real se **acumula** a tus ingresos y la retención provisional se **acredita** (se resta del impuesto a pagar). Según tu situación, podrías tener impuesto a cargo o saldo a favor.
+
+En Cetesdirecto y en las casas de bolsa recibirás una constancia de intereses con el interés nominal, el interés real y la retención.
+
+## Acciones y ETFs extranjeros del SIC
+
+Con los valores del **SIC**:
+
+- **Ganancias por venta**: en general, siguen la regla de 10 % sobre la ganancia neta de la lección anterior (por operarse en bolsas mexicanas con intermediarios mexicanos).
+- **Dividendos**: el país de origen suele **retener** un impuesto. Por ejemplo, Estados Unidos retiene impuesto a los dividendos pagados a extranjeros; gracias al tratado para evitar la doble tributación entre México y EE. UU., la tasa puede ser menor que la general si se cumplen los requisitos. Además, en México esos dividendos pueden tener efectos en tu declaración, y el impuesto pagado en el extranjero puede acreditarse con límites.
+- Las reglas de los dividendos extranjeros son de las más complicadas: aquí es especialmente recomendable apoyarse en la constancia y en un contador.
+
+## FIBRAs
+
+Las distribuciones de las FIBRAs se dividen en **resultado fiscal** (sujeto a retención de ISR) y **reembolso de capital** (que reduce tu costo, no es ingreso inmediato). La FIBRA y tu intermediario lo detallan en sus avisos y constancias.
+
+## Afores y planes de retiro
+
+Las aportaciones voluntarias a tu Afore y algunos planes personales de retiro pueden tener **beneficios fiscales** (deducciones o exenciones) si se cumplen ciertos requisitos y plazos. Si los retiras antes de tiempo, puedes perder esos beneficios. Infórmate en la CONSAR y el SAT antes de usarlos.
+
+## Resumen en una tabla (regla general explicada en el curso)
+
+| Ingreso | Tratamiento general | Documento |
+|---|---|---|
+| Ganancia por venta de acciones en bolsa mexicana (incluido SIC) | 10 % sobre la ganancia neta anual, en la declaración | Constancia anual |
+| Dividendos de empresas mexicanas | Retención adicional de 10 % + acumulación con acreditamiento | Constancia de dividendos |
+| Intereses (CETES, bonos, pagarés) | Retención provisional sobre capital + interés real acumulable | Constancia de intereses |
+| Dividendos extranjeros | Retención en el país de origen + efectos en México | Constancia y asesoría |
+| Distribuciones de FIBRAs | Resultado fiscal con retención; reembolso de capital reduce el costo | Avisos de la FIBRA y constancia |
+
+## Lo práctico
+
+1. Guarda todas tus **constancias** y estados de cuenta.
+2. Revisa la **declaración precargada** del SAT y compárala con tus constancias.
+3. No tomes decisiones de inversión **solo** por los impuestos, pero inclúyelos en tus cálculos: lo que cuenta es lo que te queda después de impuestos.
+4. Si tienes varias cuentas, inversiones extranjeras o montos importantes, consulta a un **contador**.`,
+  clave: "En la regla general explicada en el curso: **dividendos mexicanos** con retención adicional de 10 % y acumulación con acreditamiento; **intereses** con retención provisional sobre el capital (tasa anual fijada por el Congreso) y acumulación del **interés real**; **dividendos extranjeros** con retención en el país de origen y efectos en México. **⚠ Las reglas cambian: verifica con el SAT o un contador.**",
+  mx: "Consulta en el **SAT** las reglas vigentes de dividendos, intereses y la tasa de retención del año; en el **DOF**, la Ley del ISR y la Ley de Ingresos; y en la **CONSAR**, los beneficios fiscales de las aportaciones voluntarias. {{v:2026|sat}}",
+  ej: { p: "Diego tuvo $50,000 en CETES todo el año, cobró $4,000 de intereses nominales y la inflación del año fue de 4.5 %. Además cobró $500 de dividendos de una empresa mexicana. (Cálculo simplificado y educativo.)",
+    pasos: ["Ajuste por inflación sobre su capital: 50,000 × 4.5 % = $2,250.", "Interés real: 4,000 − 2,250 = $1,750 (es lo que se acumula en la declaración).", "La retención provisional sobre capital (según la tasa del año) se acredita en la declaración.", "Dividendos: retención adicional de 10 % → 500 × 10 % = $50; además se consideran en la declaración con acreditamiento."],
+    r: "El ingreso por intereses relevante para la declaración es el interés real (unos $1,750), no los $4,000 nominales. Verifica las reglas vigentes." },
+  real: { t: "La Ley de Ingresos de la Federación establece cada año la tasa de retención anual del ISR sobre el capital que da lugar al pago de intereses, y el SAT publica la información para que las personas físicas consideren el interés real en su declaración anual.", f: "Ley de Ingresos de la Federación y SAT", u: "https://www.sat.gob.mx", v: "2026" },
+  err: ["Creer que los intereses de CETES no pagan impuestos.", "Confundir el interés nominal con el interés real.", "Ignorar la retención extranjera en dividendos del SIC.", "Retirar aportaciones voluntarias deducidas sin revisar las consecuencias fiscales."],
+  act: { p: "Calcula el interés real: tenías $80,000 en un fondo de deuda todo el año, ganaste $6,000 de intereses y la inflación fue 5 %. ¿Fue positivo o negativo?", s: "Ajuste por inflación: 80,000 × 5 % = $4,000. Interés real: 6,000 − 4,000 = $2,000, positivo. Si hubieras ganado $3,500, el interés real sería −$500 (pérdida real)." },
+  q: [
+    ["Según la regla general explicada, los dividendos de empresas mexicanas a personas físicas tienen una retención adicional de…", ["0 %", "10 %", "16 %", "30 %"], 1, "Sobre utilidades generadas desde 2014; verifica la regla vigente."],
+    ["La retención provisional sobre intereses se calcula sobre…", ["Los intereses", "El capital invertido", "La inflación", "La comisión"], 1, "Con una tasa anual fijada por el Congreso."],
+    ["¿Qué es el interés real?", ["Los intereses nominales", "Los intereses menos el efecto de la inflación sobre el capital", "La tasa de Banxico", "La retención"], 1, "Es lo que se acumula en la declaración."],
+    ["Los dividendos de acciones extranjeras del SIC pueden tener retención en su país de origen.", ["Verdadero", "Falso"], 0, "Por ejemplo, en Estados Unidos."],
+    ["¿Qué parte de una distribución de FIBRA reduce tu costo en lugar de ser ingreso inmediato?", ["El resultado fiscal", "El reembolso de capital", "La comisión", "El IVA"], 1, "Se detalla en los avisos de la FIBRA."]
+  ],
+  res: ["Dividendos mexicanos: retención adicional de 10 % y efectos en la declaración anual.", "Intereses: retención provisional sobre el capital y acumulación del interés real.", "Dividendos extranjeros: retención en origen y efectos en México.", "FIBRAs: resultado fiscal y reembolso de capital.", "Las reglas cambian: usa tus constancias y verifica con el SAT o un contador."],
+  g: ["isr", "dividendo", "cete", "inflacion", "sic", "fibra"], h: ["C4", "C5"] },
+
+{ n: "6.8", t: "Inflación y rendimiento real", min: 40, e: true,
+  sit: "La prima de Diego presume: «Mi cuenta me dio 4 % este año». Diego revisa y ve que la inflación del año fue 4.6 %. ¿Ganó o perdió su prima?",
+  obj: ["Explicar qué es la inflación y cómo se mide en México.", "Calcular el rendimiento real con la fórmula exacta y la aproximada.", "Explicar por qué el riesgo de inflación es importante a largo plazo."],
+  exp: `## Qué es la inflación
+
+La **inflación** es el aumento generalizado y sostenido de los precios. Si la inflación anual es de 5 %, lo que hoy cuesta $100 costará, en promedio, $105 dentro de un año. Dicho al revés: con los mismos $100, el próximo año podrás comprar menos cosas. La inflación **reduce el poder de compra** del dinero.
+
+En México, la inflación se mide con el **Índice Nacional de Precios al Consumidor (INPC)**, que publica el **INEGI** cada quincena y cada mes. El **Banco de México** tiene como meta una inflación de **3 % anual**, con un intervalo de un punto porcentual hacia arriba o hacia abajo. {{v:2026|inegi}}
+
+## Rendimiento nominal y real
+
+- **Rendimiento nominal**: lo que ves en tu estado de cuenta. «Mi cuenta me dio 4 %».
+- **Rendimiento real**: lo que realmente aumentó tu **poder de compra**, después de la inflación.
+
+La fórmula exacta:
+
+rendimiento real = (1 + nominal) ÷ (1 + inflación) − 1
+
+La aproximación rápida (útil con tasas bajas):
+
+rendimiento real ≈ nominal − inflación
+
+Para la prima de Diego:
+
+- Exacta: 1.04 ÷ 1.046 − 1 ≈ **−0.57 %**.
+- Aproximada: 4 − 4.6 = **−0.6 %**.
+
+Aunque su saldo subió 4 %, su poder de compra **bajó** un poco más de medio punto. Perdió, en términos reales.
+
+## Y después de impuestos
+
+Si además los intereses pagan impuesto, el resultado real es aún menor. Por ejemplo, con un rendimiento nominal de 8 %, un impuesto que reduce la ganancia a 7.3 % y una inflación de 4.5 %:
+
+real después de impuestos ≈ 1.073 ÷ 1.045 − 1 ≈ **2.7 %**.
+
+El orden importa: primero lo que pagas en costos e impuestos, y luego el ajuste por inflación. Lo que realmente te importa es el **rendimiento real después de costos e impuestos**.
+
+## El riesgo silencioso
+
+La inflación es un riesgo **silencioso**: no ves números rojos en tu cuenta, pero cada año puedes comprar menos. A largo plazo su efecto es enorme. Con la regla del 72 (lección 6.4):
+
+- Con inflación de 4 %, los precios se duplican en unos 18 años.
+- Con 6 %, en unos 12 años.
+
+Si guardas $100,000 «debajo del colchón» durante 18 años con inflación de 4 %, al final podrás comprar con ellos lo que hoy compras con unos $50,000.
+
+## Cómo se comportan los instrumentos frente a la inflación
+
+| Instrumento | Relación con la inflación |
+|---|---|
+| Efectivo sin intereses | Pierde poder de compra todo el tiempo |
+| Cuenta con rendimiento bajo | Puede perder poder de compra si rinde menos que la inflación |
+| CETES | Suelen rendir algo por encima de la inflación en promedio, pero no siempre |
+| Bonos de tasa fija largos | Sufren si la inflación sube inesperadamente |
+| **Udibonos** | Ajustan su valor por inflación (en UDIS): protección directa |
+| Acciones | A largo plazo, muchas empresas pueden subir sus precios con la inflación; a corto plazo, la inflación alta y las subidas de tasas suelen golpearlas |
+| FIBRAs | Muchos contratos de renta se ajustan por inflación, pero las tasas altas presionan sus precios |
+
+No hay una protección perfecta, pero a largo plazo los activos «reales» (empresas, inmuebles) y los instrumentos indexados a la inflación han ayudado más que el efectivo.
+
+## Inflación personal
+
+El INPC mide el promedio de una canasta de bienes y servicios. Tu inflación personal puede ser distinta: si gastas mucho en colegiaturas o en renta y esos precios suben más que el promedio, tu poder de compra baja más. Al planear metas de largo plazo (como el retiro o la universidad de tus hijos), conviene usar una inflación supuesta prudente.
+
+## La lección para Diego
+
+Cuando alguien te diga cuánto rindió una inversión, pregunta: **¿cuánto fue después de comisiones, impuestos e inflación?** La respuesta suele ser mucho menos impresionante, y es la única que importa para tu poder de compra.`,
+  clave: "La **inflación** reduce el poder de compra; en México se mide con el **INPC** del INEGI y Banxico busca 3 % ± 1. **Rendimiento real = (1 + nominal) ÷ (1 + inflación) − 1** (aprox.: nominal − inflación). Importa el rendimiento real **después de costos e impuestos**. Los **Udibonos** se ajustan por inflación.",
+  mx: "El **INEGI** publica el INPC; **Banxico**, la meta y las expectativas de inflación y el valor diario de la **UDI**. Usa la calculadora **C5** para pasar de rendimiento nominal a real con la inflación vigente que encuentres. {{v:2026|inegi}}",
+  ej: { p: "Diego invierte $30,000 en un fondo que rinde 9.5 % nominal en un año. Comisiones ya descontadas. Impuestos estimados: reducen su rendimiento a 8.9 %. La inflación del año fue 4.2 %.",
+    pasos: ["Rendimiento nominal después de impuestos: 8.9 %.", "Real exacto: 1.089 ÷ 1.042 − 1 ≈ 4.51 %.", "Aproximado: 8.9 − 4.2 = 4.7 %.", "En pesos de poder de compra: 30,000 × 4.51 % ≈ $1,353 de ganancia real."],
+    r: "Rendimiento real de unos 4.5 %: de cada $100 invertidos, Diego aumentó su poder de compra en unos $4.50." },
+  real: { t: "En 2022, la inflación anual en México llegó a superar 8 % (su nivel más alto en más de dos décadas) y Banxico subió su tasa objetivo varias veces. En esos meses, muchas cuentas y fondos de bajo rendimiento tuvieron rendimientos reales negativos.", f: "INEGI (INPC) y Banco de México, comunicados de política monetaria de 2022", u: "https://www.inegi.org.mx/temas/inpc/", v: "2022" },
+  err: ["Medir el éxito de una inversión solo por el rendimiento nominal.", "Olvidar restar impuestos y comisiones antes de comparar con la inflación.", "Creer que el efectivo es «seguro» a largo plazo.", "Usar la aproximación (nominal − inflación) con tasas muy altas."],
+  act: { p: "Con la calculadora C5, calcula el rendimiento real en tres casos: (a) 6 % nominal con 4 % de inflación; (b) 12 % con 9 %; (c) 3 % con 5 %.", s: "(a) 1.06 ÷ 1.04 − 1 ≈ 1.92 %. (b) 1.12 ÷ 1.09 − 1 ≈ 2.75 %. (c) 1.03 ÷ 1.05 − 1 ≈ −1.90 % (pérdida de poder de compra)." },
+  q: [
+    ["¿Con qué índice se mide la inflación en México?", ["IPC", "INPC", "VIX", "UDI"], 1, "Índice Nacional de Precios al Consumidor, del INEGI."],
+    ["¿Cuál es la meta de inflación de Banxico?", ["0 %", "3 % ± 1 punto", "6 %", "10 %"], 1, "Meta de 3 % con intervalo de un punto."],
+    ["Si tu cuenta rinde 4 % y la inflación es 4.6 %, tu poder de compra…", ["Sube", "Baja", "No cambia", "Se duplica"], 1, "Rendimiento real negativo."],
+    ["¿Qué instrumento gubernamental se ajusta por inflación?", ["Udibonos", "CETES", "Bonos M", "Bondes"], 0, "Están en UDIS."],
+    { t: "gen", g: "real" }
+  ],
+  res: ["La inflación reduce el poder de compra; en México se mide con el INPC.", "Real = (1 + nominal) ÷ (1 + inflación) − 1.", "Importa el rendimiento real después de costos e impuestos.", "El efectivo pierde poder de compra con el tiempo.", "Udibonos y activos reales ayudan contra la inflación, sin protección perfecta."],
+  g: ["inflacion", "rendimiento-real", "udi", "udibono", "banxico"], h: ["C5"] },
+
+{ n: "6.9", t: "Invertir en dólares desde México", min: 35,
+  sit: "Diego compró un ETF del S&P 500 en el SIC. En el año el índice subió 15 % en dólares, pero su inversión en pesos solo subió 3 %. «¿Dónde quedó mi ganancia?», pregunta.",
+  obj: ["Calcular el rendimiento en pesos de una inversión en dólares.", "Explicar el efecto del tipo de cambio como riesgo y como diversificación.", "Identificar los costos de cambiar pesos a dólares."],
+  exp: `## Dos rendimientos en uno
+
+Cuando inviertes en un activo en dólares (acciones o ETFs del SIC, bonos en dólares, cuentas en el extranjero), tu rendimiento en pesos depende de **dos** cosas:
+
+1. Lo que rinde el activo **en dólares**.
+2. Lo que hace el **tipo de cambio** (cuántos pesos cuesta un dólar).
+
+La fórmula:
+
+rendimiento en pesos = (1 + rendimiento en dólares) × (TC final ÷ TC inicial) − 1
+
+## El caso de Diego
+
+Supón que al comprar el dólar costaba $19.50 y al final del año $17.50:
+
+- Efecto del tipo de cambio: 17.50 ÷ 19.50 − 1 ≈ **−10.3 %** (el peso se fortaleció).
+- Rendimiento en pesos: 1.15 × (17.50 ÷ 19.50) − 1 ≈ 1.15 × 0.897 − 1 ≈ **3.2 %**.
+
+El índice sí subió 15 % en dólares, pero cada dólar que Diego tiene ahora vale menos pesos. La «ganancia perdida» se la llevó el tipo de cambio.
+
+Si el dólar hubiera subido de $17.50 a $19.50, el resultado habría sido al revés: 1.15 × (19.50 ÷ 17.50) − 1 ≈ **28.1 %**.
+
+## Riesgo y diversificación al mismo tiempo
+
+El tipo de cambio es un **riesgo** (puede restar), pero también puede ser una **diversificación** útil para un mexicano:
+
+- En las crisis, el peso mexicano **suele depreciarse** (el dólar sube) porque los inversionistas buscan refugio. En esos momentos, las inversiones en dólares tienden a compensar en parte las caídas de los activos mexicanos.
+- Muchos gastos en México dependen indirectamente del dólar (productos importados, tecnología, viajes).
+
+Por eso muchos inversionistas mexicanos mantienen **una parte** de su patrimonio en dólares, no para «ganarle» al peso, sino para no depender de una sola moneda. Pero ojo: también hay periodos largos en los que el peso se fortalece y las inversiones en dólares rinden menos en pesos.
+
+## Los costos de cambiar
+
+Cambiar pesos a dólares cuesta:
+
+- **Diferencial cambiario**: la diferencia entre el tipo de cambio de compra y de venta que te aplica tu banco o intermediario. Puede ser mucho mayor en ventanillas que en plataformas electrónicas.
+- **Comisiones por transferencias internacionales**, si mandas dinero a otro país.
+- Con el **SIC**, compras en pesos: el tipo de cambio está implícito en el precio local del valor, y el diferencial de compraventa del valor también refleja parte del costo cambiario.
+
+## Las formas de invertir en dólares desde México
+
+| Forma | Ventajas | Cuidados |
+|---|---|---|
+| **ETFs y acciones del SIC** | Compras en pesos con un intermediario mexicano; constancia fiscal mexicana | Liquidez local, diferencial, retención de dividendos en origen |
+| **Fondos mexicanos con cartera internacional** | Diversificación y gestión profesional | Comisiones; revisa si cubren el tipo de cambio |
+| **Bonos o cuentas en dólares** | Exposición directa al dólar | Rendimientos y reglas distintas |
+| **Intermediario extranjero** | Acceso amplio | Regulación de otro país, impuestos más complejos (lección 11.3) |
+
+## Cobertura cambiaria
+
+Algunos fondos y ETFs ofrecen versiones **con cobertura** (*hedged*): usan derivados para neutralizar el efecto del tipo de cambio. Así obtienes casi solo el rendimiento del activo en su moneda. La cobertura tiene un costo y elimina también el beneficio de diversificación en las crisis. No es mejor ni peor: depende de lo que busques.
+
+## El error de «comprar dólares porque van a subir»
+
+Mucha gente compra dólares cuando el peso ya se depreció mucho, por miedo, y los vende cuando el peso se fortalece, por frustración. Es el mismo error de comprar caro y vender barato con cualquier activo. Si decides tener una parte en dólares, define un **porcentaje objetivo** según tus metas y rebalancea de vez en cuando, en lugar de intentar adivinar el tipo de cambio.`,
+  clave: "Rendimiento en pesos = (1 + rendimiento en dólares) × (TC final ÷ TC inicial) − 1. Si el peso se fortalece, tu ganancia en pesos baja; si se debilita, sube. El dólar es un **riesgo** y también una **diversificación** (suele subir en crisis). Considera los **costos de cambiar** y define un porcentaje objetivo en lugar de adivinar el tipo de cambio.",
+  mx: "El tipo de cambio de referencia (**FIX**) lo publica **Banxico** cada día hábil. Los valores del **SIC** se compran en pesos, con el tipo de cambio implícito en su precio local. Verifica el tipo de cambio y los costos que aplica tu intermediario. {{v:2026|banxico}}",
+  ej: { p: "Diego invierte $40,000 en un ETF del SIC cuando el dólar está en $20.00. Un año después el ETF sube 6 % en dólares y el dólar está en $18.40.",
+    pasos: ["Dólares equivalentes al inicio: 40,000 ÷ 20 = 2,000 USD.", "Valor en dólares al final: 2,000 × 1.06 = 2,120 USD.", "Valor en pesos: 2,120 × 18.40 = $39,008.", "Rendimiento en pesos: 39,008 ÷ 40,000 − 1 ≈ −2.5 %."],
+    r: "Aunque el ETF ganó 6 % en dólares, Diego perdió 2.5 % en pesos por el fortalecimiento del peso." },
+  real: { t: "Durante la crisis financiera de 2008 y al inicio de la pandemia en marzo de 2020, el peso mexicano se depreció con fuerza frente al dólar, lo que compensó en parte las pérdidas en pesos de los inversionistas mexicanos con activos en dólares.", f: "Banco de México, tipo de cambio FIX histórico", u: "https://www.banxico.org.mx", v: "2020" },
+  err: ["Mirar solo el rendimiento en dólares y olvidar el tipo de cambio.", "Comprar dólares por miedo después de una gran depreciación.", "Ignorar el diferencial cambiario que cobra tu banco.", "Creer que invertir en dólares siempre gana en pesos."],
+  act: { p: "Con la calculadora C16, calcula el rendimiento en pesos de una inversión que gana 9 % en dólares en tres escenarios de tipo de cambio: de $18 a $18, de $18 a $20 y de $18 a $16.50.", s: "Sin cambio: 9 %. De 18 a 20: 1.09 × 1.111 − 1 ≈ 21.1 %. De 18 a 16.50: 1.09 × 0.9167 − 1 ≈ −0.08 % (prácticamente cero)." },
+  q: [
+    ["Si el peso se fortalece frente al dólar, tu inversión en dólares medida en pesos…", ["Gana más", "Gana menos", "No cambia", "Se duplica"], 1, "Cada dólar vale menos pesos."],
+    ["¿Por qué tener una parte en dólares puede diversificar?", ["Porque el dólar nunca baja", "Porque el peso suele depreciarse en las crisis", "Porque no paga impuestos", "No diversifica"], 1, "Compensa en parte las caídas locales."],
+    ["Un ETF con cobertura cambiaria…", ["Elimina casi todo el efecto del tipo de cambio", "Duplica el efecto", "No tiene costos", "Solo invierte en pesos"], 0, "Usa derivados para neutralizarlo."],
+    { t: "num", p: "Un activo rinde 10 % en dólares y el tipo de cambio pasa de $17 a $18.70. ¿Rendimiento en pesos?", r: 21, u: "%", tol: 0.01, e: "1.10 × (18.70 ÷ 17) − 1 = 1.10 × 1.10 − 1 = 21 %." },
+    ["Comprar dólares por miedo justo después de una fuerte depreciación suele ser buena idea.", ["Verdadero", "Falso"], 1, "Es el error de comprar caro por emoción."]
+  ],
+  res: ["Tu rendimiento en pesos depende del activo y del tipo de cambio.", "Rend. pesos = (1 + rend. USD) × (TC final ÷ TC inicial) − 1.", "El dólar es riesgo y también diversificación.", "Cambiar pesos a dólares tiene costos.", "Define un porcentaje objetivo en lugar de adivinar el tipo de cambio."],
+  g: ["tipo-cambio", "riesgo-cambiario", "sic", "diversificacion"], h: ["C16"] },
+
+{ n: "6.10", t: "Cómo se pierde dinero en la bolsa", min: 40,
+  sit: "El tío de Diego perdió la mitad de su dinero en 2008; un compañero perdió todo en una acción que quebró; otro conocido debe dinero por operar con apalancamiento. Diego quiere entender todas las formas de perder para evitarlas.",
+  obj: ["Distinguir entre pérdidas temporales y permanentes.", "Identificar las principales formas de perder dinero en la bolsa.", "Proponer medidas concretas para reducir cada una."],
+  exp: `## Temporal contra permanente
+
+Lo primero es distinguir dos tipos de pérdida:
+
+- **Temporal**: el precio baja, pero el activo conserva su capacidad de recuperarse (por ejemplo, un índice amplio en una crisis). Se vuelve **permanente** si vendes en el peor momento o si necesitas el dinero antes de que se recupere.
+- **Permanente**: el valor desaparece o no vuelve (una empresa que quiebra, un fraude, una pérdida por apalancamiento que te obliga a cerrar).
+
+Gran parte de invertir bien consiste en **aceptar las pérdidas temporales** y **evitar las permanentes**.
+
+## Las formas más comunes de perder
+
+### 1. Caídas del mercado
+Todo el mercado baja (lecciones 1.8 y 5.6). **Cómo reducirlo**: horizonte largo, no invertir en acciones el dinero que necesitarás pronto, reparto adecuado entre acciones y renta fija.
+
+### 2. Quiebra o deterioro de una empresa
+Una empresa puede perder su negocio, endeudarse demasiado o cometer fraude, y su acción puede ir a cero (Enron, Lehman, las vivienderas mexicanas; módulo 15). **Cómo reducirlo**: diversificación entre muchas empresas, análisis de la deuda y de la calidad del negocio, no concentrarte en una sola acción.
+
+### 3. Pagar demasiado
+Una buena empresa comprada a un precio absurdo puede ser una mala inversión por muchos años (la burbuja de 2000). **Cómo reducirlo**: entender la valuación (módulo 8), desconfiar de la euforia.
+
+### 4. Apalancamiento
+Comprar con dinero prestado, usar derivados o CFDs: multiplica las pérdidas y puede obligarte a vender en el peor momento o dejarte con deuda (lección 3.7). **Cómo reducirlo**: no usar apalancamiento sin entenderlo por completo; para la mayoría, no usarlo en absoluto.
+
+### 5. Vender en pánico y comprar en euforia
+El error más humano: comprar cuando todo sube y todos hablan de la bolsa, y vender cuando cae y da miedo. Convierte pérdidas temporales en permanentes. **Cómo reducirlo**: un plan escrito, aportaciones automáticas, rebalanceo, diario de inversión (módulo 14).
+
+### 6. Costos excesivos
+Comisiones altas, operar demasiado, diferenciales amplios: no se ven de golpe, pero se acumulan (lecciones 3.5 y 6.5). **Cómo reducirlo**: productos baratos, operar poco, comparar intermediarios.
+
+### 7. Inflación e impuestos
+Un rendimiento nominal positivo puede ser negativo en términos reales (lección 6.8). **Cómo reducirlo**: medir siempre el rendimiento real después de impuestos, usar instrumentos que protejan contra la inflación.
+
+### 8. Fraudes
+Esquemas Ponzi, plataformas no autorizadas, «gurús» con rendimientos garantizados, manipulación de acciones pequeñas (lecciones 5.8 y 11.8). **Cómo reducirlo**: verificar en la CNBV y la CONDUSEF, desconfiar de las promesas.
+
+### 9. Riesgo cambiario y de liquidez
+Inversiones en otras monedas o en valores que no puedes vender cuando lo necesitas. **Cómo reducirlo**: entender la moneda de tus inversiones y tener liquidez para emergencias.
+
+### 10. Falta de diversificación personal
+Tener tu empleo, tus ahorros y tus acciones en la misma empresa o sector: si esa empresa falla, pierdes todo a la vez. **Cómo reducirlo**: no concentrar tu patrimonio en tu propio empleador.
+
+## Una tabla para revisar tu cartera
+
+| Riesgo | Pregunta de control |
+|---|---|
+| Mercado | ¿Necesitaré este dinero en menos de 5 años? |
+| Empresa | ¿Alguna empresa pesa más de 10 % de mi patrimonio? |
+| Precio | ¿Compré algo solo porque «estaba subiendo»? |
+| Apalancamiento | ¿Debo dinero por mis inversiones? |
+| Conducta | ¿Tengo un plan escrito para las caídas? |
+| Costos | ¿Sé cuánto pago al año en comisiones? |
+| Inflación | ¿Conozco mi rendimiento real? |
+| Fraude | ¿Verifiqué que mi intermediario esté autorizado? |
+| Moneda y liquidez | ¿Tengo fondo de emergencia líquido en pesos? |
+| Concentración | ¿Mi empleo y mis inversiones dependen de lo mismo? |
+
+## El objetivo
+
+No se trata de no perder nunca: quien invierte en acciones **va a ver pérdidas temporales**, a veces grandes. El objetivo es que ninguna pérdida sea tan grande o tan permanente que te saque del juego. Como resumió Warren Buffett, la primera regla es no perder dinero, y la segunda, no olvidar la primera; una frase que, más que una regla literal, recuerda que **evitar las pérdidas permanentes** es la base de todo lo demás.`,
+  clave: "Distingue pérdidas **temporales** (el precio baja pero puede recuperarse) de **permanentes** (quiebra, fraude, apalancamiento, vender en pánico). Las principales formas de perder: caídas del mercado, quiebras, pagar demasiado, **apalancamiento**, **pánico y euforia**, costos, inflación, fraudes, tipo de cambio, liquidez y concentración. El objetivo es que ninguna pérdida te saque del juego.",
+  mx: "En México, además de los riesgos de mercado, conviene cuidar el **riesgo de concentración** (pocas emisoras pesan mucho en el IPC), verificar intermediarios en la **CNBV** y la **CONDUSEF**, y revisar los **eventos relevantes** de las emisoras en la BMV y BIVA. {{v:2026|condusef}}",
+  ej: { p: "Compara a tres inversionistas ficticios que empiezan con $100,000 antes de una caída de 40 % del mercado seguida de una recuperación de 80 % desde el mínimo.",
+    pasos: ["Ana (índice diversificado, mantiene): 100,000 × 0.60 = 60,000 → × 1.80 = $108,000.", "Beto (índice, vende en el mínimo y no vuelve): se queda con $60,000.", "Carla (apalancada 2×, con $100,000 propios y $100,000 prestados): la caída de 40 % deja $120,000 de activos − $100,000 de deuda = $20,000; si la obligan a vender, se queda con $20,000.", "Mismo mercado, resultados muy distintos por la conducta y el apalancamiento."],
+    r: "Ana termina con $108,000; Beto con $60,000; Carla con unos $20,000. La pérdida temporal se volvió permanente para Beto y Carla." },
+  real: { t: "Warren Buffett ha repetido la idea de «la regla número 1: nunca pierdas dinero; regla número 2: nunca olvides la regla número 1», entendida como la importancia de evitar pérdidas permanentes de capital.", f: "Entrevistas y conferencias de Warren Buffett; cartas de Berkshire Hathaway", u: "https://www.berkshirehathaway.com", v: "2025" },
+  err: ["Confundir pérdidas temporales con permanentes.", "Concentrar el patrimonio en una sola acción o en la empresa donde trabajas.", "Usar apalancamiento sin entenderlo.", "No tener un plan antes de las caídas."],
+  act: { p: "Responde la tabla de las 10 preguntas de control para tu situación (real o imaginaria) y escribe una acción concreta para cada «no».", s: "Respuesta personal. Ejemplos de acciones: «armar fondo de emergencia de 3 meses», «reducir la acción de mi empresa a menos de 10 % de mi patrimonio», «calcular mis comisiones anuales», «verificar mi casa de bolsa en el padrón de la CNBV», «escribir mi plan para una caída de 30 %»." },
+  q: [
+    ["¿Qué convierte una pérdida temporal en permanente?", ["Esperar", "Vender en el peor momento o necesitar el dinero antes de la recuperación", "Diversificar", "Reinvertir dividendos"], 1, "La conducta puede volverla permanente."],
+    ["¿Qué riesgo reduce más la diversificación?", ["El de que una sola empresa quiebre", "El de que todo el mercado caiga", "El de inflación", "El de comisiones"], 0, "No elimina el riesgo de mercado."],
+    ["El apalancamiento puede hacerte perder más de lo que invertiste.", ["Verdadero", "Falso"], 0, "Puedes terminar debiendo dinero."],
+    ["Tener tu empleo y tus inversiones en la misma empresa es…", ["Diversificación", "Concentración riesgosa", "Obligatorio", "Sin riesgo"], 1, "Si la empresa falla, pierdes todo a la vez."],
+    ["¿Cuál es el objetivo principal frente a las pérdidas?", ["No ver nunca números rojos", "Que ninguna pérdida sea tan grande o permanente que te saque del juego", "Vender en cuanto baje 1 %", "Comprar con deuda para recuperar"], 1, "Evitar pérdidas permanentes."]
+  ],
+  res: ["Distingue pérdidas temporales de permanentes.", "Caídas, quiebras, sobreprecio, apalancamiento y pánico son las causas principales.", "Costos, inflación, fraudes, moneda y liquidez también restan.", "Cada riesgo tiene una medida de control concreta.", "El objetivo es seguir en el juego: evitar pérdidas permanentes."],
+  g: ["minusvalia", "apalancamiento", "quiebra", "diversificacion", "fraude", "riesgo", "capitulacion"], h: ["S7", "S8"] }
+], [
+  ["Una ganancia no realizada…", ["Ya está en tu cuenta", "Existe en la valuación pero aún no vendes", "No puede cambiar", "Paga ISR mensual"], 1, "Puede cambiar con el precio."],
+  { t: "num", p: "Compraste 30 acciones a $20 y 70 a $25 (sin comisiones). ¿Costo promedio?", r: 23.5, u: "$", tol: 0.001, e: "(600 + 1,750) ÷ 100 = $23.50." },
+  ["Para cobrar un dividendo debes comprar…", ["Antes de la fecha ex-dividendo", "El día de pago", "Después del pago", "Cualquier día"], 0, "Desde la fecha ex-dividendo ya no hay derecho."],
+  ["El día ex-dividendo el precio suele…", ["Subir el monto del dividendo", "Bajar aproximadamente el monto del dividendo", "No cambiar", "Suspenderse"], 1, "No es dinero gratis."],
+  { t: "gen", g: "dividendo" },
+  ["La tasa de reparto (payout) es…", ["Dividendos ÷ utilidad neta", "Dividendos ÷ precio", "Precio ÷ utilidad", "Ventas ÷ activos"], 0, "Qué parte de la utilidad se reparte."],
+  { t: "gen", g: "rendimiento" },
+  { t: "num", p: "Una inversión ganó 44 % en total en 4 años. ¿Rendimiento anualizado? (usa la fórmula compuesta)", r: 9.54, u: "%", tol: 0.01, e: "1.44^(1/4) − 1 ≈ 9.54 %." },
+  ["Una inversión gana 20 % y luego pierde 20 %. El resultado es…", ["0 %", "−4 %", "+4 %", "−20 %"], 1, "1.20 × 0.80 = 0.96."],
+  { t: "gen", g: "compuesto" },
+  { t: "gen", g: "regla72" },
+  ["El interés compuesto también hace crecer…", ["Solo las ganancias", "Las deudas, las comisiones y el efecto de la inflación", "Nada más", "Solo los dividendos"], 1, "Funciona en ambos sentidos."],
+  { t: "gen", g: "comision" },
+  ["Con una comisión mínima fija, ¿qué conviene en general?", ["Muchas compras pequeñas", "Menos compras de mayor monto", "Comprar a diario", "Vender a diario"], 1, "Se diluye el mínimo."],
+  ["¿Qué impuesto se cobra sobre las comisiones en México?", ["IVA", "IEPS", "ISAN", "Ninguno"], 0, "16 % sobre la comisión."],
+  { t: "gen", g: "isr" },
+  ["En la regla general explicada en el curso, ¿cómo se calcula el ISR sobre ventas de acciones en bolsa mexicana?", ["10 % sobre cada venta con ganancia", "10 % sobre la ganancia neta anual (ganancias menos pérdidas)", "16 % sobre el monto vendido", "No se paga"], 1, "Verifica la regla vigente."],
+  ["La retención provisional sobre intereses se calcula sobre…", ["El capital invertido", "Los intereses", "La inflación", "Las comisiones"], 0, "Con tasa fijada cada año."],
+  ["El interés real es…", ["Los intereses menos el efecto de la inflación sobre el capital", "Los intereses nominales", "La tasa de Banxico", "El IVA"], 0, "Es lo que se acumula."],
+  { t: "gen", g: "real" },
+  ["Si tu cuenta rinde menos que la inflación, tu poder de compra…", ["Sube", "Baja", "No cambia", "Se duplica"], 1, "Rendimiento real negativo."],
+  { t: "num", p: "Un ETF rinde 12 % en dólares y el dólar pasa de $20 a $18. ¿Rendimiento en pesos?", r: 0.8, u: "%", tol: 0.02, e: "1.12 × 0.9 − 1 = 0.008 = 0.8 %." },
+  ["En las crisis, el peso mexicano suele…", ["Fortalecerse", "Depreciarse", "Quedarse fijo", "Desaparecer"], 1, "Por eso el dólar diversifica."],
+  ["¿Qué convierte una pérdida temporal en permanente?", ["Mantener un índice diversificado", "Vender en pánico o usar apalancamiento que te obliga a cerrar", "Reinvertir dividendos", "Rebalancear"], 1, "La conducta y la deuda."],
+  ["Tener casi todo tu patrimonio en acciones de la empresa donde trabajas es una buena diversificación.", ["Verdadero", "Falso"], 1, "Es concentración riesgosa."]
+]);
