@@ -55,7 +55,15 @@ En las burbujas, la gente justifica precios absurdos con argumentos como «las r
 
 ## Para Diego
 
-Aguas Manantial puede ser una gran empresa. Antes de comprar, Diego debe calcular cuánto está pagando por ella (su PER y otros múltiplos), compararlo con empresas parecidas y con su historia, estimar un valor razonable y exigir un margen de seguridad. Y si después de todo eso el precio sigue siendo muy alto, la decisión correcta puede ser **esperar**.`,
+Aguas Manantial puede ser una gran empresa. Antes de comprar, Diego debe calcular cuánto está pagando por ella (su PER y otros múltiplos), compararlo con empresas parecidas y con su historia, estimar un valor razonable y exigir un margen de seguridad. Y si después de todo eso el precio sigue siendo muy alto, la decisión correcta puede ser **esperar**.
+
+## Precio y rendimiento futuro del mercado
+
+La misma lógica aplica a todo el mercado. Cuando los índices cotizan a múltiplos muy altos respecto a su historia, los rendimientos de los años siguientes han tendido, en promedio, a ser más bajos; cuando cotizan a múltiplos bajos, más altos. Robert Shiller documentó esta relación con su PER ajustado al ciclo (CAPE). No sirve para adivinar el próximo año, pero sí recuerda que el precio de entrada influye en el resultado a largo plazo.
+
+## Esperar también es una decisión
+
+Muchas personas sienten que, si no compran hoy, «se lo van a perder». Pero en inversión no hay obligación de actuar: puedes dejar pasar oportunidades que no cumplen tus criterios. Buffett compara la inversión con un juego de béisbol en el que nadie te marca strikes por no batear: puedes esperar el lanzamiento que te convenga. Para un inversionista en índices, esto se traduce en aportar con regularidad sin intentar adivinar; para quien elige acciones, en tener paciencia con el precio.`,
   clave: "Calidad del negocio y precio de la acción son **preguntas distintas**: una gran empresa comprada **demasiado cara** puede dar malos resultados por años. El **Señor Mercado** (Graham) ofrece precios según su humor: úsalo para servirte, no para guiarte. Se valúa con **múltiplos** (relativa) o con **flujos descontados** (absoluta), siempre con margen de seguridad.",
   mx: "Puedes comparar el precio de una emisora mexicana con sus utilidades usando sus reportes en la BMV y BIVA. Muchas casas de bolsa publican múltiplos de las emisoras del IPC; úsalos como referencia, recordando que pueden tener supuestos distintos a los tuyos. {{v:2026|bmv}}",
   ej: { p: "Una empresa ficticia gana hoy $4 por acción y se espera que crezca 8 % anual por 5 años. Diego puede comprar a $60 (15 veces utilidades) o esperar. Supón que en 5 años el mercado pagará 15 veces utilidades.",
@@ -132,7 +140,17 @@ Siempre pregunta qué PER te están mostrando.
 
 ## ¿NubeSoft está «tres veces más cara»?
 
-Por PER, sí: pagas 49 veces sus utilidades contra 14 de Tortas. Pero la pregunta correcta es si su crecimiento **justifica** ese múltiplo. Si NubeSoft crece 25 % anual durante cinco años, su UPA casi se triplicaría (1.25⁵ ≈ 3.05) y su PER sobre esas utilidades futuras sería de unas 16 veces. Si su crecimiento se frena, el PER actual resultará carísimo. Eso es lo que verás en la lección 8.4 con el PEG.`,
+Por PER, sí: pagas 49 veces sus utilidades contra 14 de Tortas. Pero la pregunta correcta es si su crecimiento **justifica** ese múltiplo. Si NubeSoft crece 25 % anual durante cinco años, su UPA casi se triplicaría (1.25⁵ ≈ 3.05) y su PER sobre esas utilidades futuras sería de unas 16 veces. Si su crecimiento se frena, el PER actual resultará carísimo. Eso es lo que verás en la lección 8.4 con el PEG.
+
+## El PER del mercado mexicano
+
+El PER promedio del S&P/BMV IPC ha sido históricamente distinto del de Estados Unidos: el mercado mexicano tiene más empresas de consumo, telecomunicaciones, materiales y financieras, y menos tecnológicas, y además incluye una prima por el riesgo país. Por eso no conviene comparar directamente el PER de una empresa mexicana con el de una estadounidense de otro sector. Compara con empresas parecidas y, si es posible, del mismo mercado.
+
+## El PER y las expectativas
+
+Un PER alto significa que el mercado espera mucho de la empresa. Si cumple, el precio puede mantenerse; si decepciona, aunque sea un poco, el precio puede caer mucho porque el múltiplo se reduce y las utilidades no crecen como se esperaba. Las empresas con PER bajo, en cambio, pueden subir mucho con una sorpresa positiva. A esto se le llama a veces el riesgo de las expectativas.
+
+Por eso, más que el número aislado, importa entender qué espera el mercado y si es razonable.`,
   clave: "**UPA** = utilidad neta ÷ acciones. **PER** = precio ÷ UPA: cuántas veces sus utilidades pagas. Su inverso es el **rendimiento de la utilidad**. Un PER alto o bajo depende de **crecimiento, calidad, riesgo, tasas y sector**: compáralo con pares y con su historia. Trampas: utilidades extraordinarias, **empresas cíclicas**, pérdidas, deuda y recompras.",
   mx: "Muchas apps de casas de bolsa en México muestran el **P/U** de las emisoras. Verifica si usa utilidades de los últimos 12 meses o estimadas, y recuerda que las empresas cíclicas (mineras, cementeras, aerolíneas) pueden verse baratas en el mejor momento de su ciclo. {{v:2026|bmv}}",
   ej: { p: "Minera Sierra Plata (ficticia) cotiza a $64 y gana $3.60 por acción este año, con precios récord de los metales. Hace dos años, con precios bajos, ganaba $1.20.",
@@ -211,7 +229,13 @@ Ningún múltiplo es perfecto. Usar varios ayuda a ver la empresa desde distinto
 
 ## Comparar con pares e historia
 
-Igual que con el PER, estos múltiplos se interpretan comparando con empresas similares y con el promedio histórico de la propia empresa. Una aerolínea con VE/EBITDA de 6 puede ser cara si sus pares cotizan a 4, y una empresa de agua embotellada con 12 puede ser barata si históricamente cotiza a 15 y su negocio no ha empeorado.`,
+Igual que con el PER, estos múltiplos se interpretan comparando con empresas similares y con el promedio histórico de la propia empresa. Una aerolínea con VE/EBITDA de 6 puede ser cara si sus pares cotizan a 4, y una empresa de agua embotellada con 12 puede ser barata si históricamente cotiza a 15 y su negocio no ha empeorado.
+
+## Un tablero de múltiplos
+
+Una forma práctica de trabajar es armar un pequeño tablero con 4 o 5 empresas comparables y, para cada una, PER, VE/EBITDA, P/VL, rendimiento del flujo libre, crecimiento esperado y deuda neta / EBITDA. Al verlas juntas notarás rápidamente cuál está más cara o más barata y, sobre todo, tendrás que explicar **por qué**.
+
+Esa explicación (más crecimiento, menos deuda, mejor foso o, al contrario, problemas) es el verdadero resultado del análisis, más que los números en sí.`,
   clave: "**P/VL** (precio ÷ valor en libros): bancos y activos tangibles. **VE/EBITDA**: compara el precio de todo el negocio, incluida la deuda. **Precio/ventas**: empresas sin utilidades (con cautela). **Rendimiento del flujo libre** = flujo libre ÷ valor de mercado. Elige el múltiplo según el tipo de empresa y usa varios a la vez.",
   mx: "Para los bancos mexicanos que cotizan, el **P/VL** y el **ROE** son referencias comunes; para FIBRAs, se usan el rendimiento por distribución y el valor de los inmuebles. Los reportes de las emisoras en la BMV y BIVA tienen los datos para calcular estos múltiplos. {{v:2026|bmv}}",
   ej: { p: "Compara Tortas del Bajío y Farmacias Salud Total (ficticias). Tortas: valor de mercado 33,600; deuda neta 700; EBITDA 4,200; utilidad neta 2,400. Farmacias: precio 33 × 900 = 29,700; deuda neta 3,000 − 1,200 = 1,800; EBITDA 2,300; utilidad neta 1,030.",
@@ -285,7 +309,21 @@ Un ejercicio útil es preguntar: **¿qué crecimiento necesita la empresa para j
 
 ## Para Diego
 
-NubeSoft puede ser una gran empresa, pero su precio ya supone muchos años de crecimiento alto. Si el crecimiento se frena a 12 %, su precio podría caer mucho aunque la empresa siga siendo rentable. Antes de comprar, Diego debe preguntarse qué tan seguro está de que el crecimiento continuará y qué pasaría si no.`,
+NubeSoft puede ser una gran empresa, pero su precio ya supone muchos años de crecimiento alto. Si el crecimiento se frena a 12 %, su precio podría caer mucho aunque la empresa siga siendo rentable. Antes de comprar, Diego debe preguntarse qué tan seguro está de que el crecimiento continuará y qué pasaría si no.
+
+## Crecimiento y dilución
+
+Algunas empresas crecen emitiendo acciones nuevas una y otra vez, ya sea para financiar adquisiciones o para pagar a sus empleados. Sus ventas y su utilidad total crecen, pero la utilidad **por acción** crece mucho menos, porque se reparte entre más acciones. Para el accionista lo que importa es el crecimiento por acción, no el crecimiento total. Revisa cómo cambió el número de acciones en circulación en los últimos años.
+
+## Crecimiento y tamaño del mercado
+
+Una pregunta útil es: ¿qué tan grande puede llegar a ser esta empresa? Si NubeSoft ya vende software al 20 % de las pymes de su país, crecer 25 % anual por diez años implicaría venderle a muchas más empresas de las que existen. Estimar el tamaño del mercado ayuda a detectar proyecciones imposibles.
+
+## Crecimiento contra precio
+
+Por último, recuerda la lección 8.1: el crecimiento futuro ya está, en buena parte, reflejado en el precio. Ganarás más que el mercado solo si la empresa crece **más de lo que el precio ya supone**.
+
+En resumen: mide bien, revisa la calidad y compara con lo que el precio ya descuenta.`,
   clave: "Mide el crecimiento con la tasa **anual compuesta**: (final ÷ inicial)^(1/años) − 1. Evalúa su **calidad** (orgánico, con márgenes y flujo, con ROIC alto) y su **sostenibilidad** (las tasas altas suelen regresar al promedio). **PEG** = PER ÷ crecimiento esperado de la UPA: útil como filtro, no como respuesta.",
   mx: "Revisa el crecimiento de las emisoras mexicanas en sus reportes anuales de varios años. Muchas reportan su crecimiento por país o segmento y su crecimiento «orgánico» (sin adquisiciones). Compara con el crecimiento de la economía y del sector. {{v:2026|bmv}}",
   ej: { p: "Una empresa ficticia cotiza con PER de 30. Si en 5 años su PER bajara a 18, ¿cuánto debe crecer su UPA al año para que el precio no baje? ¿Y para que el precio suba 8 % anual?",
@@ -355,7 +393,23 @@ Por eso hay que preguntarse no solo si hay un foso, sino si se está **ampliando
 
 ## Por qué importa al valuar
 
-Una empresa con un foso amplio puede **reinvertir** sus utilidades a tasas altas durante mucho tiempo, y eso justifica pagar múltiplos más altos. Una empresa sin foso puede tener un gran año, pero sus utilidades tenderán a regresar a niveles normales. El foso conecta la **calidad** (lección 8.1) con el **valor**.`,
+Una empresa con un foso amplio puede **reinvertir** sus utilidades a tasas altas durante mucho tiempo, y eso justifica pagar múltiplos más altos. Una empresa sin foso puede tener un gran año, pero sus utilidades tenderán a regresar a niveles normales. El foso conecta la **calidad** (lección 8.1) con el **valor**.
+
+## Fosos en la Bolsa Escuela
+
+En las 12 empresas ficticias de la Bolsa Escuela hay ejemplos de todo: Aguas Manantial tiene marca y distribución; Fibra Naves tiene inmuebles bien ubicados difíciles de replicar; Telecom Conecta tiene una red costosa y una concesión; en cambio, Moda Rápida Norte y Aerolíneas Colibrí compiten en mercados con pocas barreras, por eso sus márgenes son bajos y variables. Revisa sus fichas y piensa qué protegería a cada una.
+
+## El foso y la dirección
+
+Un foso no se mantiene solo: la dirección debe invertir para reforzarlo (publicidad que mantiene la marca, tecnología que reduce costos, servicio que evita que los clientes se vayan). Una dirección que recorta esas inversiones para mostrar más utilidades hoy puede estar secando el foso de mañana.
+
+## Preguntas para identificar un foso
+
+- Si un competidor con mucho dinero quisiera quitarle clientes a esta empresa, ¿qué le costaría?
+- ¿Los clientes pagarían un poco más por seguir con ella?
+- ¿Sus márgenes resistieron la última crisis?
+
+Si las respuestas son «mucho», «sí» y «sí», probablemente hay un foso.`,
   clave: "Una **ventaja competitiva duradera** («foso») protege la rentabilidad de la competencia: **marca, costos bajos, efecto de red, costo de cambio, intangibles** (patentes, concesiones) y **escala eficiente**. Señal típica: **ROIC alto y estable** por años. Los fosos **se erosionan**: revisa si se amplían o se reducen.",
   mx: "En México, algunas ventajas competitivas comunes en emisoras de la BMV son las **concesiones** (aeropuertos, autopistas, telecomunicaciones), las **marcas** de consumo y las **redes de distribución**. La **Comisión Nacional Antimonopolio** (antes Cofece) vigila que esas posiciones no se usen para abusar del mercado, lo que también puede limitar los fosos. {{v:2026|dof}}",
   ej: { p: "Compara el ROIC de dos empresas ficticias durante 6 años. A: 22 %, 21 %, 23 %, 22 %, 21 %, 22 %. B: 30 %, 25 %, 18 %, 12 %, 9 %, 8 %.",
@@ -430,7 +484,17 @@ Que el director general sea el accionista de control no es malo en sí: muchas e
 
 ## Para Diego
 
-La dirección y el gobierno corporativo no aparecen en una sola razón financiera, pero pueden destruir o crear mucho valor. Diego lee la sección de gobierno corporativo del informe anual, revisa las operaciones con partes relacionadas y compara las promesas de la dirección con los resultados. Si algo le incomoda, puede simplemente elegir otra empresa.`,
+La dirección y el gobierno corporativo no aparecen en una sola razón financiera, pero pueden destruir o crear mucho valor. Diego lee la sección de gobierno corporativo del informe anual, revisa las operaciones con partes relacionadas y compara las promesas de la dirección con los resultados. Si algo le incomoda, puede simplemente elegir otra empresa.
+
+## Escuchar a la dirección
+
+Las cartas anuales del director general y las llamadas de resultados dicen mucho de una dirección. Algunas señales positivas: reconocer errores con claridad, explicar los números sin jerga excesiva, hablar de largo plazo y de cómo usarán el capital. Señales negativas: culpar siempre a factores externos, cambiar las métricas que se destacan cada año y prometer resultados espectaculares.
+
+## Empresas familiares
+
+En México muchas emisoras son controladas por familias. Hay casos de gran éxito, con visión de largo plazo y buena gobernanza, y casos de conflictos entre la familia y los minoritarios. El control familiar no es bueno ni malo en sí: lo que importa es cómo se protege a los demás accionistas.
+
+Lee también las notas sobre remuneración de directivos.`,
   clave: "Evalúa a la dirección por su **capacidad, honestidad, asignación de capital, incentivos** y **alineación** (¿tiene acciones?). Revisa el **gobierno corporativo**: consejeros independientes, comités, accionista de control y **operaciones con partes relacionadas** (posibles conflictos de interés). Una mala asignación de capital destruye valor aunque el negocio sea bueno.",
   mx: "La **Ley del Mercado de Valores** exige a las S.A.B. consejeros independientes y comités de auditoría y prácticas societarias, que revisan las operaciones con partes relacionadas. El **Código de Principios y Mejores Prácticas de Gobierno Corporativo** del Consejo Coordinador Empresarial es una referencia en México. Revisa el informe anual de cada emisora. {{v:2026|dof}}",
   ej: { p: "Una empresa ficticia generó $1,000 millones de flujo libre al año durante 5 años. Usó $3,500 millones en adquisiciones con ROIC de 4 %, $1,000 en dividendos y $500 en recompras cuando su PER era de 40. Su costo de capital es 10 %.",
@@ -511,7 +575,15 @@ Observa que el valor terminal representa **más de dos terceras partes** del val
 
 ## Para qué sirve, entonces
 
-Aunque sea imperfecto, el DCF obliga a pensar en lo que realmente importa: **cuánto efectivo generará la empresa, cuánto crecerá, qué riesgo tiene y cuánto vale el dinero en el tiempo**. También sirve al revés: puedes preguntar qué crecimiento necesita una empresa para justificar su precio actual. Combinado con múltiplos y con un **margen de seguridad** (lección 8.8), es una herramienta poderosa.`,
+Aunque sea imperfecto, el DCF obliga a pensar en lo que realmente importa: **cuánto efectivo generará la empresa, cuánto crecerá, qué riesgo tiene y cuánto vale el dinero en el tiempo**. También sirve al revés: puedes preguntar qué crecimiento necesita una empresa para justificar su precio actual. Combinado con múltiplos y con un **margen de seguridad** (lección 8.8), es una herramienta poderosa.
+
+## El DCF al revés
+
+Una aplicación muy útil es el DCF **inverso**: en lugar de estimar el valor, partes del precio actual y preguntas qué crecimiento de flujos implica. Si para justificar el precio de una acción necesitas suponer que su flujo crecerá 25 % anual durante 10 años, sabes que el mercado es muy optimista; si basta con 2 % anual, quizá el mercado es demasiado pesimista. Esta forma de pensar evita que te enamores de tus propias proyecciones.
+
+## Tres escenarios
+
+En lugar de un solo número, haz tres escenarios: pesimista, central y optimista, cada uno con supuestos coherentes. Si el precio actual está por debajo incluso del escenario pesimista, puede ser una oportunidad; si está por encima del optimista, la acción parece muy cara.`,
   clave: "**Valor presente** = flujo futuro ÷ (1 + tasa)^años. Un **DCF** suma el valor presente de los **flujos libres** proyectados más un **valor terminal**, descontados a una **tasa** que refleja el riesgo; se resta la deuda neta y se divide entre las acciones. El resultado es **muy sensible** a los supuestos: da un rango, no un número exacto.",
   mx: "Para estimar la tasa de descuento en México, muchos analistas parten del rendimiento de los **Bonos M** de largo plazo (que publica Banxico) y le suman una prima por el riesgo de las acciones. Verifica las tasas vigentes; el curso usa tasas supuestas. {{v:2026|banxico}}",
   ej: { p: "Tortas del Bajío (ficticia): flujo libre 2,700; crecimiento 6 % por 5 años; tasa de descuento 11 %; crecimiento perpetuo 3 %; deuda neta 700; 800 millones de acciones. (Usa la calculadora C9.)",
@@ -586,7 +658,29 @@ Una acción que parece muy barata frente a su valor estimado puede ser una **tra
 
 ## Paciencia
 
-El margen de seguridad exige **paciencia**: las buenas empresas rara vez están baratas, y cuando lo están, suele ser en momentos de pánico, cuando cuesta más trabajo comprar. Tener una lista de empresas que te gustan, con su precio máximo de compra calculado de antemano, te permite actuar con calma cuando el Señor Mercado (lección 8.1) se deprime.`,
+El margen de seguridad exige **paciencia**: las buenas empresas rara vez están baratas, y cuando lo están, suele ser en momentos de pánico, cuando cuesta más trabajo comprar. Tener una lista de empresas que te gustan, con su precio máximo de compra calculado de antemano, te permite actuar con calma cuando el Señor Mercado (lección 8.1) se deprime.
+
+## Margen de seguridad en la práctica
+
+Una forma ordenada de aplicarlo:
+
+1. Haz tu valuación con tres escenarios (lección 8.7).
+2. Toma como referencia el escenario central y pregúntate qué tan confiable es.
+3. Elige un margen según la incertidumbre: 15–25 % para empresas estables, 30–50 % para inciertas.
+4. Calcula tu precio máximo y anótalo en tu ficha.
+5. Si el precio llega ahí, revisa que nada importante haya cambiado antes de comprar.
+
+## El margen y los índices
+
+Para quien invierte en ETFs de índices amplios, el margen de seguridad no se aplica a cada empresa, sino a la cartera: diversificación, horizonte largo, aportaciones periódicas y un reparto que puedas soportar en una caída. Esas decisiones cumplen la misma función: protegerte de lo que no puedes prever.
+
+## Revisar sin obsesionarse
+
+Una vez que compras con margen, revisa tus supuestos cada trimestre o cada año, no cada día. Si los fundamentales siguen igual y el precio baja, tu margen aumenta; si los fundamentales empeoran, tu valor estimado debe bajar y quizá ya no tengas margen.
+
+## Ejemplo de lista de seguimiento
+
+Diego arma una lista con cinco empresas que le gustan, su valor estimado, su margen elegido y su precio máximo. Cuando alguna llega a ese precio, revisa su ficha antes de comprar. Así decide con calma y no por el titular del día.`,
   clave: "**Margen de seguridad** (Graham): comprar solo si el precio está **bastante por debajo** del valor estimado, para protegerte de errores, mala suerte y lo que no sabes. Precio máximo = valor estimado × (1 − margen). Usa márgenes mayores en empresas inciertas. No garantiza ganar y no protege de las **trampas de valor**.",
   mx: "El margen de seguridad también aplica a tus finanzas personales en México: un fondo de emergencia en instrumentos líquidos (como CETES de corto plazo), no endeudarte para invertir y suponer rendimientos prudentes en tu plan de retiro con tu Afore.",
   ej: { p: "Diego estima que Farmacias Salud Total (ficticia) vale entre $26 y $34 por acción (punto medio $30). Por ser una empresa estable, usa un margen de 20 %. Cotiza a $33.",
@@ -668,7 +762,17 @@ Para hacer la ficha de una empresa real que cotice en la BMV o BIVA:
 - **Olvidar los riesgos** porque te enamoraste de la empresa.
 - **No escribir** qué te haría cambiar de opinión.
 
-Recuerda: esta ficha es un **ejercicio educativo**. Incluso un buen análisis puede fallar, y nada de esto es una recomendación. La base de una cartera sensata sigue siendo la diversificación.`,
+Recuerda: esta ficha es un **ejercicio educativo**. Incluso un buen análisis puede fallar, y nada de esto es una recomendación. La base de una cartera sensata sigue siendo la diversificación.
+
+## Una ficha viva
+
+La ficha no es un documento que se escribe una vez y se olvida. Cada vez que la empresa publique resultados, actualiza los números, revisa si se cumplen tus supuestos y anota qué cambió. Si los supuestos se cumplen, tu convicción crece con razones; si no, tienes una base para decidir si vender o mantener sin dejarte llevar por el precio del día.
+
+## Compartir y discutir
+
+Un buen ejercicio es pedirle a alguien que critique tu ficha: que busque los puntos débiles de tu razonamiento. Si nadie te contradice, puedes caer en el sesgo de confirmación (módulo 14). Defender tu análisis frente a objeciones razonables te obliga a pensar mejor.
+
+Con la práctica, cada ficha te tomará menos tiempo y será más útil.`,
   clave: "Una **ficha fundamental** de una página integra: negocio, números de 3–5 años, rentabilidad, deuda, calidad, crecimiento, valuación (múltiplos y DCF con rango), **margen de seguridad**, riesgos y **decisión documentada**, incluido qué te haría cambiar de opinión.",
   mx: "Para una empresa real, usa el informe anual y los reportes trimestrales publicados en la **BMV** o **BIVA** y la sección de inversionistas de la empresa. Compara con emisoras mexicanas del mismo sector y, si hay pocas, con empresas extranjeras parecidas. {{v:2026|bmv}}",
   ej: { p: "Diego resume la decisión sobre Tortas del Bajío (ficticia) en tres líneas.",
