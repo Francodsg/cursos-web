@@ -126,7 +126,7 @@
     if (L.actividad) h += "<h2>" + T.actividad + "</h2><p>" + E(L.actividad.e) + "</p>" + (L.actividad.s ? "<details><summary>" + T.verSolucion + "</summary><p>" + E(L.actividad.s) + "</p></details>" : "");
     h += "<h2>" + T.miniQuiz + "</h2><div id='mini'></div>";
     if (L.resumen.length) h += "<h2>" + T.resumen + "</h2><ul>" + L.resumen.map(function (x) { return "<li>" + E(x) + "</li>"; }).join("") + "</ul>";
-    if (L.terminos.length) h += "<h3>" + T.terminos + "</h3><p>" + L.terminos.map(function (t) { var gid = glosarioId(t); return gid ? '<a class="etq" href="#/glosario/' + gid + '">' + esc(t) + "</a>" : '<span class="etq">' + esc(t) + "</span>"; }).join("") + "</p>";
+    if (L.terminos.length) h += "<h3>" + T.terminos + "</h3><p>" + L.terminos.map(function (t) { var gid = glosarioId(t); return gid ? '<a class="etq" href="#/glosario/' + gid + '">' + esc(t) + "</a>" : '<a class="etq" href="#/buscar?q=' + encodeURIComponent(t) + '">' + esc(t) + "</a>"; }).join("") + "</p>";
     h += '<div class="botones"><button class="btn" id="marcar" type="button">' + (P.hecha(id) ? T.desmarcar : T.marcarHecha) + "</button></div>";
     h += '<div class="navlecc">' + (ant ? '<a class="btn" href="#/l/' + ant + '">← ' + T.anterior + ": " + ant + "</a>" : "") +
       (L.id === m.lecciones[m.lecciones.length - 1].id ? '<a class="btn primario" href="#/quiz/' + m.id + '">' + T.quizModulo + " M" + m.id + "</a>" : "") +
