@@ -77,7 +77,7 @@
     function dib(msg) {
       q(el, "#ta-v").textContent = q(el, "#ta").value;
       var E = U.ejes(L, -0.5, 1.5, -0.5, 1.5, "x₁", "x₂"), c = L.ctx;
-      for (var gx = 0; gx < 40; gx++) for (var gy = 0; gy < 40; gy++) { var x = -0.5 + gx / 20, y = -0.5 + gy / 20; c.fillStyle = IA.predPerceptron(p, [x, y]) ? "rgba(91,63,214,.12)" : "rgba(224,104,43,.08)"; c.fillRect(E.px(x), E.py(y + 0.05), E.px(0.05) - E.px(0) + 1, E.py(0) - E.py(0.05) + 1); }
+      for (var gx = 0; gx < 40; gx++) for (var gy = 0; gy < 40; gy++) { var x = -0.5 + gx / 20, y = -0.5 + gy / 20; c.fillStyle = IA.predPerceptron(p, [x, y]) ? "rgba(91,63,214,.12)" : "rgba(224,104,43,.08)"; c.fillRect(E.px(x), E.py(y + 0.05), E.px(0.05) - E.px(0) , E.py(0) - E.py(0.05)); }
       tabla().forEach(function (r) { U.punto(c, E.px(r[0]), E.py(r[1]), 10, r[2] ? css("--c1") : css("--c2"), IA.predPerceptron(p, [r[0], r[1]]) === r[2] ? css("--ok") : css("--no")); });
       var filas = tabla().map(function (r) { var pr = IA.predPerceptron(p, [r[0], r[1]]); return "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td><td>" + r[2] + "</td><td>" + pr + "</td><td>" + (pr === r[2] ? "✓" : "✗") + "</td></tr>"; }).join("");
       var bien = tabla().every(function (r) { return IA.predPerceptron(p, [r[0], r[1]]) === r[2]; });
@@ -99,7 +99,7 @@
     function dib() {
       ["h", "ta"].forEach(function (k) { q(el, "#" + k + "-v").textContent = q(el, "#" + k).value; });
       var c = L.ctx, N = 42, s = L.w / N;
-      for (var gx = 0; gx < N; gx++) for (var gy = 0; gy < N; gy++) { var x = -1 + (gx + 0.5) * 2 / N, y = 1 - (gy + 0.5) * 2 / N, v = IA.adelante(red, [x, y]).y; c.fillStyle = "rgba(" + Math.round(224 - 133 * v) + "," + Math.round(104 - 41 * v) + "," + Math.round(43 + 171 * v) + ",.35)"; c.fillRect(gx * s, gy * s, s + 1, s + 1); }
+      for (var gx = 0; gx < N; gx++) for (var gy = 0; gy < N; gy++) { var x = -1 + (gx + 0.5) * 2 / N, y = 1 - (gy + 0.5) * 2 / N, v = IA.adelante(red, [x, y]).y; c.fillStyle = "rgba(" + Math.round(224 - 133 * v) + "," + Math.round(104 - 41 * v) + "," + Math.round(43 + 171 * v) + ",.35)"; c.fillRect(gx * s, gy * s, s, s); }
       datos.forEach(function (d) { U.punto(c, (d.x[0] + 1) / 2 * L.w, (1 - d.x[1]) / 2 * L.h, 4, d.y ? css("--c1") : css("--c2"), css("--panel")); });
       var ok = datos.filter(function (d) { return (IA.adelante(red, d.x).y >= 0.5 ? 1 : 0) === d.y; }).length;
       q(el, ".salida").innerHTML = "Iteraciones: " + iter + " · pérdida: <b>" + f(perd, 3) + "</b> · aciertos: <b>" + Math.round(ok * 100 / datos.length) + " %</b> · parámetros de la red: " + (red.H * 4 + 1) + '<br><span class="nota">' + (red.H === 1 && q(el, "#ds").value !== "lineal" ? "Con 1 neurona oculta solo puede trazar una frontera casi recta." : "Cada neurona oculta aporta una «línea»; la salida las combina en formas curvas.") + "</span>";

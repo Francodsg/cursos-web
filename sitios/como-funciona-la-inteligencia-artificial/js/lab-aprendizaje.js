@@ -15,6 +15,7 @@
     var cv = document.createElement("canvas"); var dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.width = w * dpr; cv.height = h * dpr; cv.setAttribute("role", "img"); cv.setAttribute("aria-label", etiqueta || "Gráfica del laboratorio");
     el.appendChild(cv); var ctx = cv.getContext("2d"); ctx.scale(dpr, dpr);
+    var fr = ctx.fillRect.bind(ctx); ctx.fillRect = function (x, y, w, h) { var x0 = Math.round(x), y0 = Math.round(y); fr(x0, y0, Math.round(x + w) - x0, Math.round(y + h) - y0); };
     return { cv: cv, ctx: ctx, w: w, h: h, punto: function (e) { var r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * w / r.width, (e.clientY - r.top) * h / r.height]; } };
   }
   function ejes(L, x0, x1, y0, y1, ex, ey) {
@@ -94,7 +95,7 @@
     function dibujar() {
       q(el, "#uc-v").textContent = q(el, "#uc").value; q(el, "#ut-v").textContent = q(el, "#ut").value;
       var E = ejes(L, 3, 10, 0, 1.1, "tamaño (cm)", "color"), c = L.ctx;
-      if (cen) { for (var gx = 0; gx < 70; gx++) for (var gy = 0; gy < 40; gy++) { var x = 3 + gx * 0.1, y = gy * 1.1 / 40; c.fillStyle = IA.centroideCercano(cen, [x, y]) === "naranja" ? "rgba(224,104,43,.13)" : "rgba(15,143,127,.13)"; c.fillRect(E.px(x), E.py(y + 1.1 / 40), E.px(x + 0.1) - E.px(x) + 1, E.py(y) - E.py(y + 1.1 / 40) + 1); } }
+      if (cen) { for (var gx = 0; gx < 70; gx++) for (var gy = 0; gy < 40; gy++) { var x = 3 + gx * 0.1, y = gy * 1.1 / 40; c.fillStyle = IA.centroideCercano(cen, [x, y]) === "naranja" ? "rgba(224,104,43,.13)" : "rgba(15,143,127,.13)"; c.fillRect(E.px(x), E.py(y + 1.1 / 40), E.px(x + 0.1) - E.px(x) , E.py(y) - E.py(y + 1.1 / 40)); } }
       c.strokeStyle = css("--accent"); c.setLineDash([6, 4]); c.lineWidth = 2; c.strokeRect(E.px(+q(el, "#ut").value), E.py(1.1), E.px(10) - E.px(+q(el, "#ut").value), E.py(+q(el, "#uc").value) - E.py(1.1)); c.setLineDash([]);
       (verPrueba ? pru : ent).forEach(function (d) { punto(c, E.px(d.x[0]), E.py(d.x[1]), 5, d.y === "naranja" ? css("--c2") : css("--c3"), verPrueba ? css("--ink") : null); });
       var aR = IA.precisionModelo(pru, regla), t = "Tu regla acierta en <b>" + Math.round(aR * 100) + " %</b> de las 40 frutas de prueba.";
@@ -244,7 +245,7 @@
     function dib() {
       var k = +q(el, "#k").value; q(el, "#k-v").textContent = k;
       E = ejes(L, 0, 10, 0, 10, "visitas al mes", "compra promedio"); var c = L.ctx;
-      if (q(el, "#mapa").checked) for (var gx = 0; gx < 40; gx++) for (var gy = 0; gy < 40; gy++) { var x = gx / 4 + 0.125, y = gy / 4 + 0.125; c.fillStyle = IA.knn(d, [x, y], k).clase === "A" ? "rgba(91,63,214,.13)" : "rgba(224,104,43,.13)"; c.fillRect(E.px(x - 0.125), E.py(y + 0.125), E.px(0.25) - E.px(0) + 1, E.py(0) - E.py(0.25) + 1); }
+      if (q(el, "#mapa").checked) for (var gx = 0; gx < 40; gx++) for (var gy = 0; gy < 40; gy++) { var x = gx / 4 + 0.125, y = gy / 4 + 0.125; c.fillStyle = IA.knn(d, [x, y], k).clase === "A" ? "rgba(91,63,214,.13)" : "rgba(224,104,43,.13)"; c.fillRect(E.px(x - 0.125), E.py(y + 0.125), E.px(0.25) - E.px(0) , E.py(0) - E.py(0.25)); }
       var r = IA.knn(d, qp, k), rad = r.vecinos[r.vecinos.length - 1].r;
       c.beginPath(); c.ellipse(E.px(qp[0]), E.py(qp[1]), E.px(rad) - E.px(0), E.py(0) - E.py(rad), 0, 0, 7); c.strokeStyle = css("--muted"); c.setLineDash([4, 4]); c.stroke(); c.setLineDash([]);
       d.forEach(function (p) { punto(c, E.px(p.x[0]), E.py(p.x[1]), 5, p.y === "A" ? css("--c1") : css("--c2")); });
@@ -266,7 +267,7 @@
     function dib() {
       var p = +q(el, "#p").value; q(el, "#p-v").textContent = p;
       var A = IA.arbol(ent, p), E = ejes(L, 0, 36, 0, 8, "meses como cliente", "pagos tardíos"), c = L.ctx;
-      for (var gx = 0; gx < 72; gx++) for (var gy = 0; gy < 32; gy++) { var x = gx / 2, y = gy / 4; c.fillStyle = IA.predArbol(A, [x + 0.25, y + 0.125]) === "paga" ? "rgba(15,143,127,.16)" : "rgba(192,51,122,.16)"; c.fillRect(E.px(x), E.py(y + 0.25), E.px(0.5) - E.px(0) + 1, E.py(0) - E.py(0.25) + 1); }
+      for (var gx = 0; gx < 72; gx++) for (var gy = 0; gy < 32; gy++) { var x = gx / 2, y = gy / 4; c.fillStyle = IA.predArbol(A, [x + 0.25, y + 0.125]) === "paga" ? "rgba(15,143,127,.16)" : "rgba(192,51,122,.16)"; c.fillRect(E.px(x), E.py(y + 0.25), E.px(0.5) - E.px(0) , E.py(0) - E.py(0.25)); }
       ent.forEach(function (d) { punto(c, E.px(d.x[0] + (d.x[1] % 2) * 0.2), E.py(d.x[1]), 4.5, d.y === "paga" ? css("--c3") : css("--c4")); });
       var ae = IA.precisionModelo(ent, function (x) { return IA.predArbol(A, x); }), ap = IA.precisionModelo(pru, function (x) { return IA.predArbol(A, x); });
       q(el, ".salida").textContent = texto(A, "") + "\nAcierto en entrenamiento: " + Math.round(ae * 100) + " % · en clientes nuevos: " + Math.round(ap * 100) + " %" + (p >= 5 && ae - ap > 0.1 ? "\n⚠ Muy profundo: aprende casos sueltos (sobreajuste)." : "");

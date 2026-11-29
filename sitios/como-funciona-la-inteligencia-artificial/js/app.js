@@ -194,7 +194,7 @@
     C.niveles.forEach(function (n) {
       var ks = Object.keys(C.labs).filter(function (k) { var m = modulo(C.labs[k].m); return m && m.nivel === n.n; });
       if (!ks.length) return;
-      h += "<h2>Nivel " + n.n + ". " + esc(n.nombre) + '</h2><div class="tarjetas">' + ks.map(function (k) { var x = C.labs[k], m = modulo(x.m); return '<a class="tarjeta enlace" href="#/lab/' + k + '"><h3>' + k + ". " + esc(x.t) + (usados[k] ? " ✓" : "") + "</h3><p>" + esc(x.d) + '</p><p class="nota">M' + m.n + ". " + esc(m.titulo) + "</p></a>"; }).join("") + "</div>";
+      h += "<h2>Nivel " + n.n + ". " + esc(n.nombre) + '</h2><div class="tarjetas">' + ks.map(function (k) { var x = C.labs[k], m = modulo(x.m); return '<a class="tarjeta enlace" href="#/lab/' + k + '"><h3>' + k + ". " + esc(x.t) + (usados[k] ? " ✓" : "") + "</h3><p>" + esc(x.d) + '</p><p class="nota">' + (m ? "M" + m.n + ". " + esc(m.titulo) : "") + "</p></a>"; }).join("") + "</div>";
     });
     pagina(h, true);
   }
@@ -203,13 +203,13 @@
     var x = C.labs[k], m = modulo(x.m);
     titulo(k + ". " + x.t);
     var lecs = []; C.modulos.forEach(function (mm) { mm.lecciones.forEach(function (l) { if (l.lab === k) lecs.push(l); }); });
-    pagina(migas([["Inicio", "#/"], ["Laboratorio", "#/laboratorio"], [k]]) + "<h1>" + k + ". " + esc(x.t) + '</h1><p class="sub">Módulo <a href="#/modulo/' + m.id + '">M' + m.n + ". " + esc(m.titulo) + "</a>" + (lecs.length ? " · Lección " + lecs.map(function (l) { return '<a href="#/leccion/' + l.id + '">' + l.id.replace("-", ".") + " " + esc(l.t) + "</a>"; }).join(", ") : "") + '</p><div id="lab"></div>', true);
+    pagina(migas([["Inicio", "#/"], ["Laboratorio", "#/laboratorio"], [k]]) + "<h1>" + k + ". " + esc(x.t) + '</h1><p class="sub">' + (m ? 'Módulo <a href="#/modulo/' + m.id + '">M' + m.n + ". " + esc(m.titulo) + "</a>" : "") + (lecs.length ? " · Lección " + lecs.map(function (l) { return '<a href="#/leccion/' + l.id + '">' + l.id.replace("-", ".") + " " + esc(l.t) + "</a>"; }).join(", ") : "") + '</p><div id="lab"></div>', true);
     montarLab(k, document.getElementById("lab"), false);
   }
   function vCalcs() {
     titulo("Calculadoras");
     var h = migas([["Inicio", "#/"], ["Calculadoras"]]) + '<h1>Calculadoras</h1><p class="sub">Cada calculadora muestra los pasos y una interpretación del resultado.</p><div class="tarjetas">';
-    Object.keys(C.calcs).forEach(function (k) { var x = C.calcs[k], m = modulo(x.m); h += '<a class="tarjeta enlace" href="#/calc/' + k + '"><h3>' + k + ". " + esc(x.t) + "</h3><p>" + esc(x.d) + '</p><p class="nota">M' + m.n + ". " + esc(m.titulo) + "</p></a>"; });
+    Object.keys(C.calcs).forEach(function (k) { var x = C.calcs[k], m = modulo(x.m); h += '<a class="tarjeta enlace" href="#/calc/' + k + '"><h3>' + k + ". " + esc(x.t) + "</h3><p>" + esc(x.d) + '</p><p class="nota">' + (m ? "M" + m.n + ". " + esc(m.titulo) : "") + "</p></a>"; });
     pagina(h + "</div>", true);
   }
   function vCalc(k) {
