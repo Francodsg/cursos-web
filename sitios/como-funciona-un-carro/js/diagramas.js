@@ -84,6 +84,20 @@
     return svg("0 0 510 130", c, "Del tanque a las ruedas");
   };
 
+  D["turbo"] = function () {
+    var c = '<rect x="10" y="60" width="100" height="60" rx="10" fill="var(--metal)"/>' + txt(60, 95, "motor", { c: "#fff", b: 1 });
+    c += '<circle cx="210" cy="90" r="32" fill="var(--fuego)" opacity=".75"/>' + txt(210, 94, "turbina", { s: 11 });
+    c += '<circle cx="300" cy="90" r="32" fill="var(--aire)" opacity=".75"/>' + txt(300, 94, "compresor", { s: 11 });
+    c += '<line x1="242" y1="90" x2="268" y2="90" stroke="currentColor" stroke-width="5"/>' + txt(255, 135, "eje común", { s: 10 });
+    c += '<path d="M110 110 L178 110" stroke="var(--fuego)" stroke-width="7" fill="none"/>' + txt(144, 128, "gases calientes", { s: 10, c: "var(--fuego)" });
+    c += '<path d="M210 122 L210 165 L480 165" stroke="var(--fuego)" stroke-width="5" fill="none"/>' + txt(470, 158, "al escape y catalizador", { s: 10, a: "end" });
+    c += '<path d="M480 25 L300 25 L300 58" stroke="var(--aire)" stroke-width="5" fill="none"/>' + txt(470, 18, "aire del filtro", { s: 10, a: "end" });
+    c += '<path d="M332 90 L400 90" stroke="var(--aire)" stroke-width="6" fill="none"/><rect x="400" y="65" width="60" height="50" fill="var(--acero)" opacity=".6"/>' + txt(430, 130, "intercooler", { s: 10 });
+    c += '<path d="M430 65 L430 45 L60 45 L60 60" stroke="var(--aire)" stroke-width="6" fill="none"/>' + txt(245, 40, "aire comprimido y frío al motor", { s: 10, c: "var(--aire)" });
+    c += '<path d="M188 115 Q170 150 200 160" stroke="var(--amarillo)" stroke-width="3" fill="none" stroke-dasharray="4 3"/>' + txt(150, 150, "válvula de alivio", { s: 9, c: "var(--amarillo)" });
+    return svg("0 0 490 175", c, "Esquema de un turbocompresor con intercooler");
+  };
+
   window.Diagramas = D;
   window.Diagramas._svg = svg; window.Diagramas._txt = txt; window.Diagramas._pieza = pieza;
 })();
