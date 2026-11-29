@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona el internet y la nube</title>
+<meta name="description" content="Curso completo en español: qué es el internet y su historia, paquetes, IP, DNS, fibra óptica y cables submarinos, wifi y 5G, servidores, centros de datos, la nube (IaaS, PaaS, SaaS), correo, redes sociales, streaming, páginas web, ciberseguridad y el futuro del internet.">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("internet-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="skip" href="#app">Saltar al contenido</a>
+<header class="top">
+ <button id="menubtn" class="iconbtn menubtn" aria-label="Abrir el menú" aria-expanded="false" aria-controls="menu">☰</button>
+ <a class="brand" href="#/"><span class="logo" aria-hidden="true">◍</span> Cómo funciona el internet</a>
+ <nav id="mainnav" class="mainnav" aria-label="Principal"></nav>
+ <div class="tools">
+  <form id="searchform" class="search" role="search" autocomplete="off">
+   <input id="q" type="search" placeholder="Buscar lecciones y temas…" aria-label="Buscar lecciones y temas" aria-autocomplete="list" aria-controls="sugerencias" aria-expanded="false">
+   <div id="sugerencias" class="sugerencias" role="listbox" hidden></div>
+  </form>
+  <button id="tema" class="iconbtn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro u oscuro">☾</button>
+ </div>
+ <nav id="menu" class="menu" hidden aria-label="Todas las secciones"></nav>
+</header>
+<div id="aviso-almacen" class="aviso-almacen" hidden>Tu navegador no permite guardar datos: el progreso se perderá al cerrar la página.</div>
+<main id="app" tabindex="-1"><p class="cargando">Cargando el curso…</p></main>
+<footer class="foot">
+ <p><b>Todo se simula:</b> este sitio no se conecta a internet y tu progreso se guarda solo en este navegador. Practica la ciberseguridad únicamente con tus propias cuentas y aparatos.</p>
+ <p><a href="#/glosario">Glosario</a> · <a href="#/viaje-de-un-clic">El viaje de un clic</a> · <a href="#/personajes">Personajes</a> · <a href="#/linea-de-tiempo">Línea de tiempo</a> · <a href="#/mitos">Mitos y verdades</a> · <a href="#/si-te-estafaron">Si te estafaron</a> · <a href="#/ajustes">Ajustes</a> · <a href="#/acerca">Acerca del curso</a></p>
+</footer>
+<nav class="bottombar" aria-label="Accesos rápidos">
+ <a href="#/" data-r="">Inicio</a><a href="#/curso" data-r="curso">Curso</a><a href="#/buscar" data-r="buscar">Buscar</a><a href="#/laboratorio" data-r="laboratorio">Laboratorio</a><a href="#/progreso" data-r="progreso">Progreso</a>
+</nav>
+<!-- DATOS -->
+<script src="datos/interfaz.js"></script>
+<script src="datos/curso.js"></script>
+<script src="datos/modulo-00.js"></script>
+<script src="datos/glosario.js"></script>
+<script src="datos/extras.js"></script>
+<!-- LOGICA -->
+<script src="js/herramientas.js"></script>
+<script src="js/diagramas.js"></script>
+<script src="js/sims-base.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/quizzes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
