@@ -244,7 +244,9 @@ Las velas son populares porque hacen visible la «batalla» entre compradores y 
 
 Toma una semana de velas diarias de cualquier acción y escribe en una frase la historia de cada día; al final, resume la semana. Verás que las velas te obligan a mirar más allá del precio de cierre.
 
-Con práctica, leerás una gráfica de velas tan rápido como un texto.`,
+Con práctica, leerás una gráfica de velas tan rápido como un texto.
+
+Empieza por las de tu horizonte.`,
   clave: "Una **vela** muestra apertura, máximo, mínimo y cierre: el **cuerpo** va de la apertura al cierre y las **mechas** al máximo y al mínimo. **Alcista**: cierre mayor que apertura; **bajista**: cierre menor. Mechas largas indican **rechazo** de precios. Una vela sola dice poco: importan el **contexto**, el volumen y la temporalidad.",
   mx: "Las plataformas de las casas de bolsa mexicanas permiten elegir gráficas de velas y sus colores. En valores del **SIC**, las velas locales pueden tener huecos o poco volumen cuando la bolsa de origen está cerrada.",
   ej: { p: "Una vela diaria de una acción ficticia: apertura $25.00, máximo $25.40, mínimo $22.80, cierre $25.20.",
