@@ -2,7 +2,7 @@
 registrarModulo({
   id: "m17", n: 17, nivel: 6, titulo: "El navegador y el viaje de una página", quizMin: 25, quizN: 15,
   objetivo: "Explicar todo lo que ocurre entre escribir una dirección y ver la página en pantalla.",
-  clave: "navegador url dominio ruta parametros http codigos 404 cookies sesiones estatica dinamica front end back end api herramientas de desarrollador",
+  clave: "navegador url dominio ruta parametros http codigos 404 cookies sesiones estatica dinamica front-end back-end api herramientas de desarrollador",
   actividades: ["**Cuenta los archivos de una página:** en una computadora, abre las herramientas de desarrollador (tecla F12), ve a la pestaña «Red» y recarga una página de noticias. ¿Cuántas peticiones hizo? ¿Cuántos MB bajó? ¿Cuánto tardó? (Guía en la lección [17.8](#/leccion/17-8).)", "**Desarma URL** con el [analizador de direcciones](#/herramienta/H10): prueba con tres direcciones reales que uses y con las direcciones sospechosas de ejemplo.", "En la simulación [S21](#/simulacion/S21), compara la carga de una página la primera vez y la segunda (con caché)."],
   sims: ["S21"], herr: ["H10"], gen: [],
   evaluacion: "Quiz de módulo de 15 preguntas (25 min), con preguntas de ordenar los pasos de la carga de una página. Se aprueba con el 70 %.",
