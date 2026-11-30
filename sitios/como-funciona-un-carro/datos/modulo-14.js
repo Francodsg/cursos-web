@@ -119,7 +119,7 @@ Su trabajo principal es dar una **corriente enorme durante unos segundos** para 
       txt: `Un motor de combustión no puede arrancar solo: necesita girar a unas **150–250 rpm** para que entre aire, se comprima la mezcla y comiencen las combustiones. Antes de 1912 se giraba con una **manivela** (peligrosa: podía romper el brazo). Charles Kettering inventó el **arranque eléctrico** que usamos hoy.
 
 ## Los componentes
-- **Switch de encendido** (llave o botón): al girar a START (o pulsar el botón con el pedal del freno o del embrague pisado), envía una señal.
+- **Switch de encendido** (llave o botón): al girar a la posición de arranque (o pulsar el botón con el pedal del freno o del embrague pisado), envía una señal.
 - **Interruptor de seguridad:** solo deja arrancar en **P o N** (automáticas) o con el **embrague pisado** (manuales).
 - **Inmovilizador:** comprueba que la llave sea la correcta (lección [15.6](#/leccion/15.6)).
 - **Relevador de arranque:** un interruptor que, con poca corriente del switch, activa el solenoide.
@@ -129,7 +129,7 @@ Su trabajo principal es dar una **corriente enorme durante unos segundos** para 
 - **Cables gruesos** de la batería y tierras.
 
 ## La secuencia
-1. Giras la llave a START.
+1. Giras la llave a la posición de arranque.
 2. El solenoide se activa (clic), el piñón sale y engrana con la corona del volante.
 3. El contacto del solenoide se cierra y la marcha gira el motor.
 4. El motor arranca; sueltas la llave, el solenoide se desactiva y el piñón regresa.
