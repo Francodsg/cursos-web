@@ -206,6 +206,12 @@ svg.sim-lienzo{height:auto;max-width:680px;margin:0 auto}
 .editor textarea{font-family:var(--mono);font-size:.88rem;min-height:14rem;tab-size:2;white-space:pre;overflow:auto}
 .editor iframe{width:100%;min-height:16rem;border:1px solid var(--line);border-radius:10px;background:#fff}
 .pestanas{display:flex;gap:.3rem;flex-wrap:wrap}
+.estado.bien{color:var(--ok);font-weight:600}
+.estado.mal{color:var(--no);font-weight:600}
+.aviso-reto{background:var(--panel2);border-left:4px solid var(--ok);border-radius:8px;padding:.6rem .8rem;margin:.6rem 0}
+.editor-retos .acciones{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.editor .pestanas{margin-bottom:.3rem}
+.editor textarea{width:100%;box-sizing:border-box}
 .retos li{display:flex;gap:.4rem;align-items:flex-start}
 
 /* Páginas de consulta */

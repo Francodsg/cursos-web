@@ -104,6 +104,15 @@ function check(c, m) { if (c) ok++; else { fallos++; console.log("FALLO: " + m);
     await ir(p, "#/simulacion/S22"); await p.waitForTimeout(200);
     const sandbox = await p.$eval(".editor iframe", f => f.getAttribute("sandbox"));
     check(sandbox === "allow-scripts", "El editor no está aislado con sandbox");
+    // Un reto se comprueba dentro de la vista previa y se guarda en el progreso
+    await ir(p, "#/leccion/18-1"); await p.waitForTimeout(200);
+    await p.selectOption("#ed-reto", "r1a"); await p.fill("#ed-codigo", "<h1>Zoe</h1>");
+    await p.click(".editor-retos .acciones .btn"); await p.waitForSelector(".editor-retos > .estado.bien, .editor-retos > .estado.mal", { timeout: 6000 }).catch(() => {});
+    check(await p.evaluate(() => window.PROGRESO.reto("r1a")), "El reto r1a del editor no se superó ni se guardó");
+    // El código del estudiante no puede leer el almacenamiento del curso
+    await p.fill("#ed-codigo", "<p id=x></p><script>try{localStorage.getItem('a');document.getElementById('x').textContent='abierto'}catch(e){console.log('bloqueado')}</scr" + "ipt>");
+    await p.waitForTimeout(900);
+    check(/bloqueado/.test(await p.$eval(".editor .sim-lectura", e => e.textContent)), "La vista previa del editor puede usar el almacenamiento del curso");
   }
   await cx.close();
   errores.forEach(e => { fallos++; console.log("ERROR: " + e); });
