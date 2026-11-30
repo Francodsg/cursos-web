@@ -192,4 +192,31 @@
     U.boton(bt, "Reiniciar", function () { reiniciar(); pintar(); }, true);
     reiniciar(); pintar(); U.cada(paso, 700);
   };
+  // ---------- S16. Sincronización y conflictos ----------
+  S.S16 = function (c) {
+    var nube = { txt: "Lista de compras: pan, leche", v: 1, borrado: false }, ap = {}, log = [];
+    ["Laptop", "Celular"].forEach(function (n) { ap[n] = { txt: nube.txt, base: 1, cambio: false, con: true }; });
+    var vista = U.el("div", { "class": "sim-controles" }); c.appendChild(vista);
+    var reg = U.el("div", { "class": "registro", "aria-live": "polite" }); c.appendChild(reg);
+    function anota(m) { log.push(m); reg.textContent = log.slice(-7).join("\n"); }
+    function subir(n) {
+      var a = ap[n]; if (!a.con || !a.cambio) return;
+      if (nube.borrado) { anota("☁ El archivo fue borrado en otro aparato; el cambio de " + n + " se guarda como archivo nuevo."); nube.borrado = false; }
+      if (a.base === nube.v) { nube.txt = a.txt; nube.v++; a.base = nube.v; a.cambio = false; anota("⬆ " + n + " subió su cambio (versión " + nube.v + ")."); }
+      else { anota("⚠ CONFLICTO: " + n + " editó la versión " + a.base + ", pero la nube ya tiene la " + nube.v + ". Se guarda «lista (copia en conflicto de " + n + ").txt» y hay que unirlas a mano."); a.base = nube.v; a.cambio = false; a.txt = nube.txt; }
+    }
+    function bajar(n) { var a = ap[n]; if (!a.con || a.cambio) return; if (nube.borrado) { if (a.txt !== null) { a.txt = null; anota("⬇ " + n + " recibió el BORRADO: el archivo también desapareció aquí."); } return; } if (a.base !== nube.v) { a.txt = nube.txt; a.base = nube.v; anota("⬇ " + n + " descargó la versión " + nube.v + "."); } }
+    function sinc() { Object.keys(ap).forEach(subir); Object.keys(ap).forEach(bajar); pintar(); }
+    function pintar() {
+      vista.innerHTML = Object.keys(ap).map(function (n) { var a = ap[n]; return '<div class="panel" style="margin:.3rem 0"><b>' + n + "</b> " + (a.con ? '<span class="hecho">● en línea</span>' : '<span class="estado">○ sin conexión</span>') + (a.cambio ? ' <span class="etq">cambios sin subir</span>' : "") + '<label for="s16-' + n + '">Contenido del archivo</label>' + (a.txt === null ? '<p class="estado">(archivo borrado)</p>' : '<input id="s16-' + n + '" type="text" data-n="' + n + '" value="' + esc(a.txt) + '">') + '<div class="botones"><button type="button" class="btn sec" data-con="' + n + '">' + (a.con ? "Quitar conexión" : "Reconectar") + '</button>' + (a.txt === null ? "" : '<button type="button" class="btn sec" data-del="' + n + '">Borrar archivo</button>') + "</div></div>"; }).join("") + '<div class="panel" style="margin:.3rem 0"><b>☁ Nube</b> · versión ' + nube.v + '<p class="mono">' + (nube.borrado ? "(borrado; en la papelera 30 días)" : esc(nube.txt)) + '</p>' + (nube.borrado ? '<button type="button" class="btn sec" data-res="1">Restaurar de la papelera</button>' : "") + "</div>";
+    }
+    vista.addEventListener("change", function (e) { var n = e.target.getAttribute("data-n"); if (!n) return; ap[n].txt = e.target.value; ap[n].cambio = true; anota("✎ Editaste en " + n + "."); sinc(); });
+    vista.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      var n = b.getAttribute("data-con"); if (n) { ap[n].con = !ap[n].con; anota(ap[n].con ? "↻ " + n + " se reconectó." : "✈ " + n + " quedó sin conexión."); sinc(); return; }
+      n = b.getAttribute("data-del"); if (n) { ap[n].txt = null; ap[n].cambio = false; if (ap[n].con) { nube.borrado = true; nube.v++; ap[n].base = nube.v; anota("🗑 Borraste el archivo en " + n + "; el borrado se sincroniza."); } else anota("🗑 Borraste el archivo en " + n + " (sin conexión)."); sinc(); return; }
+      if (b.getAttribute("data-res")) { nube.borrado = false; nube.v++; Object.keys(ap).forEach(function (k) { if (ap[k].txt === null) { ap[k].txt = nube.txt; ap[k].base = nube.v; } }); anota("♻ Restauraste el archivo desde la papelera de la nube."); sinc(); }
+    });
+    pintar(); anota("Prueba: quita la conexión de los dos, edita en ambos y reconecta. Luego borra el archivo en uno.");
+  };
 })();
