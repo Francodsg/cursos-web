@@ -547,7 +547,9 @@ También existen cuentas bancarias y fondos de deuda de corto plazo con liquidez
 
 Elige con información, no por costumbre.
 
-Una buena regla: primero el colchón, luego la inversión de largo plazo.`,
+Una buena regla: primero el colchón, luego la inversión de largo plazo.
+
+Así de sencillo empieza todo.`,
   clave: "**Cetesdirecto** es el programa del Gobierno de México para comprar **CETES, Bonos M, Udibonos y Bondes** sin intermediarios, desde montos bajos y sin comisiones por compra (verifica condiciones vigentes). Permite **reinversión automática** y ahorro recurrente. Es ideal para el **fondo de emergencia** y metas de corto plazo, pero no ofrece acciones ni ETFs.",
   mx: "Consulta en el sitio oficial de **Cetesdirecto** los requisitos, montos mínimos, tasas vigentes, plazos disponibles y reglas de venta anticipada. Las tasas de referencia de las subastas las publica **Banxico**. Los intereses pagan ISR según la regla vigente. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego invierte $5,000 en CETES a 28 días con un rendimiento anual supuesto de 7 % y reinversión automática durante un año (13 periodos de 28 días, ignorando impuestos y redondeos de títulos).",
