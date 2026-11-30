@@ -298,7 +298,9 @@ Muchas personas usan la tarjeta de crédito como «fondo de emergencia». Es una
 
 Empieza con poco: incluso un mes de gastos ahorrado cambia la forma en que enfrentas un imprevisto y te da tranquilidad para invertir el resto.
 
-El colchón primero, siempre.`,
+El colchón primero, siempre.
+
+Después, invierte con calma.`,
   clave: "El **fondo de emergencia** (3 a 6 meses de **gastos esenciales**) protege tus inversiones: evita vender en mal momento. Debe ser **líquido, seguro y separado** (CETES cortos, fondos de liquidez diaria, cuentas con rendimiento), nunca en acciones ni activos volátiles. Construirlo y **pagar deudas caras** va antes de invertir a largo plazo.",
   mx: "En México puedes construir tu fondo de emergencia en **Cetesdirecto** (CETES cortos y liquidez diaria), en fondos de deuda de liquidez diaria o en cuentas bancarias con rendimiento. El **IPAB** protege los depósitos bancarios hasta un límite (consúltalo), no las inversiones en valores. {{v:2026|ipab}}",
   ej: { p: "Una persona tiene gastos esenciales de $14,000 al mes, ingreso por comisiones (variable) y un hijo. Tiene $20,000 ahorrados y una tarjeta con $8,000 de deuda al 45 % anual.",
