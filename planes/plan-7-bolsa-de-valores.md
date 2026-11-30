@@ -1,7 +1,7 @@
 # Plan 7: curso web «Cómo funciona la bolsa de valores»
 
 > Documento de planificación. No incluye código. **Solo en español.**
-> Estado: **aprobado** (sin cambios) el 28 de noviembre de 2026 y **construido**. El sitio está en `sitios/como-funciona-la-bolsa-de-valores/` (sitio 11).
+> Estado: **aprobado** (sin cambios) el 28 de noviembre de 2026 y **construido**. El sitio está en `sitios/como-funciona-la-bolsa-de-valores/` (sitio 17).
 
 ---
 
