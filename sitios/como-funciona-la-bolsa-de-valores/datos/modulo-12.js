@@ -44,7 +44,15 @@ El riesgo de las acciones se ve muy distinto según el plazo. En un año, un ín
 
 ## Para Diego
 
-No hay atajos: si quiere el rendimiento esperado de las acciones, debe aceptar sus caídas; si quiere seguridad, debe aceptar un rendimiento menor. Lo que sí puede hacer es **combinar** ambos según sus metas y su horizonte, y **evitar los riesgos que no pagan**, como concentrarse en una sola empresa.`,
+No hay atajos: si quiere el rendimiento esperado de las acciones, debe aceptar sus caídas; si quiere seguridad, debe aceptar un rendimiento menor. Lo que sí puede hacer es **combinar** ambos según sus metas y su horizonte, y **evitar los riesgos que no pagan**, como concentrarse en una sola empresa.
+
+## El riesgo de no alcanzar tu meta
+
+Para una persona, el riesgo más importante a veces no es la volatilidad, sino **no alcanzar su meta**. Si Diego quiere tener cierto patrimonio para su retiro y solo invierte en CETES, quizá nunca sufra una caída, pero corre el riesgo de que su dinero no crezca lo suficiente. Si invierte todo en acciones y las necesita justo en una crisis, corre el riesgo contrario. La asignación correcta es la que equilibra ambos riesgos según su horizonte.
+
+## Comparar riesgo con riesgo
+
+Cuando alguien te muestre una inversión que rindió mucho, pregunta qué riesgo tomó para lograrlo. Un fondo que ganó 25 % con apalancamiento y concentración no es comparable con un ETF diversificado que ganó 15 %. Hay medidas que ajustan el rendimiento por el riesgo, como la **razón de Sharpe** (rendimiento extra sobre la tasa sin riesgo dividido entre la volatilidad), que permiten comparaciones más justas. No necesitas calcularlas siempre, pero sí recordar la idea: el rendimiento sin el riesgo es solo la mitad de la historia.`,
   clave: "Para aspirar a más **rendimiento esperado** hay que aceptar más **riesgo**; el esperado no es garantizado. La **prima de riesgo** de las acciones es la paga histórica por su incertidumbre, sin garantía futura. **No todo riesgo paga**: el riesgo específico de una empresa se reduce diversificando. Incluso no invertir tiene el riesgo de la inflación.",
   mx: "En México, los **CETES** son la referencia de rendimiento casi sin riesgo de crédito en pesos, y el **S&P/BMV IPC** la del mercado de acciones local. Compara siempre el rendimiento de cualquier inversión con el de los CETES en el mismo periodo para saber si el riesgo extra valió la pena. {{v:2026|banxico}}",
   ej: { p: "Diego compara dos opciones durante un año: CETES con rendimiento de 8 % casi seguro, o un índice de acciones con rendimiento esperado de 11 % y volatilidad de 18 %.",
@@ -105,7 +113,19 @@ Diego revisa su situación:
 - Su **fondo de emergencia** en CETES cortos y liquidez diaria lo protege del riesgo de liquidez y de tener que vender en mal momento.
 - Sus **ETFs** amplios reducen el riesgo específico; el riesgo de mercado lo acepta porque su horizonte es largo.
 - Su parte en **dólares** (ETF del SIC) agrega riesgo cambiario, pero también diversifica.
-- Su **plan escrito** y sus aportaciones automáticas lo protegen del riesgo de conducta.`,
+- Su **plan escrito** y sus aportaciones automáticas lo protegen del riesgo de conducta.
+
+## Riesgos que no se ven en la volatilidad
+
+Algunos riesgos no aparecen en las gráficas hasta que es tarde: el riesgo de crédito de un bono que parecía estable, el riesgo de liquidez de un fondo que de pronto limita los retiros, el riesgo de fraude de una plataforma que mostraba números perfectos. Una inversión que «nunca baja» puede estar escondiendo uno de estos riesgos. Desconfía especialmente de rendimientos altos con volatilidad casi nula.
+
+## Prioriza
+
+No puedes controlar todos los riesgos al mismo tiempo, ni hace falta. Para la mayoría de las personas, los más importantes son: no tener fondo de emergencia (liquidez), concentrarse en pocas inversiones (específico), dejar demasiado tiempo el dinero sin invertir (inflación), caer en fraudes y tomar decisiones emocionales (conducta). Cubrir bien esos cinco ya te pone por delante de muchos inversionistas.
+
+## Revisa tu mapa una vez al año
+
+Aprovecha tu revisión anual para recorrer la tabla de riesgos y preguntarte, para cada uno, si cambió algo: nuevas deudas, nuevos productos, un cambio de trabajo o una parte mayor en dólares. Los riesgos cambian con tu vida.`,
   clave: "Riesgos principales: **de mercado** (no se elimina diversificando en acciones), **específico** (se reduce diversificando), **de crédito**, **de tasa**, **de inflación**, **de liquidez**, **cambiario**, **de contraparte**, **de concentración**, **operativo y de fraude**, **regulatorio** y **de conducta**. Cada uno tiene una medida de control distinta.",
   mx: "En México conviene prestar atención especial al **riesgo cambiario** (el peso es muy sensible a las crisis globales), al **riesgo de concentración** (pocas emisoras pesan mucho en el IPC) y al **riesgo de liquidez** de las emisoras de baja bursatilidad. Revisa la bursatilidad en la BMV y la calidad crediticia de los emisores de deuda. {{v:2026|bmv}}",
   ej: { p: "Identifica los riesgos principales de tres inversiones ficticias de Diego: (a) CETES a 28 días; (b) ETF del S&P 500 en el SIC; (c) bono corporativo de Aerolíneas Colibrí a 5 años.",
@@ -174,7 +194,19 @@ Tu perfil no es fijo: cambia con tu edad, tu ingreso, tu familia, tus metas y tu
 
 ## Para Diego
 
-Diego, de 24 años, tiene ingreso estable, fondo de emergencia de 3 meses, ninguna deuda cara y un horizonte de más de 30 años para su retiro, pero poca experiencia y algo de nervios ante las caídas. Sale **moderado**. Para su meta de retiro podría tener una proporción alta de renta variable; para su meta de un enganche en 4 años, mucho menos. Decide empezar con un reparto moderado y aumentarlo gradualmente cuando compruebe, en una caída real, que puede mantenerse firme.`,
+Diego, de 24 años, tiene ingreso estable, fondo de emergencia de 3 meses, ninguna deuda cara y un horizonte de más de 30 años para su retiro, pero poca experiencia y algo de nervios ante las caídas. Sale **moderado**. Para su meta de retiro podría tener una proporción alta de renta variable; para su meta de un enganche en 4 años, mucho menos. Decide empezar con un reparto moderado y aumentarlo gradualmente cuando compruebe, en una caída real, que puede mantenerse firme.
+
+## Cuando el cuestionario y la realidad no coinciden
+
+Muchas personas responden un cuestionario de perfil en un mercado tranquilo y se describen como tolerantes al riesgo; cuando llega la primera caída fuerte, descubren que no lo eran. Por eso los profesionales recomiendan **empezar un poco más conservador** de lo que indica el cuestionario y aumentar el riesgo gradualmente después de haber vivido una caída real sin vender. Tu comportamiento en una crisis es la mejor medida de tu tolerancia.
+
+## El perfil de la pareja o la familia
+
+Si compartes metas financieras con otra persona, conviene que ambos entiendan y acepten el perfil de la cartera común. Muchos conflictos financieros en las familias vienen de que una persona está cómoda con el riesgo y la otra no. Hablarlo antes de invertir evita decisiones apresuradas en las crisis.
+
+## Un ejemplo
+
+Si el cuestionario te sale «dinámico» pero nunca has vivido una caída de 30 %, podrías empezar con un reparto moderado durante un par de años y subir gradualmente la proporción en acciones si compruebas que te mantienes firme en las caídas.`,
   clave: "El **perfil de riesgo** combina **tolerancia** (emocional), **capacidad** (financiera) y **horizonte**; manda el más bajo de los dos primeros. Cada meta tiene su horizonte. Un reparto orientativo: conservador 10–30 % en renta variable, moderado 40–60 %, dinámico 70–90 %. La prueba: ¿podrías ver la caída de un año malo sin vender? Revisa tu perfil cada año.",
   mx: "Las casas de bolsa y bancos en México deben evaluar tu **perfil de inversión** antes de darte servicios asesorados. Las **Siefores generacionales** de las Afores ajustan el riesgo según la edad. El cuestionario del curso es orientativo y no sustituye al de una institución autorizada. {{v:2026|cnbv}}",
   ej: { p: "La tía de Diego tiene 60 años, se retira en 5 años, no tiene deudas y su pensión cubrirá la mitad de sus gastos. Quiere invertir $500,000.",
@@ -244,7 +276,23 @@ Las tarjetas de crédito y préstamos personales pueden cobrar tasas muy superio
 
 ## Para Diego
 
-Sus gastos esenciales son de $5,000 al mes. Su meta inicial: 3 meses = $15,000, que ya tiene en Cetesdirecto (lección 11.6). Como es joven, sin dependientes y con empleo estable, 3 meses le parece razonable, pero planea llegar a 4 o 5 meses con su aguinaldo.`,
+Sus gastos esenciales son de $5,000 al mes. Su meta inicial: 3 meses = $15,000, que ya tiene en Cetesdirecto (lección 11.6). Como es joven, sin dependientes y con empleo estable, 3 meses le parece razonable, pero planea llegar a 4 o 5 meses con su aguinaldo.
+
+## Dónde no guardar el fondo de emergencia
+
+Algunos lugares tentadores pero inadecuados: una cuenta de inversión en acciones «porque igual la puedo vender rápido» (sí, pero quizá con pérdida), criptoactivos (muy volátiles), una tanda (no siempre está disponible cuando la necesitas) o en efectivo en casa (riesgo de robo y pierde frente a la inflación). El fondo debe estar disponible y conservar su valor en pesos.
+
+## El fondo de emergencia también tiene un costo de oportunidad
+
+Tener varios meses de gastos en instrumentos de bajo rendimiento significa renunciar a un rendimiento mayor en ese dinero. Ese es el «precio del seguro». Y como cualquier seguro, parece innecesario hasta el día en que lo usas. Quienes han tenido que vender inversiones en plena caída por no tener colchón saben que vale la pena.
+
+## Revisarlo cada año
+
+Tus gastos cambian con el tiempo: una mudanza, un hijo, un auto. Revisa tu meta de fondo de emergencia al menos una vez al año y ajústala. Si lo usaste, la prioridad número uno es reponerlo antes de seguir invirtiendo a largo plazo.
+
+## Un caso común
+
+Muchas personas usan la tarjeta de crédito como «fondo de emergencia». Es una mala idea: las tasas son altas y una emergencia larga puede convertirse en una deuda difícil de pagar. Un fondo propio, aunque sea pequeño al principio, es mucho mejor.`,
   clave: "El **fondo de emergencia** (3 a 6 meses de **gastos esenciales**) protege tus inversiones: evita vender en mal momento. Debe ser **líquido, seguro y separado** (CETES cortos, fondos de liquidez diaria, cuentas con rendimiento), nunca en acciones ni activos volátiles. Construirlo y **pagar deudas caras** va antes de invertir a largo plazo.",
   mx: "En México puedes construir tu fondo de emergencia en **Cetesdirecto** (CETES cortos y liquidez diaria), en fondos de deuda de liquidez diaria o en cuentas bancarias con rendimiento. El **IPAB** protege los depósitos bancarios hasta un límite (consúltalo), no las inversiones en valores. {{v:2026|ipab}}",
   ej: { p: "Una persona tiene gastos esenciales de $14,000 al mes, ingreso por comisiones (variable) y un hijo. Tiene $20,000 ahorrados y una tarjeta con $8,000 de deuda al 45 % anual.",
@@ -316,7 +364,19 @@ Revisa qué hay **dentro** de tus fondos y ETFs.
 
 ## El costo de diversificar
 
-Diversificar significa que **nunca tendrás el mejor resultado posible** (el de la mejor acción del año), pero tampoco el peor. Muchas personas sienten «envidia» de quien concentró todo en una acción que se multiplicó. Esa historia oculta a los muchos que concentraron en acciones que se hundieron (sesgo de supervivencia).`,
+Diversificar significa que **nunca tendrás el mejor resultado posible** (el de la mejor acción del año), pero tampoco el peor. Muchas personas sienten «envidia» de quien concentró todo en una acción que se multiplicó. Esa historia oculta a los muchos que concentraron en acciones que se hundieron (sesgo de supervivencia).
+
+## Diversificar en el tiempo y en la vida
+
+La diversificación también tiene una dimensión personal. Tu **capital humano** (tu capacidad de generar ingresos con tu trabajo) es, para muchas personas jóvenes, su activo más grande. Si trabajas en un banco, tu sueldo ya depende del sector financiero; concentrar además tus inversiones en acciones de bancos aumenta el riesgo de que todo te vaya mal al mismo tiempo. Lo mismo para quien trabaja en una empresa que cotiza y tiene muchas acciones de ella.
+
+## Cómo revisar tu diversificación
+
+Un ejercicio sencillo: suma todo lo que tienes por país, por sector y por empresa, incluyendo lo que hay dentro de tus fondos y ETFs (sus sitios publican sus principales posiciones). Si una sola empresa, un solo sector o un solo país pesa mucho más de lo que pensabas, quizá debas ajustar. Muchas personas descubren que tienen mucho más concentrado de lo que creían.
+
+## Diversificar no es complicar
+
+Para la mayoría, unos pocos ETFs amplios (uno de México, uno global) más deuda gubernamental logran una diversificación excelente. No hace falta tener decenas de productos: hace falta que los que tengas cubran bien el mercado y no se repitan.`,
   clave: "La **diversificación** reduce el **riesgo específico** sin reducir el rendimiento esperado: los extremos se compensan. Con 20–30 acciones de sectores distintos (o un ETF amplio) se elimina gran parte. La **correlación** (−1 a +1) indica cuánto se mueven juntos los activos; en las crisis tiende a subir. Diversifica por empresas, sectores, países, activos, tiempo y lejos de tu propio empleo.",
   mx: "Diversificar en México implica considerar que el **IPC** está concentrado en pocas emisoras y que el mercado local pesa menos de 1 % del mundial. Puedes diversificar con **ETFs** locales y del **SIC**, fondos de inversión, deuda gubernamental y, si es el caso, FIBRAs. Revisa siempre qué contiene cada fondo o ETF. {{v:2026|bmv}}",
   ej: { p: "Diego compara dos carteras ficticias de $100,000: A, toda en Volta Energía; B, repartida en partes iguales entre 10 empresas de la Bolsa Escuela de distintos sectores. Un año, Volta cae 60 % y las otras 9 suben en promedio 8 %.",
@@ -383,7 +443,17 @@ No elimina el riesgo, no garantiza rendimientos y no te dice qué pasará el pr�
 
 ## La asignación de Diego
 
-Para su meta de retiro, Diego elige una asignación **moderada con inclinación dinámica**: 65 % en renta variable (25 % ETF del IPC, 40 % ETF global vía SIC), 30 % en deuda gubernamental (15 % CETES escalonados, 15 % Udibonos a través de Cetesdirecto) y 5 % en una FIBRA diversificada. La escribe en su plan con la fecha y la razón de cada porcentaje.`,
+Para su meta de retiro, Diego elige una asignación **moderada con inclinación dinámica**: 65 % en renta variable (25 % ETF del IPC, 40 % ETF global vía SIC), 30 % en deuda gubernamental (15 % CETES escalonados, 15 % Udibonos a través de Cetesdirecto) y 5 % en una FIBRA diversificada. La escribe en su plan con la fecha y la razón de cada porcentaje.
+
+## Cartera y emociones
+
+La mejor asignación no es la que rinde más en una hoja de cálculo, sino la que puedes **mantener** durante años, incluso en las crisis. Una cartera muy agresiva que abandonas en la primera caída rinde peor que una moderada que mantienes. Por eso la asignación debe combinar lo que dicen los números con lo que sabes de ti mismo.
+
+## Revisar sin cambiar a cada rato
+
+Una vez definida, la asignación se revisa una vez al año o cuando cambia tu vida, no cada vez que hay una noticia. Cambiar la asignación por las noticias es una forma disfrazada de intentar adivinar el mercado.
+
+Elige con calma y con honestidad.`,
   clave: "La **asignación de activos** (cuánto en renta variable, renta fija, liquidez y otros) explica la mayor parte de la variación de los rendimientos de una cartera. Elige el porcentaje de renta variable según perfil y horizonte, repártelo entre **México y el extranjero**, escalona la renta fija, usa **vehículos baratos y diversificados** y escribe tus porcentajes objetivo. Simple suele ser mejor.",
   mx: "Para construir una asignación desde México puedes combinar **ETFs locales** (por ejemplo, del IPC), **ETFs del SIC** (acciones internacionales), **valores gubernamentales** en Cetesdirecto o con una casa de bolsa (CETES, Bonos M, Udibonos) y, si lo deseas, **FIBRAs**. Las carteras del curso son ejemplos educativos, no recomendaciones. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego aplica su asignación (25 % ETF del IPC, 40 % ETF global, 15 % CETES, 15 % Udibonos, 5 % FIBRA) a $60,000.",
@@ -453,7 +523,21 @@ El momento en que el rebalanceo es más difícil emocionalmente es en una crisis
 
 ## Para Diego
 
-Diego escribe en su plan: «Revisaré mi cartera cada enero. Si las acciones se desvían más de 5 puntos de 65 %, rebalancearé, primero con mis aportaciones y, si no alcanza, vendiendo». Este año la desviación fue de 9 puntos, así que rebalancea: decide usar sus aportaciones de los próximos meses para comprar renta fija y vender solo una parte de acciones.`,
+Diego escribe en su plan: «Revisaré mi cartera cada enero. Si las acciones se desvían más de 5 puntos de 65 %, rebalancearé, primero con mis aportaciones y, si no alcanza, vendiendo». Este año la desviación fue de 9 puntos, así que rebalancea: decide usar sus aportaciones de los próximos meses para comprar renta fija y vender solo una parte de acciones.
+
+## Rebalanceo y bandas: un ejemplo
+
+Con una asignación de 65 % en acciones y bandas de ±5 puntos, Diego solo rebalancea si las acciones bajan de 60 % o suben de 70 %. Si en enero están en 67 %, no hace nada. Si están en 74 %, rebalancea hasta 65 %. Así evita operaciones innecesarias y actúa cuando la desviación es significativa.
+
+## Automatizar el rebalanceo
+
+Algunos fondos balanceados y servicios de gestión rebalancean automáticamente. Para quien maneja su propia cartera, la forma más sencilla de «automatizar» es dirigir cada aportación mensual al activo que esté más por debajo de su objetivo. Con el tiempo, eso mantiene la cartera cerca de su asignación sin vender casi nunca.
+
+## El rebalanceo como antídoto emocional
+
+Cuando todos hablan de lo bien que van las acciones, el rebalanceo te pide vender un poco; cuando todos tienen miedo, te pide comprar. Es incómodo, y justamente por eso funciona: convierte una regla fría en una defensa contra la euforia y el pánico.
+
+Escribe tu regla en tu plan y cúmplela aunque las noticias del momento te sugieran lo contrario.`,
   clave: "El **rebalanceo** regresa la cartera a su **asignación objetivo**: vende un poco de lo que subió y compra de lo que bajó, o dirige las **aportaciones** a lo que está por debajo. Controla el **riesgo** y da disciplina contra las emociones. Métodos: **calendario**, **bandas** (por ejemplo ±5 puntos) o **con aportaciones**. Considera comisiones e impuestos.",
   mx: "En México, vender para rebalancear genera comisión con **IVA** y, si hay ganancia en bolsa, **ISR** según la regla vigente. Por eso conviene rebalancear con aportaciones nuevas cuando sea posible. Las Afores rebalancean sus Siefores dentro de los límites de su régimen de inversión. {{v:2026|sat}}",
   ej: { p: "Cartera con objetivo 60 % acciones, 30 % renta fija y 10 % liquidez. Hoy: acciones $54,000, renta fija $34,000, liquidez $12,000. Diego aportará $10,000 nuevos.",
@@ -520,7 +604,19 @@ Recuerda la lección 6.5: si tu intermediario cobra comisión mínima, ajusta la
 
 ## Para Diego
 
-Diego decide: su fondo de emergencia está completo y no tiene deudas caras. De los $60,000, invierte $20,000 de inmediato según su asignación (incluida la parte de renta fija) y los $40,000 restantes en 4 compras mensuales de $10,000. Además, mantiene su aportación automática de $2,000 al mes de su sueldo.`,
+Diego decide: su fondo de emergencia está completo y no tiene deudas caras. De los $60,000, invierte $20,000 de inmediato según su asignación (incluida la parte de renta fija) y los $40,000 restantes en 4 compras mensuales de $10,000. Además, mantiene su aportación automática de $2,000 al mes de su sueldo.
+
+## Un plan escrito para la suma grande
+
+Si decides repartir una suma grande, escribe el plan antes de empezar: «Invertiré $10,000 el día 5 de cada mes, durante 4 meses, según mi asignación, sin importar las noticias». El error más común es empezar a repartir y luego detenerse porque el mercado cayó («mejor espero a que baje más») o porque subió («ya se me fue»). El valor del método está en seguirlo.
+
+## Aportar en las caídas
+
+Para quien aporta todos los meses, las caídas del mercado tienen un lado positivo: cada aportación compra más títulos. Diego, a sus 24 años, aportará durante décadas; desde su punto de vista, una caída fuerte al inicio de su vida de inversionista no es una tragedia, sino una oportunidad de acumular más títulos a menor precio. Quien está cerca del retiro lo vive distinto, y por eso su asignación debe ser más conservadora.
+
+## ¿Y si la suma es enorme?
+
+Con herencias o ventas de bienes de montos muy grandes, además de estas ideas conviene buscar asesoría profesional, fiscal y patrimonial: las decisiones de asignación, impuestos y planeación sucesoria pueden tener efectos importantes que van más allá de este curso.`,
   clave: "Con **aportaciones periódicas** de monto fijo compras más títulos cuando el precio baja: tu **costo promedio** queda por debajo del precio promedio. Si ya tienes una **suma grande**, históricamente invertirla **de una vez** ganó en unos **2 de cada 3** periodos (Vanguard), pero repartirla reduce el arrepentimiento. Elige según tu situación y psicología, y escribe el plan.",
   mx: "En México puedes automatizar aportaciones en **Cetesdirecto** (ahorro recurrente) y en muchas casas de bolsa (aportaciones programadas a fondos o, en algunos casos, ETFs). Considera la **comisión mínima** de tu intermediario al elegir la frecuencia. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego invierte $1,000 mensuales en un ETF durante 4 meses con precios de $20, $16, $18 y $22.",
@@ -589,7 +685,19 @@ Para tus ETFs diversificados, el «tamaño de posición» lo define tu **asignac
 
 ## Para Diego
 
-Su cartera es de $60,000. Límite: 5 % por empresa ($3,000) y 15 % en acciones individuales en total ($9,000). Para Tortas del Bajío (ficticia) usa un criterio fundamental de salida y un tamaño de $3,000. Sabe que, si la empresa tuviera un problema grave, podría perder buena parte de esos $3,000, pero eso sería el 5 % de su cartera, no su futuro.`,
+Su cartera es de $60,000. Límite: 5 % por empresa ($3,000) y 15 % en acciones individuales en total ($9,000). Para Tortas del Bajío (ficticia) usa un criterio fundamental de salida y un tamaño de $3,000. Sabe que, si la empresa tuviera un problema grave, podría perder buena parte de esos $3,000, pero eso sería el 5 % de su cartera, no su futuro.
+
+## Llevar la cuenta de las posiciones
+
+Una tabla sencilla con cada posición, su peso en la cartera, su criterio de salida y su riesgo máximo te permite ver de un vistazo si estás respetando tus límites. Actualízala cuando compres o vendas y cuando hagas tu revisión anual. Si una posición creció tanto que supera tu límite por empresa, es momento de considerar reducirla, aunque te haya ido muy bien con ella.
+
+## Las ganancias también concentran
+
+Un efecto que sorprende a muchos: una acción que sube mucho termina pesando demasiado en la cartera. Quien empezó con 5 % en una empresa que se triplicó puede tener ahora 13 % o más. Reducir esa posición no significa que la empresa sea mala, sino que tu riesgo se concentró. Es la misma lógica del rebalanceo, aplicada a cada posición.
+
+## Fin del módulo
+
+Con este módulo tienes las piezas para construir una cartera: entiendes el riesgo, tu perfil, tu fondo de emergencia, la diversificación, la asignación, el rebalanceo, las aportaciones y el tamaño de cada posición. En el módulo 13 verás los errores más comunes que arruinan buenos planes.`,
   clave: "Fija **límites de concentración** (por empresa, sector y total en acciones individuales). Calcula el **tamaño de posición**: acciones = (capital × riesgo %) ÷ (entrada − salida); respeta el límite más restrictivo. Decide **antes** tu criterio de salida: **stop de precio** o **criterio fundamental**. Piensa en el riesgo total de la cartera. Los ETFs amplios se dimensionan con la asignación, no con stops.",
   mx: "Si compras acciones individuales de la BMV o BIVA, considera también la **liquidez** de cada emisora (lección 5.2), los **huecos** que pueden afectar a los stops, las posibles **suspensiones** y las comisiones con IVA de cada operación. Usa la calculadora **C13** con tus propios datos.",
   ej: { p: "Cartera de $120,000; riesgo máximo 1 % por idea; límite por empresa 4 %. Diego quiere comprar una acción a $18 con stop en $16.20.",
