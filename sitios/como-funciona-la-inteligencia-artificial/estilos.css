@@ -224,3 +224,4 @@ textarea{width:100%;min-height:110px}
   main{max-width:none}
   .certificado{border-color:#000}
 }
+main:focus,main:focus-visible{outline:none}

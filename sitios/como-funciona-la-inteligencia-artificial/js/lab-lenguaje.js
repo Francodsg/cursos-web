@@ -51,7 +51,7 @@
     var opts = pal.map(function (w) { return "<option>" + w + "</option>"; }).join("");
     el.innerHTML = '<p>Cada palabra es una lista de 9 números (su <b>embedding</b>). El mapa la proyecta en 2 dimensiones: las palabras parecidas quedan cerca. <b>Toca una palabra</b> para ver sus vecinas.</p><div class="cv"></div><div class="salida" id="vec" aria-live="polite"></div><h4>Analogías: A − B + C</h4><div class="controles"><label>A<select id="a">' + opts + '</select></label><label>− B<select id="b">' + opts + '</select></label><label>+ C<select id="c">' + opts + '</select></label></div><div class="salida" id="an" aria-live="polite"></div><p class="nota">Aquí las dimensiones tienen nombre para que puedas entenderlas (' + DIM.join(", ") + '). En un modelo real son cientos o miles, se aprenden solas y casi nunca significan algo tan claro.</p>';
     q(el, "#a").value = "rey"; q(el, "#b").value = "hombre"; q(el, "#c").value = "mujer";
-    var L = U.lienzo(q(el, ".cv"), 520, 360, "Mapa de palabras en dos dimensiones"), xs = pr.map(function (p) { return p[0]; }), ys = pr.map(function (p) { return p[1]; });
+    var L = U.lienzo(q(el, ".cv"), 520, 460, "Mapa de palabras en dos dimensiones"), xs = pr.map(function (p) { return p[0]; }), ys = pr.map(function (p) { return p[1]; });
     var x0 = Math.min.apply(null, xs) - 0.2, x1 = Math.max.apply(null, xs) + 0.2, y0 = Math.min.apply(null, ys) - 0.2, y1 = Math.max.apply(null, ys) + 0.2;
     function pos(i) { return [20 + (pr[i][0] - x0) / (x1 - x0) * (L.w - 40), 15 + (y1 - pr[i][1]) / (y1 - y0) * (L.h - 30)]; }
     function dib() {
