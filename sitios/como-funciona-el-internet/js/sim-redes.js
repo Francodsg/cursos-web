@@ -111,4 +111,89 @@
     }
     act();
   };
+  // ---------- S4. Viaje de un paquete (TTL y traceroute) ----------
+  S.S4 = function (c) {
+    var nodos = [
+      { id: "PC", c: "Tú", t: "192.168.1.23", x: 40, y: 150, r: 20 }, { id: "R1", c: "R1", t: "tu router", x: 120, y: 150, r: 18 }, { id: "R2", c: "R2", t: "proveedor", x: 200, y: 80, r: 18 },
+      { id: "R3", c: "R3", t: "proveedor", x: 200, y: 220, r: 18 }, { id: "R4", c: "R4", t: "salida intl.", x: 300, y: 80, r: 18 }, { id: "R5", c: "R5", t: "tránsito", x: 300, y: 220, r: 18 },
+      { id: "R6", c: "R6", t: "destino", x: 400, y: 150, r: 18 }, { id: "SV", c: "Serv.", t: "198.51.100.7", x: 480, y: 150, r: 20 }
+    ];
+    var enlaces = [{ a: "PC", b: "R1" }, { a: "R1", b: "R2" }, { a: "R1", b: "R3" }, { a: "R2", b: "R4" }, { a: "R3", b: "R5" }, { a: "R2", b: "R3" }, { a: "R4", b: "R6" }, { a: "R5", b: "R6" }, { a: "R4", b: "R5" }, { a: "R6", b: "SV" }];
+    var lec, ttl, g = grafo(c, nodos, enlaces, { etq: "Red de routers entre tu equipo y un servidor", cortable: true, alCortar: function () { lec.textContent = "Enlace cambiado. Vuelve a enviar."; } });
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    ttl = U.rango(ctrl, "s4-ttl", "TTL inicial del paquete", 1, 10, 1, 8, null);
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    U.boton(bt, "Enviar paquete", function () {
+      g.pintar(); var r = U.camino(nodos, enlaces, "PC", "SV"); if (!r) { lec.textContent = "✗ No hay camino: el paquete no puede salir. (Repara algún enlace.)"; return; }
+      var t0 = ttl.valor(), max = Math.min(r.length - 1, t0), ruta = r.slice(0, max + 1), lleg = r.length - 1 <= t0;
+      var log = ["Origen 192.168.1.23 → destino 198.51.100.7 · TTL inicial " + t0];
+      g.animar(ruta, 420, function () {
+        log.push(lleg ? "✓ Llegó al servidor con TTL " + (t0 - (r.length - 2)) + " (" + (r.length - 1) + " saltos)." : "✗ El TTL llegó a 0 en " + g.nodo(ruta[ruta.length - 1]).c + ": el router descartó el paquete y avisó al origen («tiempo excedido»).");
+        lec.textContent = log.join("\n");
+      }, function (k) { if (k < ruta.length - 1 || !lleg) { var n = ruta[k]; if (n !== "SV") log.push("Salto " + k + ": " + g.nodo(n).c + " (" + g.nodo(n).t + ") resta 1 → TTL " + (t0 - k)); } lec.textContent = log.join("\n"); });
+    });
+    U.boton(bt, "Hacer un traceroute", function () {
+      g.pintar(); var r = U.camino(nodos, enlaces, "PC", "SV"); if (!r) { lec.textContent = "✗ No hay camino."; return; }
+      var filas = ["Traza hacia 198.51.100.7 (máximo 10 saltos):"], acum = 0;
+      r.slice(1).forEach(function (id, k) { acum += id === "R4" || id === "R5" ? U.azar(25, 40) : U.azar(1, 6); var mudo = id === "R5" && Math.random() < 0.6; filas.push(" " + (k + 1) + "  " + (mudo ? "*      *      *     (este router no responde, pero sí reenvía)" : [0, 1, 2].map(function () { return (acum + U.azar(-1, 1)).toFixed(0) + " ms"; }).join("  ") + "   " + g.nodo(id).c + " " + g.nodo(id).t)); });
+      filas.push("Se envió un paquete con TTL 1, luego 2, 3… Cada router que lo dejó en 0 respondió y así se descubrió el camino.");
+      g.pintar(r); lec.textContent = filas.join("\n");
+    }, true);
+    lec = U.lectura(c); lec.textContent = "Elige el TTL y envía el paquete. Prueba con TTL 3: ¿llega? Toca una línea para cortar un enlace.";
+  };
+
+  // ---------- S5. Paquetes perdidos y desordenados ----------
+  S.S5 = function (c) {
+    var MSJ = "EL INTERNET DIVIDE CADA MENSAJE EN PAQUETES", T = 4, paqs = [], recibidos = {}, envios = 0;
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var perd = U.rango(ctrl, "s5-p", "Probabilidad de perder un paquete", 0, 50, 5, 20, function (v) { return v + " %"; });
+    var des = U.seleccion(ctrl, "s5-d", "¿Llegan en desorden?", [["si", "Sí, por caminos distintos"], ["no", "No, en orden"]], "si");
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var vista = U.el("div"); c.appendChild(vista); var lec = U.lectura(c);
+    for (var i = 0; i < MSJ.length; i += T) paqs.push({ n: paqs.length + 1, d: MSJ.slice(i, i + T) });
+    function pintar(llegados) {
+      vista.innerHTML = '<p class="sim-nota">Paquetes en el orden en que llegaron:</p><div class="chip-grupo">' + llegados.map(function (x) { return '<span class="chip' + (x.perdido ? "" : " on") + '" title="Paquete ' + x.n + '">' + (x.perdido ? "✗ #" + x.n + " perdido" : "#" + x.n + " «" + esc(x.d) + "»") + "</span>"; }).join("") + '</div><p class="sim-nota">Mensaje armado por el destino (en orden por número):</p><div class="bits">' + paqs.map(function (x) { return recibidos[x.n] ? esc(x.d) : "▢▢▢▢"; }).join("") + "</div>";
+    }
+    function enviar(cuales) {
+      envios++; var lista = cuales.map(function (x) { return { n: x.n, d: x.d, perdido: Math.random() * 100 < perd.valor() }; });
+      if (des.value === "si") lista = window.QUIZ ? window.QUIZ.barajar(lista) : lista;
+      lista.forEach(function (x) { if (!x.perdido) recibidos[x.n] = true; });
+      pintar(lista);
+      var falta = paqs.filter(function (x) { return !recibidos[x.n]; });
+      lec.textContent = "Envío " + envios + ": llegaron " + lista.filter(function (x) { return !x.perdido; }).length + " de " + lista.length + ". " + (falta.length ? "Faltan los paquetes " + falta.map(function (x) { return "#" + x.n; }).join(", ") + ". El destino (TCP) pide que se reenvíen solo esos." : "✓ Mensaje completo: «" + MSJ + "». Se necesitaron " + envios + " envío(s).");
+      btPedir.disabled = !falta.length;
+    }
+    U.boton(bt, "Enviar el mensaje", function () { recibidos = {}; envios = 0; enviar(paqs); });
+    var btPedir = U.boton(bt, "Pedir los que faltan", function () { enviar(paqs.filter(function (x) { return !recibidos[x.n]; })); }, true); btPedir.disabled = true;
+    lec.textContent = "El mensaje se divide en " + paqs.length + " paquetes de " + T + " letras, cada uno con su número. Pulsa «Enviar el mensaje».";
+    pintar([]);
+  };
+
+  // ---------- S8. Router de casa: DHCP y NAT ----------
+  S.S8 = function (c) {
+    var PUB = "203.0.113.7", apar = [], nat = [], sigIP = 100, sigPuerto = 40000;
+    var tipos = ["Celular", "Laptop", "Tele", "Consola", "Tableta", "Bocina"], destinos = [["198.51.100.7", 443, "página web"], ["192.0.2.80", 993, "correo"], ["203.0.113.200", 3074, "juego en línea"]];
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var vista = U.el("div"); c.appendChild(vista); var lec = U.lectura(c);
+    function mac() { var h = "0123456789ABCDEF", s = []; for (var i = 0; i < 6; i++) s.push(h[Math.floor(Math.random() * 16)] + h[Math.floor(Math.random() * 16)]); return s.join(":"); }
+    function pintar() {
+      var sv = U.svg("0 0 520 " + (70 + Math.max(1, apar.length) * 34), "Router de casa con aparatos conectados");
+      sv += '<rect x="20" y="20" width="110" height="46" rx="8" fill="var(--panel)" stroke="var(--senal)" stroke-width="2"/><text x="75" y="40" text-anchor="middle" font-size="12" font-weight="600">Internet</text><text x="75" y="56" text-anchor="middle" font-size="10">' + PUB + '</text><line x1="130" y1="43" x2="200" y2="43" class="enl"/><rect x="200" y="20" width="110" height="46" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/><text x="255" y="40" text-anchor="middle" font-size="12" font-weight="600">Router</text><text x="255" y="56" text-anchor="middle" font-size="10">192.168.1.1</text>';
+      apar.forEach(function (a, i) { var y = 80 + i * 34; sv += '<line x1="310" y1="43" x2="360" y2="' + (y + 10) + '" class="enl"/><rect x="360" y="' + y + '" width="150" height="26" rx="6" fill="var(--panel)" stroke="var(--nodo)"/><text x="368" y="' + (y + 17) + '" font-size="11">' + esc(a.n) + " · " + a.ip + "</text>"; });
+      vista.innerHTML = sv + "</svg>" + (nat.length ? '<div class="tabla"><table><thead><tr><th>Aparato (privado)</th><th>Sale como (público)</th><th>Destino</th></tr></thead><tbody>' + nat.map(function (r) { return "<tr><td>" + r.priv + "</td><td><b>" + r.pub + "</b></td><td>" + r.dst + "</td></tr>"; }).join("") + "</tbody></table></div>" : "");
+    }
+    U.boton(bt, "Conectar un aparato", function () {
+      if (apar.length >= 6) { lec.textContent = "Este router de ejemplo admite 6 aparatos en la simulación."; return; }
+      var a = { n: tipos[apar.length], mac: mac(), ip: "192.168.1." + (sigIP++) }; apar.push(a); pintar();
+      lec.textContent = "DHCP en 4 pasos:\n1. " + a.n + " (MAC " + a.mac + "): «¿Hay algún servidor DHCP?» (Descubrir)\n2. Router: «Te ofrezco 192.168.1." + (sigIP - 1) + "» (Oferta)\n3. " + a.n + ": «La acepto» (Solicitud)\n4. Router: «Confirmado por 24 h; tu puerta de enlace es 192.168.1.1 y tu DNS es 192.168.1.1» (Confirmación)";
+    });
+    U.boton(bt, "Un aparato abre algo en internet", function () {
+      if (!apar.length) { lec.textContent = "Primero conecta un aparato."; return; }
+      var a = apar[Math.floor(Math.random() * apar.length)], d = destinos[Math.floor(Math.random() * destinos.length)], po = 50000 + Math.floor(Math.random() * 9000), pp = sigPuerto++;
+      nat.push({ priv: a.ip + ":" + po + " (" + a.n + ")", pub: PUB + ":" + pp, dst: d[0] + ":" + d[1] + " (" + d[2] + ")" }); pintar();
+      lec.textContent = "Sale del " + a.n + ":  origen " + a.ip + ":" + po + " → destino " + d[0] + ":" + d[1] + "\nEl router lo traduce:  origen " + PUB + ":" + pp + " → destino " + d[0] + ":" + d[1] + "\nLa respuesta llega a " + PUB + ":" + pp + "; el router busca ese puerto en su tabla y se la entrega al " + a.n + ".";
+    }, true);
+    U.boton(bt, "Alguien de afuera intenta entrar", function () { lec.textContent = "Llega una conexión no solicitada a " + PUB + ":8080. No hay ninguna fila en la tabla NAT ni regla de reenvío para ese puerto → el router la descarta. Por eso el NAT da cierta protección."; }, true);
+    lec.textContent = "Tu casa tiene una sola IP pública (" + PUB + "). Conecta aparatos y luego haz que abran cosas en internet."; pintar();
+  };
 })();

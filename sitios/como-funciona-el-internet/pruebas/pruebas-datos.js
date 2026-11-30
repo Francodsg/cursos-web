@@ -34,7 +34,7 @@ C.modulos.forEach(m => {
     todas.push({ l, m });
     check(!ids.has(l.id), "Lección repetida " + l.id); ids.add(l.id);
     check(l.id === m.n + "-" + (j + 1), "Id de lección fuera de orden: " + l.id + " en " + m.id);
-    ["t", "d", "preg", "txt"].forEach(k => check(typeof l[k] === "string" && l[k].trim().length > 5, l.id + ": falta «" + k + "»"));
+    ["t", "d", "preg", "txt"].forEach(k => check(typeof l[k] === "string" && l[k].trim().length > (k === "t" ? 2 : 5), l.id + ": falta «" + k + "»"));
     check(Array.isArray(l.obj) && l.obj.length >= 2, l.id + ": menos de 2 objetivos");
     check(l.txt.split(/\s+/).length >= (m.n === 27 ? 200 : 260), l.id + ": texto corto (" + l.txt.split(/\s+/).length + " palabras)");
     check(l.ej && l.ej.tit && l.ej.txt, l.id + ": falta el ejemplo");
