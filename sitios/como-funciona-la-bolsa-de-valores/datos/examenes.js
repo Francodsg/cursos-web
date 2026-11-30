@@ -85,3 +85,31 @@ BOLSA.examenes["nivel-3"] = [
   ["¿Qué es el sobreajuste?", ["Ajustar una regla al pasado hasta que funciona por azar", "Diversificar", "Comprar y mantener", "Pagar comisiones"], 0, "Falla con datos nuevos."],
   { t: "num", p: "Cartera de $50,000, riesgo máximo 1 %, entrada $25 y stop $22.50. ¿Cuántas acciones según el riesgo?", r: 200, u: "acciones", tol: 0.001, e: "500 ÷ 2.50 = 200." }
 ];
+
+BOLSA.examenes["nivel-4"] = [
+  ["¿Qué autoridad autoriza y supervisa a las casas de bolsa en México?", ["La CNBV", "El SAT", "El INEGI", "La BMV"], 0, "Verifica en su padrón de entidades supervisadas."],
+  ["¿Qué registro permite consultar si una institución financiera está registrada?", ["El SIPRES de la CONDUSEF", "El RFC", "El CURP", "El IPC"], 0, "Sistema de Registro de Prestadores de Servicios Financieros."],
+  ["Minicaso: una plataforma promete 5 % mensual garantizado y pide depositar en criptomonedas. ¿Qué es lo más probable?", ["Un fraude", "Una casa de bolsa regulada", "Un CETE", "Un ETF"], 0, "Rendimientos garantizados altos son una señal de alerta."],
+  ["¿Qué protege Indeval?", ["El depósito y la custodia de los valores", "Las ganancias garantizadas", "El tipo de cambio", "Las tasas de los CETES"], 0, "Los valores están registrados a tu nombre a través de tu intermediario."],
+  { t: "num", p: "Compras $20,000 en acciones con una comisión de 0.25 % más IVA de 16 %. ¿Cuánto pagas de comisión con IVA?", r: 58, u: "$", tol: 0.001, e: "20,000 × 0.25 % = 50; × 1.16 = $58." },
+  ["Cetesdirecto es útil como primer paso porque…", ["Permite invertir montos pequeños en valores gubernamentales sin intermediario privado", "Garantiza ganarle a la bolsa", "Solo acepta montos grandes", "Es una casa de bolsa extranjera"], 0, "Es la plataforma del gobierno para comprar valores gubernamentales."],
+  ["En la app de inversión, el «precio promedio» de una posición es…", ["El costo promedio al que compraste tus títulos", "El precio de cierre de ayer", "El precio objetivo de un analista", "El dividendo"], 0, "Sirve para calcular tu ganancia o pérdida."],
+  ["¿Qué relación suele existir entre riesgo y rendimiento esperado?", ["A mayor rendimiento esperado, mayor riesgo", "No hay relación", "A menor riesgo, mayor rendimiento", "El riesgo siempre se elimina"], 0, "No hay rendimiento alto sin riesgo."],
+  ["¿Qué tipo de riesgo se reduce con la diversificación?", ["El riesgo específico de cada empresa", "El riesgo de mercado", "La inflación", "Todos por completo"], 0, "El riesgo de mercado permanece."],
+  ["¿Cuántos meses de gastos suele recomendarse para un fondo de emergencia?", ["Entre 3 y 6 meses (o más si los ingresos son variables)", "Ninguno", "Una semana", "Diez años"], 0, "Antes de invertir en acciones."],
+  ["Minicaso: Laura necesita el dinero en 8 meses para la universidad de su hijo. ¿Dónde conviene que esté?", ["En instrumentos de corto plazo y bajo riesgo", "En acciones de alta volatilidad", "En derivados", "En una sola acción"], 0, "Horizonte corto."],
+  ["La asignación de activos es…", ["La proporción de la cartera en cada clase de activo", "El precio de una acción", "Una comisión", "Un impuesto"], 0, "Es la decisión que más influye en el riesgo de la cartera."],
+  { t: "num", p: "Objetivo 60/40. Tras un año tienes $78,000 en acciones y $42,000 en bonos. ¿Cuánto debes vender de acciones para volver a 60/40?", r: 6000, u: "$", tol: 0.001, e: "Total 120,000; 60 % = 72,000; vender 78,000 − 72,000 = $6,000." },
+  ["Las aportaciones periódicas (costo promedio) ayudan a…", ["Reducir el riesgo de invertir todo en un mal momento y crear disciplina", "Garantizar ganancias", "Eliminar comisiones", "Predecir el mercado"], 0, "No garantizan ganancias."],
+  { t: "num", p: "Cartera de $100,000, riesgo máximo 1 % por operación, entrada $40 y stop $36. ¿Cuántas acciones como máximo?", r: 250, u: "acciones", tol: 0.001, e: "1,000 ÷ 4 = 250." },
+  ["Minicaso: Toño pidió un préstamo al 35 % anual para comprar acciones. ¿Cuál es el principal problema?", ["El costo de la deuda es seguro y el rendimiento no", "Ninguno", "Que pagará menos impuestos", "Que diversificó demasiado"], 0, "Error de principiante."],
+  ["Entrar y salir del mercado intentando adivinar el momento se llama…", ["Market timing", "Rebalanceo", "Indexación", "Custodia"], 0, "Requiere acertar dos veces."],
+  ["Operar con exceso suele causar…", ["Más costos e impuestos y peores rendimientos netos", "Más diversificación", "Menos riesgo", "Más dividendos"], 0, "Overtrading."],
+  ["Minicaso: Marta vende la acción que ganó y conserva la que perdió «hasta recuperar». ¿Qué sesgo?", ["Efecto disposición", "Efecto manada", "Recencia", "Anclaje del máximo"], 0, "Ligado a la aversión a la pérdida."],
+  ["La aversión a la pérdida indica que una pérdida pesa aproximadamente…", ["El doble que una ganancia equivalente", "Igual", "La mitad", "Nada"], 0, "Kahneman y Tversky."],
+  ["Buscar solo opiniones que coinciden con la tuya es el sesgo de…", ["Confirmación", "Supervivencia", "Disposición", "Recencia"], 0, "Escribe la tesis contraria."],
+  ["Minicaso: Raúl compra una acción solo porque todos sus amigos la compraron tras subir 200 %. ¿Qué sesgo?", ["Efecto manada / FOMO", "Contabilidad mental", "Statu quo", "Retrospectiva"], 0, "Llegar tarde a la fiesta."],
+  ["¿Qué herramienta registra tus decisiones, razones y emociones para revisarlas después?", ["El diario de inversión", "El libro de órdenes", "El estado de resultados", "El RFC"], 0, "Evalúa el proceso."],
+  ["Una regla de disciplina útil es…", ["Esperar 24 horas antes de cualquier venta fuera del plan", "Operar cada vez que haya una noticia", "Usar todo el fondo de emergencia", "Seguir señales de redes"], 0, "Da tiempo al pensamiento lento."],
+  ["Según Bogle, una forma sencilla de invertir para la mayoría es…", ["Fondos indexados de bajo costo", "Buscar la acción perfecta", "Operar a diario", "Usar apalancamiento"], 0, "«Compra el pajar»."]
+];
