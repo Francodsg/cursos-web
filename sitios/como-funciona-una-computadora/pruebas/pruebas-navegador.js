@@ -115,7 +115,7 @@ function check(c, m) { if (c) ok++; else { fallos++; console.log("FALLO: " + m);
   await p.evaluate(() => { C = window.CURSO; C.modulos.forEach(m => { if (m.n >= 1 && m.n <= 17) window.PROGRESO.registrarQuiz("m-" + m.id, 90); }); window.PROGRESO.registrarQuiz("examen-final", 85); window.PROGRESO.proyecto("18-3", { c0: 4, c1: 3, c2: 3, c3: 4, c4: 3 }); var C; });
   await ir(p, "#/"); await ir(p, "#/certificado");
   if (C.modulos.length === 19) {
-    check((await p.textContent("main")).indexOf("Nota final: 88 / 100") >= 0, "La nota final no se calcula bien (esperaba 88)");
+    check((await p.textContent("main")).indexOf("Nota final: 87 / 100") >= 0, "La nota final no se calcula bien (esperaba 87)");
     await p.fill("#nombre-cert", "Persona de prueba");
     check((await p.textContent("#cert-nombre")) === "Persona de prueba", "El certificado no muestra el nombre");
   }

@@ -1,7 +1,7 @@
 # Plan 7: curso web «Cómo funciona una computadora por dentro»
 
 > Documento de planificación. No incluye código. **Solo en español.**
-> Estado: **aprobado** (sin cambios) el 29 de noviembre de 2026. El sitio se construye en `sitios/como-funciona-una-computadora/` (sitio 11).
+> Estado: **aprobado** (sin cambios) el 29 de noviembre de 2026. Construido: el sitio está en `sitios/como-funciona-una-computadora/` (sitio 11).
 
 ---
 
