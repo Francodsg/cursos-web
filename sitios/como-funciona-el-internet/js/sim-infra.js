@@ -152,7 +152,7 @@
   S.S15 = function (c) {
     var st, dib = U.el("div"); c.appendChild(dib);
     var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
-    var dis = U.seleccion(ctrl, "s15-d", "Diseño", [["t1", "Tier I: sin respaldo (un aire acondicionado, sin UPS ni generador)"], ["t3", "Tier III: UPS + generador + aire acondicionado N+1"]], "t3", reiniciar);
+    var dis = U.seleccion(ctrl, "s15-d", "Diseño", [["t1", "Tier I: sin UPS ni generador, un solo aire"], ["t3", "Tier III: UPS, generador y aire N+1"]], "t3", reiniciar);
     var carga = U.rango(ctrl, "s15-c", "Carga de los servidores", 10, 100, 5, 60, function (v) { return v + " %"; });
     var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c); var reg = U.el("div", { "class": "registro", "aria-live": "polite" }); c.appendChild(reg);
     function reiniciar() { st = { red: true, ups: 100, gen: false, genT: 0, aires: dis.value === "t3" ? 3 : 1, temp: 24, on: true, t: 0, log: ["Todo normal."] }; }

@@ -179,6 +179,8 @@ input[type=checkbox],input[type=radio]{width:1.15rem;height:1.15rem;accent-color
 svg.sim-lienzo{height:auto;max-width:680px;margin:0 auto}
 .sim-controles{display:grid;gap:.3rem .9rem;grid-template-columns:1fr;margin-top:.6rem}
 .sim-controles label{margin:.2rem 0 0}
+.sim-controles .campo{min-width:0}
+.sim-controles select,.sim-controles input[type=text]{width:100%}
 .sim-lectura{font-family:var(--mono);background:var(--panel2);border-radius:8px;padding:.5rem .7rem;margin-top:.6rem;white-space:pre-wrap;font-size:.92rem;overflow-wrap:anywhere}
 .sim-nota{font-size:.9rem;color:var(--muted)}
 .chip-grupo{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}
