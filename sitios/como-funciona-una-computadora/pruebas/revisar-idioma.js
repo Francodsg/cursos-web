@@ -9,7 +9,7 @@ const PERMITIDAS = new Set(["wifi", "bluetooth", "router", "switch", "software",
 const archivos = ["index.html"].concat(fs.readdirSync(path.join(RAIZ, "datos")).map(f => "datos/" + f), fs.readdirSync(path.join(RAIZ, "js")).map(f => "js/" + f));
 let hallazgos = 0, cadenas = 0;
 function revisarTexto(txt, donde) {
-  const limpio = txt.replace(/<[^>]*(>|$)/g, " ").replace(/^[^<]*>/, " ").replace(/&[a-z]+;/g, " ").replace(/#\/[^\s)"']*/g, " ").replace(/\b[a-z-]+="[^"]*"/g, " ").replace(/\*([^*]+)\*/g, " ");
+  const limpio = txt.replace(/<[^>]*(>|$)/g, " ").replace(/^[^<]*>/, " ").replace(/&[a-z]+;/g, " ").replace(/#\/[^\s)"']*/g, " ").replace(/\b[a-z-]+="[^"]*"/g, " ").replace(/\*([^*]+)\*/g, " ").replace(/Windows Update/g, " ");
   if (/prefers-color-scheme|prefers-reduced-motion/.test(txt)) return;
   if (!/\s/.test(limpio.trim())) return;
   if (/function \(|=>|\)\s*\{|\.map\(|insertAdjacentHTML|document\./.test(txt)) return; // fragmento de código, no texto
