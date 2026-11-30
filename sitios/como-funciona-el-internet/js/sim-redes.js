@@ -196,4 +196,53 @@
     U.boton(bt, "Alguien de afuera intenta entrar", function () { lec.textContent = "Llega una conexión no solicitada a " + PUB + ":8080. No hay ninguna fila en la tabla NAT ni regla de reenvío para ese puerto → el router la descarta. Por eso el NAT da cierta protección."; }, true);
     lec.textContent = "Tu casa tiene una sola IP pública (" + PUB + "). Conecta aparatos y luego haz que abran cosas en internet."; pintar();
   };
+  // ---------- S6. Encapsular por capas ----------
+  S.S6 = function (c) {
+    var CAPAS = [
+      { n: "Aplicación (HTTP)", h: function (m) { return "GET /" + m + " HTTP/1.1 · Host: www.ejemplo.com"; }, col: "var(--accent)" },
+      { n: "Transporte (TCP)", h: function () { return "Puerto origen 51734 → destino 443 · orden n.º 1001"; }, col: "var(--senal)" },
+      { n: "Internet (IP)", h: function () { return "IP origen 192.168.1.23 → destino 198.51.100.7 · TTL 64"; }, col: "var(--paq)" },
+      { n: "Acceso a la red (wifi)", h: function () { return "MAC origen 3C:22:FB:1A:9E:04 → router A4:91:B1:00:2C:7F"; }, col: "var(--muted)" }
+    ];
+    var d = U.el("div"); c.appendChild(d);
+    d.innerHTML = '<label for="s6-m">Página que pides</label><input id="s6-m" type="text" value="recetas.html" maxlength="30">';
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var vista = U.el("div", { "class": "cajas" }); c.appendChild(vista); var lec = U.lectura(c);
+    var nivel = 0, modo = "enviar";
+    function pintar() {
+      var m = U.esc(d.querySelector("#s6-m").value || "index.html"), html = '<div class="caja-capa" style="border-color:var(--ink);background:var(--panel)">Datos: «' + m + '»</div>';
+      for (var i = 0; i < nivel; i++) html = '<div class="caja-capa" style="border-color:' + CAPAS[i].col + '"><b>' + CAPAS[i].n + ":</b> " + U.esc(CAPAS[i].h(m)) + html + "</div>";
+      vista.innerHTML = html;
+    }
+    U.boton(bt, "Bajar una capa (enviar)", function () {
+      if (modo !== "enviar") { modo = "enviar"; nivel = 0; }
+      if (nivel < 4) { nivel++; pintar(); lec.textContent = "La capa «" + CAPAS[nivel - 1].n + "» envolvió lo que le dio la capa de arriba con su propio encabezado." + (nivel === 4 ? "\nListo: la trama sale por el aire hacia el router como bits (ondas de radio)." : ""); }
+    });
+    U.boton(bt, "Subir una capa (recibir)", function () {
+      if (nivel === 0) { lec.textContent = "Primero envía: baja las cuatro capas."; return; }
+      modo = "recibir"; nivel--; pintar(); lec.textContent = "En el destino, la capa «" + CAPAS[nivel].n + "» leyó y quitó su encabezado, y pasó el resto hacia arriba." + (nivel === 0 ? "\nEl servidor web recibe solo la petición HTTP, sin saber nada de wifi ni de rutas." : "");
+    }, true);
+    d.querySelector("#s6-m").addEventListener("input", pintar);
+    pintar(); lec.textContent = "Pulsa «Bajar una capa» cuatro veces para ver cómo se envuelven los datos.";
+  };
+
+  // ---------- S7. TCP contra UDP ----------
+  S.S7 = function (c) {
+    var N = 20, ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var perd = U.rango(ctrl, "s7-p", "Pérdida de paquetes en la red", 0, 50, 5, 20, function (v) { return v + " %"; });
+    var rtt = U.rango(ctrl, "s7-r", "Latencia (ida y vuelta)", 10, 300, 10, 80, function (v) { return v + " ms"; });
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var vista = U.el("div"); c.appendChild(vista); var lec = U.lectura(c);
+    function fila(et, celdas) { return '<p class="sim-nota" style="margin:.4rem 0 .2rem"><b>' + et + '</b></p><div style="display:grid;grid-template-columns:repeat(' + N + ',1fr);gap:2px">' + celdas.map(function (x, i) { return '<span title="Paquete ' + (i + 1) + '" style="aspect-ratio:1;border-radius:3px;display:grid;place-items:center;font-size:.6rem;background:' + (x === 1 ? "var(--ok-bg)" : x === 2 ? "var(--warn-bg)" : "var(--no-bg)") + ';border:1px solid ' + (x === 1 ? "var(--ok)" : x === 2 ? "var(--warn-line)" : "var(--no)") + '">' + (i + 1) + "</span>"; }).join("") + "</div>"; }
+    U.boton(bt, "Enviar 20 paquetes con cada protocolo", function () {
+      var p = perd.valor() / 100, r = rtt.valor(), ms = 5;
+      var udp = [], tcp = [], rondas = 0, faltan = [];
+      for (var i = 0; i < N; i++) { udp.push(Math.random() < p ? 0 : 1); var ok = Math.random() >= p; tcp.push(ok ? 1 : 0); if (!ok) faltan.push(i); }
+      var tUdp = N * ms + r / 2, tTcp = r + N * ms + r / 2;
+      while (faltan.length && rondas < 20) { rondas++; tTcp += r; faltan = faltan.filter(function (i) { if (Math.random() >= p) { tcp[i] = 2; return false; } return true; }); }
+      var llegUdp = udp.filter(Boolean).length;
+      vista.innerHTML = fila("UDP: envía y no mira atrás", udp) + fila("TCP: saludo, acuses y reenvíos", tcp) + '<p class="sim-nota">Verde: llegó · amarillo: llegó en un reenvío · rojo: perdido.</p>';
+      lec.textContent = "UDP: llegaron " + llegUdp + " de " + N + " en ≈ " + Math.round(tUdp) + " ms. Lo perdido se perdió.\nTCP: llegaron los " + N + " (con " + rondas + " ronda(s) de reenvío) en ≈ " + Math.round(tTcp) + " ms, contando el saludo de tres vías.\n" + (p ? "Para una videollamada, UDP es mejor: lo nuevo importa más que lo perdido. Para un archivo, TCP: no puede faltar nada." : "Sin pérdidas, TCP solo paga el costo del saludo inicial.");
+    });
+    lec.textContent = "Ajusta la pérdida y la latencia y envía los paquetes.";
+  };
 })();
