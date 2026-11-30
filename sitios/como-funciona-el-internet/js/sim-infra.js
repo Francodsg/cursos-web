@@ -118,4 +118,34 @@
     U.boton(bt, "Caminar por la calle", function () { var id = U.cada(function () { var v = pos.valor() + 4; if (v > 500) { U.parar(id); return; } pos.poner(v); }, 60); });
     pintar(); lec.textContent += "\nMueve el celular o pulsa «Caminar».";
   };
+  // ---------- S14. Balanceador de carga ----------
+  S.S14 = function (c) {
+    var CAP = 500, n = 2, demanda = 300, auto = false, dib = U.el("div"); c.appendChild(dib);
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var dem = U.rango(ctrl, "s14-d", "Usuarios que llegan por segundo", 100, 60000, 100, 300, function (v) { return U.fmt(v); }, function (v) { demanda = v; pintar(); });
+    var sel = U.seleccion(ctrl, "s14-a", "Escalado automático", [["no", "Desactivado (tú agregas servidores)"], ["si", "Activado (la nube agrega servidores sola)"]], "no", function (v) { auto = v === "si"; });
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c);
+    function pintar() {
+      var cap = n * CAP, carga = demanda / cap, rech = Math.max(0, demanda - cap), resp = carga < 0.7 ? 80 : carga < 1 ? 80 + 600 * (carga - 0.7) : 2000 + 3000 * Math.min(1, carga - 1);
+      var vis = Math.min(n, 40), sv = U.svg("0 0 520 170", "Balanceador repartiendo usuarios entre servidores");
+      sv += '<rect x="10" y="60" width="90" height="44" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="55" y="80" text-anchor="middle" font-size="11" font-weight="700">Balanceador</text><text x="55" y="96" text-anchor="middle" font-size="10">' + U.fmt(demanda) + "/s</text>";
+      var w = Math.min(22, 400 / vis - 2);
+      for (var i = 0; i < vis; i++) { var x = 115 + i * (w + 2), h = 110 * Math.min(1, carga), col = carga < 0.7 ? "var(--ok)" : carga < 1 ? "var(--warn-line)" : "var(--no)"; sv += '<rect x="' + x + '" y="20" width="' + w + '" height="110" fill="var(--panel2)" stroke="var(--line)"/><rect x="' + x + '" y="' + (130 - h) + '" width="' + w + '" height="' + h + '" fill="' + col + '"/>'; }
+      sv += '<text x="115" y="150" font-size="11">' + n + " servidor(es)" + (n > vis ? " (se muestran " + vis + ")" : "") + " · capacidad " + U.fmt(cap) + " peticiones/s</text></svg>";
+      dib.innerHTML = sv;
+      lec.textContent = "Carga de cada servidor: " + U.fmt(Math.min(carga, 9.99) * 100, 0) + " %\nTiempo de respuesta ≈ " + U.fmt(resp, 0) + " ms" + (rech ? "\n✗ Se rechazan ≈ " + U.fmt(rech) + " peticiones por segundo (" + U.fmt(rech / demanda * 100, 0) + " %): la página «se cae» para muchos." : carga > 0.7 ? "\n⚠ Cerca del límite: conviene agregar servidores." : "\n✓ Todo bien: los usuarios reciben respuesta rápida.");
+    }
+    U.boton(bt, "+ 1 servidor", function () { n = Math.min(200, n + 1); pintar(); });
+    U.boton(bt, "+ 10 servidores", function () { n = Math.min(200, n + 10); pintar(); }, true);
+    U.boton(bt, "− 1 servidor", function () { n = Math.max(1, n - 1); pintar(); }, true);
+    U.boton(bt, "Simular la venta de boletos", function () {
+      var t = 0; var id = U.cada(function () {
+        t++; var v = t < 20 ? 300 + t * t * 140 : t < 40 ? 56000 : Math.max(300, 56000 - (t - 40) * 3000); dem.poner(Math.min(60000, Math.round(v / 100) * 100));
+        if (auto && t % 3 === 0 && demanda > n * CAP * 0.7) n = Math.min(200, n + Math.ceil((demanda / (CAP * 0.7) - n) / 2));
+        if (auto && demanda < n * CAP * 0.3 && n > 2) n--;
+        pintar(); if (t > 60) U.parar(id);
+      }, 250);
+    }, true);
+    pintar();
+  };
 })();
