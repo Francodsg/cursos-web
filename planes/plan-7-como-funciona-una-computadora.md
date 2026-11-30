@@ -1,7 +1,7 @@
 # Plan 7: curso web «Cómo funciona una computadora por dentro»
 
 > Documento de planificación. No incluye código. **Solo en español.**
-> Estado: **aprobado** (sin cambios) el 29 de noviembre de 2026. Construido: el sitio está en `sitios/como-funciona-una-computadora/` (sitio 11).
+> Estado: **aprobado** (sin cambios) el 29 de noviembre de 2026. Construido: el sitio está en `sitios/como-funciona-una-computadora/` (sitio 18).
 
 ---
 
@@ -18,7 +18,7 @@
 | Marcas | Se mencionan como ejemplos neutrales (Intel, AMD, Apple, NVIDIA, Windows, Linux). |
 | Seguridad física | Regla de oro: **desenchufar siempre antes de abrir y descargarse de electricidad estática**. Nunca se abre la fuente de poder, un monitor ni una batería hinchada; lo peligroso solo en simulación. |
 | Texto de lecciones | **Texto completo en cada lección**, como en Electricidad. |
-| Número de sitio | **11** en la tabla del README. |
+| Número de sitio | **18** en la tabla del README (el 11 lo ocupó otro curso publicado antes). |
 
 ## 1. Objetivos del curso
 

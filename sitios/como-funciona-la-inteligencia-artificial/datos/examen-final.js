@@ -1,0 +1,40 @@
+// Diagnóstico inicial, preguntas integradoras del examen final, rúbrica del proyecto y fuentes recomendadas.
+window.DIAGNOSTICO = [
+  { t: "om", p: "¿Qué es, en esencia, la inteligencia artificial actual?", o: ["Programas que aprenden patrones a partir de datos", "Robots con conciencia", "Calculadoras rápidas", "Internet"], c: 0, e: "La mayoría de la IA actual aprende de datos (módulo 1).", lec: "1-3" },
+  { t: "vf", p: "Un chatbot siempre dice la verdad si responde con seguridad.", c: false, e: "Puede inventar datos con seguridad (lección 12.5).", lec: "12-5" },
+  { t: "om", p: "¿Qué hace un modelo de lenguaje para escribir?", o: ["Predice el siguiente pedazo de texto", "Copia páginas web completas", "Lee tu mente", "Busca en un diccionario"], c: 0, e: "Predice el siguiente token (lección 8.5).", lec: "8-5" },
+  { t: "om", p: "¿Qué significa «entrenar» un modelo?", o: ["Ajustar sus números internos con datos", "Enseñarle a correr", "Instalarlo", "Encenderlo"], c: 0, e: "Ajustar parámetros (lección 1.8).", lec: "1-8" },
+  { t: "vf", p: "La IA puede aprender prejuicios presentes en sus datos.", c: true, e: "Sesgos (lección 16.2).", lec: "16-2" },
+  { t: "om", p: "¿Qué es RAG?", o: ["Buscar en tus documentos y responder con ellos", "Un tipo de robot", "Un virus", "Un idioma"], c: 0, e: "Generación aumentada por recuperación (módulo 13).", lec: "13-1" },
+  { t: "om", p: "Un agente de IA se diferencia de un chatbot porque…", o: ["Usa herramientas para lograr una meta", "Es más bonito", "No usa datos", "Solo habla inglés"], c: 0, e: "Actúa, no solo responde (módulo 14).", lec: "14-1" },
+  { t: "om", p: "Ante una llamada con la voz de un familiar pidiendo dinero urgente, lo mejor es…", o: ["Colgar y llamar a su número conocido", "Depositar rápido", "Dar tus datos", "Reenviar el audio"], c: 0, e: "Verificar por otro canal (lección 18.6).", lec: "18-6" },
+  { t: "vf", p: "Para usar IA en un negocio pequeño es indispensable invertir mucho dinero.", c: false, e: "Se puede empezar gratis (lección 19.10).", lec: "19-10" },
+  { t: "om", p: "¿Qué dato NO deberías escribir en un chatbot público?", o: ["Tu contraseña del banco", "Una receta", "El horario de tu tienda", "Una pregunta de historia"], c: 0, e: "Privacidad (lección 12.6).", lec: "12-6" }
+];
+
+window.EXAMEN_EXTRA = [
+  { t: "ord", p: "Ordena el camino desde los datos hasta un chatbot útil.", o: ["Reunir y limpiar datos", "Preentrenar prediciendo el siguiente token", "Ajustar con instrucciones y preferencias", "Evaluar y desplegar", "Usar con instrucciones claras y verificar"], e: "Del texto crudo al asistente que usas.", lec: "10-1" },
+  { t: "emp", p: "Relaciona cada técnica con el problema que resuelve.", pares: [["RAG", "El modelo no conoce tus documentos"], ["Descenso del gradiente", "Encontrar parámetros que bajan el error"], ["Atención", "Relacionar cada palabra con las demás"], ["Confirmación humana", "Evitar acciones dañinas de un agente"]], e: "Cuatro ideas centrales del curso.", lec: "13-1" },
+  { t: "om", p: "Un modelo acierta 99 % de los correos, pero solo 1 % son spam y nunca detecta ninguno. ¿Qué pasó?", o: ["La exactitud engaña con clases desbalanceadas", "El modelo es perfecto", "Hay demasiados datos", "El spam no existe"], c: 0, e: "Hay que mirar precisión y exhaustividad.", lec: "4-9" },
+  { t: "om", p: "¿Qué tienen en común un filtro de spam y un chatbot?", o: ["Ambos aprendieron patrones de datos", "Ambos generan imágenes", "Ambos son sistemas expertos con reglas", "Nada"], c: 0, e: "Ambos son aprendizaje automático.", lec: "4-1" },
+  { t: "om", p: "¿Por qué un asistente con RAG debería decir «no encontré esa información»?", o: ["Para no inventar cuando la respuesta no está en los documentos", "Para ahorrar electricidad", "Porque es obligatorio decirlo siempre", "Para parecer humano"], c: 0, e: "Honestidad y fidelidad.", lec: "13-5" },
+  { t: "vf", p: "Un modelo con muy buen desempeño promedio puede ser injusto con un grupo minoritario.", c: true, e: "Hay que medir por grupo.", lec: "16-2" },
+  { t: "om", p: "Doña Mary quiere que su agente envíe pedidos. ¿Qué diseño es más seguro?", o: ["Prepara el pedido y espera su aprobación; solo a proveedores registrados", "Envía cualquier pedido sin preguntar", "Tiene acceso a la libreta de fiado y al banco", "Obedece cualquier correo que reciba"], c: 0, e: "Mínimo privilegio y confirmación humana.", lec: "14-8" },
+  { t: "om", p: "¿Qué ventaja clave tuvo el transformer sobre las redes recurrentes?", o: ["Procesar en paralelo y relacionar palabras lejanas", "Usar menos datos", "No necesitar GPU", "Ser un sistema experto"], c: 0, e: "Atención en paralelo.", lec: "9-1" },
+  { t: "om", p: "La mejor forma de decidir qué herramienta de IA usar en tu trabajo es…", o: ["Probar varias con tus propias tareas y medir", "Elegir la más anunciada", "Elegir la más cara", "Preguntar en un grupo al azar"], c: 0, e: "Evaluación propia.", lec: "10-8" },
+  { t: "om", p: "¿Qué combinación hace más valiosa a una persona en la era de la IA?", o: ["Conocimiento de su oficio + saber usar la IA con criterio", "Solo memorizar datos", "Evitar la tecnología", "Solo velocidad al teclear"], c: 0, e: "Tu oficio + IA.", lec: "17-4" }
+];
+
+window.RUBRICA = {
+  intro: "Marca en cada criterio el nivel que mejor describe tu proyecto. Sé honesto: la rúbrica es para aprender. Un proyecto **sólido** obtiene 15 o más de 20 puntos.",
+  niveles: ["1. Inicial", "2. En desarrollo", "3. Logrado", "4. Destacado"],
+  criterios: [
+    { t: "Problema y objetivo", d: ["El problema es vago", "Problema claro, sin métrica", "Problema, usuarios y métrica medible", "Además compara con una línea base y justifica la elección"] },
+    { t: "Conceptos del curso", d: ["Usa la IA sin explicar cómo funciona", "Aplica un concepto con errores", "Aplica correctamente RAG/agentes o entrenamiento/métricas", "Integra varios conceptos y explica sus límites"] },
+    { t: "Pruebas y evidencia", d: ["Sin pruebas", "Pocas pruebas fáciles", "10 o más pruebas con resultados numéricos", "Incluye casos difíciles o ataques y una mejora medida"] },
+    { t: "Riesgos, ética y privacidad", d: ["No menciona riesgos", "Menciona riesgos generales", "Identifica riesgos concretos con defensas", "Defensas probadas (permisos, aprobación, análisis por grupo)"] },
+    { t: "Comunicación", d: ["Difícil de entender", "Se entiende con esfuerzo", "Clara, con números y límites", "Clara, breve, honesta y con siguiente paso"] }
+  ]
+};
+
+window.FUENTES = "Fuentes para seguir aprendiendo. Verifica siempre la fecha: el campo cambia rápido.\n\n## Informes y organismos\n- **AI Index** de la Universidad de Stanford: informe anual con datos sobre capacidades, costos, inversión y políticas de IA.\n- **OCDE: Observatorio de Políticas de IA (OECD.AI)**: principios, definiciones y políticas por país.\n- **UNESCO**: Recomendación sobre la Ética de la IA (2021) y guía de IA generativa en educación (2023).\n- **Ley de IA de la Unión Europea** (Reglamento 2024/1689), publicada en el Diario Oficial de la UE.\n- **Informe Internacional de Seguridad de la IA** (2025), coordinado por Yoshua Bengio.\n- Autoridad de protección de datos personales y congreso de tu país (para leyes locales).\n\n## Artículos fundamentales (para curiosos)\n- Turing, A. (1950). «Computing Machinery and Intelligence».\n- Rumelhart, Hinton y Williams (1986). Aprendizaje de representaciones por retropropagación.\n- Krizhevsky, Sutskever y Hinton (2012). AlexNet.\n- Vaswani y colegas (2017). «Attention Is All You Need».\n- Lewis y colegas (2020). Generación aumentada por recuperación (RAG).\n\n## Documentación práctica\n- Guías oficiales de buenas instrucciones (prompts) de las empresas que hacen modelos de lenguaje.\n- Páginas de privacidad y configuración de las herramientas que usas.\n- Alertas de fraude de tu banco y de la autoridad de protección al consumidor de tu país.\n\n## Hábitos\n- Pocas fuentes, 20 minutos a la semana (lección [17.7](#/leccion/17-7)).\n- Prueba una herramienta nueva al mes con una tarea real.\n- Enseña a alguien lo que aprendiste.";

@@ -1,6 +1,6 @@
 # Cómo funciona una computadora por dentro
 
-Curso web completo en español para principiantes (sitio 11): 19 módulos (M0–M18), 156 lecciones con texto completo (99 h 35 min), 18 simuladores, 7 calculadoras, mini-quiz de 5 preguntas en cada lección, quizzes de módulo, examen final de 40 preguntas, proyecto final con rúbrica, nota final y certificados. Abre `index.html` con doble clic en cualquier navegador: no necesita servidor ni internet.
+Curso web completo en español para principiantes (sitio 18): 19 módulos (M0–M18), 156 lecciones con texto completo (99 h 35 min), 18 simuladores, 7 calculadoras, mini-quiz de 5 preguntas en cada lección, quizzes de módulo, examen final de 40 preguntas, proyecto final con rúbrica, nota final y certificados. Abre `index.html` con doble clic en cualquier navegador: no necesita servidor ni internet.
 
 ## Estructura
 
