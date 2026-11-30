@@ -35,4 +35,28 @@
     });
     marcar(PRE.ana[1]); reg.textContent = "Elige un mensaje o marca las señales y pulsa «Enviar el correo».";
   };
+  // ---------- S19. El algoritmo del feed ----------
+  S.S19 = function (c) {
+    var POSTS = [
+      { t: "Foto de cumpleaños de tu prima", amigo: 1, inter: 0.7, tiempo: 0.3, nuevo: 0.9, emocion: 0.2, tipo: "amigos" },
+      { t: "Video viral de un perrito que baila", amigo: 0, inter: 0.4, tiempo: 0.9, nuevo: 0.7, emocion: 0.4, tipo: "entretenimiento" },
+      { t: "Noticia indignante (titular exagerado)", amigo: 0, inter: 0.5, tiempo: 0.6, nuevo: 0.8, emocion: 1, tipo: "polémica" },
+      { t: "Tutorial de matemáticas de un canal que sigues", amigo: 0, inter: 0.3, tiempo: 0.5, nuevo: 0.4, emocion: 0.1, tipo: "aprendizaje" },
+      { t: "Publicación de tu mejor amigo sobre su examen", amigo: 1, inter: 0.9, tiempo: 0.2, nuevo: 0.5, emocion: 0.3, tipo: "amigos" },
+      { t: "Video corto de un reto peligroso", amigo: 0, inter: 0.3, tiempo: 0.8, nuevo: 0.9, emocion: 0.8, tipo: "polémica" },
+      { t: "Foto de paisaje de una cuenta de viajes", amigo: 0, inter: 0.2, tiempo: 0.4, nuevo: 0.3, emocion: 0.2, tipo: "entretenimiento" },
+      { t: "Anuncio de tenis que miraste ayer", amigo: 0, inter: 0.1, tiempo: 0.3, nuevo: 1, emocion: 0.1, tipo: "anuncio" }
+    ];
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var W = {};
+    [["amigo", "Peso: que sea de amigos", 3], ["inter", "Peso: tus interacciones pasadas", 2], ["tiempo", "Peso: tiempo que la gente lo ve", 3], ["nuevo", "Peso: novedad", 1], ["emocion", "Peso: emoción fuerte (enojo, sorpresa)", 2]].forEach(function (p) { W[p[0]] = U.rango(ctrl, "s19-" + p[0], p[1], 0, 5, 1, p[2], null, pintar); });
+    var vista = U.el("div"); c.appendChild(vista); var lec = U.lectura(c);
+    function pintar() {
+      var lista = POSTS.map(function (p) { var s = 0; Object.keys(W).forEach(function (k) { s += W[k].valor() * p[k]; }); return { p: p, s: s }; }).sort(function (a, b) { return b.s - a.s; });
+      vista.innerHTML = '<ol class="lista-check">' + lista.slice(0, 5).map(function (x, i) { return "<li><b>" + (i + 1) + ".</b> " + esc(x.p.t) + ' <span class="etq">' + x.p.tipo + '</span> <span class="estado">puntaje ' + U.fmt(x.s, 1) + "</span></li>"; }).join("") + '</ol><p class="sim-nota">No aparecen: ' + lista.slice(5).map(function (x) { return esc(x.p.t); }).join(" · ") + "</p>";
+      var top = lista.slice(0, 5), pol = top.filter(function (x) { return x.p.tipo === "polémica"; }).length, am = top.filter(function (x) { return x.p.tipo === "amigos"; }).length;
+      lec.textContent = "En tu feed: " + am + " de amigos, " + pol + " polémica(s). " + (pol >= 2 ? "Al premiar el tiempo visto y la emoción, sube el contenido extremo." : am === 2 ? "Al premiar a los amigos y tus interacciones, ves más a las personas cercanas." : "Prueba subir el peso de la emoción o del tiempo visto y mira qué pasa.");
+    }
+    pintar();
+  };
 })();
