@@ -296,7 +296,9 @@ Tus gastos cambian con el tiempo: una mudanza, un hijo, un auto. Revisa tu meta 
 
 Muchas personas usan la tarjeta de crédito como «fondo de emergencia». Es una mala idea: las tasas son altas y una emergencia larga puede convertirse en una deuda difícil de pagar. Un fondo propio, aunque sea pequeño al principio, es mucho mejor.
 
-Empieza con poco: incluso un mes de gastos ahorrado cambia la forma en que enfrentas un imprevisto y te da tranquilidad para invertir el resto.`,
+Empieza con poco: incluso un mes de gastos ahorrado cambia la forma en que enfrentas un imprevisto y te da tranquilidad para invertir el resto.
+
+El colchón primero, siempre.`,
   clave: "El **fondo de emergencia** (3 a 6 meses de **gastos esenciales**) protege tus inversiones: evita vender en mal momento. Debe ser **líquido, seguro y separado** (CETES cortos, fondos de liquidez diaria, cuentas con rendimiento), nunca en acciones ni activos volátiles. Construirlo y **pagar deudas caras** va antes de invertir a largo plazo.",
   mx: "En México puedes construir tu fondo de emergencia en **Cetesdirecto** (CETES cortos y liquidez diaria), en fondos de deuda de liquidez diaria o en cuentas bancarias con rendimiento. El **IPAB** protege los depósitos bancarios hasta un límite (consúltalo), no las inversiones en valores. {{v:2026|ipab}}",
   ej: { p: "Una persona tiene gastos esenciales de $14,000 al mes, ingreso por comisiones (variable) y un hijo. Tiene $20,000 ahorrados y una tarjeta con $8,000 de deuda al 45 % anual.",
@@ -382,7 +384,9 @@ Un ejercicio sencillo: suma todo lo que tienes por país, por sector y por empre
 
 Para la mayoría, unos pocos ETFs amplios (uno de México, uno global) más deuda gubernamental logran una diversificación excelente. No hace falta tener decenas de productos: hace falta que los que tengas cubran bien el mercado y no se repitan.
 
-Revisa también qué hay dentro de cada ETF: los nombres pueden ser distintos y las empresas, las mismas.`,
+Revisa también qué hay dentro de cada ETF: los nombres pueden ser distintos y las empresas, las mismas.
+
+Menos productos, mejor elegidos, suele ser la mejor receta.`,
   clave: "La **diversificación** reduce el **riesgo específico** sin reducir el rendimiento esperado: los extremos se compensan. Con 20–30 acciones de sectores distintos (o un ETF amplio) se elimina gran parte. La **correlación** (−1 a +1) indica cuánto se mueven juntos los activos; en las crisis tiende a subir. Diversifica por empresas, sectores, países, activos, tiempo y lejos de tu propio empleo.",
   mx: "Diversificar en México implica considerar que el **IPC** está concentrado en pocas emisoras y que el mercado local pesa menos de 1 % del mundial. Puedes diversificar con **ETFs** locales y del **SIC**, fondos de inversión, deuda gubernamental y, si es el caso, FIBRAs. Revisa siempre qué contiene cada fondo o ETF. {{v:2026|bmv}}",
   ej: { p: "Diego compara dos carteras ficticias de $100,000: A, toda en Volta Energía; B, repartida en partes iguales entre 10 empresas de la Bolsa Escuela de distintos sectores. Un año, Volta cae 60 % y las otras 9 suben en promedio 8 %.",
@@ -549,7 +553,9 @@ Escribe tu regla en tu plan y cúmplela aunque las noticias del momento te sugie
 
 ## En resumen
 
-Rebalancear es mantener el riesgo que elegiste, con una regla sencilla y costos bajos.`,
+Rebalancear es mantener el riesgo que elegiste, con una regla sencilla y costos bajos.
+
+Revisa, ajusta si hace falta y sigue con tu vida: no hace falta mirar la cartera todos los días.`,
   clave: "El **rebalanceo** regresa la cartera a su **asignación objetivo**: vende un poco de lo que subió y compra de lo que bajó, o dirige las **aportaciones** a lo que está por debajo. Controla el **riesgo** y da disciplina contra las emociones. Métodos: **calendario**, **bandas** (por ejemplo ±5 puntos) o **con aportaciones**. Considera comisiones e impuestos.",
   mx: "En México, vender para rebalancear genera comisión con **IVA** y, si hay ganancia en bolsa, **ISR** según la regla vigente. Por eso conviene rebalancear con aportaciones nuevas cuando sea posible. Las Afores rebalancean sus Siefores dentro de los límites de su régimen de inversión. {{v:2026|sat}}",
   ej: { p: "Cartera con objetivo 60 % acciones, 30 % renta fija y 10 % liquidez. Hoy: acciones $54,000, renta fija $34,000, liquidez $12,000. Diego aportará $10,000 nuevos.",
@@ -630,7 +636,9 @@ Para quien aporta todos los meses, las caídas del mercado tienen un lado positi
 
 Con herencias o ventas de bienes de montos muy grandes, además de estas ideas conviene buscar asesoría profesional, fiscal y patrimonial: las decisiones de asignación, impuestos y planeación sucesoria pueden tener efectos importantes que van más allá de este curso.
 
-Lo importante, en todos los casos, es tener un plan y seguirlo con constancia.`,
+Lo importante, en todos los casos, es tener un plan y seguirlo con constancia.
+
+Si dudas entre los dos métodos, recuerda que ambos son razonables: lo que no es razonable es quedarte años con el dinero parado esperando el momento perfecto.`,
   clave: "Con **aportaciones periódicas** de monto fijo compras más títulos cuando el precio baja: tu **costo promedio** queda por debajo del precio promedio. Si ya tienes una **suma grande**, históricamente invertirla **de una vez** ganó en unos **2 de cada 3** periodos (Vanguard), pero repartirla reduce el arrepentimiento. Elige según tu situación y psicología, y escribe el plan.",
   mx: "En México puedes automatizar aportaciones en **Cetesdirecto** (ahorro recurrente) y en muchas casas de bolsa (aportaciones programadas a fondos o, en algunos casos, ETFs). Considera la **comisión mínima** de tu intermediario al elegir la frecuencia. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego invierte $1,000 mensuales en un ETF durante 4 meses con precios de $20, $16, $18 y $22.",
