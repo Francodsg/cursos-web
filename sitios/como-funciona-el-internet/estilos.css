@@ -176,7 +176,7 @@ input[type=checkbox],input[type=radio]{width:1.15rem;height:1.15rem;accent-color
 .sim-cab{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;flex-wrap:wrap}
 .sim-cab h3{margin:.1rem 0}
 .sim-lienzo{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;display:block;touch-action:manipulation;color:var(--ink)}
-svg.sim-lienzo{height:auto}
+svg.sim-lienzo{height:auto;max-width:680px;margin:0 auto}
 .sim-controles{display:grid;gap:.3rem .9rem;grid-template-columns:1fr;margin-top:.6rem}
 .sim-controles label{margin:.2rem 0 0}
 .sim-lectura{font-family:var(--mono);background:var(--panel2);border-radius:8px;padding:.5rem .7rem;margin-top:.6rem;white-space:pre-wrap;font-size:.92rem;overflow-wrap:anywhere}
