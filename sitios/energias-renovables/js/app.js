@@ -70,7 +70,7 @@
   var SEGT = { verde: "🟢 Sin riesgo", amarillo: "🟡 Precaución (con un adulto)", rojo: "🔴 Nunca en casa: solo simulación" };
   function htmlExperimento(e, corto, tag) {
     tag = tag || "h3";
-    var h = '<article class="panel experimento" id="exp-' + e.id + '"><' + tag + '>' + esc(e.t) + ' <span class="seg ' + e.seg + '">' + SEGT[e.seg] + "</span></" + tag + ">" + "<p><b>Objetivo:</b> " + inline(e.obj) + "</p>";
+    var h = '<article class="panel experimento" id="exp-' + e.id + '"><' + tag + '>' + esc(e.t) + ' <span class="seg ' + e.seg + '">' + SEGT[e.seg] + "</span></" + tag + ">" + "<p><b>Objetivo:</b> " + inline(e.obj) + "</p>" + (e.costo ? "<p><b>Costo aproximado:</b> " + inline(e.costo) + "</p>" : "");
     if (corto) return h + '<p><a href="#/experimento/' + e.id + '">Ver la ficha completa</a></p></article>';
     if (e.seg === "rojo") h += '<div class="recuadro peligro"><p><b>No lo hagas en casa.</b> Este experimento se presenta solo como demostración o simulación porque involucra la red eléctrica o voltajes peligrosos.</p></div>';
     h += (e.mat && e.mat.length ? "<h4>Materiales</h4><ul>" + e.mat.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</ul>" : "") +
