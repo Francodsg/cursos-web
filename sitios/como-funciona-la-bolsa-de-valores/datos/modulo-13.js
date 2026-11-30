@@ -275,5 +275,315 @@ Diego calcula que, de haber comprado su ETF y no haber hecho nada, hoy tendría 
     { t: "num", p: "Haces 40 operaciones de $5,000 con un costo de 0.35 % cada una. ¿Cuánto pagas en total?", r: 700, u: "$", tol: 0.001, e: "40 × 5,000 × 0.35 % = $700." }
   ],
   res: ["Más actividad no significa mejores resultados.", "Cada operación suma comisiones, IVA, diferencial e impuestos.", "La evidencia muestra peores rendimientos netos para quien opera mucho.", "Reconoce las señales: revisar la app todo el día, operar por emoción.", "Plan escrito, días fijos y diario reducen la operación excesiva."],
-  g: ["overtrading", "comision", "diferencial", "exceso-confianza", "diario-inversion"], h: ["C3", "S10"] }
-], []);
+  g: ["overtrading", "comision", "diferencial", "exceso-confianza", "diario-inversion"], h: ["C3", "S10"] },
+{ n: "13.5", t: "Todo en una sola acción", min: 35, e: true,
+  sit: "El tío de Diego trabaja desde hace 20 años en una gran empresa que cotiza en bolsa. Tiene el 80 % de sus ahorros en acciones de esa empresa, porque «la conozco mejor que nadie». Diego recuerda lo que aprendió sobre diversificación y se preocupa.",
+  obj: ["Explicar el riesgo de concentrar el patrimonio en una sola acción.", "Reconocer el doble riesgo de invertir en la empresa donde trabajas.", "Proponer formas graduales de reducir la concentración."],
+  exp: `## Una sola acción, un solo destino
+
+Concentrar la mayor parte del patrimonio en **una sola acción** significa que tu futuro depende de lo que le pase a **una sola empresa**. Y las empresas, incluso las grandes y admiradas, pueden caer mucho o desaparecer: Enron, Lehman Brothers, las vivienderas mexicanas, Wirecard (módulo 15). Muchas empresas que fueron líderes durante décadas perdieron su posición.
+
+Estudios sobre el rendimiento de las acciones a largo plazo, como el de Hendrik Bessembinder (2018), encontraron que **la mayoría de las acciones individuales** de Estados Unidos rindieron menos que los CETES estadounidenses (bonos del Tesoro de corto plazo) a lo largo de su vida en bolsa, y que una **pequeña minoría** de empresas explicó prácticamente toda la ganancia del mercado. Si eliges una sola acción, la probabilidad de que sea una de esas pocas ganadoras es baja; si compras el mercado completo, las tienes seguro.
+
+## El doble riesgo del empleado
+
+Cuando inviertes en la empresa donde trabajas, tu **sueldo** y tus **ahorros** dependen del mismo destino. Si la empresa tiene problemas graves, podrías perder **al mismo tiempo** tu empleo y gran parte de tu patrimonio. Es exactamente lo que les pasó a muchos empleados de Enron en 2001, que tenían buena parte de sus planes de retiro en acciones de la empresa: perdieron su trabajo y sus ahorros casi a la vez.
+
+«La conozco mejor que nadie» es un sentimiento comprensible, pero conocer la empresa desde dentro no protege de una crisis del sector, de un fraude en otra área, de una mala adquisición o de un cambio tecnológico. Además, si tu conocimiento proviene de información interna no pública, operar con ella puede ser ilegal (lección 5.8).
+
+## Por qué la gente se concentra
+
+- **Familiaridad**: se invierte en lo que se conoce, aunque sea demasiado.
+- **Exceso de confianza** en una sola historia.
+- **Lealtad** a la empresa o a la familia fundadora.
+- **Planes de acciones** para empleados que se acumulan con los años.
+- **Éxito pasado**: si una acción subió mucho, cuesta venderla.
+- **Impuestos**: vender con una gran ganancia genera ISR.
+
+## Cuánto es demasiado
+
+No hay una regla universal, pero muchas guías de planeación financiera sugieren que **ninguna acción individual** represente más de **5 % a 10 %** del patrimonio invertido. Para la empresa donde trabajas, conviene ser todavía más prudente, porque tu sueldo ya está expuesto a ella.
+
+## Cómo reducir la concentración
+
+Si ya estás concentrado, no hace falta vender todo de golpe:
+
+1. **Fija un objetivo**: por ejemplo, bajar de 80 % a 10 % en tres años.
+2. **Vende de forma gradual** (por ejemplo, cada trimestre), lo que reduce el riesgo de vender todo en un mal momento y reparte el impacto fiscal entre varios años.
+3. **Redirige las nuevas aportaciones** a inversiones diversificadas.
+4. **Considera los impuestos** con un contador.
+5. **Escribe el plan** para no abandonarlo cuando la acción suba («ahora sí va a seguir subiendo») o baje («espero a que se recupere»).
+
+## Para el tío de Diego
+
+Con 80 % de sus ahorros en la empresa donde trabaja, el tío tiene un riesgo enorme. Diego le sugiere (sin ser asesor) leer sobre diversificación y hablar con un asesor certificado. Un plan razonable podría ser vender un 10 % de la posición cada trimestre durante dos años e invertir lo recaudado en ETFs diversificados y deuda gubernamental, para llegar a una posición en la empresa de 10–15 % de su patrimonio.`,
+  clave: "Concentrar el patrimonio en **una sola acción** hace que tu futuro dependa de una sola empresa; la mayoría de las acciones individuales rinde menos que el mercado y unas pocas explican casi toda la ganancia. Invertir mucho en la **empresa donde trabajas** suma un **doble riesgo**: empleo y ahorros. Guía común: ninguna acción más de 5–10 %. Reduce la concentración de forma **gradual y planeada**.",
+  mx: "En México algunas empresas ofrecen a sus empleados planes de acciones. Antes de acumular demasiadas, considera el doble riesgo y las reglas fiscales de su venta (consulta con un contador). Revisa también que tu Afore y tus otros ahorros no dependan del mismo sector que tu empleo. {{v:2026|sat}}",
+  ej: { p: "El tío tiene $1,000,000: $800,000 en acciones de su empresa y $200,000 en otros activos. La empresa sufre un escándalo y su acción cae 70 %; además, lo despiden.",
+    pasos: ["Acciones de su empresa: 800,000 × 0.30 = $240,000.", "Patrimonio total: 240,000 + 200,000 = $440,000 (−56 %).", "Además pierde su ingreso al mismo tiempo.", "Si hubiera tenido solo 10 % ($100,000) en la empresa: 100,000 × 0.30 + 900,000 = $930,000 (−7 %)."],
+    r: "Con 80 % en su empresa pierde 56 % de su patrimonio y su empleo a la vez; con 10 % habría perdido solo 7 %." },
+  real: { t: "Hendrik Bessembinder (2018) analizó todas las acciones comunes de Estados Unidos entre 1926 y 2016 y encontró que más de la mitad tuvieron rendimientos de por vida menores que los bonos del Tesoro de un mes, y que alrededor del 4 % de las empresas explicó toda la ganancia neta del mercado accionario en ese periodo.", f: "Bessembinder, H. (2018). «Do stocks outperform Treasury bills?», Journal of Financial Economics, 129(3)", u: "", v: "2018" },
+  err: ["Tener la mayor parte del patrimonio en una sola acción.", "Concentrar inversiones en la empresa donde trabajas.", "No vender nunca una posición que creció demasiado.", "Reducir la concentración de golpe sin considerar impuestos ni plan."],
+  act: { p: "Calcula qué porcentaje de tu patrimonio (real o imaginario) está en tu mayor inversión individual y en tu sector de empleo. Si alguno supera 10 %, escribe un plan gradual para reducirlo.", s: "Respuesta personal. Un plan típico: objetivo de porcentaje máximo, ventas trimestrales graduales, nuevas aportaciones a ETFs diversificados y revisión fiscal con un contador." },
+  q: [
+    ["Minicaso: tu empresa te ofrece acciones con descuento y ya tienes 40 % de tu patrimonio en ellas. ¿Qué harías?", ["Comprar más con todo tu sueldo", "Evaluar el doble riesgo y no aumentar la concentración; diversificar gradualmente", "Pedir un préstamo para comprar más", "Ignorarlo"], 1, "El sueldo ya depende de la empresa."],
+    ["Según Bessembinder (2018), la mayoría de las acciones individuales de EE. UU. a lo largo de su vida…", ["Rindió menos que los bonos del Tesoro de corto plazo", "Superó al mercado", "Se multiplicó por 100", "Nunca bajó"], 0, "Unas pocas explicaron casi toda la ganancia."],
+    ["¿Qué es el doble riesgo del empleado inversionista?", ["Perder empleo y ahorros al mismo tiempo", "Pagar doble comisión", "Tener dos cuentas", "Pagar dos impuestos"], 0, "Le pasó a empleados de Enron."],
+    ["Conocer la empresa desde dentro protege de cualquier crisis.", ["Verdadero", "Falso"], 1, "No protege de crisis del sector, fraudes o cambios tecnológicos."],
+    ["Una forma prudente de reducir una gran concentración es…", ["Vender gradualmente con un plan", "Vender todo en un minuto sin pensar en impuestos", "No hacer nada", "Comprar más"], 0, "Reparte el riesgo de momento y el impacto fiscal."]
+  ],
+  res: ["Una sola acción hace depender tu futuro de una sola empresa.", "Pocas acciones explican la mayor parte de la ganancia del mercado.", "Invertir en tu empleador suma un doble riesgo.", "Guía común: ninguna acción individual más de 5–10 %.", "Reduce la concentración de forma gradual y planeada."],
+  g: ["diversificacion", "riesgo-especifico", "cartera", "quiebra", "isr"], h: ["S7"] },
+
+{ n: "13.6", t: "Pánico y euforia", min: 35,
+  sit: "En una caída de 30 %, la vecina de Diego vendió todo «para no perder más». Dos años después, cuando la bolsa ya había superado su máximo y todos hablaban de lo mucho que se ganaba, volvió a comprar. Diego quiere entender por qué tanta gente hace exactamente lo contrario de lo que conviene.",
+  obj: ["Describir el ciclo de comprar en euforia y vender en pánico.", "Calcular el costo de este comportamiento.", "Diseñar reglas personales para resistirlo."],
+  exp: `## El patrón
+
+Uno de los errores más costosos y más comunes es **comprar después de grandes subidas** (cuando hay euforia) y **vender después de grandes caídas** (cuando hay pánico). Es decir: comprar caro y vender barato, justo lo contrario de lo que se busca. Lo hacemos porque las emociones son más fuertes en esos momentos:
+
+- En la **euforia**, todos ganan, las noticias son buenas, los conocidos presumen, y sentimos miedo a quedarnos fuera.
+- En el **pánico**, las noticias son terribles, los números rojos duelen y sentimos la urgencia de «salvar lo que queda».
+
+## El caso de la vecina
+
+| Momento | Precio del índice | Lo que hace |
+|---|---|---|
+| Inicio | 100 | Tiene su inversión |
+| Pánico (−30 %) | 70 | Vende todo |
+| Recuperación | 70 → 110 | Está fuera |
+| Euforia (+10 % sobre el máximo anterior) | 110 | Vuelve a comprar |
+
+Resultado: vendió a 70 y recompró a 110. Si se hubiera quedado quieta, tendría su inversión valuada en 110. Ahora, con el dinero de la venta (70) compra a 110: tiene unos **36 % menos títulos** que antes. Convirtió una caída temporal en una pérdida permanente.
+
+## La brecha del comportamiento
+
+Varios estudios comparan el rendimiento de los fondos con el rendimiento que realmente obtienen sus inversionistas (que entran y salen). El estudio «Mind the Gap» de Morningstar ha encontrado de forma repetida que los inversionistas obtienen, en promedio, **menos** que los fondos en los que invierten, en parte por comprar después de buenas rachas y vender después de malas. La diferencia varía según el año y el tipo de fondo, pero suele ser de alrededor de uno o más puntos porcentuales al año. {{v:2025}}
+
+## Por qué es tan difícil resistir
+
+- **Aversión a la pérdida** (lección 14.3): perder duele más que lo que alegra ganar.
+- **Recencia** (lección 14.6): creemos que lo que pasó recientemente seguirá pasando.
+- **Efecto manada** (lección 14.5): hacer lo que hacen todos se siente más seguro.
+- **Ruido**: las noticias amplifican las emociones en ambos extremos.
+
+## Reglas para resistir
+
+1. **Plan escrito antes de la tormenta**: qué harás si el mercado cae 20 %, 30 % y 50 % (por ejemplo: «mantengo, sigo aportando y rebalanceo»).
+2. **Asignación adecuada**: si una caída de 30 % te haría vender, tu asignación es demasiado agresiva; ajústala en tiempos tranquilos (lección 12.3).
+3. **Automatizar las aportaciones**: siguen sucediendo aunque tengas miedo.
+4. **Reglas de rebalanceo**: te obligan a comprar en las caídas y a vender un poco en las euforias.
+5. **Regla de las 72 horas**: antes de cualquier venta por miedo, espera tres días y relee tu plan.
+6. **Menos noticias, menos revisiones** en los momentos de mayor volatilidad.
+7. **Diario de inversión**: anota cómo te sientes; con el tiempo verás que tus emociones son un mal consejero.
+
+## La euforia también se gestiona
+
+En la euforia, las reglas son: no aumentar tu asignación en acciones porque «está subiendo», no pedir prestado para invertir, no comprar lo que está de moda fuera de tu plan, y **rebalancear** si las acciones superaron tu objetivo.
+
+## Practica en el simulador
+
+En el simulador **S8** vives mes a mes una caída ficticia de 35 % con mensajes de las emociones típicas de cada etapa, y decides si vendes, mantienes o compras. Al final se compara tu resultado con haber mantenido. Es un buen entrenamiento para reconocer tus reacciones antes de vivirlas con dinero real.`,
+  clave: "El error de **comprar en euforia y vender en pánico** convierte caídas temporales en pérdidas permanentes. La **brecha del comportamiento** hace que los inversionistas obtengan menos que sus propios fondos. Reglas: **plan escrito** para las caídas, asignación que puedas soportar, **aportaciones automáticas**, **rebalanceo**, esperar 72 horas antes de vender por miedo y menos noticias.",
+  mx: "En las crisis, en México se suman dos movimientos: la caída de la bolsa y la depreciación del peso. Esa combinación puede intensificar el pánico; recuerda que el peso más débil también puede amortiguar la caída de tus inversiones en dólares. Tener un plan escrito ayuda a no reaccionar a los titulares.",
+  ej: { p: "Diego tiene $50,000 en un ETF. El mercado cae 35 % y luego sube 60 % desde el mínimo. Compara tres conductas.",
+    pasos: ["Mantener: 50,000 × 0.65 × 1.60 = $52,000.", "Vender en el mínimo y no volver: 50,000 × 0.65 = $32,500.", "Mantener y aportar $5,000 adicionales en el mínimo: (32,500 + 5,000) × 1.60 = $60,000 (con $55,000 aportados).", "La conducta en la caída cambia el resultado más que cualquier elección de ETF."],
+    r: "Mantener: $52,000; vender en pánico: $32,500; mantener y aportar en la caída: $60,000." },
+  real: { t: "El estudio «Mind the Gap» de Morningstar ha reportado en varias ediciones que el rendimiento promedio obtenido por los inversionistas en fondos de Estados Unidos fue menor que el rendimiento total de los propios fondos, por el momento en que compraban y vendían; por ejemplo, en la década terminada en 2023 la brecha fue de alrededor de 1.1 puntos porcentuales al año.", f: "Morningstar, «Mind the Gap 2024»", u: "https://www.morningstar.com", v: "2024" },
+  err: ["Vender todo en una caída fuerte «para no perder más».", "Volver a entrar solo cuando todos están ganando.", "Tener una asignación que no soportarías en una crisis.", "Decidir en el momento de mayor emoción."],
+  act: { p: "Juega el simulador S8 tres veces: una vendiendo en el mes de pánico, otra manteniendo siempre y otra comprando en los meses de miedo. Compara los resultados y escribe tu regla personal para las caídas.", s: "Normalmente: vender en el pánico da el peor resultado; mantener recupera el nivel inicial al final; comprar en los meses de miedo da el mejor. Tu regla podría ser: «En una caída, no vendo; mantengo mis aportaciones y rebalanceo según mi plan»." },
+  q: [
+    ["Minicaso: la bolsa cae 30 % y tu instinto es vender todo. ¿Qué harías?", ["Vender todo de inmediato", "Esperar, releer tu plan y seguir tus reglas (mantener, aportar, rebalancear)", "Pedir un préstamo", "Comprar acciones apalancadas"], 1, "No decidas en el momento de pánico."],
+    ["¿Qué es la brecha del comportamiento?", ["La diferencia entre el rendimiento de los fondos y el que obtienen sus inversionistas", "Una comisión", "Un tipo de orden", "Un impuesto"], 0, "Por entrar y salir en mal momento."],
+    ["Si una caída de 30 % te haría vender, tu asignación probablemente es demasiado agresiva.", ["Verdadero", "Falso"], 0, "Ajústala en tiempos tranquilos."],
+    ["En la euforia conviene…", ["Rebalancear si las acciones superaron tu objetivo", "Pedir prestado para invertir más", "Comprar lo que está de moda", "Abandonar el plan"], 0, "Las reglas aplican en ambos extremos."],
+    { t: "num", p: "Vendes a 70 y recompras a 105. ¿Qué porcentaje de títulos pierdes respecto a los que tenías? (aprox.)", r: 33.33, u: "%", tol: 0.01, e: "Con 70 compras 70/105 = 0.667 de lo que tenías: pierdes ≈ 33.3 % de los títulos." }
+  ],
+  res: ["Comprar en euforia y vender en pánico es uno de los errores más costosos.", "Convierte caídas temporales en pérdidas permanentes.", "Los inversionistas suelen obtener menos que sus propios fondos.", "Un plan escrito, automatización y rebalanceo ayudan a resistir.", "Practica tus reacciones en el simulador antes de vivirlas."],
+  g: ["euforia", "capitulacion", "aversion-perdida", "efecto-manada", "recencia", "rebalanceo"], h: ["S8"] },
+
+{ n: "13.7", t: "Ignorar costos, impuestos e inflación", min: 35,
+  sit: "Un conocido le cuenta a Diego que «ganó 40 % en cinco años». Diego, que ya terminó el Nivel 2, pregunta: «¿Antes o después de comisiones, impuestos e inflación?». El conocido no sabe qué contestar.",
+  obj: ["Calcular el rendimiento real neto de una inversión.", "Identificar los costos que suelen olvidarse.", "Comparar inversiones por lo que realmente queda en tu bolsillo."],
+  exp: `## El rendimiento que no era
+
+Un rendimiento que suena muy bien puede ser mucho menor cuando se descuenta todo lo que se lleva:
+
+1. **Comisiones**: del intermediario (con IVA), de administración de fondos, diferenciales (lecciones 3.5 y 6.5).
+2. **Impuestos**: sobre ganancias, dividendos e intereses (lecciones 6.6 y 6.7).
+3. **Inflación**: la pérdida de poder de compra (lección 6.8).
+
+Lo que realmente importa es el **rendimiento real neto**: lo que aumentó tu poder de compra después de todo.
+
+## Del 40 % al rendimiento real neto
+
+Supón que el conocido invirtió $100,000 y en 5 años su cuenta llegó a $140,000 (+40 %), pero:
+
+- Pagó $3,000 en comisiones que no consideró (si su «ganancia» la calculó antes de comisiones).
+- Al vender, paga ISR sobre la ganancia neta: 10 % × (140,000 − 3,000 − 100,000) = $3,700 (con la regla del curso; verifica).
+- La inflación acumulada de los 5 años fue de 25 %.
+
+Paso a paso:
+
+- Después de comisiones: 140,000 − 3,000 = $137,000.
+- Después de impuestos: 137,000 − 3,700 = $133,300 → rendimiento nominal neto de 33.3 %.
+- Rendimiento real: 1.333 ÷ 1.25 − 1 ≈ **6.6 %** en cinco años, es decir, alrededor de **1.3 % anual** real.
+
+El «40 %» se convirtió en un aumento de poder de compra de alrededor de 6.6 % en cinco años. No es una pérdida, pero es muy distinto de lo que parecía.
+
+## Los costos que más se olvidan
+
+- **IVA** sobre las comisiones.
+- **Diferencial** de compra y venta.
+- **Gasto anual** de fondos y ETFs (no aparece como cobro, se descuenta del precio).
+- **Tipo de cambio** al comprar valores en dólares.
+- **Cuotas** de cuentas, custodia o inactividad.
+- **Impuestos diferidos**: una ganancia no realizada tiene un impuesto pendiente.
+- **Efectivo ocioso**: dinero sin invertir que pierde frente a la inflación.
+
+## Comparar correctamente
+
+| Comparación incorrecta | Comparación correcta |
+|---|---|
+| Rendimiento bruto de un fondo vs. rendimiento neto de otro | Ambos netos de comisiones |
+| Rendimiento total de 5 años vs. anual de otro | Ambos anualizados (lección 6.3) |
+| Rendimiento nominal en un año de inflación alta | Rendimiento real |
+| Ganancia antes de impuestos vs. CETES después de retención | Ambos después de impuestos |
+
+## Por qué importa tanto
+
+A largo plazo, la diferencia entre ver los rendimientos brutos y los reales netos es enorme. Un plan de retiro calculado con rendimientos nominales brutos puede dar una cifra muy optimista; con rendimientos reales netos, la cifra es más modesta, pero **realista**. Planear con números realistas evita sorpresas desagradables.
+
+## Lo que sí controlas
+
+No controlas los mercados, pero sí:
+
+- Elegir **productos baratos** (ETFs y fondos indexados con bajo gasto).
+- **Operar poco** (lección 13.4).
+- Usar **reglas fiscales** a tu favor de forma legal (por ejemplo, no vender sin necesidad, aprovechar beneficios de ahorro para el retiro según las reglas vigentes).
+- **Invertir el efectivo ocioso** según tu plan.
+- Medir siempre tu rendimiento **real neto**.
+
+## Para Diego
+
+Diego se acostumbra a calcular sus resultados con tres preguntas: ¿cuánto pagué en costos?, ¿cuánto pagaré de impuestos?, ¿cuánto fue la inflación? Usa las calculadoras C3, C4 y C5, y anota su rendimiento real neto en su diario cada año.`,
+  clave: "Lo que importa es el **rendimiento real neto**: después de **comisiones** (con IVA, diferenciales, gastos de fondos, tipo de cambio, cuotas), **impuestos** y **inflación**. Un «40 % en 5 años» puede ser alrededor de **1 % anual real**. Compara inversiones en la misma base (netas, anualizadas, reales). Controla lo que puedes: costos bajos, operar poco y medir siempre en términos reales.",
+  mx: "Para calcular tu rendimiento real neto en México usa: tu **estado de cuenta** (comisiones e IVA), tu **constancia fiscal** (impuestos y retenciones) y la inflación del **INPC** del INEGI. Las calculadoras C3, C4 y C5 del curso te ayudan; verifica las tasas fiscales vigentes. {{v:2026|inegi}}",
+  ej: { p: "Una inversión de $80,000 vale $104,000 en 3 años. Comisiones pagadas: $1,600. ISR al vender: 10 % sobre la ganancia neta de comisiones. Inflación acumulada de 3 años: 13 %.",
+    pasos: ["Después de comisiones: 104,000 − 1,600 = $102,400.", "Ganancia: 102,400 − 80,000 = $22,400 → ISR 10 % = $2,240.", "Después de impuestos: $100,160 → rendimiento nominal neto 25.2 %.", "Real: 1.252 ÷ 1.13 − 1 ≈ 10.8 % en 3 años (≈ 3.5 % anual real)."],
+    r: "El «30 %» bruto se convierte en ≈ 10.8 % real en 3 años, alrededor de 3.5 % anual." },
+  real: { t: "Los reportes SPIVA y los estudios de costos de Morningstar muestran que las comisiones explican una parte importante de la diferencia entre el rendimiento de los fondos y el de sus índices de referencia, y que las diferencias de costos se acumulan durante décadas.", f: "S&P Dow Jones Indices (SPIVA) y Morningstar", u: "https://www.spglobal.com/spdji/es/research-insights/spiva/", v: "2025" },
+  err: ["Presumir rendimientos brutos.", "Comparar fondos con rendimientos brutos y netos mezclados.", "Olvidar la inflación al evaluar el resultado.", "Planear el retiro con rendimientos nominales brutos."],
+  act: { p: "Con las calculadoras C3, C4 y C5, calcula el rendimiento real neto de: inversión de $30,000 que vale $36,000 en 2 años, comisiones de $300, ISR de 10 % sobre la ganancia neta e inflación acumulada de 9 %.", s: "Después de comisiones: $35,700; ganancia $5,700 → ISR $570 → $35,130 (+17.1 % nominal neto). Real: 1.171 ÷ 1.09 − 1 ≈ 7.4 % en 2 años (≈ 3.6 % anual)." },
+  q: [
+    ["Minicaso: un amigo presume «gané 50 %». ¿Qué preguntas?", ["¿En cuánto tiempo, y después de comisiones, impuestos e inflación?", "¿Qué color tiene su app?", "Nada, lo felicito y copio su inversión", "¿Cuántos seguidores tiene?"], 0, "El rendimiento real neto es lo que importa."],
+    ["¿Qué es el rendimiento real neto?", ["Después de costos, impuestos e inflación", "El rendimiento bruto", "El rendimiento del mejor día", "El dividendo"], 0, "Lo que aumenta tu poder de compra."],
+    ["¿Cuál es un costo que suele olvidarse?", ["El IVA sobre las comisiones", "El nombre del ETF", "El volumen", "El número de acciones"], 0, "También el diferencial y el gasto del fondo."],
+    ["Comparar el rendimiento bruto de un fondo con el neto de otro es correcto.", ["Verdadero", "Falso"], 1, "Compara en la misma base."],
+    { t: "num", p: "Rendimiento nominal neto de 12 % e inflación de 8 % en el mismo periodo. ¿Rendimiento real (fórmula exacta) en %?", r: 3.7, u: "%", tol: 0.01, e: "1.12 ÷ 1.08 − 1 ≈ 3.70 %." }
+  ],
+  res: ["Lo que importa es el rendimiento real neto.", "Resta comisiones, impuestos y ajusta por inflación.", "Hay costos ocultos: IVA, diferencial, gasto del fondo, tipo de cambio, cuotas.", "Compara siempre en la misma base.", "Controla costos y operación; mide en términos reales."],
+  g: ["rendimiento-real", "comision", "iva", "isr", "inflacion", "ter"], h: ["C3", "C4", "C5"] },
+
+{ n: "13.8", t: "Taller: 20 errores, 20 casos", min: 45, e: true,
+  sit: "Diego quiere repasar todo lo aprendido sobre errores. Su prima le prepara 20 situaciones cortas de inversionistas ficticios para que identifique el error de cada uno y proponga una corrección.",
+  obj: ["Identificar los 20 errores más frecuentes de los principiantes en casos concretos.", "Proponer una corrección práctica para cada error.", "Hacer un autodiagnóstico y un plan personal de corrección."],
+  exp: `## Los 20 errores
+
+| # | Situación (ficticia) | Error | Corrección |
+|---|---|---|---|
+| 1 | Ana invierte su fondo de emergencia en acciones | Sin colchón | Fondo líquido de 3–6 meses primero (12.4) |
+| 2 | Beto pide un préstamo al 30 % para comprar un ETF | Apalancamiento con deuda cara | Invertir solo dinero propio (13.1) |
+| 3 | Carla compra porque un influencer lo recomendó | Seguir consejos de redes | Investigar con fuentes oficiales (13.2) |
+| 4 | Daniel vende todo «antes de la caída» y no vuelve a entrar | Adivinar el momento | Asignación y rebalanceo (13.3) |
+| 5 | Elena opera 10 veces al día | Operar demasiado | Plan y días fijos (13.4) |
+| 6 | Fernando tiene 70 % en la acción de su empresa | Concentración y doble riesgo | Diversificar gradualmente (13.5) |
+| 7 | Gaby vende en el pánico y recompra en la euforia | Emociones | Plan escrito, regla de 72 horas (13.6) |
+| 8 | Héctor presume 30 % sin descontar nada | Ignorar costos, impuestos, inflación | Medir rendimiento real neto (13.7) |
+| 9 | Iris abre cuenta en una plataforma «regulada internacionalmente» | No verificar al intermediario | CNBV y SIPRES (11.2) |
+| 10 | Jorge deposita a la cuenta personal de un «asesor» | Fraude | Solo a cuentas de la institución (11.8) |
+| 11 | Karla compra un ETF apalancado 3× para su retiro | Productos que no entiende | Entender antes de comprar (3.3) |
+| 12 | Luis compra una acción «barata» de bursatilidad mínima con orden a mercado | Ignorar la liquidez | Revisar volumen y usar órdenes limitadas (5.2, 4.4) |
+| 13 | Mónica compra en una OPI el primer día tras un salto de 40 % | Euforia por lo nuevo | Analizar valuación y riesgos (2.4) |
+| 14 | Nicolás compra una empresa con deuda neta/EBITDA de 9 porque «paga buen dividendo» | Trampa del dividendo, ignorar deuda | Revisar deuda y sostenibilidad (7.8, 6.2) |
+| 15 | Olga tiene 12 fondos que invierten en las mismas acciones | Falsa diversificación | Revisar qué contiene cada fondo (12.5) |
+| 16 | Pablo pone todo en acciones mexicanas | Concentración en un país | Diversificación internacional (12.6) |
+| 17 | Rosa no paga sus impuestos porque «la ganancia fue poca» | Incumplimiento fiscal | Revisar constancia y declarar (6.6) |
+| 18 | Sergio deja el 40 % de su cuenta en efectivo durante dos años | Efectivo ocioso | Invertir según el plan (12.6) |
+| 19 | Tania compra más de una acción que cae solo para «bajar el costo promedio» | Promediar a la baja sin razón | Revisar la tesis y los límites (12.9) |
+| 20 | Ulises cambia su asignación cada vez que lee una noticia | Falta de plan | Plan escrito y revisión anual (12.6) |
+
+## Patrones detrás de los errores
+
+Si miras la tabla, casi todos los errores tienen una de estas raíces:
+
+1. **Falta de base**: sin fondo de emergencia, con deudas caras, sin plan.
+2. **Falta de verificación**: no comprobar al intermediario, el producto o la información.
+3. **Emociones y sesgos**: euforia, pánico, exceso de confianza, efecto manada (módulo 14).
+4. **Concentración**: en una empresa, un sector, un país o un tipo de producto.
+5. **Costos ignorados**: comisiones, impuestos, inflación, efectivo ocioso.
+
+## El autodiagnóstico
+
+La actividad de esta lección es un **autodiagnóstico**: revisa los 20 errores y marca los que cometes o has cometido. Para cada uno, escribe una **acción concreta** con una **fecha**. Por ejemplo:
+
+- «Error 1: no tengo fondo de emergencia → ahorrar $1,000 por quincena en Cetesdirecto hasta llegar a $15,000 (fecha: junio).»
+- «Error 8: no sé mi rendimiento real → calcularlo con C3, C4 y C5 en mi revisión de enero.»
+- «Error 20: no tengo plan escrito → llenar «Mi plan de inversión» este fin de semana.»
+
+## Una lista de verificación antes de cada decisión
+
+Antes de cualquier compra o venta importante, pregúntate:
+
+1. ¿Tengo fondo de emergencia y no tengo deudas caras?
+2. ¿Encaja con mi plan y mi asignación?
+3. ¿Entiendo el producto y verifiqué al intermediario?
+4. ¿Conozco los costos, impuestos y el riesgo?
+5. ¿Estoy decidiendo con calma o por euforia, miedo o presión?
+6. ¿Respeto mis límites de concentración?
+7. ¿Lo anoté en mi diario con su razón?
+
+Si alguna respuesta es «no», detente.
+
+## Errores y aprendizaje
+
+Todos los inversionistas cometen errores; lo importante es que sean **pequeños**, que no se **repitan** y que se **aprendan**. Un error de $500 que te enseña a no operar por impulso puede ahorrarte decenas de miles en el futuro. Por eso este curso insiste en empezar con montos pequeños, simular primero y llevar un diario.`,
+  clave: "Los 20 errores más comunes tienen cinco raíces: **falta de base** (colchón, deudas, plan), **falta de verificación**, **emociones y sesgos**, **concentración** y **costos ignorados**. Haz un **autodiagnóstico** con acciones y fechas, y usa una **lista de verificación** de 7 preguntas antes de cada decisión importante. Los errores deben ser pequeños, no repetirse y enseñarte algo.",
+  mx: "Muchos de estos errores tienen una herramienta oficial que ayuda a evitarlos en México: el **padrón de la CNBV** y el **SIPRES** (verificar intermediarios), las **alertas de CONDUSEF** (fraudes), la **constancia fiscal** y el portal del **SAT** (impuestos) y **Cetesdirecto** (fondo de emergencia). {{v:2026|condusef}}",
+  ej: { p: "Diego hace su autodiagnóstico y encuentra que comete tres errores: revisa la app varias veces al día (5), no conoce su rendimiento real (8) y tiene 25 % de su cuenta en efectivo sin plan (18).",
+    pasos: ["Error 5: desactivar notificaciones y operar solo el día 5 de cada mes.", "Error 8: calcular su rendimiento real neto en enero con C3, C4 y C5.", "Error 18: invertir el efectivo excedente según su asignación en las próximas dos aportaciones.", "Anotar las tres acciones con fecha en su diario y revisarlas en un mes."],
+    r: "Tres errores identificados, tres acciones con fecha: el autodiagnóstico se convierte en un plan." },
+  real: { t: "La CONDUSEF y organismos internacionales como la OCDE (a través de su red de educación financiera, INFE) han documentado que los errores más comunes de los inversionistas minoristas incluyen la falta de diversificación, el desconocimiento de los costos, la confianza en fuentes no reguladas y las decisiones impulsivas.", f: "OCDE/INFE, encuestas de alfabetización financiera; CONDUSEF, materiales de educación financiera", u: "https://www.oecd.org/financial/education/", v: "2025" },
+  err: ["Creer que los errores solo los cometen otros.", "Hacer el autodiagnóstico sin acciones concretas ni fechas.", "Repetir el mismo error por no anotarlo.", "Arriesgar montos grandes mientras aprendes."],
+  act: { p: "Haz tu autodiagnóstico completo: marca cuáles de los 20 errores cometes o has cometido, y escribe en tus notas una acción concreta con fecha para cada uno.", s: "Respuesta personal. Un buen autodiagnóstico tiene, para cada error marcado: (1) la acción concreta; (2) la fecha; (3) cómo sabrás que lo corregiste. Revísalo en un mes y en tu revisión anual." },
+  q: [
+    ["Minicaso: una persona tiene 12 fondos y cree estar muy diversificada, pero todos invierten en las mismas 30 acciones. ¿Qué error comete?", ["Falsa diversificación", "Exceso de liquidez", "Market timing", "Ninguno"], 0, "Revisar qué contiene cada fondo."],
+    ["Minicaso: alguien deja 40 % de su cuenta en efectivo durante años sin plan. ¿Qué error?", ["Efectivo ocioso que pierde frente a la inflación", "Diversificación correcta", "Apalancamiento", "Fraude"], 0, "Invertir según el plan."],
+    ["Minicaso: alguien compra más de una acción que cae solo para bajar su costo promedio, sin revisar la empresa. ¿Qué error?", ["Promediar a la baja sin razón", "Rebalancear", "Diversificar", "Ninguno"], 0, "Revisar la tesis y los límites."],
+    ["¿Cuál es una de las cinco raíces de los errores?", ["Emociones y sesgos", "Tener fondo de emergencia", "Leer el contrato", "Pagar impuestos"], 0, "También falta de base, verificación, concentración y costos."],
+    ["Un buen autodiagnóstico incluye acciones concretas con fecha.", ["Verdadero", "Falso"], 0, "Así se convierte en un plan."]
+  ],
+  res: ["Hay 20 errores frecuentes con cinco raíces comunes.", "Cada error tiene una corrección práctica.", "Haz tu autodiagnóstico con acciones y fechas.", "Usa una lista de verificación antes de cada decisión.", "Que tus errores sean pequeños, únicos y útiles."],
+  g: ["fondo-emergencia", "apalancamiento", "diversificacion", "overtrading", "fraude", "rendimiento-real"], h: ["perfil", "fraudes", "plan", "diario"] }
+], [
+  ["Minicaso: Ana quiere invertir en acciones el dinero de su renta del próximo mes. ¿Qué le dirías?", ["Que lo haga, la bolsa sube", "Que ese dinero no debe estar en acciones: lo necesitará pronto", "Que pida prestado para invertir más", "Que use derivados"], 1, "Horizonte muy corto."],
+  ["Minicaso: Beto tiene una tarjeta con saldo al 45 % y quiere comprar un ETF. ¿Qué conviene primero?", ["Pagar la tarjeta", "Comprar el ETF", "Pedir otro préstamo", "Nada"], 0, "Pagar deuda cara es un rendimiento seguro."],
+  { t: "num", p: "Pides $20,000 al 30 % anual (simple) e inviertes. La inversión sube 12 %. ¿Ganas o pierdes y cuánto?", r: -3600, u: "$", tol: 0.001, e: "Valor 22,400; debes 26,000 → −$3,600." },
+  ["Minicaso: un influencer promete que una acción se multiplicará por 10 «antes de fin de año». ¿Qué haces?", ["Comprar con todo", "Desconfiar, investigar con fuentes oficiales o descartarlo", "Compartirlo", "Pedir un préstamo"], 1, "Promesas extremas y posibles intereses ocultos."],
+  ["¿Qué pregunta es clave ante cualquier recomendación?", ["¿Quién lo dice y qué gana?", "¿Cuántos «me gusta» tiene?", "¿Qué día es?", "Ninguna"], 0, "Los incentivos importan."],
+  ["El market timing exige acertar…", ["Cuándo salir y cuándo volver a entrar", "Solo cuándo salir", "Nada", "El dividendo"], 0, "Dos decisiones difíciles."],
+  ["Los mejores días del mercado suelen ocurrir…", ["Cerca de los peores", "Lejos de las crisis", "Solo en diciembre", "Nunca"], 0, "Por eso salir es costoso."],
+  { t: "num", p: "Haces 30 operaciones de $8,000 con un costo de 0.4 % cada una. ¿Costo total?", r: 960, u: "$", tol: 0.001, e: "30 × 8,000 × 0.4 % = $960." },
+  ["Según la evidencia, quienes operan con más frecuencia suelen…", ["Obtener peores rendimientos netos", "Ganar más", "No pagar impuestos", "Tener menos riesgo"], 0, "Barber y Odean."],
+  ["Minicaso: Fernando tiene 70 % de su patrimonio en la empresa donde trabaja. ¿Qué riesgo corre?", ["Perder empleo y ahorros a la vez", "Ninguno", "Pagar menos impuestos", "Tener demasiada diversificación"], 0, "Doble riesgo."],
+  ["Una guía común sugiere que ninguna acción individual pese más de…", ["5 % a 10 % del patrimonio invertido", "50 %", "90 %", "100 %"], 0, "Para limitar el riesgo específico."],
+  ["Minicaso: la bolsa cae 30 % y tu plan dice «mantener y rebalancear». Tu instinto dice vender. ¿Qué haces?", ["Sigo el plan; espero antes de cualquier venta por miedo", "Vendo todo", "Pido prestado", "Compro acciones apalancadas"], 0, "El plan existe para estos momentos."],
+  { t: "num", p: "Vendes a 80 y recompras a 100. ¿Qué porcentaje de títulos pierdes?", r: 20, u: "%", tol: 0.01, e: "80/100 = 0.8 → pierdes 20 % de los títulos." },
+  ["¿Qué es la brecha del comportamiento?", ["La diferencia entre el rendimiento de los fondos y el de sus inversionistas", "Una comisión", "Un impuesto", "Un tipo de bono"], 0, "Por entrar y salir en mal momento."],
+  ["Lo que realmente importa es el rendimiento…", ["Real neto", "Bruto", "Del mejor día", "Nominal antes de costos"], 0, "Después de costos, impuestos e inflación."],
+  { t: "num", p: "Nominal neto 15 % e inflación 10 %. ¿Rendimiento real (exacto) en %?", r: 4.55, u: "%", tol: 0.01, e: "1.15 ÷ 1.10 − 1 ≈ 4.55 %." },
+  ["Minicaso: Iris quiere abrir una cuenta en una plataforma «regulada internacionalmente» que no aparece en la CNBV. ¿Qué haces?", ["No abrirla", "Abrirla rápido", "Depositar en criptomonedas", "Recomendarla"], 0, "No está autorizada en México."],
+  ["Minicaso: Luis quiere comprar a mercado 5,000 acciones de una emisora que negocia 2,000 al día. ¿Qué error comete?", ["Ignorar la liquidez", "Diversificar demasiado", "Ninguno", "Pagar poco IVA"], 0, "Usar órdenes limitadas y revisar volumen."],
+  ["Minicaso: Ulises cambia su asignación cada vez que lee una noticia. ¿Qué le falta?", ["Un plan escrito y una revisión periódica", "Más noticias", "Más apalancamiento", "Más apps"], 0, "Las noticias no son un plan."],
+  ["Un autodiagnóstico útil incluye…", ["Acciones concretas con fecha", "Solo una lista de errores", "Culpar al mercado", "Nada"], 0, "Para corregir de verdad."]
+]);
