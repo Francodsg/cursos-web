@@ -688,6 +688,8 @@ Además, al terminar: una fila nueva (sitio 11) en `README.md` y en `LEEME.md`, 
 
 ## Notas de la construcción
 
+- **Número de sitio:** mientras se construía, entraron a `main` otros cursos que ocuparon los números 11 a 15; al fusionar, este curso quedó como **sitio 16** en `README.md` y `LEEME.md`, conservando las filas de todos los cursos.
+
 - Se construyeron los 25 módulos (M0–M24) y las 213 lecciones con texto completo, 139 h 40 min en total, en la rama `como-funciona-un-carro` con un commit por fase.
 - **Ruta exprés (★):** para cumplir el límite de 40–50 h de la ruta exprés, en la web se marcaron como esenciales 79 lecciones (≈ 50 h incluidos los quizzes) en lugar de todas las ★ de las tablas de este plan. Las demás lecciones siguen en la ruta completa.
 - Pruebas (desde `sitios/como-funciona-un-carro/`): `node pruebas/pruebas-datos.js`, `node pruebas/pruebas-calculos.js`, `node pruebas/revisar-idioma.js` y `node pruebas/pruebas-navegador.js`.

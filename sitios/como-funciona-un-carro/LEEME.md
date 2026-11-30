@@ -1,6 +1,6 @@
 # Cómo funciona un carro
 
-Curso web completo en español (Plan 7, sitio 11): 7 niveles, 25 módulos (M0–M24) y 213 lecciones con texto completo (139 h 40 min), 20 simulaciones más 12 escenarios «¿Qué harías?», 17 calculadoras con el paso a paso, 1 125 preguntas, quizzes por lección y por módulo, examen final de 50 preguntas, certificados por nivel y del curso, y 3 proyectos finales con rúbrica. Abre `index.html` con doble clic en cualquier navegador: no necesita servidor ni internet.
+Curso web completo en español (Plan 7, sitio 16): 7 niveles, 25 módulos (M0–M24) y 213 lecciones con texto completo (139 h 40 min), 20 simulaciones más 12 escenarios «¿Qué harías?», 17 calculadoras con el paso a paso, 1 125 preguntas, quizzes por lección y por módulo, examen final de 50 preguntas, certificados por nivel y del curso, y 3 proyectos finales con rúbrica. Abre `index.html` con doble clic en cualquier navegador: no necesita servidor ni internet.
 
 Cada lección incluye: pregunta inicial, objetivos, explicación (con diagramas interactivos), «Así se ve en tu carro», ejemplo real, práctica con semáforo de seguridad (🟢 hazlo tú, 🟡 con precaución, 🔴 taller), mitos, cuándo ir al taller, resumen y mini-quiz de 5 preguntas.
 
