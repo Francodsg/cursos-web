@@ -100,6 +100,7 @@ Para videollamadas, juegos en línea y transmisiones en vivo se usa a menudo **U
 Una conexión con pérdida de paquetes (por wifi débil o red saturada) se siente lenta y entrecortada aunque «la velocidad» sea alta, porque hay que reenviar o se pierden datos.
 
 ?> En el [simulador](#/simulacion/S12) puedes ver los paquetes tomar caminos distintos, llegar en desorden y rearmarse, e incluso perder uno y ver cómo se reenvía.`,
+      form: [["Paquetes ≈ tamaño del archivo ÷ datos por paquete", "3 000 000 bytes ÷ 1 500 bytes = 2 000 paquetes."]],
       fig: "paquetes", figTxt: "Un mensaje se divide en paquetes que pueden tomar caminos distintos.",
       vida: "Cuando una videollamada se ve pixelada un momento pero no se congela, está usando UDP: prefiere seguir con algunos datos perdidos que esperar reenvíos.",
       ej: { enun: "¿Cuántos paquetes necesita aproximadamente un archivo de 3 000 000 bytes si cada paquete lleva 1 500 bytes de datos?", pasos: ["Cada paquete lleva 1 500 bytes de datos.", "3 000 000 ÷ 1 500 = 2 000."], res: "Unos 2 000 paquetes (un poco más por los encabezados y controles)." },
@@ -154,6 +155,7 @@ Así, en la misma computadora, la música, el navegador y la videollamada recibe
 | Puerto | Número de departamento | 443 |
 
 ?> En Windows, escribe ipconfig en la terminal para ver tu IP privada y la del router (puerta de enlace). En Linux y Mac, usa ip a o la configuración de red.`,
+      form: [["Direcciones IPv4 posibles = 2³² ≈ 4 300 millones", "No alcanzan para todos los aparatos: por eso existen NAT e IPv6."]],
       fig: "red", figTxt: "Cada aparato tiene una IP privada; la casa sale a internet con una IP pública.",
       vida: "Cuando un juego en línea o una cámara de seguridad piden «abrir un puerto» en el router, se trata de permitir que lleguen paquetes desde internet a un programa concreto de tu red. Hazlo solo si sabes lo que haces.",
       ej: { enun: "Tu laptop tiene la IP 192.168.1.30 y el celular la 192.168.1.31. Ambos abren la misma página. ¿Cómo sabe el router a quién darle cada respuesta?", pasos: ["Ambos salen a internet con la misma IP pública.", "El router anota qué aparato y qué puerto hizo cada petición (NAT).", "Cuando llegan las respuestas, consulta su tabla.", "Entrega cada respuesta a la IP privada y al puerto correctos."], res: "El router traduce y reparte gracias a su tabla de traducción." },
@@ -546,6 +548,7 @@ Las pruebas en línea miden bajada, subida y latencia. Para que sean justas:
 3. Repítela a distintas horas: en la noche la red suele estar más saturada.
 
 ?> Usa la [calculadora C2](#/calculadora/C2) para saber cuánto tardará una descarga con tu plan.`,
+      form: [["MB/s = Mbps ÷ 8", "100 Mbps ≈ 12,5 MB/s como máximo."], ["Tiempo de descarga (s) = tamaño (GB) × 8 000 ÷ velocidad (Mbps)", "60 GB a 200 Mbps: 60 × 8 000 ÷ 200 = 2 400 s = 40 min."]],
       fig: "red", figTxt: "La velocidad depende de todo el camino: wifi, router y proveedor.",
       vida: "Si tu videollamada se ve mal pero los videos cargan bien, puede ser la subida o la latencia: los videos solo necesitan bajada, y la videollamada necesita ambas.",
       ej: { enun: "¿Cuánto tarda en descargarse un juego de 60 GB con un plan de 200 Mbps, en el caso ideal?", pasos: ["200 Mbps ÷ 8 = 25 MB/s.", "60 GB = 60 000 MB.", "60 000 ÷ 25 = 2 400 s.", "2 400 s ÷ 60 = 40 minutos."], res: "Unos 40 minutos (en la práctica, algo más)." },

@@ -146,6 +146,7 @@ Las pantallas de celulares y tablets tienen una rejilla transparente de conducto
 Algunas pantallas antiguas (en cajeros o terminales) eran **resistivas**: dos capas que se tocan al presionar; funcionan con cualquier objeto, pero son menos precisas.
 
 ?> Los lápices activos para tablets (para dibujar) tienen su propia electrónica: detectan la presión y la inclinación.`,
+      form: [["Pasos del sensor = DPI × distancia en pulgadas (1 pulgada = 2,54 cm)", "5 cm a 1 600 DPI ≈ 3 150 pasos."]],
       fig: "clic", figTxt: "El movimiento y el clic del mouse viajan hasta la pantalla en milisegundos.",
       vida: "Si el puntero «salta» o se queda quieto, limpia la ventanita del sensor del mouse y prueba sobre un tapete o una hoja de papel en lugar de una mesa de vidrio.",
       ej: { enun: "Con un mouse de 1 600 DPI, ¿cuántos «pasos» detecta el sensor si lo mueves 5 cm?", pasos: ["5 cm ÷ 2,54 cm por pulgada ≈ 1,97 pulgadas.", "1,97 × 1 600 ≈ 3 150 pasos."], res: "Unos 3 150 pasos (que el sistema convierte en píxeles según la velocidad configurada)." },
@@ -236,6 +237,7 @@ Con el programa adecuado, el escáner puede hacer **reconocimiento de texto** (O
 - Tapa la cámara cuando no la uses (muchas laptops traen una tapa).
 - La luz junto a la cámara indica que está activa: si se enciende sin razón, revisa qué programa la usa.
 - Revisa en la configuración de privacidad qué aplicaciones tienen permiso de usar la cámara (lección 14.9).`,
+      form: [["Píxeles escaneados = (ancho en pulgadas × DPI) × (alto en pulgadas × DPI)", "Hoja carta a 300 DPI: 2 550 × 3 300 ≈ 8,4 megapíxeles."]],
       fig: "pixeles", figTxt: "El sensor es una cuadrícula: cada fotodetector da un píxel.",
       vida: "Para escanear un documento oficial con el celular, ponlo sobre una superficie oscura, con buena luz y sin sombras, y usa el modo «documento» o una app de escaneo: recorta y endereza la imagen sola.",
       ej: { enun: "¿Cuántos píxeles tiene una página carta (8,5 × 11 pulgadas) escaneada a 300 DPI?", pasos: ["Ancho: 8,5 × 300 = 2 550 píxeles.", "Alto: 11 × 300 = 3 300 píxeles.", "Total: 2 550 × 3 300 = 8 415 000 píxeles."], res: "Unos 8,4 megapíxeles." },
@@ -347,6 +349,7 @@ La conexión va a la velocidad del **más lento** de los tres: el puerto, el cab
 - Un puerto USB flojo o con polvo puede causar desconexiones: límpialo con aire, nunca con objetos metálicos.
 
 ?> Los «concentradores» (hubs) USB multiplican puertos, pero comparten la velocidad y la energía de un solo puerto.`,
+      form: [["Tiempo de transferencia (s) = tamaño (MB) ÷ velocidad (MB/s)", "20 GB por USB 2.0 (40 MB/s): 20 000 ÷ 40 = 500 s."]],
       fig: "puertos", figTxt: "La forma del conector no dice su velocidad: mira la versión.",
       vida: "Si tu disco externo copia lento, revisa que esté en un puerto USB 3 (a menudo azul o con «SS») y no en uno USB 2.0, y que el cable sea el original.",
       ej: { enun: "¿Cuánto tarda copiar 20 GB por USB 2.0 (40 MB/s) y por USB 3.2 Gen 2 (1 000 MB/s)?", pasos: ["20 GB = 20 000 MB.", "USB 2.0: 20 000 ÷ 40 = 500 s (más de 8 minutos).", "USB 3.2 Gen 2: 20 000 ÷ 1 000 = 20 s."], res: "Más de 8 minutos frente a 20 segundos." },

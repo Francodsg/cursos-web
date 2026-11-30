@@ -267,6 +267,7 @@ Una **frase de 4 o más palabras al azar** es larga, difícil de adivinar y fác
 - Considera las **llaves de acceso** (*passkeys*): inician sesión con tu huella o rostro sin contraseña y no se pueden robar con phishing.
 
 ?> Practica en el [medidor de contraseñas](#/simulacion/S14) con ejemplos, nunca con tus contraseñas reales.`,
+      form: [["Combinaciones = (símbolos posibles)^(longitud)", "Por eso la longitud importa más que los símbolos raros."], ["Bits de entropía = longitud × log₂(símbolos posibles)", "Cada bit extra duplica las combinaciones que un atacante tendría que probar."]],
       fig: "escudo", figTxt: "Contraseñas largas, únicas y un gestor: una capa clave.",
       vida: "Algunos servicios te avisan si tu contraseña apareció en una filtración. Si te llega ese aviso de tu navegador o tu gestor, cámbiala en ese sitio y en cualquier otro donde la hayas repetido.",
       ej: { enun: "Crea una contraseña segura y memorable para tu correo.", pasos: ["Elige 4 o 5 palabras al azar que no formen una frase conocida: «lámpara», «canguro», «martes», «sopa».", "Únelas con guiones y agrega un número o símbolo: lampara-Canguro-martes-sopa-7.", "No la uses en ningún otro sitio.", "Guárdala en tu gestor y activa la verificación en dos pasos."], res: "Una contraseña larga, única y fácil de recordar." },
@@ -367,6 +368,7 @@ Recuerda (lección 6.8): si una carpeta se sincroniza con la nube y borras un ar
 Un respaldo que no se puede restaurar no sirve. Cada pocos meses, **recupera un archivo** de prueba desde tu respaldo y comprueba que abre bien.
 
 ?> Usa la [calculadora 3-2-1](#/calculadora/C6) para saber de qué tamaño necesitas tu disco y tu espacio en la nube.`,
+      form: [["Espacio por respaldo = datos × (1 + crecimiento anual)^años × 1,2", "300 GB creciendo 20 % durante 3 años: 518 GB × 1,2 ≈ 622 GB por copia."]],
       fig: "regla321", figTxt: "Tres copias, dos medios distintos y una fuera de casa.",
       vida: "Si tu celular guarda las fotos solo en su memoria interna y se cae al agua, las pierdes. Activar el respaldo automático en la nube y pasar las fotos a la computadora de vez en cuando cumple casi toda la regla 3-2-1.",
       ej: { enun: "Tienes 200 GB de fotos y documentos en tu laptop. Diseña tu plan 3-2-1.", pasos: ["Copia 1: los archivos en la laptop.", "Copia 2: un disco externo de 1 TB con respaldo automático semanal, que desconectas al terminar.", "Copia 3: un plan de nube de al menos 200 GB (mejor 2 TB para crecer).", "Cada 3 meses, restaurar un archivo para comprobar que funciona."], res: "Tus datos sobreviven a una falla, un robo o un ransomware." },

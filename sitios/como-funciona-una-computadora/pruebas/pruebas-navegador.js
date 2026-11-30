@@ -38,7 +38,7 @@ function check(c, m) { if (c) ok++; else { fallos++; console.log("FALLO: " + m);
     return qs.length;
   }
 
-  const rutas = ["#/", "#/curso", "#/curso?ruta=armar", "#/laboratorio", "#/simulaciones", "#/calculadoras", "#/glosario", "#/personajes", "#/linea-de-tiempo", "#/mitos", "#/compra", "#/progreso", "#/ajustes", "#/acerca", "#/buscar?q=memoria", "#/examen-final", "#/certificado", "#/certificado/nivel-1", "#/ruta-que-no-existe"];
+  const rutas = ["#/", "#/curso", "#/curso?ruta=armar", "#/laboratorio", "#/simulaciones", "#/calculadoras", "#/glosario", "#/formulas", "#/personajes", "#/linea-de-tiempo", "#/mitos", "#/compra", "#/progreso", "#/ajustes", "#/acerca", "#/buscar?q=memoria", "#/examen-final", "#/certificado", "#/certificado/nivel-1", "#/ruta-que-no-existe"];
   C.modulos.forEach(m => { rutas.push("#/modulo/" + m.id, "#/quiz/" + m.id); m.lecciones.forEach(l => rutas.push("#/leccion/" + l.id)); });
   Object.keys(C.sims).forEach(s => rutas.push("#/simulacion/" + s));
   Object.keys(C.calcs).forEach(s => rutas.push("#/calculadora/" + s));
@@ -52,7 +52,7 @@ function check(c, m) { if (c) ok++; else { fallos++; console.log("FALLO: " + m);
       check(h1.length > 0, "Sin título h1 en " + r + " (" + nombre + ")");
       await sinDesborde(p, r + " (" + nombre + ")");
     }
-    if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); for (const r of ["#/", "#/leccion/0-3", "#/simulacion/S6", "#/simulacion/S9", "#/calculadora/C3"]) { await ir(p, r); await p.waitForTimeout(200); await p.screenshot({ path: path.join(CAPT, nombre + "-" + r.replace(/[#/?=]/g, "_") + ".png") }); } }
+    if (CAPT) { fs.mkdirSync(CAPT, { recursive: true }); for (const r of ["#/", "#/leccion/0-3", "#/formulas", "#/simulacion/S6", "#/simulacion/S9", "#/calculadora/C3"]) { await ir(p, r); await p.waitForTimeout(200); await p.screenshot({ path: path.join(CAPT, nombre + "-" + r.replace(/[#/?=]/g, "_") + ".png") }); } }
     await cx.close();
   }
 
@@ -142,6 +142,20 @@ function check(c, m) { if (c) ok++; else { fallos++; console.log("FALLO: " + m);
   await calc("C5", { tipo: "imagen", a: "4000", b: "3000" }, "36 MB");
   await calc("C7", { p: "10000", u: "juegos" }, "3700");
   await calc("C1", { c: "abc" }, "No entiendo");
+
+  // 7 bis. Hoja de fórmulas: se llega desde el menú y el pie, reúne las fórmulas y la lección muestra su recuadro
+  await ir(p, "#/formulas");
+  const filasF = await p.$$eval("main .tabla-formulas tbody tr", t => t.length);
+  check(filasF >= 50, "La hoja de fórmulas muestra solo " + filasF + " fórmulas");
+  const txtF = await p.textContent("main");
+  for (const t of ["MB/s = Mbps ÷ 8", "1 byte = 8 bits", "Píxeles = ancho × alto", "kWh = watts × horas × días ÷ 1 000"]) check(txtF.indexOf(t) >= 0, "La hoja de fórmulas no muestra «" + t + "»");
+  check(await p.$$eval("main .tabla-formulas a[href^='#/leccion/']", a => a.length) === filasF, "Cada fórmula debe enlazar a su lección");
+  check((await p.$$("footer a[href='#/formulas']")).length === 1, "Falta el enlace a fórmulas en el pie");
+  check((await p.$$("#menu a[href='#/formulas']")).length === 1, "Falta el enlace a fórmulas en el menú");
+  check(await p.evaluate(() => window.BUSCADOR.buscar("formulas").some(r => r.ruta === "#/formulas")), "El buscador no encuentra la hoja de fórmulas");
+  check(await p.evaluate(() => window.BUSCADOR.buscar("Mbps").length > 0), "El buscador no encuentra fórmulas por su contenido");
+  await ir(p, "#/leccion/13-10"); check(!!(await p.$("section#formulas .formula-linea")), "La lección 13.10 no muestra su recuadro de fórmulas");
+  await ir(p, "#/leccion/0-1"); check(!(await p.$("section#formulas")), "Una lección sin fórmulas no debe mostrar el recuadro");
 
   // 8. Simuladores: se dibujan y responden a sus controles
   for (const id of Object.keys(C.sims)) {

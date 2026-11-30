@@ -173,6 +173,7 @@ Es como una central de autobuses: los viajeros de muchos barrios llegan a la cen
 Muchos procesadores de laptop y todos los de celular integran el chipset dentro del mismo chip (un SoC), para ahorrar espacio y energía.
 
 ?> Antiguamente había dos chipsets llamados «puente norte» y «puente sur». El puente norte se metió dentro del procesador hace años; el chipset actual es el heredero del puente sur.`,
+      form: [["Ancho de banda total = carriles × velocidad por carril", "4 carriles a 2 000 MB/s = 8 000 MB/s."]],
       fig: "buses", figTxt: "Lo más rápido va directo al procesador; lo demás, a través del chipset.",
       vida: "Si una memoria USB copia más lento en un puerto que en otro, puede ser que uno esté conectado directamente a un controlador más rápido y el otro comparta ancho de banda o sea de una versión USB más antigua.",
       ej: { enun: "Un bus tiene 4 carriles y cada carril transporta unos 2 000 MB/s. ¿Cuál es su ancho de banda total?", pasos: ["Ancho de banda total = carriles × velocidad por carril.", "4 × 2 000 = 8 000 MB/s."], res: "Unos 8 000 MB/s (8 GB/s)." },
@@ -227,6 +228,7 @@ Las generaciones son **compatibles entre sí**: una tarjeta PCIe 4.0 funciona en
 El procesador y el chipset tienen un **número limitado de carriles**. Por ejemplo, un procesador puede dar 16 carriles para la gráfica y 4 para un SSD, y el chipset otros tantos para ranuras extra. Si llenas todas las ranuras M.2, a veces la placa desactiva algún puerto SATA o reduce carriles de otra ranura: el manual lo explica.
 
 ?> Una tarjeta gráfica grande se sujeta con un tornillo al gabinete y un seguro en la ranura. Para sacarla, hay que soltar ambos.`,
+      form: [["Velocidad por carril PCIe ≈ 1 GB/s (3.0), 2 GB/s (4.0), 4 GB/s (5.0)", "Cada generación duplica la anterior; una conexión x16 multiplica por 16."]],
       fig: "placa", figTxt: "La ranura PCIe x16 está justo debajo del procesador.",
       vida: "Si agregas una tarjeta wifi a tu PC de escritorio, normalmente es una tarjeta PCIe x1: cabe en cualquier ranura PCIe libre.",
       ej: { enun: "Tienes una tarjeta gráfica PCIe 4.0 x16 y una placa con PCIe 3.0. ¿A qué velocidad funcionará el enlace?", pasos: ["Las generaciones son compatibles.", "Funciona a la menor de las dos: PCIe 3.0.", "x16 en PCIe 3.0 ≈ 16 GB/s."], res: "A unos 16 GB/s (PCIe 3.0 x16); en juegos, la diferencia suele ser pequeña." },

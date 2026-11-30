@@ -5,12 +5,12 @@ window.T = {
   menu: {
     "Aprender": [["curso","Mapa del curso"],["progreso","Mi progreso"],["examen-final","Examen final"],["certificado","Certificado"]],
     "Practicar": [["laboratorio","Laboratorio virtual"],["simulaciones","Simuladores"],["calculadoras","Calculadoras"]],
-    "Consultar": [["glosario","Glosario"],["personajes","Personajes"],["linea-de-tiempo","Línea de tiempo"],["mitos","Mitos y verdades"],["compra","Lista de compra"]],
+    "Consultar": [["glosario","Glosario"],["formulas","Hoja de fórmulas"],["personajes","Personajes"],["linea-de-tiempo","Línea de tiempo"],["mitos","Mitos y verdades"],["compra","Lista de compra"]],
     "Más": [["ajustes","Ajustes"],["acerca","Acerca del curso"]]
   },
   tipos: { leccion:"Lección", modulo:"Módulo", calculadora:"Calculadora", simulacion:"Simulador", glosario:"Glosario", personaje:"Personaje", seccion:"Sección", hito:"Línea de tiempo" },
   partes: {
-    objetivos:"Objetivos", explicacion:"Explicación", figura:"Así se ve", ejemplo:"Ejemplo paso a paso",
+    objetivos:"Objetivos", explicacion:"Explicación", formulas:"Fórmulas y datos clave", figura:"Así se ve", ejemplo:"Ejemplo paso a paso",
     practica:"Pruébalo", vida:"En la vida diaria", errores:"Errores y mitos frecuentes", claves:"Palabras clave",
     miniquiz:"Mini-quiz de la lección", resumen:"Resumen"
   },

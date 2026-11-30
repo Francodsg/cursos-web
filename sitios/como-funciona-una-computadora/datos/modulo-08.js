@@ -44,6 +44,7 @@ También **decodifica video** (ver series sin forzar al procesador) y **codifica
 No siempre como tarjeta separada. Muchos procesadores incluyen **[[gráficos integrados]]**: una GPU pequeña dentro del mismo chip (lección 8.2). Toda computadora necesita alguna GPU para mostrar imagen; la diferencia es si es integrada o dedicada.
 
 ?> Una frase útil: el procesador decide **qué** hay que dibujar; la GPU decide **cómo** se ve cada píxel.`,
+      form: [["Píxeles = ancho × alto", "Full HD: 1920 × 1080 = 2 073 600 píxeles."], ["Píxeles por segundo = píxeles × fps (o Hz)", "Full HD a 60 fps ≈ 124 millones de píxeles por segundo."]],
       fig: "gpu", figTxt: "La GPU tiene miles de núcleos pequeños que trabajan en paralelo.",
       vida: "Cuando ves un video en línea, la GPU decodifica la imagen comprimida. Por eso una laptop puede reproducir video 4K sin calentarse mucho: lo hace una parte especializada del chip gráfico.",
       ej: { enun: "¿Cuántos píxeles por segundo debe dibujar una GPU en una pantalla 2560 × 1440 a 144 Hz?", pasos: ["Píxeles por imagen: 2560 × 1440 = 3 686 400.", "Imágenes por segundo: 144.", "3 686 400 × 144 = 530 841 600."], res: "Unos 531 millones de píxeles por segundo." },
@@ -208,6 +209,7 @@ Para que la sensación sea fluida, importa también que los cuadros lleguen **pa
 Para ganar fps, las GPU usan **escalado con IA**: dibujan la imagen a menor resolución y luego la amplían de forma inteligente, o incluso generan cuadros intermedios. Así se logra mucha calidad con menos trabajo.
 
 ?> En un juego, bajar las sombras y los reflejos suele dar muchos fps con poca pérdida visual; bajar la resolución de las texturas solo ayuda si falta VRAM.`,
+      form: [["fps aproximados al cambiar de resolución ≈ fps × (píxeles antes ÷ píxeles después)", "Si todo el trabajo depende de los píxeles, de Full HD a 4K (4 veces más) los fps bajan a la cuarta parte."]],
       fig: "pixeles", figTxt: "Al final, todo se convierte en el color de cada píxel.",
       vida: "Muchos juegos permiten ver un contador de fps. Si juegas a 40 fps y quieres 60, prueba primero bajar sombras, reflejos y efectos de posprocesado antes que la resolución.",
       ej: { enun: "Un juego va a 120 fps en Full HD. Si lo pasas a 4K y la GPU es el límite, ¿a cuántos fps irá aproximadamente?", pasos: ["4K tiene 4 veces más píxeles que Full HD.", "Si todo el trabajo es de píxeles, tardará unas 4 veces más por cuadro.", "120 ÷ 4 = 30 fps."], res: "Alrededor de 30 fps (en la práctica, algo más, porque no todo depende de los píxeles)." },

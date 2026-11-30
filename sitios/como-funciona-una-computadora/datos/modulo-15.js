@@ -58,6 +58,7 @@ El monitor, el teclado, el mouse y el sistema operativo van aparte. No los olvid
 Las luces de colores y los gabinetes de vidrio son bonitos, pero no hacen la PC más rápida. Primero el rendimiento, la calidad de la fuente y el enfriamiento; después la estética.
 
 ?> Escribe tu objetivo en una frase antes de comprar: «Una PC para estudiar y jugar juegos ligeros en Full HD, con presupuesto X». Te ayudará a no desviarte.`,
+      form: [["Monto por pieza = presupuesto × porcentaje", "PC de juegos con 10 000: tarjeta gráfica 37 % = 3 700."]],
       fig: "compat", figTxt: "El uso y el presupuesto guían la elección de cada pieza.",
       vida: "Mucha gente compra una tarjeta gráfica cara «por si acaso» y luego solo usa la PC para internet y documentos. Ese dinero habría rendido más en un SSD más grande, más RAM o un buen monitor.",
       ej: { enun: "Con un presupuesto de 15 000 para una PC de estudio, ¿cuánto destinar a cada pieza?", pasos: ["Uso estudio: sin tarjeta gráfica; procesador con gráficos integrados.", "Procesador 25 % = 3 750; placa 14 % = 2 100; RAM 13 % = 1 950.", "SSD 15 % = 2 250; fuente 10 % = 1 500; gabinete 8 % = 1 200; sistema y extras 15 % = 2 250."], res: "Un reparto equilibrado sin gastar en una gráfica que no se necesita." },
