@@ -54,7 +54,27 @@ Algunas inversiones con deuda pueden tener sentido en contextos muy específicos
 
 ## Qué hacer si ya cometiste el error
 
-Si ya tienes inversiones financiadas con deuda cara, evalúa con calma: en la mayoría de los casos, conviene **reducir la deuda** lo antes posible, aunque eso signifique vender parte de las inversiones. Pagar una deuda al 35 % es un «rendimiento» garantizado de 35 %.`,
+Si ya tienes inversiones financiadas con deuda cara, evalúa con calma: en la mayoría de los casos, conviene **reducir la deuda** lo antes posible, aunque eso signifique vender parte de las inversiones. Pagar una deuda al 35 % es un «rendimiento» garantizado de 35 %.
+
+## La presión social para invertir ya
+
+En épocas de euforia es común escuchar frases como «si no inviertes ahora te vas a quedar atrás» o «el dinero en el banco pierde valor». Hay algo de verdad en lo segundo (la inflación), pero no justifica saltarse los pasos básicos. Invertir con prisa, sin colchón o con deuda, para «no quedarse atrás», es la receta más común de las pérdidas grandes. Tomarte unos meses para construir tu fondo de emergencia y pagar tus deudas no te deja atrás: te prepara para invertir durante décadas sin interrupciones.
+
+## El costo emocional de la deuda
+
+Además del costo financiero, invertir con dinero prestado tiene un costo emocional: cada caída del mercado se vive con angustia, porque la deuda sigue ahí. Esa angustia empuja a vender en mal momento o a tomar más riesgos para «recuperar». Quien invierte con dinero propio y excedente puede mirar una caída con más calma.
+
+## Una pregunta de control
+
+Antes de invertir cualquier peso, pregúntate: «Si este dinero se quedara 30 % abajo durante tres años, ¿mi vida cambiaría?». Si la respuesta es sí, ese dinero todavía no debería estar en acciones.
+
+## El caso de las «oportunidades únicas»
+
+Cuando alguien te dice que una oportunidad es única y justifica pedir prestado, recuerda que en los mercados casi siempre habrá otra oportunidad. Las que «no pueden esperar» suelen ser las más peligrosas.
+
+## Para recordar
+
+Primero el colchón, luego las deudas caras y después la inversión. Este orden no es una regla rígida para todos, pero protege a la mayoría de los principiantes de los errores que más duelen.`,
   clave: "Invertir **sin fondo de emergencia** obliga a vender en mal momento y convierte caídas temporales en pérdidas permanentes. Invertir **con dinero prestado** es peor: el costo del préstamo es seguro, el rendimiento no, y el apalancamiento multiplica las pérdidas. Orden correcto: colchón, pagar deudas caras, completar colchón, invertir dinero propio.",
   mx: "En México las tasas de tarjetas de crédito y préstamos personales suelen ser muy altas; la **CONDUSEF** publica comparativos del costo anual total (CAT) de créditos. Antes de invertir, compara tu CAT con lo que razonablemente podrías ganar: casi siempre conviene pagar primero la deuda. {{v:2026|condusef}}",
   ej: { p: "La amiga de Diego invirtió sus $40,000 de ahorro en acciones sin fondo de emergencia. Tres meses después la bolsa cae 25 % y ella necesita $15,000 por una emergencia médica.",
@@ -114,7 +134,37 @@ Si en algún momento sientes que «no puedes quedarte fuera» de algo que todos 
 
 ## Volviendo a Diego
 
-Diego hace las preguntas: el influencer ya compró (gana si otros compran), no está registrado como asesor, no muestra su historial de errores, no da datos de la empresa, y predecir que una acción se multiplicará por 5 en un año no es razonable. Decide no comprar. Si la empresa le interesa, la analizará con su ficha fundamental, y si aun así decide invertir, será con un tamaño pequeño y dentro de su plan.`,
+Diego hace las preguntas: el influencer ya compró (gana si otros compran), no está registrado como asesor, no muestra su historial de errores, no da datos de la empresa, y predecir que una acción se multiplicará por 5 en un año no es razonable. Decide no comprar. Si la empresa le interesa, la analizará con su ficha fundamental, y si aun así decide invertir, será con un tamaño pequeño y dentro de su plan.
+
+## Grupos de mensajería y «señales»
+
+Además de las redes abiertas, abundan los grupos privados de mensajería donde se venden «señales» de compra y venta por una cuota mensual. Algunos son simplemente malos consejos; otros son parte de esquemas de manipulación, en los que los organizadores compran antes de enviar la «señal» y venden cuando los miembros compran. Si un grupo te cobra por decirte qué comprar y presume ganancias espectaculares, desconfía.
+
+## El buen contenido existe
+
+También hay creadores de contenido serios, que explican conceptos, citan fuentes, reconocen sus errores, revelan sus intereses y no prometen ganancias. Las señales de un buen contenido suelen ser: explica en lugar de ordenar, muestra riesgos además de beneficios, invita a verificar y no presiona con urgencia. Puedes aprender mucho de ellos, siempre usando tu propio criterio.
+
+## Tus propias reglas
+
+Una regla práctica que muchos inversionistas adoptan: «nunca compro algo que conocí en redes el mismo día; espero al menos una semana, lo analizo con fuentes oficiales y solo entonces decido, con un monto que respete mi plan». Esa semana de espera elimina la mayoría de las compras impulsivas.
+
+## Las recomendaciones de familiares
+
+Cuando la recomendación viene de alguien querido, decir que no puede ser incómodo. Puedes agradecer y decir que primero lo analizarás con tu plan. No tienes que justificar tus decisiones financieras ante nadie: tienes que poder justificarlas ante ti mismo.
+
+## En resumen
+
+Escucha, aprende, verifica y decide tú. Las redes pueden ser una biblioteca útil, pero nunca deberían ser tu asesor.
+
+## Checklist antes de actuar por una recomendación
+
+1. ¿Quién lo recomienda y qué gana si yo compro?
+2. ¿Encontré la información en fuentes oficiales, como los reportes de la emisora en la BMV o BIVA?
+3. ¿Entiendo cómo gana dinero la empresa o el instrumento?
+4. ¿Cabe en mi plan y en mi perfil de riesgo?
+5. ¿Qué haría si cae 40 % al día siguiente?
+
+Si no puedes contestar con calma estas cinco preguntas, todavía no es momento de comprar.`,
   clave: "Los consejos en **redes** y los **«tips»** tienen incentivos ocultos, sesgo de supervivencia y de selección, algoritmos que premian lo extremo y riesgo de manipulación. Antes de actuar pregunta: ¿quién lo dice y qué gana?, ¿está registrado?, ¿qué evidencia hay?, ¿qué pasa si se equivoca?, ¿encaja en mi plan? Una recomendación es el **inicio** de tu investigación, no el final.",
   mx: "En México, quien da **recomendaciones personalizadas de inversión** debe estar autorizado o registrado ante la **CNBV**. La **CONDUSEF** ha emitido alertas sobre fraudes y promociones engañosas en redes sociales. Verifica siempre a la persona o empresa antes de seguir su consejo. {{v:2026|cnbv}}",
   ej: { p: "Diego evalúa la recomendación del influencer con las 6 preguntas.",
@@ -183,7 +233,23 @@ Estas reglas te permiten **participar** en el mercado sin depender de adivinar.
 
 ## Para Diego
 
-En lugar de vender todo, Diego revisa su asignación: las acciones subieron y ahora pesan 72 % frente a su objetivo de 65 %. Rebalancea vendiendo la diferencia y comprando renta fija. Así reduce su riesgo de forma disciplinada, sin apostar a adivinar la próxima caída, y sigue invertido para los próximos años.`,
+En lugar de vender todo, Diego revisa su asignación: las acciones subieron y ahora pesan 72 % frente a su objetivo de 65 %. Rebalancea vendiendo la diferencia y comprando renta fija. Así reduce su riesgo de forma disciplinada, sin apostar a adivinar la próxima caída, y sigue invertido para los próximos años.
+
+## La tentación de esperar «una corrección»
+
+Una variante muy común es no invertir el dinero nuevo porque «seguro viene una corrección». A veces llega y a veces no. Mientras tanto, el dinero se queda en efectivo perdiendo frente a la inflación. Quien esperó una corrección en 2013, en 2017 o en 2021 pudo pasar años viendo subir el mercado desde fuera. Si te preocupa invertir todo de golpe, repártelo en algunas aportaciones (lección 12.8), pero no lo dejes indefinidamente esperando.
+
+## El horizonte cambia el problema
+
+Para quien invierte con un horizonte de 20 o 30 años, el momento exacto de una compra importa mucho menos de lo que parece: lo que más pesa es el tiempo invertido y la constancia de las aportaciones. Para quien necesita el dinero en un año, el momento importa mucho, y por eso ese dinero no debería estar en acciones. En ambos casos, la solución no es adivinar, sino ajustar la asignación al horizonte.
+
+## Un registro honesto
+
+Si alguna vez sientes la tentación de salir y entrar del mercado, anota tus predicciones con fecha y revisa después cuántas acertaste. La mayoría de las personas descubre que su porcentaje de aciertos es mucho menor de lo que recordaba.
+
+## Para recordar
+
+Nadie toca la campana del mínimo ni la del máximo. En lugar de intentar adivinar el momento perfecto, define cuánto aportas, cada cuánto y en qué instrumentos, y deja que el tiempo haga su trabajo. La constancia suele ganarle a la adivinación.`,
   clave: "Adivinar el momento exige acertar **cuándo salir y cuándo volver**. Los **mejores días** suelen estar cerca de los peores: perderse unos pocos reduce mucho el rendimiento. Un mercado caro puede seguir subiendo años. Sustituye la adivinación por **asignación, aportaciones periódicas, rebalanceo, fondo de emergencia y plan escrito**.",
   mx: "Los mejores y peores días del **S&P/BMV IPC** también tienden a concentrarse en periodos de crisis (por ejemplo, 2008 y 2020), igual que en Estados Unidos. Puedes revisar el historial del índice en la BMV o en S&P Dow Jones Indices. {{v:2025|bmv}}",
   ej: { p: "Diego vende todo antes de una caída de 15 %, acierta, pero espera a que «se confirme la recuperación» y vuelve a comprar cuando el mercado ya subió 25 % desde el mínimo.",
@@ -258,7 +324,27 @@ Brad Barber y Terrance Odean estudiaron miles de cuentas de inversionistas indiv
 
 ## Para Diego
 
-Diego calcula que, de haber comprado su ETF y no haber hecho nada, hoy tendría unos $2,300 más. Desactiva las notificaciones, define el día 5 de cada mes como su único día de operación y empieza un diario. La lección le costó dinero, pero le enseñó una de las verdades más importantes de la inversión: **a veces la mejor decisión es no hacer nada**.`,
+Diego calcula que, de haber comprado su ETF y no haber hecho nada, hoy tendría unos $2,300 más. Desactiva las notificaciones, define el día 5 de cada mes como su único día de operación y empieza un diario. La lección le costó dinero, pero le enseñó una de las verdades más importantes de la inversión: **a veces la mejor decisión es no hacer nada**.
+
+## La operación como entretenimiento
+
+Para algunas personas, operar en bolsa se parece más a un pasatiempo emocionante que a una inversión. Las apps con colores, animaciones y notificaciones lo favorecen. No tiene nada de malo disfrutar del tema, pero conviene separar el entretenimiento de la inversión seria: si quieres operar por diversión, hazlo con una cantidad pequeña que puedas perder sin afectar tu plan, y deja el resto de tu patrimonio en tu estrategia de largo plazo.
+
+## El costo del tiempo
+
+Operar con frecuencia también cuesta tiempo y atención: horas frente a la pantalla, preocupación durante el trabajo, distracción en la vida personal. Ese costo no aparece en el estado de cuenta, pero es real. Muchos inversionistas de largo plazo descubren que, al dejar de operar tanto, no solo mejoran sus resultados, sino también su tranquilidad.
+
+## Un experimento
+
+Durante un mes, anota cada vez que sientas ganas de operar, qué te provocó ese impulso (una noticia, aburrimiento, miedo) y si lo hiciste. Al final del mes, revisa: ¿cuántas de esas operaciones estaban en tu plan? Este simple registro suele reducir la operación impulsiva.
+
+## Cuándo sí operar
+
+Operar no es malo en sí: aportar cada mes, rebalancear una vez al año o vender una posición cuya tesis cambió son operaciones necesarias. La diferencia está en que responden a un plan, no a un impulso.
+
+## Para recordar
+
+Menos operaciones suelen significar menos comisiones, menos impuestos, menos errores y más tranquilidad.`,
   clave: "Operar con frecuencia acumula **comisiones, IVA, diferenciales, impuestos y deslizamientos**; la evidencia muestra que, en promedio, quienes más operan obtienen **peores rendimientos netos**. Señales: revisar la app varias veces al día, no poder justificar operaciones, comisiones visibles. Solución: plan escrito, días fijos de operación, sin notificaciones, diario y costos medidos.",
   mx: "En México cada operación paga comisión más **IVA de 16 %** y, al vender con ganancia, **ISR** según la regla vigente. Revisa en tu estado de cuenta mensual cuánto pagaste en comisiones: es la forma más directa de ver el costo de operar. {{v:2026|sat}}",
   ej: { p: "Compara dos inversionistas ficticios con $50,000 durante un año. Ana compra un ETF y no opera más. Beto hace 80 operaciones de $12,000 con un costo total (comisión con IVA + diferencial) de 0.39 % cada una, y sus decisiones, antes de costos, rinden igual que el ETF (8 %).",
@@ -316,7 +402,23 @@ Si ya estás concentrado, no hace falta vender todo de golpe:
 
 ## Para el tío de Diego
 
-Con 80 % de sus ahorros en la empresa donde trabaja, el tío tiene un riesgo enorme. Diego le sugiere (sin ser asesor) leer sobre diversificación y hablar con un asesor certificado. Un plan razonable podría ser vender un 10 % de la posición cada trimestre durante dos años e invertir lo recaudado en ETFs diversificados y deuda gubernamental, para llegar a una posición en la empresa de 10–15 % de su patrimonio.`,
+Con 80 % de sus ahorros en la empresa donde trabaja, el tío tiene un riesgo enorme. Diego le sugiere (sin ser asesor) leer sobre diversificación y hablar con un asesor certificado. Un plan razonable podría ser vender un 10 % de la posición cada trimestre durante dos años e invertir lo recaudado en ETFs diversificados y deuda gubernamental, para llegar a una posición en la empresa de 10–15 % de su patrimonio.
+
+## La concentración por herencia o por éxito
+
+A veces la concentración no es una elección inicial, sino un resultado: heredaste acciones de una empresa, o una inversión pequeña creció tanto que ahora domina tu patrimonio. En ambos casos aplica lo mismo: el riesgo actual es alto aunque el pasado haya sido bueno. Muchas grandes fortunas se perdieron por no diversificar a tiempo una posición que había crecido demasiado.
+
+## «Pero es una gran empresa»
+
+Es posible que lo sea. Pero recuerda que en el pasado también fueron grandes empresas Kodak, Nokia, BlackBerry o General Electric, cuyas acciones perdieron gran parte de su valor cuando sus mercados cambiaron. Ser una gran empresa hoy no garantiza serlo en 20 años. La diversificación es una forma de humildad: aceptar que no sabemos qué empresas dominarán el futuro.
+
+## El mercado completo como alternativa
+
+Comprar un ETF de índice amplio es la forma más sencilla de tener una parte de las pocas empresas que explicarán la mayor parte de la ganancia futura, sin tener que adivinar cuáles serán.
+
+## Una regla práctica
+
+Muchos inversionistas fijan un límite por posición, por ejemplo que ninguna acción individual supere entre 5 % y 10 % de la cartera, y que ningún sector pase de cierto porcentaje. Cuando una posición crece por encima del límite, venden una parte o dejan de aportarle. Es una regla sencilla que obliga a diversificar sin tener que adivinar nada.`,
   clave: "Concentrar el patrimonio en **una sola acción** hace que tu futuro dependa de una sola empresa; la mayoría de las acciones individuales rinde menos que el mercado y unas pocas explican casi toda la ganancia. Invertir mucho en la **empresa donde trabajas** suma un **doble riesgo**: empleo y ahorros. Guía común: ninguna acción más de 5–10 %. Reduce la concentración de forma **gradual y planeada**.",
   mx: "En México algunas empresas ofrecen a sus empleados planes de acciones. Antes de acumular demasiadas, considera el doble riesgo y las reglas fiscales de su venta (consulta con un contador). Revisa también que tu Afore y tus otros ahorros no dependan del mismo sector que tu empleo. {{v:2026|sat}}",
   ej: { p: "El tío tiene $1,000,000: $800,000 en acciones de su empresa y $200,000 en otros activos. La empresa sufre un escándalo y su acción cae 70 %; además, lo despiden.",
@@ -383,7 +485,23 @@ En la euforia, las reglas son: no aumentar tu asignación en acciones porque «e
 
 ## Practica en el simulador
 
-En el simulador **S8** vives mes a mes una caída ficticia de 35 % con mensajes de las emociones típicas de cada etapa, y decides si vendes, mantienes o compras. Al final se compara tu resultado con haber mantenido. Es un buen entrenamiento para reconocer tus reacciones antes de vivirlas con dinero real.`,
+En el simulador **S8** vives mes a mes una caída ficticia de 35 % con mensajes de las emociones típicas de cada etapa, y decides si vendes, mantienes o compras. Al final se compara tu resultado con haber mantenido. Es un buen entrenamiento para reconocer tus reacciones antes de vivirlas con dinero real.
+
+## Euforia y pánico a escala social
+
+Estos comportamientos no son solo individuales: se contagian. En la euforia, las conversaciones de la oficina, la familia y las redes giran en torno a lo mucho que se gana; en el pánico, en torno a lo mucho que se pierde. Esa presión social hace que actuar de forma contraria sea muy incómodo. Por eso las reglas escritas son tan útiles: te permiten actuar según lo que decidiste en calma, no según lo que siente la multitud en ese momento.
+
+## Prepararse en tiempos tranquilos
+
+El mejor momento para decidir qué harás en una crisis es cuando no hay crisis. Revisa tu plan en épocas tranquilas, imagina una caída de 30 % en tu estado de cuenta e imagina tus emociones. Si sientes que no lo soportarías, ajusta tu asignación ahora, no cuando ya esté ocurriendo. Hacerlo en plena caída significaría vender barato.
+
+## Recordar las recuperaciones
+
+Ayuda mucho recordar los datos históricos de recuperación de los índices amplios (lección 1.8): en la mayoría de las crisis, los mercados se recuperaron con el tiempo, a veces rápido y a veces después de años. No hay garantía, pero el patrón histórico es una buena razón para no tomar decisiones irreversibles en el momento de mayor miedo.
+
+## Para recordar
+
+En calma decides, en la tormenta ejecutas lo decidido.`,
   clave: "El error de **comprar en euforia y vender en pánico** convierte caídas temporales en pérdidas permanentes. La **brecha del comportamiento** hace que los inversionistas obtengan menos que sus propios fondos. Reglas: **plan escrito** para las caídas, asignación que puedas soportar, **aportaciones automáticas**, **rebalanceo**, esperar 72 horas antes de vender por miedo y menos noticias.",
   mx: "En las crisis, en México se suman dos movimientos: la caída de la bolsa y la depreciación del peso. Esa combinación puede intensificar el pánico; recuerda que el peso más débil también puede amortiguar la caída de tus inversiones en dólares. Tener un plan escrito ayuda a no reaccionar a los titulares.",
   ej: { p: "Diego tiene $50,000 en un ETF. El mercado cae 35 % y luego sube 60 % desde el mínimo. Compara tres conductas.",
@@ -466,7 +584,23 @@ No controlas los mercados, pero sí:
 
 ## Para Diego
 
-Diego se acostumbra a calcular sus resultados con tres preguntas: ¿cuánto pagué en costos?, ¿cuánto pagaré de impuestos?, ¿cuánto fue la inflación? Usa las calculadoras C3, C4 y C5, y anota su rendimiento real neto en su diario cada año.`,
+Diego se acostumbra a calcular sus resultados con tres preguntas: ¿cuánto pagué en costos?, ¿cuánto pagaré de impuestos?, ¿cuánto fue la inflación? Usa las calculadoras C3, C4 y C5, y anota su rendimiento real neto en su diario cada año.
+
+## Los costos y el tiempo
+
+Una diferencia de 1 o 2 puntos de costo al año parece pequeña en un año, pero a lo largo de 20 o 30 años puede significar una parte enorme de tu patrimonio final (lección 3.5). Lo mismo con los impuestos: diferirlos (no vender sin necesidad) permite que ese dinero siga creciendo. Y la inflación, aunque sea moderada, reduce de forma silenciosa el valor de todo lo que no crece al menos a su ritmo.
+
+## Un ejercicio anual
+
+Cada año, calcula tres números: cuánto pagaste en costos (en pesos y en porcentaje), cuánto pagaste o pagarás en impuestos, y cuál fue tu rendimiento real neto. Compáralos con una alternativa sencilla, como un ETF de índice amplio o los CETES. Si tus costos son altos y tu rendimiento real neto es bajo frente a esa alternativa, es momento de revisar tu estrategia.
+
+## La honestidad con uno mismo
+
+Medir en términos reales netos puede ser desalentador al principio, porque las cifras se ven menores. Pero es la única forma de saber si realmente estás avanzando hacia tus metas. Es mejor una cifra modesta y verdadera que una impresionante y engañosa.
+
+## Ejemplo rápido
+
+Si tu cartera subió 10 % en un año, pagaste 1.5 % en costos, alrededor de 1 % en impuestos y la inflación fue de 4.5 %, tu ganancia real neta fue cercana a 3 %, no 10 %. Siguen siendo buenas noticias, pero la cifra que importa para tus metas es la segunda. Este cálculo aproximado es suficiente para tomar mejores decisiones; las cifras exactas de impuestos debes verificarlas con tu constancia fiscal y el SAT.`,
   clave: "Lo que importa es el **rendimiento real neto**: después de **comisiones** (con IVA, diferenciales, gastos de fondos, tipo de cambio, cuotas), **impuestos** y **inflación**. Un «40 % en 5 años» puede ser alrededor de **1 % anual real**. Compara inversiones en la misma base (netas, anualizadas, reales). Controla lo que puedes: costos bajos, operar poco y medir siempre en términos reales.",
   mx: "Para calcular tu rendimiento real neto en México usa: tu **estado de cuenta** (comisiones e IVA), tu **constancia fiscal** (impuestos y retenciones) y la inflación del **INPC** del INEGI. Las calculadoras C3, C4 y C5 del curso te ayudan; verifica las tasas fiscales vigentes. {{v:2026|inegi}}",
   ej: { p: "Una inversión de $80,000 vale $104,000 en 3 años. Comisiones pagadas: $1,600. ISR al vender: 10 % sobre la ganancia neta de comisiones. Inflación acumulada de 3 años: 13 %.",
