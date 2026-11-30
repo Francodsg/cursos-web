@@ -333,5 +333,304 @@ Diversificar significa que **nunca tendrás el mejor resultado posible** (el de 
     ["¿Cuántas acciones de distintos sectores eliminan gran parte del riesgo específico según estudios clásicos?", ["1 o 2", "Entre 20 y 30", "500 exactas", "Ninguna cantidad"], 1, "Un ETF amplio lo logra con una sola compra."]
   ],
   res: ["Diversificar reduce el riesgo específico sin bajar el rendimiento esperado.", "Con 20–30 acciones de sectores distintos o un ETF amplio se elimina gran parte.", "La correlación mide cuánto se mueven juntos los activos.", "Diversifica por empresas, sectores, países, activos y tiempo.", "Cuidado con la falsa diversificación."],
-  g: ["diversificacion", "correlacion", "riesgo-especifico", "riesgo-mercado", "etf", "cartera"], h: ["S7"] }
-], []);
+  g: ["diversificacion", "correlacion", "riesgo-especifico", "riesgo-mercado", "etf", "cartera"], h: ["S7"] },
+{ n: "12.6", t: "Asignación de activos", min: 45,
+  sit: "Diego ya entiende riesgo, perfil y diversificación. Ahora debe decidir algo concreto: ¿qué porcentaje de su dinero de largo plazo va a acciones mexicanas, acciones internacionales, renta fija y liquidez?",
+  obj: ["Explicar qué es la asignación de activos y por qué es una de las decisiones más importantes.", "Conocer carteras modelo educativas para distintos perfiles.", "Construir una asignación propia y documentarla."],
+  exp: `## La decisión más importante
+
+La **asignación de activos** es el reparto de tu dinero entre grandes clases de activos: renta variable (acciones), renta fija (bonos, CETES), liquidez y, en su caso, otros activos (bienes raíces a través de FIBRAs). Estudios clásicos sobre fondos de pensiones (Brinson, Hood y Beebower, 1986) encontraron que la asignación de activos explica la mayor parte de la **variación** de los rendimientos de una cartera a lo largo del tiempo, más que la selección de valores concretos o el momento de compra. En otras palabras: decidir **cuánto** en acciones y **cuánto** en bonos importa más que elegir la «mejor» acción.
+
+## Carteras modelo educativas
+
+Estas carteras son **ejemplos educativos**, no recomendaciones. Muestran cómo podrían combinarse las piezas para tres perfiles:
+
+| Componente | Conservadora | Moderada | Dinámica |
+|---|---|---|---|
+| Liquidez y CETES cortos | 20 % | 10 % | 5 % |
+| Deuda gubernamental de mediano y largo plazo (incluye Udibonos) | 50 % | 35 % | 15 % |
+| Acciones mexicanas (ETF del IPC o fondo indexado) | 10 % | 20 % | 25 % |
+| Acciones internacionales (ETF global o del S&P 500 vía SIC) | 15 % | 30 % | 50 % |
+| FIBRAs u otros | 5 % | 5 % | 5 % |
+| **Total renta variable (aprox.)** | **≈ 30 %** | **≈ 55 %** | **≈ 80 %** |
+
+Observa varias ideas:
+
+- La renta variable se reparte entre **México y el extranjero**, para no depender de un solo país (lección 12.5).
+- La renta fija se escalona entre **corto y largo plazo** y se protege en parte contra la **inflación** (Udibonos).
+- Hay una parte en **liquidez** para oportunidades o imprevistos, además del fondo de emergencia (que va aparte).
+
+## Construir la tuya: pasos
+
+1. **Separa por metas**: fondo de emergencia, metas de corto plazo y largo plazo tienen asignaciones distintas (lección 12.3).
+2. **Elige el porcentaje de renta variable** para tu meta de largo plazo según tu perfil y la prueba de la caída: ¿podrías soportar ver tu cartera caer 30 % en un año malo?
+3. **Reparte la renta variable** entre México y el extranjero, considerando el riesgo cambiario y que tus gastos son en pesos.
+4. **Reparte la renta fija** entre plazos e instrumentos.
+5. **Elige vehículos baratos y diversificados** (ETFs, fondos indexados, Cetesdirecto) para cada pieza.
+6. **Escribe tu asignación** en tu plan (herramienta «Mi plan de inversión») con los porcentajes objetivo y las bandas de rebalanceo (lección 12.7).
+
+## Simple es mejor
+
+Una cartera de tres o cuatro piezas bien elegidas suele ser suficiente para la mayoría: por ejemplo, un ETF global de acciones, un ETF o fondo de acciones mexicanas, CETES o deuda gubernamental y, si se desea, Udibonos. Más piezas no significan más diversificación si se repiten (lección 12.5), y sí significan más trabajo y más costos.
+
+## Asignación y edad
+
+Con el paso de los años, muchas personas reducen gradualmente su porcentaje en renta variable para que una caída grande cerca de su retiro no las afecte tanto. Es la lógica de las Siefores generacionales (lección 3.2). No hay una fórmula única: lo importante es que el reparto siga coincidiendo con tu horizonte y tu capacidad de riesgo.
+
+## Lo que no hace la asignación
+
+No elimina el riesgo, no garantiza rendimientos y no te dice qué pasará el próximo año. Lo que sí hace es darte un **mapa**: sabes qué tienes, por qué lo tienes y cuánto podrías perder en un año malo. Ese mapa es lo que te permite mantener el rumbo en las tormentas.
+
+## La asignación de Diego
+
+Para su meta de retiro, Diego elige una asignación **moderada con inclinación dinámica**: 65 % en renta variable (25 % ETF del IPC, 40 % ETF global vía SIC), 30 % en deuda gubernamental (15 % CETES escalonados, 15 % Udibonos a través de Cetesdirecto) y 5 % en una FIBRA diversificada. La escribe en su plan con la fecha y la razón de cada porcentaje.`,
+  clave: "La **asignación de activos** (cuánto en renta variable, renta fija, liquidez y otros) explica la mayor parte de la variación de los rendimientos de una cartera. Elige el porcentaje de renta variable según perfil y horizonte, repártelo entre **México y el extranjero**, escalona la renta fija, usa **vehículos baratos y diversificados** y escribe tus porcentajes objetivo. Simple suele ser mejor.",
+  mx: "Para construir una asignación desde México puedes combinar **ETFs locales** (por ejemplo, del IPC), **ETFs del SIC** (acciones internacionales), **valores gubernamentales** en Cetesdirecto o con una casa de bolsa (CETES, Bonos M, Udibonos) y, si lo deseas, **FIBRAs**. Las carteras del curso son ejemplos educativos, no recomendaciones. {{v:2026|cetesdirecto}}",
+  ej: { p: "Diego aplica su asignación (25 % ETF del IPC, 40 % ETF global, 15 % CETES, 15 % Udibonos, 5 % FIBRA) a $60,000.",
+    pasos: ["ETF del IPC: 60,000 × 25 % = $15,000.", "ETF global: 60,000 × 40 % = $24,000.", "CETES: 60,000 × 15 % = $9,000; Udibonos: $9,000.", "FIBRA: 60,000 × 5 % = $3,000.", "Renta variable total: 15,000 + 24,000 = $39,000 (65 %)."],
+    r: "Reparto: $15,000 + $24,000 en acciones, $18,000 en deuda gubernamental y $3,000 en FIBRA." },
+  real: { t: "Brinson, Hood y Beebower (1986), en un estudio sobre 91 grandes fondos de pensiones de Estados Unidos, encontraron que la política de asignación de activos explicaba en promedio más del 90 % de la variación de los rendimientos trimestrales de los fondos a lo largo del tiempo.", f: "Brinson, G., Hood, L. y Beebower, G. (1986). «Determinants of Portfolio Performance», Financial Analysts Journal", u: "", v: "1986" },
+  err: ["Dedicar horas a elegir acciones sin decidir la asignación.", "Tener toda la renta variable en México.", "Construir carteras con demasiadas piezas que se repiten.", "No escribir los porcentajes objetivo."],
+  act: { p: "Usa la herramienta «Mi plan de inversión» y escribe tu asignación objetivo para tu meta de largo plazo: porcentajes de liquidez, deuda, acciones mexicanas, acciones internacionales y otros. Explica en una frase cada porcentaje.", s: "Respuesta personal. Comprueba que: (1) el total sume 100 %; (2) el porcentaje de renta variable sea coherente con tu perfil y la prueba de la caída; (3) no todo esté en México; (4) uses vehículos diversificados y baratos." },
+  q: [
+    ["¿Qué es la asignación de activos?", ["El reparto entre grandes clases de activos", "Elegir la mejor acción", "Comprar en el mejor momento", "Pagar comisiones"], 0, "Cuánto en acciones, bonos, liquidez…"],
+    ["Según estudios clásicos, ¿qué explica la mayor parte de la variación de los rendimientos de una cartera?", ["La asignación de activos", "El día de la semana", "La app usada", "El color del logo"], 0, "Brinson, Hood y Beebower (1986)."],
+    ["¿Por qué repartir la renta variable entre México y el extranjero?", ["Para no depender de un solo país", "Para pagar menos IVA", "Porque es obligatorio", "No tiene sentido"], 0, "México pesa menos de 1 % del mundo."],
+    ["Más piezas en una cartera siempre significan más diversificación.", ["Verdadero", "Falso"], 1, "Si se repiten, no."],
+    { t: "num", p: "Con $80,000 y una asignación de 55 % en renta variable, ¿cuánto va a renta variable?", r: 44000, u: "$", tol: 0.001, e: "80,000 × 0.55 = $44,000." }
+  ],
+  res: ["La asignación de activos es una de las decisiones más importantes.", "Elige renta variable según perfil y horizonte.", "Reparte entre México y el extranjero, y escalona la renta fija.", "Usa vehículos baratos y diversificados; simple es mejor.", "Escribe tus porcentajes objetivo en tu plan."],
+  g: ["asignacion-activos", "renta-variable", "renta-fija", "diversificacion", "etf", "udibono"], h: ["plan", "S7"] },
+
+{ n: "12.7", t: "Rebalanceo", min: 40, e: true,
+  sit: "Diego empezó con 65 % en acciones y 35 % en renta fija y liquidez. Después de un gran año para las acciones, su app muestra 74 % y 26 %. ¿Debe hacer algo?",
+  obj: ["Explicar qué es el rebalanceo y por qué controla el riesgo.", "Calcular los ajustes para volver a la asignación objetivo.", "Elegir un método de rebalanceo: por calendario, por bandas o con aportaciones."],
+  exp: `## Las carteras se desvían solas
+
+Con el tiempo, los activos que más suben ganan peso en tu cartera y los que bajan lo pierden. Si no haces nada, tu cartera va cambiando de perfil sin que lo decidas: después de años buenos para las acciones, terminas con más riesgo del que querías; después de años malos, con menos.
+
+El **rebalanceo** consiste en **regresar periódicamente a tu asignación objetivo**: vender un poco de lo que subió y comprar de lo que bajó, o usar las nuevas aportaciones para comprar lo que quedó por debajo.
+
+## Por qué sirve
+
+1. **Controla el riesgo**: mantiene la cartera en el perfil que elegiste.
+2. **Disciplina contraria a la emoción**: te obliga a vender algo caro y comprar algo barato, lo contrario de lo que suele dictar el instinto.
+3. **No requiere predecir**: no necesitas saber qué subirá; solo sigues la regla.
+
+El rebalanceo **no busca aumentar el rendimiento** (a veces lo aumenta un poco, a veces lo reduce); su objetivo principal es **mantener el riesgo bajo control**.
+
+## El caso de Diego
+
+Cartera de $100,000, objetivo 65 % / 35 %. Tras un año, vale $110,000: acciones $81,400 (74 %) y renta fija $28,600 (26 %).
+
+- Meta de acciones: 110,000 × 65 % = $71,500 → **vender** 81,400 − 71,500 = **$9,900**.
+- Meta de renta fija: 110,000 × 35 % = $38,500 → **comprar** 38,500 − 28,600 = **$9,900**.
+
+Con la calculadora **C14** puedes hacer este cálculo con tres activos y una aportación nueva.
+
+## Métodos
+
+| Método | Cómo funciona | Ventajas | Desventajas |
+|---|---|---|---|
+| **Por calendario** | Una vez al año (o cada semestre), en una fecha fija | Sencillo, poco tiempo | Puede rebalancear aunque la desviación sea mínima |
+| **Por bandas** | Solo cuando un activo se desvía más de cierto margen (por ejemplo, ±5 puntos) | Actúa solo cuando hace falta | Requiere revisar más seguido |
+| **Con aportaciones** | Dirigir las nuevas aportaciones a lo que está por debajo del objetivo | Evita vender (menos comisiones e impuestos) | Funciona si las aportaciones son grandes respecto a la cartera |
+| **Combinado** | Revisión anual con bandas, priorizando las aportaciones | Equilibrado | — |
+
+Muchos inversionistas usan un método combinado: revisan una vez al año y solo rebalancean si algún activo se desvió más de 5 puntos, usando primero las aportaciones nuevas.
+
+## Costos e impuestos
+
+Vender para rebalancear genera **comisiones**, **IVA** y, si hay ganancia, **ISR** (lección 6.6). Por eso conviene:
+
+- Rebalancear con **aportaciones nuevas** cuando sea posible.
+- No rebalancear por desviaciones pequeñas.
+- Considerar los costos antes de cada venta.
+
+## El rebalanceo en las crisis
+
+El momento en que el rebalanceo es más difícil emocionalmente es en una crisis: tu regla te dice que **compres acciones** cuando todo el mundo está vendiendo. Quienes lo hicieron en marzo de 2009 o en marzo de 2020 compraron cerca de los mínimos. No es garantía de nada (las caídas pueden seguir), pero una regla escrita de antemano ayuda a actuar con disciplina cuando el miedo dice lo contrario.
+
+## Para Diego
+
+Diego escribe en su plan: «Revisaré mi cartera cada enero. Si las acciones se desvían más de 5 puntos de 65 %, rebalancearé, primero con mis aportaciones y, si no alcanza, vendiendo». Este año la desviación fue de 9 puntos, así que rebalancea: decide usar sus aportaciones de los próximos meses para comprar renta fija y vender solo una parte de acciones.`,
+  clave: "El **rebalanceo** regresa la cartera a su **asignación objetivo**: vende un poco de lo que subió y compra de lo que bajó, o dirige las **aportaciones** a lo que está por debajo. Controla el **riesgo** y da disciplina contra las emociones. Métodos: **calendario**, **bandas** (por ejemplo ±5 puntos) o **con aportaciones**. Considera comisiones e impuestos.",
+  mx: "En México, vender para rebalancear genera comisión con **IVA** y, si hay ganancia en bolsa, **ISR** según la regla vigente. Por eso conviene rebalancear con aportaciones nuevas cuando sea posible. Las Afores rebalancean sus Siefores dentro de los límites de su régimen de inversión. {{v:2026|sat}}",
+  ej: { p: "Cartera con objetivo 60 % acciones, 30 % renta fija y 10 % liquidez. Hoy: acciones $54,000, renta fija $34,000, liquidez $12,000. Diego aportará $10,000 nuevos.",
+    pasos: ["Total con aportación: 54,000 + 34,000 + 12,000 + 10,000 = $110,000.", "Metas: acciones 66,000; renta fija 33,000; liquidez 11,000.", "Ajustes: acciones +12,000; renta fija −1,000; liquidez −1,000.", "Con los $10,000 nuevos más $1,000 de renta fija y $1,000 de liquidez, compra $12,000 de acciones; prácticamente sin vender acciones."],
+    r: "Usando la aportación, Diego rebalancea comprando $12,000 en acciones y moviendo solo $2,000 de los otros activos." },
+  real: { t: "Vanguard ha publicado estudios sobre rebalanceo («Best practices for portfolio rebalancing») que concluyen que su principal beneficio es controlar el riesgo, y que revisar con una frecuencia anual o semestral y bandas de alrededor de 5 puntos ofrece un equilibrio razonable entre control de riesgo y costos.", f: "Vanguard Research, «Best practices for portfolio rebalancing»", u: "https://corporate.vanguard.com", v: "2022" },
+  err: ["No rebalancear nunca y terminar con un riesgo que no elegiste.", "Rebalancear por desviaciones mínimas y pagar costos innecesarios.", "Abandonar la regla en una crisis.", "Ignorar los impuestos de las ventas."],
+  act: { p: "Con la calculadora C14: cartera de acciones $70,000, renta fija $20,000, efectivo $10,000; objetivo 60/30/10; sin aportación. ¿Cuánto compras o vendes de cada uno?", s: "Total $100,000. Metas: 60,000 / 30,000 / 10,000. Ajustes: vender $10,000 de acciones, comprar $10,000 de renta fija, efectivo sin cambio." },
+  q: [
+    ["¿Qué es el rebalanceo?", ["Regresar la cartera a su asignación objetivo", "Comprar lo que más subió", "Vender todo en una caída", "Cambiar de broker"], 0, "Mantiene el riesgo elegido."],
+    ["El objetivo principal del rebalanceo es…", ["Controlar el riesgo", "Garantizar más rendimiento", "Pagar menos impuestos siempre", "Predecir el mercado"], 0, "Aunque a veces mejore el rendimiento."],
+    ["¿Qué método evita vender?", ["Rebalancear con aportaciones nuevas", "Por calendario siempre vendiendo", "No rebalancear", "Usar apalancamiento"], 0, "Menos comisiones e impuestos."],
+    ["En una crisis, la regla de rebalanceo suele pedir…", ["Comprar acciones", "Vender todas las acciones", "No hacer nada nunca", "Comprar criptoactivos"], 0, "Lo contrario de lo que dicta el miedo."],
+    { t: "num", p: "Cartera de $200,000 con objetivo 70 % acciones. Las acciones valen hoy $156,000. ¿Cuánto hay que vender para volver al objetivo?", r: 16000, u: "$", tol: 0.001, e: "Meta: 140,000; vender 156,000 − 140,000 = $16,000." }
+  ],
+  res: ["Las carteras se desvían con el tiempo.", "Rebalancear devuelve la asignación objetivo y controla el riesgo.", "Métodos: calendario, bandas y aportaciones.", "Considera comisiones e impuestos.", "Escribe tu regla y síguela, sobre todo en las crisis."],
+  g: ["rebalanceo", "asignacion-activos", "comision", "isr"], h: ["C14", "plan"] },
+
+{ n: "12.8", t: "Aportaciones periódicas o suma única", min: 40,
+  sit: "Diego recibe un bono de $60,000 en diciembre. Duda: ¿lo invierte todo de una vez o lo reparte en 6 compras mensuales de $10,000? Un amigo le dice que «siempre conviene repartir». ¿Es cierto?",
+  obj: ["Explicar el promedio de costo con aportaciones periódicas.", "Comparar aportaciones periódicas e inversión de suma única según la evidencia.", "Elegir un método según tu situación y tu psicología."],
+  exp: `## Aportaciones periódicas
+
+Invertir una **cantidad fija** cada cierto tiempo (por ejemplo, $1,000 al mes) tiene un efecto interesante llamado **promedio de costo**: cuando el precio está bajo, tu dinero compra **más** títulos; cuando está alto, compra **menos**. Por eso tu **costo promedio** termina **por debajo del precio promedio** del periodo.
+
+Ejemplo con la calculadora **C15**: $1,000 al mes durante 6 meses a precios de $50, $40, $32, $38, $45 y $52:
+
+- Títulos acumulados: ≈ 144.0.
+- Invertido: $6,000.
+- **Costo promedio**: ≈ **$41.66** por título.
+- **Precio promedio**: ≈ $42.83.
+- Valor al último precio ($52): ≈ $7,489 → **+24.8 %**.
+
+Si hubiera invertido los $6,000 de golpe al inicio (a $50), tendría 120 títulos y valdrían $6,240 → +4 %. En **este** ejemplo, con una caída fuerte en medio, repartir fue mucho mejor.
+
+## Pero la evidencia no es tan simple
+
+Cuando ya **tienes** una suma disponible (como el bono de Diego), la comparación honesta es: invertirla toda hoy contra repartirla en varios meses. Un estudio de Vanguard (2012) analizó datos históricos de Estados Unidos, Reino Unido y Australia y encontró que la **suma única superó a las aportaciones repartidas en aproximadamente dos de cada tres periodos**. La razón es sencilla: como los mercados de acciones han subido más veces de las que han bajado, el dinero que espera en efectivo suele perderse parte de esa subida.
+
+Pero en **un tercio** de los casos repartir fue mejor (como en el ejemplo con la caída), y repartir reduce el **arrepentimiento**: el riesgo de invertir todo justo antes de una caída.
+
+## Dos situaciones distintas
+
+| Situación | Lo que suele aplicar |
+|---|---|
+| **Ahorras de tu sueldo cada mes** | Las aportaciones periódicas no son una elección: es la forma natural de invertir lo que vas ahorrando. Automatizarlas es una de las mejores prácticas. |
+| **Recibes una suma grande** (bono, herencia, venta de un bien) | Históricamente, invertirla de una vez ha ganado más a menudo; repartirla en pocos meses reduce el riesgo de arrepentimiento. Ambas son razonables si el destino y la asignación son correctos. |
+
+## Cómo decidir con una suma grande
+
+1. **Primero**: ¿está completo tu fondo de emergencia? ¿Tienes deudas caras? (lección 12.4).
+2. **Asignación**: decide el reparto objetivo (lección 12.6). Una parte de la suma puede ir directamente a renta fija, que no tiene el mismo dilema.
+3. **Psicología**: si invertir todo hoy y ver una caída de 20 % el mes siguiente te haría abandonar el plan, repartir en 3 a 6 meses puede ser mejor para ti, aunque estadísticamente rinda algo menos.
+4. **Escribe el plan**: fechas y montos de cada compra, y síguelo sin intentar adivinar.
+
+## Ventajas de las aportaciones automáticas
+
+- Crean el **hábito** de invertir.
+- Eliminan la tentación de **adivinar el momento** (lección 13.3).
+- Aprovechan el promedio de costo en las caídas.
+- Hacen que las caídas se vivan como **oportunidad** («este mes compro más barato») en lugar de amenaza.
+
+Recuerda la lección 6.5: si tu intermediario cobra comisión mínima, ajusta la frecuencia (por ejemplo, mensual en lugar de semanal).
+
+## Para Diego
+
+Diego decide: su fondo de emergencia está completo y no tiene deudas caras. De los $60,000, invierte $20,000 de inmediato según su asignación (incluida la parte de renta fija) y los $40,000 restantes en 4 compras mensuales de $10,000. Además, mantiene su aportación automática de $2,000 al mes de su sueldo.`,
+  clave: "Con **aportaciones periódicas** de monto fijo compras más títulos cuando el precio baja: tu **costo promedio** queda por debajo del precio promedio. Si ya tienes una **suma grande**, históricamente invertirla **de una vez** ganó en unos **2 de cada 3** periodos (Vanguard), pero repartirla reduce el arrepentimiento. Elige según tu situación y psicología, y escribe el plan.",
+  mx: "En México puedes automatizar aportaciones en **Cetesdirecto** (ahorro recurrente) y en muchas casas de bolsa (aportaciones programadas a fondos o, en algunos casos, ETFs). Considera la **comisión mínima** de tu intermediario al elegir la frecuencia. {{v:2026|cetesdirecto}}",
+  ej: { p: "Diego invierte $1,000 mensuales en un ETF durante 4 meses con precios de $20, $16, $18 y $22.",
+    pasos: ["Títulos: 1,000/20 + 1,000/16 + 1,000/18 + 1,000/22 = 50 + 62.5 + 55.56 + 45.45 ≈ 213.5.", "Costo promedio: 4,000 ÷ 213.5 ≈ $18.73.", "Precio promedio: (20 + 16 + 18 + 22) ÷ 4 = $19.00.", "Valor final: 213.5 × 22 ≈ $4,697 → +17.4 %."],
+    r: "Costo promedio ≈ $18.73, menor que el precio promedio ($19.00); valor final ≈ $4,697 (+17.4 %)." },
+  real: { t: "Vanguard (2012), en el estudio «Dollar-cost averaging just means taking risk later», encontró que en datos históricos de Estados Unidos, Reino Unido y Australia invertir una suma de una vez superó a repartirla en 12 meses en alrededor de dos tercios de los periodos analizados.", f: "Vanguard Research (2012), «Dollar-cost averaging just means taking risk later»", u: "https://corporate.vanguard.com", v: "2012" },
+  err: ["Creer que repartir siempre es mejor que invertir de una vez.", "Dejar una suma grande en efectivo indefinidamente esperando el «momento».", "Hacer aportaciones muy pequeñas con comisión mínima alta.", "No automatizar las aportaciones del sueldo."],
+  act: { p: "Con la calculadora C15, compara $500 mensuales durante 6 meses en dos escenarios de precios: (a) 30, 32, 34, 36, 38, 40; (b) 40, 34, 28, 30, 35, 40. ¿En cuál el promedio de costo ayudó más?", s: "(a) Precios siempre subiendo: el costo promedio (≈ $34.6) queda un poco por debajo del promedio ($35), pero invertir todo al inicio a $30 habría sido mejor. (b) Con una caída en medio: el costo promedio (≈ $33.9) queda por debajo del precio promedio ($34.5) y el resultado final supera a haber invertido todo a $40." },
+  q: [
+    ["¿Qué es el promedio de costo?", ["Invertir una cantidad fija periódicamente, comprando más títulos cuando el precio baja", "Comprar todo de una vez", "Vender en cada caída", "Un tipo de bono"], 0, "Tu costo promedio queda debajo del precio promedio."],
+    ["Según el estudio de Vanguard, con una suma ya disponible, invertir de una vez ganó…", ["En unos dos de cada tres periodos", "Siempre", "Nunca", "La mitad exacta"], 0, "Porque el mercado ha subido más veces de las que ha bajado."],
+    ["Repartir una suma grande en varios meses puede reducir el arrepentimiento.", ["Verdadero", "Falso"], 0, "Aunque estadísticamente rinda algo menos."],
+    ["Para quien ahorra de su sueldo, las aportaciones periódicas…", ["Son la forma natural de invertir", "Están prohibidas", "Siempre son peores", "No sirven"], 0, "Automatizarlas es buena práctica."],
+    { t: "num", p: "Inviertes $600 en dos meses a precios de $30 y $20 ($300 cada mes). ¿Costo promedio por título?", r: 24, u: "$", tol: 0.001, e: "Títulos: 10 + 15 = 25; 600 ÷ 25 = $24." }
+  ],
+  res: ["Las aportaciones de monto fijo compran más títulos cuando el precio baja.", "El costo promedio queda por debajo del precio promedio.", "Con una suma grande, invertir de una vez ganó más a menudo históricamente.", "Repartir reduce el arrepentimiento: elige según tu psicología.", "Automatiza tus aportaciones del sueldo."],
+  g: ["costo-promedio", "interes-compuesto", "market-timing", "comision"], h: ["C15", "C2"] },
+
+{ n: "12.9", t: "Tamaño de posición y stop", min: 40,
+  sit: "Diego quiere comprar acciones de una empresa individual que analizó, además de sus ETFs. Se pregunta: ¿cuánto dinero debería poner? ¿Todo lo que tiene para acciones individuales o solo una parte? ¿Y dónde saldría si se equivoca?",
+  obj: ["Definir límites de concentración por empresa y por sector.", "Calcular el tamaño de posición según el riesgo máximo aceptado.", "Elegir criterios de salida: stop técnico o criterio fundamental."],
+  exp: `## Primero, límites de concentración
+
+Antes de calcular cuántas acciones comprar, conviene fijar **límites**:
+
+- **Por empresa**: por ejemplo, ninguna acción individual mayor a **5 %** de la cartera total.
+- **Por sector**: por ejemplo, ningún sector mayor a 20–25 %.
+- **Acciones individuales en total**: por ejemplo, no más de 20 % de la cartera; el resto en ETFs y fondos diversificados.
+
+Estos números son ejemplos; lo importante es que tengas **algún** límite escrito. Así, si una empresa quiebra, tu cartera sufre, pero no se destruye (lección 12.5).
+
+## El tamaño según el riesgo
+
+Una técnica muy usada es decidir **cuánto estás dispuesto a perder** en una idea si sale mal (por ejemplo, **1 %** de tu cartera) y, con eso y tu precio de salida, calcular cuántas acciones comprar:
+
+acciones = (capital × riesgo %) ÷ (precio de entrada − precio de salida)
+
+Ejemplo con la calculadora **C13**: capital $50,000, riesgo 1 % ($500), entrada $40, stop $36.
+
+- Riesgo por acción: 40 − 36 = $4.
+- Acciones: 500 ÷ 4 = **125** acciones ($5,000, que es 10 % del capital).
+- Si el límite por empresa es 5 % ($2,500), manda el más restrictivo: **62** acciones ($2,480), arriesgando unos $248.
+
+La idea clave: **el tamaño de tu posición depende de qué tan lejos está tu salida**. Si tu stop está lejos, compras menos; si está cerca, puedes comprar más (respetando los límites).
+
+## Criterios de salida
+
+Hay dos grandes enfoques, y conviene decidir **antes** de comprar cuál usarás:
+
+1. **Stop de precio** (técnico): vender si el precio cierra por debajo de cierto nivel (lección 4.6). Ventaja: limita la pérdida en condiciones normales. Desventajas: huecos de precio y que el ruido te saque de una buena empresa.
+2. **Criterio fundamental**: vender si cambia la **tesis**: márgenes que caen dos trimestres seguidos, deuda que se dispara, pérdida del foso, fraude, o si el precio supera mucho tu valor estimado. Ventaja: no te saca por ruido. Desventaja: puede tardar en reaccionar y la pérdida puede ser grande, por eso el **tamaño** debe ser pequeño.
+
+Muchos inversionistas de largo plazo usan el criterio fundamental con posiciones pequeñas; muchos operadores de corto plazo usan stops de precio.
+
+## El riesgo de la cartera completa
+
+Si tienes 10 acciones individuales y en cada una arriesgas 1 %, en el peor caso (si todas tocaran su stop a la vez, algo posible en una crisis) perderías alrededor de 10 % de la cartera, sin contar huecos. Piensa en el riesgo **total**, no solo en el de cada idea.
+
+## La regla de no promediar a la baja sin razón
+
+Una tentación frecuente es comprar más de una acción que bajó «para bajar el costo promedio». Puede tener sentido si tu tesis fundamental sigue intacta y respetas tus límites, pero es peligroso si lo haces solo para no aceptar el error. Antes de comprar más, pregúntate: ¿la compraría hoy si no la tuviera? (lección 6.1).
+
+## ETFs y tamaño
+
+Para tus ETFs diversificados, el «tamaño de posición» lo define tu **asignación de activos** (lección 12.6), no un stop: un ETF de índice amplio no necesita una salida por precio, porque su riesgo específico es muy bajo y tu horizonte es largo. El tamaño de posición y los stops son herramientas para la parte de **acciones individuales** o de operaciones de corto plazo.
+
+## Para Diego
+
+Su cartera es de $60,000. Límite: 5 % por empresa ($3,000) y 15 % en acciones individuales en total ($9,000). Para Tortas del Bajío (ficticia) usa un criterio fundamental de salida y un tamaño de $3,000. Sabe que, si la empresa tuviera un problema grave, podría perder buena parte de esos $3,000, pero eso sería el 5 % de su cartera, no su futuro.`,
+  clave: "Fija **límites de concentración** (por empresa, sector y total en acciones individuales). Calcula el **tamaño de posición**: acciones = (capital × riesgo %) ÷ (entrada − salida); respeta el límite más restrictivo. Decide **antes** tu criterio de salida: **stop de precio** o **criterio fundamental**. Piensa en el riesgo total de la cartera. Los ETFs amplios se dimensionan con la asignación, no con stops.",
+  mx: "Si compras acciones individuales de la BMV o BIVA, considera también la **liquidez** de cada emisora (lección 5.2), los **huecos** que pueden afectar a los stops, las posibles **suspensiones** y las comisiones con IVA de cada operación. Usa la calculadora **C13** con tus propios datos.",
+  ej: { p: "Cartera de $120,000; riesgo máximo 1 % por idea; límite por empresa 4 %. Diego quiere comprar una acción a $18 con stop en $16.20.",
+    pasos: ["Riesgo máximo: 120,000 × 1 % = $1,200.", "Riesgo por acción: 18 − 16.20 = $1.80 → 1,200 ÷ 1.80 ≈ 666 acciones ($11,988).", "Límite por empresa: 120,000 × 4 % = $4,800 → 4,800 ÷ 18 ≈ 266 acciones.", "Compra 266 acciones ($4,788), arriesgando 266 × 1.80 ≈ $479 si se activa el stop (sin huecos)."],
+    r: "Compra 266 acciones: el límite por empresa manda y el riesgo real queda en ≈ $479 (0.4 % de la cartera)." },
+  real: { t: "La idea de limitar la pérdida por operación a un porcentaje pequeño del capital (frecuentemente 1 % o 2 %) es una regla clásica de gestión del riesgo en la literatura de inversión y especulación, difundida por autores como Van K. Tharp y Alexander Elder; su objetivo es que una racha de pérdidas no destruya la cuenta.", f: "Elder, A. (2002). «Come Into My Trading Room»; Tharp, V. K. (1998). «Trade Your Way to Financial Freedom»", u: "", v: "2002" },
+  err: ["Comprar acciones individuales sin límite de concentración.", "Decidir la salida después de que el precio ya cayó.", "Promediar a la baja solo para no aceptar un error.", "Olvidar el riesgo total de todas las posiciones juntas."],
+  act: { p: "Con la calculadora C13: capital $40,000, riesgo 1.5 %, entrada $55, stop $50. ¿Cuántas acciones compras? Si tu límite por empresa es 5 %, ¿cuál manda?", s: "Riesgo máximo $600; riesgo por acción $5 → 120 acciones ($6,600 = 16.5 % del capital). Límite de 5 % = $2,000 → 36 acciones ($1,980). Manda el límite por empresa: 36 acciones, arriesgando unos $180." },
+  q: [
+    ["¿Para qué sirve un límite de concentración por empresa?", ["Para que una sola empresa no destruya tu cartera", "Para pagar menos impuestos", "Para ganar más seguro", "No sirve"], 0, "Limita el daño de un problema individual."],
+    { t: "num", p: "Capital $30,000, riesgo 2 %, entrada $25, stop $22. ¿Cuántas acciones según el riesgo?", r: 200, u: "acciones", tol: 0.001, e: "600 ÷ 3 = 200 acciones." },
+    ["Si el cálculo por riesgo da más acciones que el límite por empresa, ¿cuál se usa?", ["El más restrictivo", "El que dé más acciones", "Ninguno", "El promedio"], 0, "Siempre el más conservador."],
+    ["Un criterio de salida fundamental se basa en…", ["Cambios en la tesis del negocio", "Cada movimiento del precio", "La opinión de redes", "El color de la vela"], 0, "Márgenes, deuda, foso, fraude o sobrevaloración."],
+    ["Un ETF de índice amplio necesita un stop de precio muy cercano.", ["Verdadero", "Falso"], 1, "Su tamaño lo define la asignación de activos."]
+  ],
+  res: ["Fija límites por empresa, sector y acciones individuales.", "Tamaño = (capital × riesgo %) ÷ (entrada − salida).", "Respeta el límite más restrictivo.", "Decide antes si saldrás por precio o por tesis fundamental.", "Piensa en el riesgo total de la cartera."],
+  g: ["tamano-posicion", "orden-stop", "diversificacion", "cartera", "costo-promedio"], h: ["C13"] }
+], [
+  ["A más rendimiento esperado…", ["Más riesgo", "Menos riesgo", "Ningún riesgo", "Riesgo garantizado"], 0, "No hay comida gratis, salvo la diversificación."],
+  ["El rendimiento esperado de las acciones es…", ["Un promedio con incertidumbre", "Una garantía", "Igual al de los CETES", "Siempre negativo"], 0, "Esperado no es garantizado."],
+  ["¿Qué riesgo se reduce diversificando entre muchas acciones?", ["El específico", "El de mercado", "El de inflación del efectivo", "Ninguno"], 0, "El de cada empresa."],
+  ["El mercado paga una prima por concentrarse en una sola acción.", ["Verdadero", "Falso"], 1, "Es un riesgo que no paga."],
+  ["¿Qué riesgo afecta más al efectivo sin intereses?", ["Inflación", "Crédito", "Contraparte", "Mercado"], 0, "Pierde poder de compra."],
+  ["El riesgo de conducta se refiere a…", ["Decisiones emocionales del inversionista", "Multas", "Clima", "Inflación"], 0, "Comprar caro y vender barato."],
+  ["El perfil de riesgo combina…", ["Tolerancia, capacidad y horizonte", "Edad y estatura", "Banco y app", "PER y ROE"], 0, "Emocional, financiero y temporal."],
+  ["Si tu tolerancia es alta pero tu capacidad baja, manda…", ["La capacidad", "La tolerancia", "El cuestionario", "Nadie"], 0, "La más baja."],
+  ["Para dinero que necesitarás en 6 meses, las acciones son…", ["Poco adecuadas", "Ideales", "Obligatorias", "Sin riesgo"], 0, "Una caída puede coincidir con tu fecha."],
+  { t: "num", p: "Gastos esenciales de $13,000 al mes. ¿Fondo de emergencia de 6 meses?", r: 78000, u: "$", tol: 0.001, e: "13,000 × 6 = $78,000." },
+  ["El fondo de emergencia debe ser…", ["Líquido, seguro y separado", "Invertido en acciones", "En criptoactivos", "En una FIBRA"], 0, "Para usarlo sin vender en mal momento."],
+  ["Antes de invertir en bolsa conviene…", ["Pagar las deudas caras", "Pedir un préstamo", "Usar la tarjeta", "Nada"], 0, "Su tasa supera lo que ganarías."],
+  ["La diversificación permite…", ["Reducir el riesgo sin reducir el rendimiento esperado", "Eliminar todo riesgo", "Garantizar ganancias", "Evitar impuestos"], 0, "La «comida gratis»."],
+  ["Una correlación cercana a +1 entre dos activos significa que…", ["Se mueven casi igual", "Se mueven opuesto", "No tienen relación", "Son bonos"], 0, "Combinarlos diversifica poco."],
+  ["En las crisis, las correlaciones entre acciones tienden a…", ["Subir", "Bajar", "Ser cero", "Ser negativas"], 0, "Todo cae junto."],
+  ["La asignación de activos es…", ["El reparto entre grandes clases de activos", "Elegir la mejor acción", "Pagar comisiones", "Una orden stop"], 0, "Una de las decisiones más importantes."],
+  { t: "num", p: "Con $50,000 y 40 % en renta fija, ¿cuánto va a renta fija?", r: 20000, u: "$", tol: 0.001, e: "50,000 × 0.40 = $20,000." },
+  ["Más fondos que invierten en lo mismo significan…", ["Falsa diversificación", "Más diversificación", "Menos riesgo siempre", "Menos costos"], 0, "Se repiten las mismas acciones."],
+  ["El rebalanceo sirve principalmente para…", ["Controlar el riesgo", "Garantizar más rendimiento", "Evitar impuestos", "Predecir"], 0, "Volver a la asignación objetivo."],
+  { t: "num", p: "Objetivo 50 % acciones en una cartera de $90,000. Las acciones valen $54,000. ¿Cuánto vender para rebalancear?", r: 9000, u: "$", tol: 0.001, e: "Meta 45,000; 54,000 − 45,000 = $9,000." },
+  ["¿Qué método de rebalanceo evita vender?", ["Usar aportaciones nuevas", "Vender cada mes", "No rebalancear", "Apalancarse"], 0, "Menos costos."],
+  ["Con una suma grande ya disponible, históricamente invertir de una vez…", ["Ganó en unos 2 de cada 3 periodos", "Nunca ganó", "Siempre ganó", "Empató"], 0, "Estudio de Vanguard (2012)."],
+  { t: "num", p: "Inviertes $400 a $40 y $400 a $20. ¿Costo promedio por título?", r: 26.67, u: "$", tol: 0.01, e: "Títulos: 10 + 20 = 30; 800 ÷ 30 ≈ $26.67." },
+  { t: "num", p: "Capital $60,000, riesgo 1 %, entrada $30 y stop $27. ¿Acciones según el riesgo?", r: 200, u: "acciones", tol: 0.001, e: "600 ÷ 3 = 200." },
+  ["Si el tamaño por riesgo supera tu límite por empresa…", ["Usas el límite más restrictivo", "Ignoras el límite", "Compras el doble", "No compras nunca"], 0, "Siempre el más conservador."]
+]);
