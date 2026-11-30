@@ -95,4 +95,32 @@
     U.boton(bt, "Reiniciar", function () { reiniciar(); pintar(); }, true);
     reiniciar(); pintar(); id = U.cada(paso, 250);
   };
+  // ---------- S21. Cascada de carga de una página ----------
+  S.S21 = function (c) {
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var ping = U.rango(ctrl, "s21-p", "Latencia (ida y vuelta)", 5, 300, 5, 50, function (v) { return v + " ms"; }, pintar);
+    var bw = U.rango(ctrl, "s21-b", "Ancho de banda", 1, 500, 1, 50, function (v) { return v + " Mbps"; }, pintar);
+    var vis = U.seleccion(ctrl, "s21-v", "Visita", [["1", "Primera visita (sin caché)"], ["2", "Segunda visita (con caché)"]], "1", pintar);
+    var pro = U.seleccion(ctrl, "s21-q", "Protocolo", [["h2", "HTTP/2 sobre TCP + TLS 1.3"], ["h3", "HTTP/3 sobre QUIC"]], "h2", pintar);
+    var dib = U.el("div"); c.appendChild(dib); var lec = U.lectura(c);
+    function pintar() {
+      var r = ping.valor(), mbps = bw.valor(), cache = vis.value === "2", q = pro.value === "h3", t = 0, filas = [];
+      function tx(kb) { return kb * 8 / 1000 / mbps * 1000; }
+      function fila(n, ini, dur, col) { filas.push([n, ini, dur, col]); return ini + dur; }
+      t = fila("DNS", 0, cache ? 0 : r * 0.6, "var(--paq)");
+      if (q) t = fila("Conexión + cifrado (QUIC)", t, cache ? 0 : r, "var(--senal)");
+      else { t = fila("Conexión TCP", t, cache ? 0 : r, "var(--senal)"); t = fila("Cifrado TLS", t, cache ? 0 : r, "var(--accent)"); }
+      t = fila("HTML (petición + servidor + descarga)", t, r + 40 + tx(60), "var(--ok)");
+      var css = fila("CSS y JavaScript (en paralelo)", t, r + (cache ? 0 : tx(400)), "var(--warn-line)");
+      var img = fila("Imágenes y fuentes (en paralelo)", t + 10, r + (cache ? tx(20) : tx(1800)), "var(--muted)");
+      var fin = fila("Dibujar la página", Math.max(css, t + 10), 60, "var(--nodo)");
+      var tot = Math.max(fin, img), esc2 = 440 / Math.max(tot, 1);
+      var sv = U.svg("0 0 520 " + (filas.length * 26 + 30), "Cascada de carga de una página");
+      filas.forEach(function (f, i) { var y = 8 + i * 26; sv += '<text x="0" y="' + (y + 14) + '" font-size="10">' + esc(f[0]) + '</text><rect x="' + (75 + f[1] * esc2).toFixed(1) + '" y="' + (y + 16) + '" width="' + Math.max(1.5, f[2] * esc2).toFixed(1) + '" height="7" rx="2" fill="' + f[3] + '"/>'; });
+      dib.innerHTML = sv + '<text x="75" y="' + (filas.length * 26 + 24) + '" font-size="11">0 ms</text><text x="515" y="' + (filas.length * 26 + 24) + '" font-size="11" text-anchor="end">' + U.fmt(tot, 0) + " ms</text></svg>";
+      var viajes = (cache ? 0 : (q ? 1.6 : 2.6)) + 3;
+      lec.textContent = "Tiempo total ≈ " + U.fmt(tot, 0) + " ms (" + U.fmt(tot / 1000, 2) + " s). Viajes de ida y vuelta antes y durante la carga: ≈ " + U.fmt(viajes, 1) + ".\nPágina: 60 KB de HTML, 400 KB de CSS/JS y 1,8 MB de imágenes." + (cache ? " Con caché casi todo viene de tu navegador (respuestas 304)." : "") + "\nPrueba: sube la latencia a 250 ms y compara con subir el ancho de banda a 500 Mbps. ¿Qué importa más?";
+    }
+    pintar();
+  };
 })();
