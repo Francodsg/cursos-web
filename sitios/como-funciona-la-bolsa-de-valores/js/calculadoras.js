@@ -52,6 +52,7 @@
   C.per = function (utilidadNeta, acciones, precio) {
     utilidadNeta = n(utilidadNeta); acciones = n(acciones); precio = n(precio);
     if (!(acciones > 0) || !(precio > 0)) return { error: "Las acciones y el precio deben ser mayores que cero." };
+    if (!isFinite(utilidadNeta)) return { error: "Escribe la utilidad neta como número." };
     var upa = utilidadNeta / acciones;
     if (upa <= 0) return { upa: upa, per: null, rendUtilidad: upa / precio * 100, nota: "Con utilidad cero o negativa el PER no tiene sentido." };
     return { upa: upa, per: precio / upa, rendUtilidad: upa / precio * 100 };

@@ -157,7 +157,7 @@ En temporalidades muy cortas, casi todo el movimiento es ruido; en las largas, s
   act: { p: "Abre el simulador S4 y describe la tendencia de la Serie 1 en las primeras 20 velas y en las 60 completas. ¿Coinciden?", s: "Depende de la serie, pero es común que un tramo corto muestre una dirección distinta a la de toda la serie. Lección: define tu horizonte antes de leer una gráfica." },
   q: [
     ["¿Qué precios usa una gráfica de línea típica?", ["Apertura y cierre", "Solo los cierres", "Máximos y mínimos", "Volumen"], 1, "Une los precios de cierre."],
-    ["¿Qué significa OHLC?", ["Apertura, máximo, mínimo, cierre", "Oferta, demanda, liquidez, comisión", "Orden, hora, límite, cancelación", "Ninguna"], 0, "Open, high, low, close."],
+    ["¿Qué significa OHLC?", ["Apertura, máximo, mínimo, cierre", "Oferta, demanda, liquidez, comisión", "Orden, hora, límite, cancelación", "Ninguna"], 0, "Siglas en inglés de *open, high, low, close*."],
     ["Para un inversionista de largo plazo, ¿qué temporalidad suele ser más útil?", ["Minutos", "Semanal o mensual", "Segundos", "Ninguna"], 1, "Coincide con su horizonte."],
     ["La escala logarítmica muestra cambios porcentuales iguales con la misma altura.", ["Verdadero", "Falso"], 0, "Por eso es útil en periodos largos."],
     ["Una gráfica sin ajustar por un split mostrará…", ["Una caída falsa el día del split", "Un dividendo", "Nada distinto", "Más volumen"], 0, "El precio se divide pero el valor no cambia."]
