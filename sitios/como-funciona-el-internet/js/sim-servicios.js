@@ -67,11 +67,13 @@
     var dib = U.el("div"); c.appendChild(dib); var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c);
     var st, id = null;
     function reiniciar() { st = { t: 0, buf: 0, nivel: 0, desc: 0, segBits: ESC[0][0] * SEG, visto: 0, pausas: 0, enPausa: true, hist: [], datos: 0 }; }
-    function elegir() { var b = bw.valor() * 0.8, n = 0; ESC.forEach(function (e, i) { if (e[0] <= b) n = i; }); if (st.buf < 6) n = Math.min(n, Math.max(0, st.nivel)); if (st.buf < 3) n = 0; return n; }
+    function elegir() { var b = bw.valor() * 0.8, n = 0; ESC.forEach(function (e, i) { if (e[0] <= b) n = i; }); if (st.buf < 6) n = Math.min(n, st.nivel + 1); if (st.buf < 3) n = Math.min(n, 1); return n; }
     function paso() {
       var dt = 0.5; st.t += dt;
       // descarga del segmento actual
       st.desc += bw.valor() * dt; st.datos += bw.valor() * dt;
+      var falta = (st.segBits - st.desc) / bw.valor();
+      if (falta > st.buf * 0.6 && st.nivel > 0) { var n2 = elegir(); if (n2 < st.nivel) { st.nivel = n2; st.segBits = ESC[n2][0] * SEG; st.desc = 0; } }
       if (st.desc >= st.segBits && st.buf < 40) { st.buf += SEG; st.desc = 0; st.nivel = elegir(); st.segBits = ESC[st.nivel][0] * SEG; }
       // reproducción
       if (st.enPausa) { if (st.buf >= 4) st.enPausa = false; }
