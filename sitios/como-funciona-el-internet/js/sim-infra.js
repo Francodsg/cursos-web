@@ -219,4 +219,26 @@
     });
     pintar(); anota("Prueba: quita la conexión de los dos, edita en ambos y reconecta. Luego borra el archivo en uno.");
   };
+  // ---------- S17. ¿Quién administra qué? (IaaS, PaaS, SaaS) ----------
+  S.S17 = function (c) {
+    var CAPAS = ["Aplicación (funciones y configuración)", "Datos y usuarios", "Programas de ejecución (lenguajes, bibliotecas)", "Sistema operativo", "Virtualización", "Servidores físicos", "Almacenamiento físico", "Red del centro de datos"];
+    // Cuántas capas (de arriba hacia abajo) administra el cliente; los datos y usuarios siempre son del cliente
+    var MOD = { propio: ["Servidores propios", 8], iaas: ["IaaS", 4], paas: ["PaaS", 2], saas: ["SaaS", 0], faas: ["Sin servidor (funciones)", 1] };
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var mod = U.seleccion(ctrl, "s17-m", "Modelo", Object.keys(MOD).map(function (k) { return [k, MOD[k][0]]; }), "iaas", pintar);
+    var vista = U.el("div"); c.appendChild(vista);
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c);
+    function correcto(i) { var n = MOD[mod.value][1]; if (i === 1) return "tu"; if (mod.value === "saas" && i === 0) return "prov"; return i < n ? "tu" : "prov"; }
+    function pintar() {
+      vista.innerHTML = '<p class="sim-nota">Para cada capa, elige quién la administra en <b>' + MOD[mod.value][0] + "</b>.</p>" + CAPAS.map(function (k, i) { return '<div class="rel-fila"><label for="s17-' + i + '">' + (i + 1) + ". " + esc(k) + '</label><select id="s17-' + i + '" data-i="' + i + '"><option value="">— elige —</option><option value="tu">Tú (el cliente)</option><option value="prov">El proveedor</option></select></div>'; }).join("");
+      lec.textContent = "Pista: cuanto más «listo» es el servicio, menos administras tú. Pero tus datos y usuarios siempre son tu responsabilidad.";
+    }
+    U.boton(bt, "Comprobar", function () {
+      var bien = 0, falta = 0, err = [];
+      vista.querySelectorAll("select").forEach(function (s) { var i = +s.getAttribute("data-i"); if (!s.value) { falta++; return; } if (s.value === correcto(i)) { bien++; s.style.borderColor = "var(--ok)"; } else { s.style.borderColor = "var(--no)"; err.push(CAPAS[i]); } });
+      lec.textContent = falta ? "Te faltan " + falta + " capas por elegir." : bien === CAPAS.length ? "✓ ¡Perfecto! En " + MOD[mod.value][0] + " administras " + CAPAS.filter(function (_, i) { return correcto(i) === "tu"; }).length + " de 8 capas." : "Aciertos: " + bien + " de 8. Revisa: " + err.join("; ") + ".";
+    });
+    U.boton(bt, "Ver la respuesta", function () { vista.querySelectorAll("select").forEach(function (s) { s.value = correcto(+s.getAttribute("data-i")); s.style.borderColor = ""; }); lec.textContent = MOD[mod.value][0] + ": tú administras " + CAPAS.filter(function (_, i) { return correcto(i) === "tu"; }).join(", ") + "."; }, true);
+    pintar();
+  };
 })();
