@@ -20,7 +20,7 @@
     s = esc(s);
     s = s.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, function (_, t, l) { return '<a class="glo" href="#/glosario/' + slug(t) + '" title="Ver en el glosario">' + l + '</a>'; });
     s = s.replace(/\[\[([^\]]+)\]\]/g, function (_, t) { return '<a class="glo" href="#/glosario/' + slug(t) + '" title="Ver en el glosario">' + t + '</a>'; });
-    s = s.replace(/\[([^\]]+)\]\((#[^)\s]*)\)/g, '<a href="$2">$1</a>');
+    s = s.replace(/\[([^\]]+)\]\((#[^)\s]*|\.\.\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
     s = s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«])\*([^*\s][^*]*)\*/g, "$1<i>$2</i>").replace(/`([^`]+)`/g, "<code>$1</code>");
     return s;
   }
