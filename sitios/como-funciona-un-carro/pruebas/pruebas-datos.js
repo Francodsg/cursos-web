@@ -89,7 +89,7 @@ if (completo()) {
   const usado = (w.LISTAS || []).find(l => l.id === "usado"), pick = (w.LISTAS || []).find(l => l.id === "pickup");
   if (!usado || usado.grupos.reduce((s, g) => s + g.items.length, 0) !== 80) mal("La lista de carro usado debe tener 80 puntos");
   if (!pick || pick.grupos.reduce((s, g) => s + g.items.length, 0) !== 60) mal("La lista de pickup clásica debe tener 60 puntos");
-  (w.OBD || []).forEach(o => { if (!/^[PBCU]\d{4}$/.test(o.c)) mal("Código OBD mal escrito: " + o.c); });
+  (w.OBD || []).forEach(o => { if (!/^[PBCU][0-3][0-9A-F]{3}$/.test(o.c)) mal("Código OBD mal escrito: " + o.c); });
   (w.TESTIGOS || []).forEach(t => { if (t.lec && !ids.has(t.lec)) mal("Testigo " + t.id + ": lección inexistente"); });
   (w.FALLAS || []).forEach(f => { if (f.lec && !ids.has(f.lec)) mal("Falla " + f.id + ": lección inexistente"); });
   (w.GLOSARIO || []).forEach(g => { if (g.lec && !ids.has(g.lec)) mal("Glosario «" + g.t + "»: lección inexistente " + g.lec); });
