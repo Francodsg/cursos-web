@@ -8,11 +8,11 @@ const INGLES = ["the", "and", "with", "click", "loading", "submit", "settings", 
 // Términos técnicos y nombres propios aceptados (préstamos habituales, siglas, comandos y código).
 const PERMITIDAS = new Set(["router", "routers", "streaming", "phishing", "hosting", "hacker", "hackers", "wifi", "spam", "malware", "ransomware", "spyware", "adware", "stalkerware", "software", "hardware", "online", "quiz", "quizzes", "feed", "likes", "like", "smishing", "vishing", "deepfake", "deepfakes", "firmware", "backup", "blog", "chat", "app", "apps", "web", "byte", "bytes", "bit", "bits", "ping", "jitter", "lag", "peering", "rack", "racks", "cookie", "cookies", "token", "hash", "passkeys", "serverless", "edge", "mesh", "smartphone", "influencer", "podcast", "emoji", "selfie", "login", "loopback", "multicast", "broadcast", "buffer", "front", "end", "back-end", "front-end", "script", "scripts", "bots", "bot", "botnet", "botnets", "gamer", "pixel", "pixeles", "data", "center", "cloud", "email", "password"]);
 // Nombres propios que coinciden con palabras inglesas (se aceptan solo con mayúscula inicial).
-const NOMBRES = new Set(["Page", "Home", "Light", "Start", "Mode", "Server", "Cloud", "Web", "Services", "Data", "Open", "Search"]);
+const NOMBRES = new Set(["Page", "Home", "Light", "Start", "Mode", "Server", "Cloud", "Web", "Services", "Data", "Open", "Search", "Network"]);
 const archivos = ["index.html"].concat(fs.readdirSync(path.join(RAIZ, "datos")).map(f => "datos/" + f), fs.readdirSync(path.join(RAIZ, "js")).map(f => "js/" + f));
 let hallazgos = 0, cadenas = 0;
 function revisarTexto(txt, donde) {
-  let limpio = txt.replace(/```[\s\S]*?```/g, " ").replace(/`[^`]*`/g, " ").replace(/<[^>]*(>|$)/g, " ").replace(/^[^<]*>/, " ").replace(/&[a-z]+;/g, " ").replace(/#\/[^\s)"']*/g, " ").replace(/\b[a-z-]+="[^"]*"/g, " ").replace(/\b[\w.-]+\.(com|org|net|mx|es|ar|co|cl|io|xyz|ly|gov|edu)\b[^\s]*/gi, " ").replace(/«[^»]*»/g, " ").replace(/\*\*/g, "").replace(/\*[^*\n]+\*/g, " ");
+  let limpio = txt.replace(/\b(back|front)-end\b/gi, " ").replace(/```[\s\S]*?```/g, " ").replace(/`[^`]*`/g, " ").replace(/<[^>]*(>|$)/g, " ").replace(/^[^<]*>/, " ").replace(/&[a-z]+;/g, " ").replace(/#\/[^\s)"']*/g, " ").replace(/\b[a-z-]+="[^"]*"/g, " ").replace(/\b[\w.-]+\.(com|org|net|mx|es|ar|co|cl|io|xyz|ly|gov|edu)\b[^\s]*/gi, " ").replace(/«[^»]*»/g, " ").replace(/\*\*/g, "").replace(/\*[^*\n]+\*/g, " ");
   if (/prefers-color-scheme|prefers-reduced-motion/.test(txt)) return;
   if (!/\s/.test(limpio.trim())) return;
   cadenas++;
