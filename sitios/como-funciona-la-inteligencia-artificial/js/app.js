@@ -156,22 +156,22 @@
   function vQuiz(id) {
     var m = modulo(id); if (!m) return v404();
     titulo("Quiz M" + m.n);
-    var h = migas([["Inicio", "#/"], ["Curso", "#/curso"], ["M" + m.n + ". " + m.titulo, "#/modulo/" + m.id], ["Quiz"]]) + "<h1>Quiz del módulo " + m.n + '</h1><p class="sub">' + esc(m.titulo) + " · " + m.quizN + " preguntas al azar de un banco de " + Q.bancoModulo(m).length + " · " + m.quizMin + " min · se aprueba con el 70 %</p><p>Responde todas y pulsa «Calificar». Cada intento saca preguntas distintas.</p><div id=\"q\"></div>";
+    var h = migas([["Inicio", "#/"], ["Curso", "#/curso"], ["M" + m.n + ". " + m.titulo, "#/modulo/" + m.id], ["Quiz"]]) + "<h1>Quiz del módulo " + m.n + '</h1><p class="sub">' + esc(m.titulo) + " · " + m.quizN + " preguntas al azar de un banco de " + Q.bancoModulo(m).length + " · " + m.quizMin + " min · se aprueba con el 70 %</p><p>Responde todas y pulsa «Calificar». Cada intento saca preguntas distintas.</p><div id=\"zona-quiz\"></div>";
     pagina(h);
     function opts() { return { id: "m-" + m.id, preguntas: Q.quizModulo(m), modo: "final", aprobar: 70, alTerminar: function (pct) { P.registrarQuiz("m-" + m.id, pct); }, regenerar: opts }; }
-    Q.montar(document.getElementById("q"), opts());
+    Q.montar(document.getElementById("zona-quiz"), opts());
   }
   function vDiagnostico() {
     titulo("Diagnóstico inicial");
-    pagina(migas([["Inicio", "#/"], ["Diagnóstico"]]) + '<h1>Diagnóstico inicial</h1><p class="sub">10 preguntas sin calificación (15 min). Sirven para saber de dónde partes; repítelo al final del curso y compara.</p><div id="q"></div>');
+    pagina(migas([["Inicio", "#/"], ["Diagnóstico"]]) + '<h1>Diagnóstico inicial</h1><p class="sub">10 preguntas sin calificación (15 min). Sirven para saber de dónde partes; repítelo al final del curso y compara.</p><div id="zona-quiz"></div>');
     function opts() { return { id: "diagnostico", preguntas: Q.diagnostico(), modo: "inmediato", alTerminar: function (pct) { P.registrarQuiz("diagnostico", pct); }, regenerar: opts }; }
-    Q.montar(document.getElementById("q"), opts());
+    Q.montar(document.getElementById("zona-quiz"), opts());
   }
   function vExamen() {
     titulo("Examen final");
-    pagina(migas([["Inicio", "#/"], ["Examen final"]]) + '<h1>Examen final</h1><p class="sub">50 preguntas de todo el curso · 60 min · se aprueba con el 75 %. Al aprobar se habilita el certificado del curso.</p><div id="q"></div>');
+    pagina(migas([["Inicio", "#/"], ["Examen final"]]) + '<h1>Examen final</h1><p class="sub">50 preguntas de todo el curso · 60 min · se aprueba con el 75 %. Al aprobar se habilita el certificado del curso.</p><div id="zona-quiz"></div>');
     function opts() { return { id: "examen-final", preguntas: Q.examenFinal(), modo: "final", aprobar: 75, alTerminar: function (pct) { P.registrarQuiz("examen-final", pct); }, regenerar: opts }; }
-    Q.montar(document.getElementById("q"), opts());
+    Q.montar(document.getElementById("zona-quiz"), opts());
   }
 
   // ---------- Laboratorios y calculadoras ----------
@@ -293,9 +293,9 @@
     var fe = P.quiz("examen-final"); lista.push({ id: "curso", t: "Curso completo «Cómo funciona la inteligencia artificial»", ok: !!(fe && fe.mejor >= 75) });
     if (cual) {
       var c = lista.filter(function (x) { return x.id === cual; })[0]; if (!c) return v404();
-      if (!c.ok) return pagina(migas([["Inicio", "#/"], ["Certificados", "#/certificado"], [c.t]]) + '<div class="recuadro aviso"><p>Todavía no tienes este certificado. ' + (c.id === "curso" ? "Aprueba el examen final con 75 % o más." : "Aprueba los quizzes de todos los módulos de este nivel con 70 % o más.") + "</p></div>");
+      if (!c.ok) return pagina(migas([["Inicio", "#/"], ["Certificados", "#/certificado"], [c.t]]) + "<h1>" + esc(c.t) + '</h1><div class="recuadro aviso"><p>Todavía no tienes este certificado. ' + (c.id === "curso" ? "Aprueba el examen final con 75 % o más." : "Aprueba los quizzes de todos los módulos de este nivel con 70 % o más.") + "</p></div>");
       var hoy = new Date().toLocaleDateString("es", { year: "numeric", month: "long", day: "numeric" });
-      return pagina(migas([["Inicio", "#/"], ["Certificados", "#/certificado"], [c.t]]) + '<div class="certificado"><p class="etiqueta">Certificado de aprovechamiento</p><h2>' + esc(c.t) + '</h2><p>Se otorga a</p><p class="nombre">' + esc(d.certNombre || "Tu nombre") + "</p><p>por completar las evaluaciones correspondientes del curso en línea «Cómo funciona la inteligencia artificial».</p><p>" + hoy + '</p><p class="nota">Certificado de autoaprendizaje, sin valor oficial.</p></div><div class="botones"><button class="btn" onclick="window.print()">' + T.btn.imprimir + "</button></div>");
+      return pagina(migas([["Inicio", "#/"], ["Certificados", "#/certificado"], [c.t]]) + '<h1 class="sr">' + esc(c.t) + '</h1><div class="certificado"><p class="etiqueta">Certificado de aprovechamiento</p><h2>' + esc(c.t) + '</h2><p>Se otorga a</p><p class="nombre">' + esc(d.certNombre || "Tu nombre") + "</p><p>por completar las evaluaciones correspondientes del curso en línea «Cómo funciona la inteligencia artificial».</p><p>" + hoy + '</p><p class="nota">Certificado de autoaprendizaje, sin valor oficial.</p></div><div class="botones"><button class="btn" onclick="window.print()">' + T.btn.imprimir + "</button></div>");
     }
     pagina(migas([["Inicio", "#/"], ["Certificados"]]) + '<h1>Certificados</h1><label for="nom">Nombre que aparecerá en tus certificados:</label><input type="text" id="nom" value="' + esc(d.certNombre) + '" style="width:100%"><div class="tarjetas">' + lista.map(function (c) { return '<div class="tarjeta"><h3>' + (c.ok ? "🎓 " : "🔒 ") + esc(c.t) + "</h3>" + (c.ok ? '<a class="btn" href="#/certificado/' + c.id + '">Ver e imprimir</a>' : '<p class="nota">Aún no disponible.</p>') + "</div>"; }).join("") + "</div>");
     document.getElementById("nom").addEventListener("input", function () { P.set("certNombre", this.value); });

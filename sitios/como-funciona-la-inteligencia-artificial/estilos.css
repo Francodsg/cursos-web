@@ -150,7 +150,9 @@ mark{background:#ffe58a;color:#111;border-radius:3px;padding:0 .1rem}
 .orden-lista li{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.3rem .4rem;margin:.3rem 0}
 .orden-lista li span{flex:1}
 .empareja{display:grid;gap:.4rem}
-.empareja label{display:grid;grid-template-columns:1fr;gap:.2rem;font-size:.95rem}
+.empareja label{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;font-size:.95rem}
+.empareja select{width:100%;min-width:0}
+.q{overflow-wrap:anywhere;min-width:0}
 select,input[type=text],input[type=number],textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.45rem .6rem;min-height:44px;max-width:100%}
 textarea{width:100%;min-height:110px}
 .pie-quiz .estado{color:var(--muted)}
@@ -203,7 +205,7 @@ textarea{width:100%;min-height:110px}
 @media (min-width:600px){
   .tarjetas{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cifras{grid-template-columns:repeat(4,1fr)}
-  .empareja label{grid-template-columns:1fr 1fr;align-items:center}
+  .empareja label{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
   .hero{padding:2rem 1.6rem}
 }
 @media (min-width:960px){
