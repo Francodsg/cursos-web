@@ -148,4 +148,48 @@
     }, true);
     pintar();
   };
+  // ---------- S15. Centro de datos: energía, temperatura y fallas ----------
+  S.S15 = function (c) {
+    var st, dib = U.el("div"); c.appendChild(dib);
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var dis = U.seleccion(ctrl, "s15-d", "Diseño", [["t1", "Tier I: sin respaldo (un aire acondicionado, sin UPS ni generador)"], ["t3", "Tier III: UPS + generador + aire acondicionado N+1"]], "t3", reiniciar);
+    var carga = U.rango(ctrl, "s15-c", "Carga de los servidores", 10, 100, 5, 60, function (v) { return v + " %"; });
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c); var reg = U.el("div", { "class": "registro", "aria-live": "polite" }); c.appendChild(reg);
+    function reiniciar() { st = { red: true, ups: 100, gen: false, genT: 0, aires: dis.value === "t3" ? 3 : 1, temp: 24, on: true, t: 0, log: ["Todo normal."] }; }
+    function log(m) { st.log.push("[" + st.t + " s] " + m); }
+    function paso() {
+      st.t += 5; var t3 = dis.value === "t3";
+      // Energía
+      var energia = st.red;
+      if (!st.red) {
+        if (t3) { if (!st.gen) { st.genT += 5; st.ups = Math.max(0, st.ups - 12); if (st.genT >= 15) { st.gen = true; log("El generador arrancó y alimenta todo; el UPS se recarga."); } } else st.ups = Math.min(100, st.ups + 5); energia = st.gen || st.ups > 0; }
+        else energia = false;
+      } else if (st.ups < 100) st.ups = Math.min(100, st.ups + 5);
+      if (!energia && st.on) { st.on = false; log("✗ Sin energía: los servidores se apagaron de golpe. Servicio caído."); }
+      if (energia && !st.on && st.temp < 40) { st.on = true; log("Los servidores vuelven a encender (tardan minutos en recuperar todos los servicios)."); }
+      // Temperatura
+      var calor = st.on ? carga.valor() / 100 : 0, capFrio = (t3 ? st.aires / 2 : st.aires) * (energia ? 1 : 0);
+      var objetivo = 22 + 30 * Math.max(0, calor - capFrio * 0.9);
+      st.temp += (objetivo - st.temp) * 0.25;
+      if (st.temp > 40 && st.on) { st.on = false; log("✗ Sobrecalentamiento: los servidores se apagaron para protegerse."); }
+      pintar();
+    }
+    function pintar() {
+      var sv = U.svg("0 0 520 170", "Panel del centro de datos"), temp = st.temp, col = temp < 30 ? "var(--ok)" : temp < 37 ? "var(--warn-line)" : "var(--no)";
+      function caja(x, t, v, c2) { return '<rect x="' + x + '" y="20" width="115" height="70" rx="8" fill="var(--panel)" stroke="' + c2 + '" stroke-width="2"/><text x="' + (x + 57) + '" y="44" text-anchor="middle" font-size="11">' + t + '</text><text x="' + (x + 57) + '" y="72" text-anchor="middle" font-size="16" font-weight="700">' + v + "</text>"; }
+      sv += caja(5, "Red eléctrica", st.red ? "✓ sí" : "✗ cortada", st.red ? "var(--ok)" : "var(--no)");
+      sv += caja(132, "UPS (baterías)", dis.value === "t3" ? U.fmt(st.ups, 0) + " %" : "no hay", dis.value === "t3" ? "var(--accent)" : "var(--muted)");
+      sv += caja(259, "Generador", dis.value === "t3" ? (st.gen ? "✓ encendido" : st.red ? "en espera" : "arrancando…") : "no hay", st.gen ? "var(--ok)" : "var(--muted)");
+      sv += caja(386, "Aires acondicionados", st.aires + (dis.value === "t3" ? " de 3" : " de 1"), st.aires ? "var(--senal)" : "var(--no)");
+      sv += '<rect x="5" y="110" width="510" height="22" rx="6" fill="var(--panel2)"/><rect x="5" y="110" width="' + Math.min(510, Math.max(5, (temp - 15) / 35 * 510)).toFixed(0) + '" height="22" rx="6" fill="' + col + '"/><text x="12" y="126" font-size="12" font-weight="700">Temperatura del pasillo frío: ' + U.fmt(temp, 1) + " °C</text>";
+      sv += '<text x="5" y="155" font-size="13" font-weight="700" fill="' + (st.on ? "var(--ok)" : "var(--no)") + '">' + (st.on ? "● Servicio funcionando" : "● Servicio caído") + "</text></svg>";
+      dib.innerHTML = sv; reg.textContent = st.log.slice(-6).join("\n");
+      lec.textContent = "Tiempo simulado: " + st.t + " s (cada paso = 5 s).";
+    }
+    U.boton(bt, "Cortar la luz de la red", function () { if (st.red) { st.red = false; log("Se cortó la luz de la red." + (dis.value === "t3" ? " El UPS entrega energía sin interrupción." : "")); } });
+    U.boton(bt, "Falla un aire acondicionado", function () { if (st.aires > 0) { st.aires--; log("Falló un aire acondicionado. Quedan " + st.aires + "."); } }, true);
+    U.boton(bt, "Volver la luz", function () { if (!st.red) { st.red = true; st.gen = false; st.genT = 0; log("Regresó la luz de la red; el generador se apaga."); } }, true);
+    U.boton(bt, "Reiniciar", function () { reiniciar(); pintar(); }, true);
+    reiniciar(); pintar(); U.cada(paso, 700);
+  };
 })();
