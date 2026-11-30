@@ -1,4 +1,4 @@
-// S19 diagnóstico por síntomas, S20 taller virtual y escenarios «¿Qué harías?» (ESC).
+// S18 revisión de carro usado, S19 diagnóstico por síntomas, S20 taller virtual y escenarios «¿Qué harías?» (ESC).
 (function () {
   var S = window.SIMS = window.SIMS || {};
   function esc(s) { return window.App.esc(s); }
@@ -108,4 +108,68 @@
       }); });
     }); });
   };
+
+  // ---------- S18 · Revisión de carro usado ----------
+  var PUNTOS = [["doc", "Documentos y VIN"], ["pintura", "Pintura y paneles (prueba del imán)"], ["oxido", "Óxido y chasis"], ["llantas", "Llantas"], ["frio", "Arranque en frío"], ["aceite", "Aceite y refrigerante"], ["interior", "Interior y olor"], ["testigos", "Testigos en la autoprueba"], ["manejo", "Prueba de manejo"], ["obd", "Escaneo OBD-II"]];
+  var USADOS = [
+    { t:"Sedán compacto de 6 años", precio:"Precio pedido: en el promedio del mercado; 85 000 km.", r:{
+      doc:["ok", "Factura original, VIN igual en papeles, parabrisas y poste de la puerta. Sin adeudos ni reporte de robo."],
+      pintura:["mal", "La puerta trasera izquierda tiene un tono un poco distinto y el imán no se pega en la parte baja: hay masilla. Un golpe reparado."],
+      oxido:["ok", "Bajos limpios, sin óxido estructural."],
+      llantas:["mal", "Las cuatro llantas tienen 2,5 mm de dibujo: hay que cambiarlas pronto."],
+      frio:["ok", "El motor estaba frío; arranca a la primera, sin humo ni ruidos."],
+      aceite:["ok", "Aceite limpio en su nivel; refrigerante en su nivel y del color correcto."],
+      interior:["ok", "Desgaste congruente con 85 000 km; sin olor a humedad."],
+      testigos:["ok", "Todos encienden en la autoprueba y se apagan al arrancar."],
+      manejo:["ok", "Cambios suaves, frena recto, sin vibraciones; temperatura estable tras 20 minutos."],
+      obd:["ok", "Sin códigos; todos los monitores listos."] },
+      dec:1, exp:"Un carro sano con un golpe bien reparado y llantas por cambiar: es una buena compra si negocias el precio usando el costo de las llantas y el golpe reparado." },
+    { t:"Pickup de 9 años «como nueva»", precio:"Precio pedido: bastante por debajo del mercado; 60 000 km.", r:{
+      doc:["mal", "El vendedor no es el dueño de la factura y dice que «el trámite se hace después»."],
+      pintura:["ok", "Pintura pareja."],
+      oxido:["mal", "Óxido nuevo en los rieles de los asientos y en tornillos bajo el tablero; lodo seco bajo la alfombra."],
+      llantas:["ok", "Llantas nuevas."],
+      frio:["mal", "El vendedor ya había calentado el motor antes de que llegaras."],
+      aceite:["ok", "Aceite recién cambiado."],
+      interior:["mal", "Huele a humedad y a aromatizante fuerte; la alfombra es nueva pero el volante y los pedales están muy gastados para 60 000 km."],
+      testigos:["mal", "El testigo de bolsas de aire no enciende en la autoprueba."],
+      manejo:["ok", "Maneja bien en la prueba corta."],
+      obd:["mal", "Sin códigos, pero la mayoría de los monitores no están listos: los borraron hace poco."] },
+      dec:2, exp:"Señales de carro inundado, odómetro probablemente alterado, testigo de bolsas desconectado, códigos borrados y documentos irregulares. Precio demasiado bajo: no lo compres." },
+    { t:"Hatchback de 4 años de un solo dueño", precio:"Precio pedido: un poco arriba del mercado; 40 000 km.", r:{
+      doc:["ok", "Un solo dueño, factura original y bitácora de servicios completa en la agencia."],
+      pintura:["ok", "Pintura original en todos los paneles."],
+      oxido:["ok", "Sin óxido."],
+      llantas:["ok", "Llantas con 6 mm, desgaste parejo."],
+      frio:["ok", "Arranca en frío sin humo."],
+      aceite:["ok", "Niveles correctos, sin fugas."],
+      interior:["ok", "Interior cuidado, sin olores."],
+      testigos:["ok", "Autoprueba correcta."],
+      manejo:["mal", "Al arrancar en pendiente se siente un pequeño jaloneo del embrague."],
+      obd:["ok", "Sin códigos y monitores listos."] },
+      dec:1, exp:"Un carro bien cuidado y documentado. El jaloneo del embrague puede anunciar un cambio en el futuro: pide una inspección y úsalo para negociar el precio, que está algo alto." }
+  ];
+  S.S18 = function (el) {
+    el.innerHTML = '<p>Elige un carro y revisa sus puntos. Luego decide si lo comprarías. Usa la <a href="#/listas/usado">lista de 80 puntos</a> para una revisión real.</p><div class="filtros">' + USADOS.map(function (u, i) { return '<button class="chip' + (i ? "" : " on") + '" data-u="' + i + '">Carro ' + (i + 1) + "</button>"; }).join("") + '</div><div class="panel" id="s18c" aria-live="polite"></div>';
+    var cont = el.querySelector("#s18c");
+    function abrir(i) {
+      var u = USADOS[i], vistos = {};
+      el.querySelectorAll("[data-u]").forEach(function (b) { b.classList.toggle("on", +b.dataset.u === i); });
+      cont.innerHTML = "<h3>" + esc(u.t) + "</h3><p>" + esc(u.precio) + '</p><div class="botones" style="flex-direction:column;align-items:stretch">' + PUNTOS.map(function (p) { return '<button class="opc" data-p="' + p[0] + '">' + esc(p[1]) + '</button><div class="fb" data-r="' + p[0] + '" hidden></div>'; }).join("") + '</div><p id="s18n">Puntos revisados: 0 de ' + PUNTOS.length + '.</p><h3>Tu decisión</h3><div class="botones"><button class="opc" data-d="0">Comprar al precio pedido</button><button class="opc" data-d="1">Comprar negociando el precio</button><button class="opc" data-d="2">No comprar</button></div><div class="fb" id="s18d" hidden></div>';
+      cont.querySelectorAll("[data-p]").forEach(function (b) { b.addEventListener("click", function () {
+        var k = b.dataset.p, r = u.r[k], f = cont.querySelector('[data-r="' + k + '"]');
+        f.hidden = false; f.className = "fb " + (r[0] === "ok" ? "ok" : "no"); f.textContent = (r[0] === "ok" ? "Bien: " : "Hallazgo: ") + r[1];
+        b.classList.add(r[0] === "ok" ? "ok" : "no"); vistos[k] = 1;
+        cont.querySelector("#s18n").textContent = "Puntos revisados: " + Object.keys(vistos).length + " de " + PUNTOS.length + ".";
+      }); });
+      cont.querySelectorAll("[data-d]").forEach(function (b) { b.addEventListener("click", function () {
+        var d = +b.dataset.d, f = cont.querySelector("#s18d"), n = Object.keys(vistos).length, ok = d === u.dec;
+        f.hidden = false; f.className = "fb " + (ok ? "ok" : "no");
+        f.innerHTML = (n < PUNTOS.length ? "<b>Ojo:</b> revisaste " + n + " de " + PUNTOS.length + " puntos. " : "") + (ok ? "<b>Buena decisión.</b> " : "<b>Reconsidéralo.</b> ") + esc(u.exp) + ' <a href="#/leccion/21.10">Lección 21.10</a>';
+      }); });
+    }
+    el.querySelectorAll("[data-u]").forEach(function (b) { b.addEventListener("click", function () { abrir(+b.dataset.u); }); });
+    abrir(0);
+  };
+  S.S18.carros = USADOS;
 })();
