@@ -59,4 +59,38 @@
     }
     pintar();
   };
+  // ---------- S20. Streaming adaptativo ----------
+  S.S20 = function (c) {
+    var ESC = [[0.3, "240p"], [1, "480p"], [3, "720p"], [6, "1080p"], [18, "4K"]], SEG = 4;
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var bw = U.rango(ctrl, "s20-b", "Tu ancho de banda ahora", 0.5, 30, 0.5, 8, function (v) { return U.fmt(v) + " Mbps"; });
+    var dib = U.el("div"); c.appendChild(dib); var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c);
+    var st, id = null;
+    function reiniciar() { st = { t: 0, buf: 0, nivel: 0, desc: 0, segBits: ESC[0][0] * SEG, visto: 0, pausas: 0, enPausa: true, hist: [], datos: 0 }; }
+    function elegir() { var b = bw.valor() * 0.8, n = 0; ESC.forEach(function (e, i) { if (e[0] <= b) n = i; }); if (st.buf < 6) n = Math.min(n, Math.max(0, st.nivel)); if (st.buf < 3) n = 0; return n; }
+    function paso() {
+      var dt = 0.5; st.t += dt;
+      // descarga del segmento actual
+      st.desc += bw.valor() * dt; st.datos += bw.valor() * dt;
+      if (st.desc >= st.segBits && st.buf < 40) { st.buf += SEG; st.desc = 0; st.nivel = elegir(); st.segBits = ESC[st.nivel][0] * SEG; }
+      // reproducción
+      if (st.enPausa) { if (st.buf >= 4) st.enPausa = false; }
+      else if (st.buf >= dt) { st.buf -= dt; st.visto += dt; }
+      else { st.enPausa = true; st.pausas++; }
+      st.hist.push([st.enPausa ? -1 : st.nivel, st.buf]); if (st.hist.length > 120) st.hist.shift();
+      pintar();
+    }
+    function pintar() {
+      var sv = U.svg("0 0 520 190", "Gráfica de la calidad del video y el búfer en el tiempo"), h = st.hist, w = 500 / 120;
+      sv += '<text x="10" y="14" font-size="11">Calidad (barras) y búfer (línea) en los últimos 60 s</text>';
+      ESC.forEach(function (e, i) { sv += '<text x="0" y="' + (150 - i * 26) + '" font-size="9" fill="var(--muted)">' + e[1] + "</text>"; });
+      h.forEach(function (p, i) { var x = 32 + i * w * 0.94; if (p[0] < 0) sv += '<rect x="' + x.toFixed(1) + '" y="40" width="' + (w * 0.9).toFixed(1) + '" height="120" fill="var(--no)" fill-opacity=".25"/>'; else sv += '<rect x="' + x.toFixed(1) + '" y="' + (160 - (p[0] + 1) * 26) + '" width="' + (w * 0.9).toFixed(1) + '" height="' + ((p[0] + 1) * 26) + '" fill="var(--accent)" fill-opacity=".55"/>'; });
+      sv += '<polyline fill="none" stroke="var(--paq)" stroke-width="2" points="' + h.map(function (p, i) { return (32 + i * w * 0.94).toFixed(1) + "," + (160 - Math.min(40, p[1]) * 3).toFixed(1); }).join(" ") + '"/><text x="32" y="182" font-size="10" fill="var(--no)">■ pausa para cargar</text><text x="170" y="182" font-size="10" fill="var(--paq)">— búfer (segundos)</text></svg>';
+      dib.innerHTML = sv;
+      lec.textContent = (st.enPausa ? "⏸ Cargando… (búfer vacío)" : "▶ Reproduciendo en " + ESC[st.nivel][1]) + " · búfer: " + U.fmt(st.buf, 1) + " s · pausas: " + st.pausas + " · datos usados: " + U.fmt(st.datos / 8, 1) + " MB\nBaja el ancho de banda a 2 Mbps: el reproductor baja la calidad para no detenerse. Bájalo a 0,5: el búfer se vacía.";
+    }
+    U.boton(bt, "▶ Reproducir / ⏸ Pausar simulación", function () { if (id) { U.parar(id); id = null; } else id = U.cada(paso, 250); });
+    U.boton(bt, "Reiniciar", function () { reiniciar(); pintar(); }, true);
+    reiniciar(); pintar(); id = U.cada(paso, 250);
+  };
 })();
