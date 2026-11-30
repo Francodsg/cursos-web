@@ -42,6 +42,7 @@
 
   function lev1(a, b) {
     if (a === b) return true;
+    if (a.length === b.length) { var d = []; for (var t = 0; t < a.length; t++) if (a[t] !== b[t]) d.push(t); if (d.length === 2 && d[1] === d[0] + 1 && a[d[0]] === b[d[1]] && a[d[1]] === b[d[0]]) return true; }
     var la = a.length, lb = b.length; if (Math.abs(la - lb) > 1) return false;
     var i = 0, j = 0, dif = 0;
     while (i < la && j < lb) {
@@ -120,7 +121,7 @@
     return r.map(function (x) { return x.it; });
   }
   function respuestaRapida(q) {
-    var n = norm(q).trim().replace(/\s+/g, " ").replace(/^(que es|que son|que significa|define|definicion de)\s+/, "");
+    var n = norm(q).trim().replace(/\s+/g, " ").replace(/^(que es|que son|que significa|define|definicion de)\s+/, "").replace(/^(un|una|el|la|los|las|lo)\s+/, "");
     var lista = window.GLOSARIO || [];
     for (var i = 0; i < lista.length; i++) {
       var g = lista[i], nombres = [g.t].concat(g.sin || []).concat(g.en ? [g.en] : []).map(function (x) { return norm(x).trim(); });

@@ -11,7 +11,7 @@ registrarModulo({
   ],
   lecciones: [
     {
-      id: "4-1", t: "Aprender de ejemplos", d: "Datos, patrón y generalización.", min: 35, e: true, k: "ejemplos patron generalizacion",
+      id: "4-1", t: "Aprender de ejemplos", d: "Datos, patrón y generalización.", min: 35, e: true, k: "aprendizaje automatico machine learning ejemplos patron generalizacion",
       preg: "Un niño ve tres perros y después reconoce a un perro que nunca había visto. ¿Cómo lo hace?",
       obj: ["Explicar qué significa que una máquina aprenda de ejemplos.", "Definir generalización.", "Describir las piezas de un sistema de aprendizaje automático."],
       txt: `El **aprendizaje automático** (machine learning) es la rama de la IA que construye modelos que **mejoran con la experiencia**, es decir, con datos. Tom Mitchell lo definió así (1997): un programa aprende de la experiencia E respecto a una tarea T y una medida de desempeño P si su desempeño en T, medido por P, mejora con E.
