@@ -1,0 +1,28 @@
+// 25 mitos y realidades sobre la IA.
+window.MITOS = [
+  { m: "La IA piensa y siente como una persona.", r: "Los sistemas actuales calculan probabilidades a partir de patrones aprendidos. No hay evidencia de que tengan conciencia o emociones; es un debate abierto, pero su funcionamiento es muy distinto al de un cerebro.", lec: "0-3" },
+  { m: "Si el chatbot lo dice con seguridad, es verdad.", r: "Los modelos generan lo **probable**, no lo verificado. Pueden inventar datos, citas y leyes con total seguridad (alucinaciones).", lec: "12-5" },
+  { m: "La IA es neutral y objetiva.", r: "Aprende de datos hechos por personas y puede repetir o amplificar sus sesgos. Hay casos documentados en contratación, crédito, salud y reconocimiento facial.", lec: "16-2" },
+  { m: "La IA va a quitar todos los trabajos pronto.", r: "La evidencia muestra que automatiza **tareas** más que puestos completos, de forma desigual y gradual. Algunos trabajos cambian mucho; otros aparecen.", lec: "16-6" },
+  { m: "La IA empezó con ChatGPT.", r: "El campo nació en 1956 y lleva décadas en filtros de spam, bancos, mapas y traductores. ChatGPT (2022) hizo masiva la IA generativa.", lec: "2-8" },
+  { m: "El chatbot busca la respuesta en internet cada vez.", r: "La mayoría genera la respuesta token por token con lo aprendido en el entrenamiento. Algunas herramientas además pueden buscar, pero no siempre.", lec: "8-5" },
+  { m: "El chatbot aprende de mí en tiempo real en cada conversación.", r: "El modelo no cambia sus pesos al conversar. La app le reenvía la conversación como contexto y, a veces, guarda «memorias» aparte.", lec: "8-8" },
+  { m: "Más parámetros siempre significa mejor modelo.", r: "Importan también los datos, el entrenamiento y la tarea. Modelos pequeños bien entrenados pueden igualar a modelos más grandes en muchas tareas.", lec: "9-8" },
+  { m: "Las redes neuronales son cerebros digitales.", r: "Solo toman una idea muy simplificada de las neuronas: sumar señales con pesos. Son mucho más simples y funcionan distinto.", lec: "6-1" },
+  { m: "Si la IA aprueba un examen difícil, entiende el tema como un experto.", r: "Puede haber contaminación de datos o atajos. Los exámenes no miden todo lo que exige el trabajo real.", lec: "10-8" },
+  { m: "La IA ya es más inteligente que los humanos en todo.", r: "Es muy irregular: excelente en algunas tareas y torpe en otras que parecen fáciles (frontera irregular). Ninguna hace todo lo que hace una persona.", lec: "1-7" },
+  { m: "Una IA puede reemplazar a mi médico, abogado o contador.", r: "Puede ayudarte a entender y preparar preguntas, pero no examina, no conoce tu caso completo y no asume responsabilidad.", lec: "15-4" },
+  { m: "Si no uso chatbots, no uso IA.", r: "La IA está en tu teclado, cámara, mapas, banco, correo y redes sociales, casi siempre de forma invisible.", lec: "1-1" },
+  { m: "Siempre se nota cuando una imagen o un audio es falso.", r: "Los deepfakes son cada vez más realistas. Lo confiable es verificar la fuente, no buscar defectos visuales.", lec: "11-8" },
+  { m: "Una voz idéntica a la de mi familiar prueba que es él.", r: "Con pocos segundos de audio se puede clonar una voz. Verifica por otro canal y usa una palabra clave familiar.", lec: "11-5" },
+  { m: "Un detector de IA puede probar si un texto lo escribió una máquina.", r: "Los detectores se equivocan mucho y acusan injustamente, sobre todo a quien escribe en un segundo idioma.", lec: "15-8" },
+  { m: "Lo que escribo en el chatbot es privado como un diario.", r: "Se envía a servidores de la empresa y, según la configuración, puede guardarse o usarse para entrenar. No compartas datos sensibles.", lec: "12-6" },
+  { m: "Todo lo que genera la IA es libre de derechos.", r: "Depende de la herramienta y de si reproduce obras existentes; el tema legal sigue en disputa y varía por país.", lec: "16-5" },
+  { m: "Para usar IA en mi negocio necesito mucho dinero o un programador.", r: "Se puede empezar gratis con una hoja de cálculo y un chatbot, con pilotos pequeños y medición.", lec: "19-10" },
+  { m: "Un agente de IA puede hacer cualquier cosa sin supervisión.", r: "Los agentes se equivocan en tareas largas y pueden ser engañados con inyecciones de instrucciones. Necesitan permisos mínimos y confirmación humana.", lec: "14-8" },
+  { m: "Con temperatura 0 el modelo no se equivoca.", r: "Solo da la respuesta más probable de forma repetible; puede ser falsa igual.", lec: "8-7" },
+  { m: "Los autos con «piloto automático» ya manejan solos.", r: "La mayoría son nivel 2: la persona maneja y debe vigilar siempre. Solo hay robotaxis nivel 4 en zonas limitadas.", lec: "15-6" },
+  { m: "La IA consume poco porque está «en la nube».", r: "La nube son centros de datos que consumen mucha electricidad y agua; su demanda crece rápido.", lec: "10-4" },
+  { m: "Los expertos están de acuerdo en cuándo llegará la IA general.", r: "No hay acuerdo ni sobre la definición ni sobre la fecha; las estimaciones varían enormemente.", lec: "17-2" },
+  { m: "Entender la IA requiere ser ingeniero.", r: "Las ideas centrales (datos, probabilidades, pendientes, tokens, atención) se entienden con ejemplos cotidianos, como en este curso.", lec: "0-1" }
+];
