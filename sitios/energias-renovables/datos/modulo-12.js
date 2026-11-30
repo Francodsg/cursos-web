@@ -110,7 +110,7 @@ Si el negocio cierra los domingos o en vacaciones, la producción de esos días 
       mx: "Muchos pequeños negocios mexicanos (tortillerías, talleres, tiendas, escuelas, consultorios) trabajan de día, lo que los hace muy buenos candidatos para paneles sin baterías.",
       vig: true,
       form: [["Autoconsumo (%) = solar usada directamente ÷ solar producida × 100", "Indicador de coincidencia."]],
-      ej: { enun: "Un taller produce 1 200 kWh solares al mes y de ellos usa directamente 1 020 kWh. ¿Cuál es su autoconsumo?", pasos: ["Autoconsumo = 1 020 ÷ 1 200 × 100 = 85 %."], res: "85 % de autoconsumo: casi toda la energía solar se usa en el taller." },
+      ej: { enun: "Un taller produce 1 200 kWh solares al mes y de ellos usa directamente 1 020 kWh. ¿Cuál es su autoconsumo?", pasos: ["Energía solar producida = 1 200 kWh; usada directamente = 1 020 kWh.", "Autoconsumo = 1 020 ÷ 1 200 × 100 = 85 %.", "Energía entregada a la red = 1 200 − 1 020 = 180 kWh."], res: "85 % de autoconsumo: casi toda la energía solar se usa en el taller." },
       sim: "S12",
       vida: "Elige un negocio de tu colonia y dibuja su perfil de consumo hora por hora (estimado) sobre la curva de producción solar. ¿Qué cargas podría mover a mediodía?",
       err: ["Dimensionar un negocio solo con el total de kWh sin ver los horarios.", "Olvidar los días en que el negocio cierra.", "Pensar que un negocio nocturno no puede usar paneles."],
