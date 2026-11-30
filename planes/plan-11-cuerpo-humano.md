@@ -2,7 +2,7 @@
 
 > Documento de planificación. **Solo en español** (interfaz, textos, quizzes, comentarios del código y mensajes).
 > Sesión verificada: modelo `claude-opus-5-5`, esfuerzo **medio** (sin cambios).
-> Estado: **pendiente de aprobación**. No se ha creado ni modificado ningún archivo del repositorio.
+> Estado: **aprobado** el 28 de noviembre de 2026 y **construido**. El sitio está en `sitios/como-funciona-el-cuerpo-humano/`.
 
 ---
 
@@ -324,7 +324,7 @@ C1 Hora para dormir/despertar por ciclos · C2 Gasto energético estimado · C3 
 H1 Diario de sueño · H2 Constructor de plato · H3 Rutina de 4 semanas · H4 Registro de estrés y ánimo · H5 Plan de 30 días.
 
 ### 2.6 Secciones extra
-Glosario (~130 términos) · Mitos y realidades (~40) · «Cuándo ir al médico» (señales de alarma por tema) · «Pedir ayuda» · Fuentes · Acerca del curso (con el aviso completo).
+Glosario (160 términos) · Mitos y realidades (109, reunidos de las lecciones) · «Cuándo ir al médico» (señales de alarma por tema) · «Pedir ayuda» · Fuentes · Acerca del curso (con el aviso completo).
 
 ---
 
@@ -352,7 +352,7 @@ sitios/como-funciona-el-cuerpo-humano/
 Formato de datos igual que electricidad: `registrarModulo({ id, n, nivel, titulo, objetivo, quizMin, quizN, actividades, ejemplos, extra:[…banco…], lecciones:[{ id, t, d, min, preg, obj, txt, idea, vida, act, mitos, err, consultar, ejer, quiz }] })`.
 
 Otros archivos del repositorio:
-- `planes/plan-7-cuerpo-humano.md` (este plan, marcado como aprobado y construido).
+- `planes/plan-11-cuerpo-humano.md` (este plan, marcado como aprobado y construido).
 - `LEEME.md` y `README.md`: nueva fila «11. Cómo funciona el cuerpo humano: sueño, energía y salud» y entrada en «Planes», sin tocar las demás filas.
 
 ## 5. Pruebas antes de subir
@@ -372,7 +372,7 @@ Otros archivos del repositorio:
 Se hará un commit por fase en la rama de trabajo.
 
 ## 7. Publicación y fusión a `main`
-1. `git fetch origin main` y crear la rama de trabajo desde `origin/main` actualizado. Rama: **`claude/magical-brown-74ksxr`** (la asignada a esta sesión; cumple el papel de «rama nueva»). Si prefieres el nombre `cuerpo-humano`, dímelo al aprobar y la uso.
+1. `git fetch origin main` y crear la rama de trabajo desde `origin/main` actualizado. Rama: **`cuerpo-humano`**.
 2. Commits por fase; `git push -u origin <rama>`.
 3. Actualizar `LEEME.md` y `README.md` (fila 11 + plan).
 4. Crear el pull request a `main` con la herramienta de GitHub (título y descripción en español).
