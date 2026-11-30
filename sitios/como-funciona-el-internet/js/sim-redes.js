@@ -245,4 +245,29 @@
     });
     lec.textContent = "Ajusta la pérdida y la latencia y envía los paquetes.";
   };
+  // ---------- S9. Resolución DNS paso a paso ----------
+  S.S9 = function (c) {
+    var NOM = { "www.ejemplo.com": ["198.51.100.7", 3600], "correo.colegio.edu.ar": ["192.0.2.45", 1800], "tienda.ejemplo.mx": ["203.0.113.80", 300], "portal.sat.gob.mx": ["198.51.100.120", 7200] };
+    var reloj = 0, cache = {}, d = U.el("div", { "class": "sim-controles" }); c.appendChild(d);
+    var sel = U.seleccion(d, "s9-n", "Nombre que quieres resolver", Object.keys(NOM).map(function (k) { return [k, k]; }), "www.ejemplo.com");
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c); var reg = U.el("div", { "class": "registro", "aria-live": "polite" }); c.appendChild(reg);
+    function cadena(n) {
+      var e = n.split("."), pasos = [["Tu aparato → resolutor", "«¿Cuál es la IP de " + n + "?» (consulta recursiva)"], ["Resolutor → servidor raíz", "«¿" + n + "?»"]];
+      for (var i = e.length - 1; i >= 1; i--) { var zona = e.slice(i).join("."), sig = e.slice(i - 1).join("."); pasos.push([i === e.length - 1 ? "Raíz responde" : "Servidor de " + zona + " responde", i === 1 ? "«Los servidores autoritativos de " + zona + " son ns1." + zona + " y ns2." + zona + "»" : "«No lo sé; los servidores de " + sig + " son estos»"]); if (i > 1) pasos.push(["Resolutor → servidor de " + sig, "«¿" + n + "?»"]); }
+      pasos.push(["Resolutor → autoritativo de " + e.slice(1).join("."), "«¿" + n + "?»"]);
+      pasos.push(["Autoritativo responde", "«" + n + " = " + NOM[n][0] + "; guárdalo " + NOM[n][1] + " s (TTL)»"]);
+      pasos.push(["Resolutor → tu aparato", "«" + NOM[n][0] + "» (y lo guarda en su caché)"]);
+      return pasos;
+    }
+    var ocup = false;
+    U.boton(bt, "Resolver", function () {
+      if (ocup) return; var n = sel.value, cc = cache[n];
+      if (cc && cc.vence > reloj) { lec.textContent = "✓ En caché: el resolutor respondió " + NOM[n][0] + " en ≈ 2 ms. Le quedan " + (cc.vence - reloj) + " s de vida (TTL)."; reg.textContent = "Tu aparato → resolutor: «¿" + n + "?»\nResolutor (caché) → «" + NOM[n][0] + "»"; return; }
+      var p = cadena(n), k = 0, ms = 0; reg.textContent = ""; ocup = true;
+      (function sig() { if (k >= p.length) { cache[n] = { vence: reloj + NOM[n][1] }; lec.textContent = "✓ Resolución completa sin caché: " + (p.length) + " mensajes, ≈ " + ms + " ms. Vuelve a pulsar «Resolver»: ahora estará en caché."; ocup = false; return; } ms += Math.round(U.azar(8, 30)); reg.textContent += (k + 1) + ". " + p[k][0] + ": " + p[k][1] + "\n"; k++; reg.scrollTop = reg.scrollHeight; U.luego(sig, 450); })();
+    });
+    U.boton(bt, "Adelantar el reloj 1 hora", function () { reloj += 3600; var v = Object.keys(cache).filter(function (n) { return cache[n].vence <= reloj; }); lec.textContent = "Pasó 1 hora. " + (v.length ? "Vencieron en la caché: " + v.join(", ") + "." : "Nada venció todavía.") + " (Los TTL: www.ejemplo.com 1 h, correo.colegio.edu.ar 30 min, tienda.ejemplo.mx 5 min, portal.sat.gob.mx 2 h.)"; }, true);
+    U.boton(bt, "Vaciar la caché", function () { cache = {}; lec.textContent = "Caché vacía: la siguiente consulta recorrerá toda la cadena."; }, true);
+    lec.textContent = "Elige un nombre y pulsa «Resolver».";
+  };
 })();
