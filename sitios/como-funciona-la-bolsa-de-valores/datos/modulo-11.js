@@ -148,7 +148,9 @@ Aunque una institución esté autorizada, revisa que la persona que te atiende r
 
 Verificar antes de invertir no es algo que se hace una sola vez: conviene repetirlo cada vez que contratas un producto nuevo, cambias de intermediario o recibes una oferta inesperada. Toma unos minutos y puede evitarte perder años de ahorro.
 
-Comparte lo que aprendas con tu familia: muchas víctimas de fraudes son personas mayores o jóvenes que empiezan a invertir.`,
+Comparte lo que aprendas con tu familia: muchas víctimas de fraudes son personas mayores o jóvenes que empiezan a invertir.
+
+Y si alguna vez dudas, detente: ninguna oportunidad legítima desaparece porque te tomes un día para verificar.`,
   clave: "Antes de abrir una cuenta, verifica en el **padrón de la CNBV**, el **SIPRES** y el **Buró de Entidades Financieras** de CONDUSEF, usando la **razón social exacta**. «Regulada internacionalmente» no significa autorizada en México. La regulación protege la operación y la custodia, no las pérdidas de mercado; el IPAB no cubre valores.",
   mx: "Consultas oficiales: **CNBV** (padrón de entidades supervisadas y registro de asesores), **CONDUSEF** (SIPRES, Buró de Entidades Financieras y alertas de entidades no autorizadas) y **AMIB** (certificación de promotores y asesores). Todas son gratuitas. {{v:2026|sipres}}",
   ej: { p: "Diego compara dos opciones: «InvierteYa» (app) y «Global Trade Pro» (plataforma en redes).",
@@ -236,7 +238,9 @@ Un tema que pocas personas consideran: si el titular de una cuenta en el extranj
 
 ## En resumen
 
-Un intermediario extranjero no es malo en sí, pero agrega complejidad. Entiende bien esa complejidad antes de decidir.`,
+Un intermediario extranjero no es malo en sí, pero agrega complejidad. Entiende bien esa complejidad antes de decidir.
+
+Si tienes dudas, empieza por lo local y amplía tus horizontes cuando tengas más experiencia y asesoría.`,
   clave: "Un intermediario extranjero puede estar regulado en su país pero **no autorizado en México**; en caso de problemas, la CNBV y la CONDUSEF no pueden ayudarte. En EE. UU. verifica en **SEC/FINRA (BrokerCheck)**; la **SIPC** protege ante quiebra del corredor, no ante pérdidas. Pedirán el **W-8BEN**. Los **impuestos** en México suelen ser más complejos y no recibirás constancia mexicana.",
   mx: "Con una casa de bolsa mexicana puedes comprar valores extranjeros a través del **SIC**, con regulación de la **CNBV**, quejas ante la **CONDUSEF** y **constancia fiscal** mexicana. Para inversiones con intermediarios extranjeros, consulta las reglas fiscales vigentes con el **SAT** o un contador. {{v:2026|sat}}",
   ej: { p: "Diego compara comprar 1,000 dólares de un ETF por el SIC con una casa de bolsa mexicana o directamente con un broker estadounidense sin comisión.",
@@ -337,7 +341,11 @@ Si algo del proceso de apertura no queda claro, pregunta por los canales oficial
 
 ## Tus datos personales
 
-Al abrir una cuenta entregas mucha información personal. Hazlo solo en canales oficiales, nunca por mensajes, y revisa el aviso de privacidad de la institución. Si sospechas que alguien obtuvo tus datos, avisa de inmediato a la institución y vigila tus cuentas.`,
+Al abrir una cuenta entregas mucha información personal. Hazlo solo en canales oficiales, nunca por mensajes, y revisa el aviso de privacidad de la institución. Si sospechas que alguien obtuvo tus datos, avisa de inmediato a la institución y vigila tus cuentas.
+
+## Una última revisión
+
+Antes de tu primer depósito, revisa que la CLABE que te asignaron aparezca en la app y en los documentos oficiales de la institución, y que el nombre del beneficiario de la transferencia sea el de la casa de bolsa, no el de una persona.`,
   clave: "Para abrir una cuenta te pedirán **INE, CURP, RFC, comprobante de domicilio, CLABE propia**, verificación biométrica y datos de ingresos (para **conocer al cliente**). Responde el **cuestionario de perfil** con honestidad. Antes de firmar, revisa razón social, servicios, **comisiones**, custodia, estados de cuenta, quejas y cancelación. Protege tu cuenta con contraseña fuerte y dos pasos.",
   mx: "Las reglas para **conocer al cliente** y prevenir el lavado de dinero son obligatorias para todas las instituciones financieras en México. Los depósitos y retiros suelen hacerse solo desde y hacia cuentas a tu nombre (SPEI). Revisa los requisitos vigentes en el sitio oficial de cada intermediario. {{v:2026|cnbv}}",
   ej: { p: "Diego revisa el contrato y encuentra: comisión de 0.25 % por operación más IVA, sin mínimo; cuota mensual de $0; estados de cuenta mensuales en la app; cobro de $100 por transferir sus valores a otra institución.",
@@ -443,7 +451,9 @@ Las comisiones y cuotas cambian, igual que tus hábitos de inversión. Pon en tu
 
 Como referencia, si el costo total de invertir (comisiones, cuotas y gasto de los fondos o ETFs) supera 1 % anual de tu patrimonio, vale la pena revisar si hay alternativas más baratas para lo que haces.
 
-Todo lo que pagas en costos es rendimiento que no recibes.`,
+Todo lo que pagas en costos es rendimiento que no recibes.
+
+Por eso conviene conocerlos todos y revisarlos al menos una vez al año, con calma y con datos oficiales.`,
   clave: "El costo de una cuenta incluye **comisión por operación, IVA, cuotas** (mensuales, inactividad, custodia), **transferencias, tipo de cambio y diferencial**. El intermediario más barato **depende de tu patrón**: monto por operación, frecuencia y productos. Calcula el **costo anual total** y revisa también autorización, productos, atención y facilidad para salir.",
   mx: "Las comisiones de las casas de bolsa y bancos se publican en sus sitios y contratos; la **CONDUSEF** ofrece información comparativa sobre productos financieros y el **Buró de Entidades Financieras** sobre reclamaciones. Usa datos vigentes en el **Comparador de costos** del curso. {{v:2026|condusef}}",
   ej: { p: "Diego compara A (0.25 % sin mínimo) y B (0.10 % con mínimo de $10) para 4 compras al año de $9,000.",
@@ -535,7 +545,9 @@ Recuerda la lección 6.8: lo que importa es el rendimiento **real**. Si la tasa 
 
 También existen cuentas bancarias y fondos de deuda de corto plazo con liquidez diaria. Compara su rendimiento neto de comisiones e impuestos, su liquidez y su riesgo antes de decidir dónde poner tu fondo de emergencia.
 
-Elige con información, no por costumbre.`,
+Elige con información, no por costumbre.
+
+Una buena regla: primero el colchón, luego la inversión de largo plazo.`,
   clave: "**Cetesdirecto** es el programa del Gobierno de México para comprar **CETES, Bonos M, Udibonos y Bondes** sin intermediarios, desde montos bajos y sin comisiones por compra (verifica condiciones vigentes). Permite **reinversión automática** y ahorro recurrente. Es ideal para el **fondo de emergencia** y metas de corto plazo, pero no ofrece acciones ni ETFs.",
   mx: "Consulta en el sitio oficial de **Cetesdirecto** los requisitos, montos mínimos, tasas vigentes, plazos disponibles y reglas de venta anticipada. Las tasas de referencia de las subastas las publica **Banxico**. Los intereses pagan ISR según la regla vigente. {{v:2026|cetesdirecto}}",
   ej: { p: "Diego invierte $5,000 en CETES a 28 días con un rendimiento anual supuesto de 7 % y reinversión automática durante un año (13 periodos de 28 días, ignorando impuestos y redondeos de títulos).",
@@ -726,7 +738,9 @@ Los fraudes no solo afectan a personas sin estudios. Muchas víctimas de Madoff 
 
 Muchos fraudes se propagan entre familiares, amigos, compañeros de trabajo o miembros de una comunidad. Quien te lo recomienda puede ser una víctima más que todavía no lo sabe, porque ha cobrado puntualmente durante unos meses. Que alguien de confianza gane no prueba que el esquema sea legítimo.
 
-Pregunta siempre, aunque te dé pena: una pregunta a tiempo vale más que cualquier promesa.`,
+Pregunta siempre, aunque te dé pena: una pregunta a tiempo vale más que cualquier promesa.
+
+Recuerda: verificar no es desconfiar de las personas, es cuidar tu dinero y el de tu familia.`,
   clave: "Un **esquema Ponzi** paga a los antiguos con dinero de los nuevos; una **pirámide** paga por reclutar. Señales de alerta: **rendimientos altos garantizados**, urgencia, contacto por redes, depósitos a **cuentas personales** o en criptomonedas, secreto, pagos por reclutar, **no aparecer en CNBV/SIPRES** y pedir pago para retirar. Verifica antes; si caíste, no deposites más, guarda pruebas, avisa a tu banco, denuncia y reporta a la CONDUSEF.",
   mx: "La **CONDUSEF** publica alertas sobre entidades no autorizadas y suplantaciones; la **CNBV** tiene el padrón de entidades supervisadas. Ante un fraude, acude a tu **banco**, presenta una **denuncia** ante la Fiscalía correspondiente y repórtalo a la CONDUSEF. {{v:2026|condusef}}",
   ej: { p: "La oferta a Diego promete 4 % mensual garantizado. ¿Qué rendimiento anual implica y cómo se compara con alternativas legítimas?",
@@ -817,7 +831,9 @@ Una rutina sencilla para un inversionista de largo plazo puede ser: una vez al m
 
 Con este módulo ya sabes elegir y verificar un intermediario, conocer sus costos, abrir una cuenta, usar Cetesdirecto, leer la app, reconocer fraudes y hacer una compra. En el módulo 12 verás cómo decidir **cuánto** poner en cada tipo de inversión: diversificación y manejo del riesgo.
 
-Recuerda que la constancia es más importante que la perfección: una rutina sencilla que sigues durante años vale más que un plan brillante que abandonas.`,
+Recuerda que la constancia es más importante que la perfección: una rutina sencilla que sigues durante años vale más que un plan brillante que abandonas.
+
+Tu primera compra es solo el inicio de un proceso de años: tómalo con calma y con método.`,
   clave: "Antes de comprar: revisa plan, fondo de emergencia, instrumento, monto, **tipo de orden**, **costo total con comisión e IVA** y momento. En la app: cotización → operación → orden limitada → precio → cantidad → **vista previa** → confirmar → revisar **estado de cuenta** y posición. Empieza con montos pequeños para aprender el proceso.",
   mx: "En una casa de bolsa mexicana pagarás comisión más **IVA de 16 %** por cada operación; la liquidación es en **T+1** y tus valores quedan en custodia en **Indeval** a través de tu intermediario. Revisa en tu contrato las comisiones vigentes. {{v:2026|indeval}}",
   ej: { p: "En el simulador, Diego compra 30 acciones con orden a mercado cuando el ask es $43.20. Comisión 0.25 % + IVA.",
