@@ -392,5 +392,353 @@ Con 12 compras de $3,000, A le cuesta unos $104 al año (0.29 %). Diego también
     ["Además del costo, ¿qué debes revisar?", ["Autorización, productos, atención, reclamaciones y costo de salir", "Solo el logo", "El número de seguidores en redes", "Nada"], 0, "El costo no es lo único."]
   ],
   res: ["Los costos incluyen comisión, IVA, cuotas, transferencias, tipo de cambio y diferencial.", "El más barato depende de tu patrón de inversión.", "Calcula el costo anual total.", "«Gratis» tiene costos en otro lado.", "Revisa también autorización, productos, atención y salida."],
-  g: ["comision", "iva", "diferencial", "broker", "condusef"], h: ["comparador", "C3"] }
-], []);
+  g: ["comision", "iva", "diferencial", "broker", "condusef"], h: ["comparador", "C3"] },
+{ n: "11.6", t: "Cetesdirecto como primer paso", min: 35,
+  sit: "Antes de comprar su primer ETF, Diego quiere tener su fondo de emergencia en algo seguro y que rinda más que su cuenta de nómina. Su prima le recomienda revisar Cetesdirecto. ¿Cómo funciona y qué limitaciones tiene?",
+  obj: ["Describir qué es Cetesdirecto y qué instrumentos ofrece.", "Explicar el proceso de apertura, inversión y reinversión.", "Reconocer las ventajas y limitaciones de Cetesdirecto como primer paso."],
+  exp: `## Qué es
+
+**Cetesdirecto** es un programa del Gobierno de México que permite a las personas físicas comprar **valores gubernamentales** directamente, **sin intermediarios**, por internet o desde una app. Fue creado para acercar el ahorro y la inversión a la población con montos bajos. {{v:2026|cetesdirecto}}
+
+## Qué puedes comprar
+
+En Cetesdirecto se pueden comprar los mismos valores gubernamentales que viste en la lección 2.7:
+
+- **CETES** a distintos plazos (por ejemplo, 28, 91, 182 y 364 días).
+- **Bonos M** de tasa fija.
+- **Udibonos**, protegidos contra la inflación.
+- **Bondes** de tasa variable.
+- Un instrumento de **liquidez diaria** donde se invierte el dinero que no alcanza para comprar un título completo y el efectivo que tienes disponible (en Cetesdirecto ha sido un fondo de deuda gubernamental de liquidez diaria).
+
+La oferta concreta, las tasas y los plazos disponibles cambian: consulta el sitio oficial. {{v:2026|cetesdirecto}}
+
+## Cómo se abre una cuenta
+
+En términos generales:
+
+1. Ser **persona física mayor de edad** (existen modalidades para menores a través de sus padres o tutores).
+2. Tener **CURP**, **RFC**, correo electrónico y una **cuenta bancaria** a tu nombre con CLABE.
+3. Registrarte en el sitio o la app y completar la verificación de identidad.
+4. Transferir dinero desde tu cuenta bancaria a la CLABE que te asignen.
+
+Verifica los requisitos vigentes en el sitio oficial antes de empezar.
+
+## Monto mínimo y comisiones
+
+Cetesdirecto se caracteriza por permitir invertir **desde montos muy bajos** (históricamente, desde $100) y por **no cobrar comisiones** por la compra de valores según sus condiciones. Esto lo hace muy atractivo para empezar. {{v:2026|cetesdirecto}}
+
+## La reinversión automática
+
+Al comprar CETES, puedes elegir que al vencer se **reinvierta** automáticamente el monto en otro CETE del mismo plazo. Así aprovechas el interés compuesto (lección 6.4) sin tener que hacer nada cada mes. También puedes programar **ahorro recurrente**: un monto fijo que se transfiere periódicamente.
+
+## Ventajas
+
+- Riesgo de crédito muy bajo (deuda del Gobierno Federal en pesos).
+- Montos bajos y sin comisiones por compra.
+- Plataforma oficial: no hay intermediario que pueda tener conflictos de interés.
+- Rendimientos ligados a la tasa de Banxico, generalmente mayores que los de una cuenta de nómina.
+- Constancia fiscal para tu declaración.
+
+## Limitaciones
+
+- **No es para acciones ni ETFs**: solo valores gubernamentales.
+- **Liquidez**: si necesitas tu dinero antes del vencimiento de un CETE, venderlo anticipadamente puede tener reglas y costos; revisa las condiciones vigentes. Para emergencias, conviene escalonar plazos cortos o usar el instrumento de liquidez diaria.
+- **Riesgo de tasa** en instrumentos largos: los Bonos M y Udibonos pueden bajar de precio si suben las tasas (lección 2.9).
+- **Rendimiento real**: en algunos periodos, el rendimiento de los CETES ha sido apenas superior o incluso menor que la inflación.
+- **Impuestos**: los intereses tienen retención de ISR sobre el capital (lección 6.7).
+
+## Un uso típico: el fondo de emergencia
+
+Una forma de organizar un fondo de emergencia en Cetesdirecto es la **escalera**: dividirlo en partes que vencen en distintos momentos, por ejemplo una parte en el instrumento de liquidez diaria, otra en CETES de 28 días y otra en CETES de 91 días. Así siempre tienes dinero disponible pronto y aprovechas plazos un poco más largos con el resto.
+
+## Para Diego
+
+Diego abre su cuenta en Cetesdirecto, transfiere $15,000 para su fondo de emergencia y lo divide: $5,000 en liquidez diaria, $5,000 en CETES de 28 días con reinversión automática y $5,000 en CETES de 91 días. Programa además $500 quincenales de ahorro recurrente. Con eso, su colchón está protegido y separado del dinero que invertirá en ETFs.`,
+  clave: "**Cetesdirecto** es el programa del Gobierno de México para comprar **CETES, Bonos M, Udibonos y Bondes** sin intermediarios, desde montos bajos y sin comisiones por compra (verifica condiciones vigentes). Permite **reinversión automática** y ahorro recurrente. Es ideal para el **fondo de emergencia** y metas de corto plazo, pero no ofrece acciones ni ETFs.",
+  mx: "Consulta en el sitio oficial de **Cetesdirecto** los requisitos, montos mínimos, tasas vigentes, plazos disponibles y reglas de venta anticipada. Las tasas de referencia de las subastas las publica **Banxico**. Los intereses pagan ISR según la regla vigente. {{v:2026|cetesdirecto}}",
+  ej: { p: "Diego invierte $5,000 en CETES a 28 días con un rendimiento anual supuesto de 7 % y reinversión automática durante un año (13 periodos de 28 días, ignorando impuestos y redondeos de títulos).",
+    pasos: ["Rendimiento por periodo: 7 % × 28 ÷ 360 ≈ 0.544 %.", "Factor por periodo: 1.00544.", "Después de 13 periodos: 5,000 × 1.00544¹³ ≈ $5,360.", "Rendimiento efectivo anual: ≈ 7.2 %, un poco más que el 7 % simple gracias a la reinversión."],
+    r: "Unos $5,360 al año (antes de impuestos): la reinversión automática compone el interés." },
+  real: { t: "Cetesdirecto inició operaciones en 2010 como un programa del Gobierno Federal, operado por Nacional Financiera, para que las personas físicas pudieran invertir en valores gubernamentales sin intermediarios y con montos bajos.", f: "Cetesdirecto, información institucional", u: "https://www.cetesdirecto.com", v: "2026" },
+  err: ["Creer que Cetesdirecto permite comprar acciones o ETFs.", "Poner todo el fondo de emergencia en plazos largos.", "Olvidar que los Bonos M y Udibonos pueden bajar de precio si suben las tasas.", "Ignorar el rendimiento real frente a la inflación."],
+  act: { p: "Diseña una escalera para un fondo de emergencia de $30,000 en Cetesdirecto usando liquidez diaria, CETES de 28 días y CETES de 91 días. Explica por qué elegiste esas proporciones.", s: "Ejemplo: $10,000 en liquidez diaria (disponible de inmediato), $10,000 en CETES de 28 días y $10,000 en CETES de 91 días, con reinversión automática. Así siempre hay una parte disponible y otra que vence pronto, sin poner todo en plazos largos." },
+  q: [
+    ["¿Qué es Cetesdirecto?", ["Una casa de bolsa privada", "Un programa del gobierno para comprar valores gubernamentales sin intermediarios", "Un fondo de acciones", "Una Afore"], 1, "Operado por el Gobierno de México."],
+    ["¿Qué puedes comprar en Cetesdirecto?", ["Acciones de la BMV", "CETES, Bonos M, Udibonos y Bondes", "ETFs del SIC", "Criptomonedas"], 1, "Solo valores gubernamentales."],
+    ["La reinversión automática permite…", ["Aprovechar el interés compuesto sin hacer nada cada mes", "Evitar impuestos", "Comprar acciones", "Duplicar la tasa"], 0, "Se reinvierte al vencer."],
+    ["Los Bonos M comprados en Cetesdirecto no pueden bajar de precio.", ["Verdadero", "Falso"], 1, "Su precio se mueve con las tasas."],
+    ["¿Para qué es especialmente útil Cetesdirecto?", ["Para el fondo de emergencia y metas de corto plazo", "Para especular con acciones", "Para derivados", "Para FIBRAs"], 0, "Bajo riesgo de crédito y montos bajos."]
+  ],
+  res: ["Cetesdirecto vende valores gubernamentales sin intermediarios.", "Permite montos bajos, sin comisiones por compra (verifica).", "Ofrece reinversión automática y ahorro recurrente.", "Es útil para el fondo de emergencia, escalonando plazos.", "No ofrece acciones ni ETFs y tiene riesgo de tasa en plazos largos."],
+  g: ["cetesdirecto", "cete", "bonos-m", "udibono", "fondo-emergencia", "reinversion"], h: ["C10", "C2"] },
+
+{ n: "11.7", t: "Cómo leer la app de inversión", min: 40, e: true,
+  sit: "Diego abre por primera vez su app de casa de bolsa: ve números verdes y rojos, «P/U», «Vol.», «Máx. 52 sem.», «Posición», «Costo promedio», «Rend. %», «Órdenes pendientes»… Se siente abrumado. ¿Qué significa cada cosa?",
+  obj: ["Interpretar los datos de la ficha de cotización de un valor.", "Leer la sección de posiciones y la de órdenes.", "Distinguir las cifras que importan para un inversionista de largo plazo."],
+  exp: `## La ficha de cotización
+
+Cuando buscas un valor en la app, verás una ficha con datos como estos (los nombres varían según la app):
+
+| Dato | Qué significa |
+|---|---|
+| **Último** | Precio de la última operación |
+| **Variación** ($ y %) | Cambio respecto al cierre anterior |
+| **Compra / Venta** (bid/ask) | Mejores posturas (lección 4.2) |
+| **Apertura, Máximo, Mínimo** | Del día |
+| **Cierre anterior** | Precio de cierre de la sesión previa |
+| **Volumen** | Acciones negociadas hoy |
+| **Máx./Mín. 52 semanas** | Rango de precio del último año |
+| **P/U** | PER (lección 8.2): verifica si es histórico o estimado |
+| **Rend. dividendo** | Rendimiento por dividendo (lección 6.2) |
+| **Cap. de mercado** | Valor de mercado (lección 5.1) |
+| **Gráfica** | Precio en distintos periodos (lección 9.2) |
+
+Algunas apps muestran también noticias, eventos relevantes y la profundidad del libro (lección 4.3).
+
+## Tus posiciones
+
+La sección de **posiciones** (o «portafolio») muestra lo que tienes:
+
+| Dato | Qué significa |
+|---|---|
+| **Títulos** | Cuántas acciones o títulos tienes |
+| **Costo promedio** | Lo que pagaste en promedio por cada título (lección 6.1) |
+| **Precio actual** | Último precio de mercado |
+| **Valor de mercado** | Títulos × precio actual |
+| **Plusvalía / minusvalía** ($ y %) | Diferencia entre el valor actual y tu costo; **no realizada** si no has vendido |
+| **% de la cartera** | Qué parte de tu inversión representa ese valor |
+| **Efectivo disponible** | Dinero que puedes usar para comprar |
+| **Por liquidar** | Operaciones que aún no se liquidan (lección 4.9) |
+
+Revisa que el costo promedio incluya las comisiones (o, si no, tenlo en cuenta) y que el **% de la cartera** respete tus límites de concentración.
+
+## Las órdenes
+
+La sección de **órdenes** muestra:
+
+- **Pendientes**: órdenes limitadas o stop que siguen activas (lección 4.7). Revísalas y cancela las que ya no tengan sentido.
+- **Ejecutadas**: con precio, cantidad, comisión e IVA.
+- **Canceladas o rechazadas**: y el motivo (por ejemplo, fondos insuficientes o fuera de horario).
+
+## Los números verdes y rojos
+
+Las apps colorean todo de verde (sube) o rojo (baja). Es útil, pero también puede ser **emocionalmente** engañoso: ver rojo cada día puede causar ansiedad y decisiones impulsivas. Recuerda que la variación del día de un ETF diversificado es casi siempre **ruido** para un inversionista de largo plazo.
+
+## Lo que importa para el largo plazo
+
+Para Diego, las cifras más importantes no son la variación del día, sino:
+
+1. **Cuánto ha aportado** y **cuánto vale** su cartera (y su rendimiento en periodos largos).
+2. Su **reparto** entre activos frente a su objetivo (lección 12.6).
+3. Sus **costos**: comisiones e IVA pagados.
+4. Que no haya **órdenes pendientes** olvidadas.
+5. Su **efectivo** no invertido (que puede estar perdiendo frente a la inflación).
+
+Muchos inversionistas de largo plazo deciden **revisar la app solo una vez al mes** o al hacer su aportación, y desactivar las notificaciones de precio, para no dejarse llevar por el ruido.
+
+## El estado de cuenta
+
+Además de la app, recibirás un **estado de cuenta** mensual (lección 4.9). Es el documento oficial: si algo no coincide entre la app y el estado de cuenta, pide aclaración.
+
+## Para Diego
+
+Diego aprende a encontrar en la app el precio, el bid y el ask, el volumen y el P/U de su ETF. En sus posiciones revisa su costo promedio, su plusvalía no realizada y el porcentaje de su cartera. Desactiva las notificaciones de variación diaria y se pone un recordatorio mensual para revisar su cartera y hacer su aportación.`,
+  clave: "La **ficha de cotización** muestra último precio, variación, bid/ask, rango del día y de 52 semanas, volumen, P/U, dividendo y valor de mercado. En **posiciones** verás títulos, **costo promedio**, valor de mercado, plusvalía **no realizada** y % de la cartera. En **órdenes**, las pendientes, ejecutadas y canceladas. Para el largo plazo, importan más el reparto, los costos y el rendimiento acumulado que la variación del día.",
+  mx: "Las apps de las casas de bolsa mexicanas muestran datos en tiempo real o con retraso, según el servicio contratado. El **estado de cuenta** mensual es el documento oficial; si no coincide con la app, pide aclaración a tu intermediario y, si no se resuelve, acude a la CONDUSEF. {{v:2026|condusef}}",
+  ej: { p: "En la app de Diego aparece: ETF del IPC, 40 títulos, costo promedio $55.20, precio actual $58.10, efectivo disponible $1,200. Su cartera total vale $3,524.",
+    pasos: ["Valor de mercado: 40 × 58.10 = $2,324.", "Costo: 40 × 55.20 = $2,208.", "Plusvalía no realizada: 2,324 − 2,208 = $116 (+5.25 %).", "Peso en la cartera: 2,324 ÷ 3,524 ≈ 66 %; efectivo: 1,200 ÷ 3,524 ≈ 34 %."],
+    r: "Plusvalía no realizada de $116 (+5.25 %); un tercio de su cartera está en efectivo sin invertir, algo que Diego debería revisar según su plan." },
+  real: { t: "Estudios de economía del comportamiento, como los de Benartzi y Thaler sobre la «aversión miope a la pérdida» (1995), sugieren que revisar las inversiones con mucha frecuencia hace que las personas perciban más pérdidas y elijan carteras demasiado conservadoras para su horizonte.", f: "Benartzi, S. y Thaler, R. (1995). «Myopic Loss Aversion and the Equity Premium Puzzle», Quarterly Journal of Economics", u: "", v: "1995" },
+  err: ["Decidir por la variación del día.", "Olvidar órdenes pendientes.", "Confundir plusvalía no realizada con dinero disponible.", "Dejar mucho efectivo sin invertir sin un propósito."],
+  act: { p: "Con el simulador S9 (app simulada), identifica: precio, bid, ask, tu posición, tu costo promedio y tus movimientos en el estado de cuenta después de dos compras a precios distintos.", s: "Tras dos compras, tu costo promedio será el promedio ponderado incluyendo comisión e IVA; el estado de cuenta mostrará cada movimiento con su comisión. Compara el valor de tu posición con lo que pagaste." },
+  q: [
+    ["¿Qué muestra el «costo promedio» en tus posiciones?", ["Lo que pagaste en promedio por cada título", "El precio de hoy", "El dividendo", "El volumen"], 0, "Base para calcular tu plusvalía."],
+    ["La plusvalía que muestra la app de algo que no has vendido es…", ["No realizada", "Realizada", "Un dividendo", "Un impuesto"], 0, "Puede cambiar con el precio."],
+    ["¿Qué sección muestra las órdenes limitadas que siguen activas?", ["Órdenes pendientes", "Noticias", "Gráfica", "Perfil"], 0, "Revísalas periódicamente."],
+    ["Para un inversionista de largo plazo, la variación diaria de un ETF diversificado suele ser…", ["Ruido", "La información más importante", "Una orden de compra", "Un dividendo"], 0, "Lo importante es el plan y el largo plazo."],
+    ["Si la app y el estado de cuenta no coinciden, el documento oficial es…", ["El estado de cuenta", "La app", "Un mensaje de WhatsApp", "Ninguno"], 0, "Pide aclaración."]
+  ],
+  res: ["La ficha muestra precio, posturas, rango, volumen, P/U y dividendo.", "Posiciones: títulos, costo promedio, valor y plusvalía no realizada.", "Revisa las órdenes pendientes.", "Los colores verde y rojo pueden generar ansiedad: no decidas por el día.", "El estado de cuenta es el documento oficial."],
+  g: ["precio", "bid", "ask", "volumen", "per", "costo-promedio", "estado-cuenta"], h: ["S9"] },
+
+{ n: "11.8", t: "Fraudes y señales de alerta", min: 45, e: true,
+  sit: "A Diego le escribe por Instagram una persona muy amable: «Invierto en un fondo privado que da 4 % mensual garantizado. Ya llevo 8 meses cobrando. Puedo meterte si depositas hoy a esta cuenta». Le muestra capturas de depósitos. ¿Qué debería hacer?",
+  obj: ["Reconocer los esquemas de fraude más comunes: Ponzi, pirámides, falsos brokers y suplantación.", "Identificar las señales de alerta en ofertas de inversión.", "Saber qué hacer y a quién acudir si sospechas o eres víctima de un fraude."],
+  exp: `## El esquema Ponzi
+
+Un **esquema Ponzi** paga «rendimientos» a los inversionistas antiguos con el dinero de los nuevos. No hay ningún negocio real que genere esas ganancias. Mientras entra dinero nuevo, los primeros cobran puntualmente, lo cual da credibilidad y atrae a más personas. Cuando el dinero nuevo ya no alcanza, el esquema colapsa y la mayoría pierde todo.
+
+El nombre viene de **Charles Ponzi**, que en 1920 prometía en Boston rendimientos de 50 % en 45 días. El caso más grande conocido fue el de **Bernard Madoff**, descubierto en 2008: durante décadas reportó rendimientos estables y atractivos, y las pérdidas declaradas por sus clientes fueron de decenas de miles de millones de dólares. En México, casos como el de **Ficrea** (2014), una sociedad financiera popular cuyo fraude afectó a miles de ahorradores, muestran que el problema también existe aquí.
+
+## Pirámides
+
+En un **esquema piramidal**, la ganancia depende de **reclutar** a otras personas: te pagan una parte del dinero de quienes traes. Funciona mientras crece la base, pero matemáticamente no puede crecer para siempre. Muchas «oportunidades» que combinan inversión y reclutamiento son pirámides disfrazadas.
+
+## Otros fraudes comunes
+
+- **Falsos brokers y plataformas de trading**: sitios que simulan una plataforma de inversión, muestran «ganancias» ficticias en pantalla y, cuando quieres retirar, te piden pagar «impuestos» o «comisiones de liberación».
+- **Suplantación**: se hacen pasar por una institución real (copian logotipo y nombre) o por un empleado de tu banco o casa de bolsa.
+- **Esquemas de «recuperación»**: después de que te defraudaron, alguien te ofrece recuperar tu dinero a cambio de un pago (otro fraude).
+- **Bombeo y descarga** de acciones pequeñas o criptoactivos (lección 5.8).
+- **Fraudes de romance o amistad**: alguien construye una relación por redes y después te invita a «invertir juntos».
+- **Cursos y «señales»** que prometen ganancias garantizadas.
+
+## Las señales de alerta
+
+| Señal | Por qué es sospechosa |
+|---|---|
+| **Rendimiento alto y garantizado** («4 % mensual») | Ninguna inversión legítima garantiza rendimientos altos; 4 % mensual es más de 60 % anual compuesto |
+| **Urgencia** («solo hoy», «quedan pocos lugares») | Busca que no verifiques |
+| **Depósitos a cuentas personales** o en criptomonedas | Las instituciones reciben depósitos en cuentas a su nombre |
+| **Contacto no solicitado** por redes o mensajes | Las instituciones serias no reclutan así |
+| **Secreto o exclusividad** («fondo privado», «no se lo digas a nadie») | Evita que pidas opinión |
+| **Pagos por reclutar** a otros | Pirámide |
+| **Capturas de ganancias** como prueba | Son fáciles de falsificar o vienen del dinero de otros |
+| **No aparece** en CNBV ni en SIPRES | No está autorizada |
+| **Te piden pagar para retirar** | Fraude casi seguro |
+| **Explicaciones vagas** de cómo se generan las ganancias | No hay negocio real |
+
+El caso de Diego tiene casi todas: rendimiento garantizado altísimo, urgencia, contacto por redes, depósito a una cuenta, capturas como prueba.
+
+## Qué hacer
+
+**Antes** de invertir:
+
+1. Verifica en el **padrón de la CNBV** y el **SIPRES** (lección 11.2).
+2. Busca el nombre en las **alertas de la CONDUSEF**.
+3. Pregunta: ¿cómo se generan exactamente las ganancias? ¿Quién custodia el dinero?
+4. Consulta con alguien de confianza; no decidas solo ni con prisa.
+5. Si suena demasiado bueno para ser verdad, probablemente lo es.
+
+**Si ya caíste**:
+
+1. **No deposites más** dinero, aunque te prometan liberar tus ganancias.
+2. Guarda todas las pruebas: mensajes, comprobantes, nombres, cuentas.
+3. Contacta de inmediato a tu **banco** para intentar detener o reportar transferencias.
+4. Presenta una **denuncia** ante la Fiscalía y reporta a la **CONDUSEF**.
+5. Desconfía de quien te ofrezca «recuperar» tu dinero a cambio de un pago.
+
+## El detector de fraudes
+
+En la herramienta **Detector de fraudes** del curso encontrarás 15 anuncios ficticios para practicar: decide si cada uno es fraude probable o parece legítimo, y lee la explicación.`,
+  clave: "Un **esquema Ponzi** paga a los antiguos con dinero de los nuevos; una **pirámide** paga por reclutar. Señales de alerta: **rendimientos altos garantizados**, urgencia, contacto por redes, depósitos a **cuentas personales** o en criptomonedas, secreto, pagos por reclutar, **no aparecer en CNBV/SIPRES** y pedir pago para retirar. Verifica antes; si caíste, no deposites más, guarda pruebas, avisa a tu banco, denuncia y reporta a la CONDUSEF.",
+  mx: "La **CONDUSEF** publica alertas sobre entidades no autorizadas y suplantaciones; la **CNBV** tiene el padrón de entidades supervisadas. Ante un fraude, acude a tu **banco**, presenta una **denuncia** ante la Fiscalía correspondiente y repórtalo a la CONDUSEF. {{v:2026|condusef}}",
+  ej: { p: "La oferta a Diego promete 4 % mensual garantizado. ¿Qué rendimiento anual implica y cómo se compara con alternativas legítimas?",
+    pasos: ["Rendimiento anual compuesto: 1.04¹² − 1 ≈ 60.1 %.", "En 5 años: 1.04⁶⁰ ≈ 10.5 veces el dinero.", "Las alternativas legítimas de bajo riesgo (CETES) rinden cifras cercanas a la tasa de Banxico, de un dígito o poco más.", "Un rendimiento así, garantizado y sin explicación de negocio, es una señal clara de fraude."],
+    r: "4 % mensual equivale a más de 60 % anual garantizado: incompatible con cualquier inversión legítima de bajo riesgo." },
+  real: { t: "Bernard Madoff fue arrestado en diciembre de 2008 y admitió haber operado durante décadas el mayor esquema Ponzi conocido; las pérdidas declaradas por sus clientes en papel ascendían a unos 65,000 millones de dólares. Fue condenado en 2009 a 150 años de prisión.", f: "SEC y Departamento de Justicia de EE. UU., caso Madoff", u: "https://www.sec.gov/news/studies/2009/oig-509.pdf", v: "2009" },
+  err: ["Confiar en capturas de pantalla de ganancias.", "Depositar con prisa por una «oferta de hoy».", "Pagar para «liberar» supuestas ganancias.", "Creer en quien ofrece recuperar tu dinero a cambio de un pago."],
+  act: { p: "Usa la herramienta «Detector de fraudes» y clasifica los 15 anuncios. Anota cuántos acertaste y cuáles señales te costó más identificar.", s: "Respuesta personal. Las señales más fáciles suelen ser los rendimientos garantizados; las más difíciles, la suplantación de instituciones reales y los anuncios que mezclan datos legítimos con promesas exageradas. Con 13 de 15 o más obtienes la insignia «Cazador de fraudes»." },
+  q: [
+    ["¿Qué es un esquema Ponzi?", ["Pagar rendimientos a los antiguos con el dinero de los nuevos", "Un fondo indexado", "Un tipo de bono", "Una orden limitada"], 0, "No hay negocio real detrás."],
+    ["¿Qué rendimiento anual compuesto implica 4 % mensual?", ["4 %", "48 %", "Alrededor de 60 %", "12 %"], 2, "1.04¹² − 1 ≈ 60.1 %."],
+    ["Las capturas de pantalla de ganancias son una prueba confiable.", ["Verdadero", "Falso"], 1, "Se falsifican fácilmente o vienen del dinero de otros."],
+    ["Te piden pagar un «impuesto de liberación» para retirar tus ganancias. ¿Qué es lo más probable?", ["Un trámite normal", "Un fraude", "Un error del banco", "Un dividendo"], 1, "No deposites más."],
+    ["Si fuiste víctima de un fraude, ¿qué debes hacer primero?", ["Depositar más para recuperar", "No depositar más, guardar pruebas, avisar al banco, denunciar y reportar a CONDUSEF", "Ignorarlo", "Pagar a quien promete recuperar"], 1, "Actúa rápido y por canales oficiales."]
+  ],
+  res: ["Ponzi: pagan con dinero de nuevos; pirámide: pagan por reclutar.", "Hay falsos brokers, suplantaciones y esquemas de «recuperación».", "Rendimientos garantizados altos y urgencia son señales clave.", "Verifica en CNBV, SIPRES y alertas de CONDUSEF.", "Si caíste: no deposites más, guarda pruebas, avisa al banco y denuncia."],
+  g: ["esquema-ponzi", "fraude", "condusef", "cnbv", "sipres", "manipulacion"], h: ["fraudes"] },
+
+{ n: "11.9", t: "Tu primera compra simulada", min: 45, e: true,
+  sit: "Diego ya tiene su fondo de emergencia, su cuenta en una casa de bolsa autorizada y un plan. Antes de usar dinero real, quiere practicar todo el proceso de una compra en la app simulada del curso.",
+  obj: ["Realizar paso a paso una compra en una app simulada.", "Calcular el costo total con comisión e IVA antes de confirmar.", "Revisar la ejecución, la posición y el estado de cuenta después de comprar."],
+  exp: `## Antes de dar clic: la lista de verificación
+
+1. **¿Encaja en mi plan?** ¿Es el instrumento que decidí comprar y en el porcentaje que me corresponde?
+2. **¿Tengo fondo de emergencia?** Sí: está en Cetesdirecto.
+3. **¿Conozco el instrumento?** ¿Qué replica, cuánto cobra, en qué moneda está?
+4. **¿Cuánto voy a comprar?** Monto definido, no por emoción.
+5. **¿Qué tipo de orden uso?** Limitada, con un precio cercano al ask (lección 4.5).
+6. **¿Cuánto costará?** Comisión + IVA, y el diferencial.
+7. **¿Es buen momento operativo?** Mercado abierto, fuera de los primeros minutos, sin noticias extraordinarias.
+
+## Paso a paso en el simulador S9
+
+El simulador **S9** reproduce una app de casa de bolsa con una acción ficticia (TORTA), $10,000 de efectivo, comisión de 0.25 % más IVA y precios que cambian cada «día».
+
+1. **Lee la cotización**: precio, postura de compra (bid) y de venta (ask).
+2. **Elige la operación**: comprar.
+3. **Elige el tipo de orden**: limitada.
+4. **Pon el precio límite**: igual o un poco arriba del ask si quieres ejecutar ya; abajo si prefieres esperar.
+5. **Pon la cantidad** de acciones.
+6. **Revisa la vista previa**: monto, comisión, IVA y total a pagar.
+7. **Confirma** la orden.
+8. **Revisa el estado de cuenta**: el movimiento, la comisión con IVA y tu posición.
+9. Si tu orden quedó **pendiente**, avanza días con «Pasar al día siguiente» y observa si se ejecuta.
+
+## Un ejemplo con números
+
+Supón que la cotización es: bid $41.95, ask $42.05. Diego quiere comprar 50 acciones con orden limitada a $42.10.
+
+- Como su límite ($42.10) es mayor que el ask ($42.05), la orden se ejecuta de inmediato **a $42.05** (al mejor precio disponible, no a su límite).
+- Monto: 50 × 42.05 = **$2,102.50**.
+- Comisión: 0.25 % × 2,102.50 = **$5.26**.
+- IVA: 16 % × 5.26 = **$0.84**.
+- Total: 2,102.50 + 5.26 + 0.84 = **$2,108.60**.
+- Costo promedio por acción con comisión: 2,108.60 ÷ 50 ≈ **$42.17**.
+
+Si al día siguiente el precio baja a $41.00, verá una minusvalía no realizada de unos (41.00 − 42.17) × 50 ≈ −$58.50. Es normal: el precio se mueve todos los días.
+
+## Después de comprar
+
+- **No revises el precio cada hora**: ya decidiste con un plan.
+- **Anota la operación** en tu diario de inversión: qué compraste, por qué, a qué precio y qué te haría cambiar de opinión.
+- **Revisa el estado de cuenta** del mes y la **constancia fiscal** al final del año.
+- **Programa tu siguiente aportación** según tu plan (lección 12.8).
+
+## Errores frecuentes en la primera compra
+
+- Equivocarse en la **cantidad** (poner 500 en lugar de 50).
+- Confundir **comprar** con **vender**.
+- Usar **orden a mercado** en un valor poco líquido.
+- Comprar **fuera de horario** sin saber cuándo se ejecutará.
+- No considerar la **comisión mínima** y comprar montos muy pequeños.
+- Comprar un valor con **nombre parecido** al que querías.
+
+## Del simulador a la realidad
+
+Cuando des el paso con dinero real, empieza con un **monto pequeño**: el objetivo de la primera compra no es ganar, sino **aprender el proceso** y comprobar que todo coincide con lo que esperabas (precio, comisión, estado de cuenta). Después, sigue tu plan con calma. Y recuerda: este curso no te dice qué comprar; eso depende de tu situación y, si lo necesitas, de un asesor.`,
+  clave: "Antes de comprar: revisa plan, fondo de emergencia, instrumento, monto, **tipo de orden**, **costo total con comisión e IVA** y momento. En la app: cotización → operación → orden limitada → precio → cantidad → **vista previa** → confirmar → revisar **estado de cuenta** y posición. Empieza con montos pequeños para aprender el proceso.",
+  mx: "En una casa de bolsa mexicana pagarás comisión más **IVA de 16 %** por cada operación; la liquidación es en **T+1** y tus valores quedan en custodia en **Indeval** a través de tu intermediario. Revisa en tu contrato las comisiones vigentes. {{v:2026|indeval}}",
+  ej: { p: "En el simulador, Diego compra 30 acciones con orden a mercado cuando el ask es $43.20. Comisión 0.25 % + IVA.",
+    pasos: ["Monto: 30 × 43.20 = $1,296.00.", "Comisión: 0.25 % × 1,296 = $3.24.", "IVA: 16 % × 3.24 = $0.52.", "Total: $1,299.76; costo por acción con comisión ≈ $43.33."],
+    r: "Paga $1,299.76 por 30 acciones; su costo promedio con comisión es ≈ $43.33." },
+  real: { t: "Los reguladores financieros, como la SEC en su sitio Investor.gov, recomiendan a los nuevos inversionistas revisar la confirmación de cada operación y sus estados de cuenta, y empezar entendiendo el tipo de orden que usan antes de operar.", f: "SEC, Investor.gov, «Introduction to Investing»", u: "https://www.investor.gov/introduction-investing", v: "2025" },
+  err: ["Equivocarse en la cantidad o en el lado de la operación.", "No revisar la vista previa con comisión e IVA.", "Usar orden a mercado en valores poco líquidos.", "Revisar el precio cada hora después de comprar."],
+  act: { p: "En el simulador S9, haz tres operaciones: (1) compra limitada que se ejecute de inmediato; (2) compra limitada por debajo del precio que quede pendiente; (3) venta de una parte de tus acciones. Revisa el estado de cuenta y explica cada movimiento.", s: "(1) Se ejecuta al ask con comisión e IVA. (2) Queda pendiente y solo se ejecuta si el ask baja a tu límite al avanzar días. (3) La venta se ejecuta al bid y recibes el monto menos comisión e IVA. El estado de cuenta muestra cada movimiento con su comisión." },
+  q: [
+    ["Si tu límite de compra es mayor que el ask, la orden se ejecuta…", ["A tu límite", "Al ask (mejor precio disponible)", "No se ejecuta", "Al bid"], 1, "Nunca pagas más de lo disponible."],
+    { t: "num", p: "Compras 40 acciones a $25 con comisión de 0.25 % más IVA de 16 %. ¿Total a pagar?", r: 1002.9, u: "$", tol: 0.001, e: "Monto 1,000; comisión 2.50; IVA 0.40; total $1,002.90." },
+    ["¿Cuál es el objetivo de la primera compra con dinero real?", ["Ganar mucho", "Aprender el proceso con un monto pequeño", "Probar el apalancamiento", "Comprar todo de una vez"], 1, "Familiarizarte con la app y los costos."],
+    ["Revisar el precio cada hora después de comprar es una buena práctica de largo plazo.", ["Verdadero", "Falso"], 1, "Genera ansiedad y decisiones impulsivas."],
+    ["¿Qué debes revisar después de comprar?", ["El estado de cuenta y tu posición", "Nada", "Solo redes sociales", "El clima"], 0, "Comprueba precio, comisión y títulos."]
+  ],
+  res: ["Usa una lista de verificación antes de comprar.", "Sigue los pasos: cotización, orden, precio, cantidad, vista previa y confirmación.", "Calcula el costo total con comisión e IVA.", "Revisa el estado de cuenta y anota la operación en tu diario.", "Empieza con montos pequeños."],
+  g: ["orden-limitada", "ask", "comision", "iva", "estado-cuenta", "costo-promedio"], h: ["S9", "C3"] }
+], [
+  ["Para comprar acciones en la BMV necesitas…", ["Un intermediario autorizado", "Ir a la bolsa en persona", "Una cuenta en el SAT", "Nada"], 0, "Casa de bolsa o banco con servicios de inversión."],
+  ["En un servicio no asesorado…", ["Tú decides y el intermediario ejecuta", "Te recomiendan qué comprar", "No hay comisiones", "No hay custodia"], 0, "Típico de las apps."],
+  ["¿Dónde verificas si una casa de bolsa está autorizada?", ["Padrón de la CNBV y SIPRES de CONDUSEF", "Redes sociales", "Su anuncio", "El SAT"], 0, "Fuentes oficiales."],
+  ["«Regulada internacionalmente» significa que puede captar clientes en México.", ["Verdadero", "Falso"], 1, "Debe estar autorizada en México."],
+  ["¿Qué muestra el Buró de Entidades Financieras?", ["Reclamaciones y sanciones de instituciones", "Precios", "Tasas", "Dividendos"], 0, "Sirve para comparar."],
+  ["¿Qué herramienta revisa a los corredores de Estados Unidos?", ["FINRA BrokerCheck", "SIPRES", "Emisnet", "Cetesdirecto"], 0, "También la SEC."],
+  ["La SIPC protege contra las caídas del mercado.", ["Verdadero", "Falso"], 1, "Solo ante quiebra del corredor miembro, hasta un límite."],
+  ["Con un broker extranjero, en México…", ["No recibes constancia fiscal mexicana y las reglas fiscales suelen ser más complejas", "No pagas impuestos", "Aplica siempre el 10 %", "La CONDUSEF atiende tus quejas"], 0, "Consulta a un contador."],
+  ["¿Para qué sirve el formulario W-8BEN?", ["Declarar que no eres residente fiscal de EE. UU.", "Abrir Cetesdirecto", "Pagar IVA", "Votar en asambleas"], 0, "Afecta retenciones de dividendos."],
+  ["Los retiros de tu cuenta de inversión normalmente van a…", ["Cuentas bancarias a tu nombre", "Cualquier cuenta", "Criptomonedas", "Cuentas de amigos"], 0, "Por seguridad."],
+  ["En el cuestionario de perfil conviene…", ["Responder con honestidad", "Exagerar la experiencia", "Copiar respuestas", "Saltarlo"], 0, "Para no exponerte a riesgos que no entiendes."],
+  { t: "num", p: "Una cuenta cobra $39 al mes más IVA. ¿Costo anual?", r: 542.88, u: "$", tol: 0.001, e: "39 × 12 × 1.16 = $542.88." },
+  { t: "num", p: "Comisión 0.10 % con mínimo de $10 + IVA. ¿Costo con IVA de comprar $4,000?", r: 11.6, u: "$", tol: 0.001, e: "0.10 % = $4 < $10 → $10 × 1.16 = $11.60." },
+  ["El intermediario más barato es el mismo para todos.", ["Verdadero", "Falso"], 1, "Depende del patrón de inversión."],
+  ["¿Qué puedes comprar en Cetesdirecto?", ["Valores gubernamentales (CETES, Bonos M, Udibonos, Bondes)", "Acciones del IPC", "ETFs del SIC", "Criptomonedas"], 0, "Sin intermediarios."],
+  ["¿Para qué es especialmente útil Cetesdirecto?", ["Fondo de emergencia y metas de corto plazo", "Especular", "Derivados", "Acciones extranjeras"], 0, "Bajo riesgo de crédito."],
+  ["En la app, la plusvalía de algo que no has vendido es…", ["No realizada", "Realizada", "Un dividendo", "Un impuesto"], 0, "Puede cambiar."],
+  ["¿Qué documento es el oficial si la app y tus registros no coinciden?", ["El estado de cuenta", "Una captura", "Un mensaje", "Ninguno"], 0, "Pide aclaración."],
+  ["¿Qué es un esquema Ponzi?", ["Pagar a los antiguos con el dinero de los nuevos", "Un ETF", "Un bono", "Un tipo de orden"], 0, "No hay negocio real."],
+  { t: "num", p: "Una oferta promete 3 % mensual compuesto. ¿Qué rendimiento anual implica en %?", r: 42.58, u: "%", tol: 0.01, e: "1.03¹² − 1 ≈ 42.58 %." },
+  ["Te piden pagar para «liberar» tus ganancias. ¿Qué haces?", ["No pagar y reportarlo como posible fraude", "Pagar rápido", "Pedir un préstamo para pagar", "Invitar a amigos"], 0, "Fraude casi seguro."],
+  ["Si fuiste víctima de fraude, ¿qué conviene hacer?", ["No depositar más, guardar pruebas, avisar al banco, denunciar y reportar a CONDUSEF", "Depositar más", "Esperar", "Pagar a un «recuperador»"], 0, "Por canales oficiales."],
+  { t: "num", p: "Compras 20 acciones a $50 con comisión de 0.25 % + IVA. ¿Total a pagar?", r: 1002.9, u: "$", tol: 0.001, e: "1,000 + 2.50 + 0.40 = $1,002.90." },
+  ["Si tu compra limitada tiene un precio mayor que el ask, se ejecuta…", ["Al ask", "A tu límite", "No se ejecuta", "Al bid"], 0, "Al mejor precio disponible."],
+  ["La primera compra con dinero real conviene hacerla…", ["Con un monto pequeño para aprender el proceso", "Con todo tu ahorro", "Con dinero prestado", "Sin revisar la comisión"], 0, "Objetivo: aprender."]
+]);
