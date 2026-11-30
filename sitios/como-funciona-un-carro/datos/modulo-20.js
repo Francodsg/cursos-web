@@ -164,12 +164,12 @@ Un motor sobrecalentado puede **deformar la cabeza** de aluminio, quemar la **ju
       d: "Bombear, bajar marchas, freno de mano gradual, rampas de emergencia, rozar contra un obstáculo como último recurso.",
       preg: "Pisas el freno y el pedal se va hasta el fondo. Es raro que pase, pero tener un plan en la cabeza puede salvarte la vida.",
       obj: ["Reconocer los tipos de falla de frenos.", "Aplicar la secuencia para detener el carro.", "Prevenir las fallas de frenos."],
-      txt: `Una falla **total** de frenos es muy rara gracias al sistema de **doble circuito** (lección [11.5](#/leccion/11.5)): si se pierde uno, el otro sigue frenando dos ruedas, aunque el pedal baje más y haya que pisar mucho más fuerte. Aun así, conviene saber qué hacer.
+      txt: `Una falla **total** de frenos es muy rara gracias al sistema de **doble circuito** (lección [11.2](#/leccion/11.2)): si se pierde uno, el otro sigue frenando dos ruedas, aunque el pedal baje más y haya que pisar mucho más fuerte. Aun así, conviene saber qué hacer.
 
 ## Tipos de falla
 - **Pedal esponjoso o que baja hasta el fondo:** aire en el sistema, fuga de líquido, cilindro maestro dañado.
 - **Pedal duro y el carro casi no frena:** falla del **servofreno** (por ejemplo, con el motor apagado o una fuga de vacío). Los frenos funcionan, pero hay que pisar con **mucha más fuerza**.
-- **Frenos que se desvanecen (fading):** en bajadas largas, los frenos se **sobrecalientan** y pierden eficacia; el líquido puede **hervir** (lección [11.4](#/leccion/11.4)).
+- **Frenos que se desvanecen (fading):** en bajadas largas, los frenos se **sobrecalientan** y pierden eficacia; el líquido puede **hervir** (lección [11.5](#/leccion/11.5)).
 
 ## Qué hacer, en orden
 1. **Mantén la calma** y avisa: **intermitentes** y **claxon**.
@@ -261,7 +261,7 @@ Recuerda el árbol de la lección [19.8](#/leccion/19.8): si no pasa nada o hace
 Una batería de litio con pinzas. Con el carro apagado: pinza **roja** al borne **+**, pinza **negra** a una **masa** (metal sin pintar del motor o el punto de masa indicado en el manual), enciende el arrancador y da marcha. Retira en orden inverso. Ten el arrancador **cargado** (cada 3 meses).
 
 ## Opción 2: pasar corriente con otro carro
-Sigue la secuencia completa de la lección [14.6](#/leccion/14.6):
+Sigue la secuencia completa de la lección [14.7](#/leccion/14.7):
 1. Ambos carros apagados, sin tocarse, con freno de mano.
 2. **Rojo** al + de la batería muerta; **rojo** al + de la buena.
 3. **Negro** al − de la buena; **negro** a una **masa** del carro averiado, lejos de la batería (no al − de la batería muerta: una chispa ahí podría encender el hidrógeno).
@@ -499,7 +499,7 @@ Ahorra combustible (y frenos, llantas y motor):
 - **Acelera con suavidad** y cambia de marcha pronto (en estándar, alrededor de 2 000–2 500 rpm en gasolina; menos en diésel).
 - **Anticipa**: suelta el acelerador antes de un semáforo en rojo o un tráfico detenido; el **corte de inyección** en desaceleración gasta casi nada.
 - Mantén una **velocidad constante**; usa el crucero en carretera seca.
-- **Velocidad moderada**: la resistencia del aire crece con el **cuadrado** de la velocidad (lección [1.3](#/leccion/1.3)); ir a 100 en lugar de 120 ahorra bastante.
+- **Velocidad moderada**: la resistencia del aire crece con el **cuadrado** de la velocidad (lección [2.3](#/leccion/2.3)); ir a 100 en lugar de 120 ahorra bastante.
 - **Presión correcta** de llantas y **peso** innecesario fuera; quita los portaequipajes del techo si no los usas.
 - **A/C** con moderación en ciudad; en carretera, mejor A/C que ventanas abiertas (por la aerodinámica).
 - Evita el **ralentí largo**: más de un minuto detenido, a menudo conviene apagar (el start-stop lo hace solo).

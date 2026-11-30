@@ -34,9 +34,9 @@ Casi ninguna falla se queda en un solo sistema:
 ## Diez casos integradores
 Resuelve cada uno con el método de la lección [19.1](#/leccion/19.1) antes de leer la pista.
 1. **Testigo de batería + aguja de temperatura subiendo + volante duro.** Pista: un solo elemento mueve a los tres (lección [18.10](#/leccion/18.10)).
-2. **Consumo alto, calefacción tibia, aguja baja en invierno.** Pista: lección [7.7](#/leccion/7.7).
+2. **Consumo alto, calefacción tibia, aguja baja en invierno.** Pista: lección [7.4](#/leccion/7.4).
 3. **Check Engine parpadeando y temblor al subir, tras cargar en una gasolinera nueva.** Pista: fallos de encendido; ¿combustible o encendido? (lecciones [19.7](#/leccion/19.7) y [4.3](#/leccion/4.3)).
-4. **Pedal de freno que baja poco a poco y nivel del depósito más bajo cada semana.** Pista: no manejes (lección [11.5](#/leccion/11.5)).
+4. **Pedal de freno que baja poco a poco y nivel del depósito más bajo cada semana.** Pista: no manejes (lección [11.2](#/leccion/11.2)).
 5. **Zumbido que crece con la velocidad y aumenta en curvas a la izquierda.** Pista: lección [19.3](#/leccion/19.3).
 6. **Clic-clic-clic al arrancar en las mañanas frías y start-stop inactivo.** Pista: lección [18.8](#/leccion/18.8).
 7. **Humo blanco espeso con olor dulce después de un sobrecalentamiento.** Pista: lección [19.5](#/leccion/19.5).

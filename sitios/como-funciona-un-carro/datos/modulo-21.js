@@ -75,7 +75,7 @@ Usa la [calculadora C10](#/calculadora/C10) para comparar hasta tres opciones. A
 - **Encuestas de fiabilidad** y estudios de organizaciones de consumidores de tu país o región.
 - **Foros y grupos de dueños** del modelo: ahí se habla de las fallas reales («a los 100 000 km falla la bomba de agua», «la transmisión de doble embrague de tal año tiembla»). Lee con criterio: los que tienen problemas escriben más.
 - **Llamados a revisión (recalls):** busca en el sitio oficial de tu país o del fabricante si el modelo y el año tuvieron campañas de seguridad, y pide al vendedor la constancia de que se hicieron (el VIN permite consultarlo).
-- Diferencias entre **años y versiones**: un cambio de motor, de transmisión (por ejemplo, de automática convencional a CVT, lección [10.5](#/leccion/10.5)) o una actualización puede cambiar mucho la fiabilidad.
+- Diferencias entre **años y versiones**: un cambio de motor, de transmisión (por ejemplo, de automática convencional a CVT, lección [10.4](#/leccion/10.4)) o una actualización puede cambiar mucho la fiabilidad.
 
 ## Fallas conocidas
 Anota las 3–5 fallas típicas de cada modelo y año, y **a qué kilometraje** suelen aparecer. Así sabrás:
@@ -193,7 +193,7 @@ Un golpe **bien reparado** no es motivo para descartar el carro, pero sí para *
 - Faros **opacos** o uno nuevo y otro viejo: posible golpe.
 
 ## Llantas
-- **Dibujo** suficiente y **desgaste parejo**: un desgaste irregular indica alineación, suspensión o un chasis desalineado (lección [13.6](#/leccion/13.6)).
+- **Dibujo** suficiente y **desgaste parejo**: un desgaste irregular indica alineación, suspensión o un chasis desalineado (lección [13.5](#/leccion/13.5)).
 - Las cuatro de la **misma marca y medida**.
 - **Fecha DOT**: más de 6 años, hay que presupuestar llantas.
 - La **refacción** y la herramienta.
@@ -329,7 +329,7 @@ Cada cosa que no funcione es una **reparación** para tu presupuesto y un argume
 ## Al arrancar y salir
 - ¿El motor **prende** pronto y el ralentí es estable?
 - En un automático, al pasar de P a R y a D: el cambio debe entrar **suave**, sin golpes fuertes ni retrasos.
-- En un estándar: el **clutch** debe acoplar a una altura media del pedal, sin temblar ni patinar (lección [9.3](#/leccion/9.3)). Prueba de patinamiento: en 3.ª o 4.ª a baja velocidad, acelera a fondo: si las rpm suben sin que el carro acelere, el clutch patina.
+- En un estándar: el **clutch** debe acoplar a una altura media del pedal, sin temblar ni patinar (lección [9.7](#/leccion/9.7)). Prueba de patinamiento: en 3.ª o 4.ª a baja velocidad, acelera a fondo: si las rpm suben sin que el carro acelere, el clutch patina.
 
 ## Motor y transmisión
 - **Aceleración** pareja, sin jaloneos ni titubeos (fallos de encendido, lección [19.7](#/leccion/19.7)).
@@ -402,7 +402,7 @@ Es la mejor inversión al comprar un usado: un **mecánico de confianza** (o un 
 Si el vendedor **se niega** a una inspección en el taller que tú elijas, es una **bandera roja**.
 
 ## Para eléctricos e híbridos
-Pide además el **estado de salud de la batería** de alto voltaje (SOH), con el escáner adecuado o un reporte de la agencia (lección [16.4](#/leccion/16.4)).`,
+Pide además el **estado de salud de la batería** de alto voltaje (SOH), con el escáner adecuado o un reporte de la agencia (lección [16.3](#/leccion/16.3)).`,
       asi: `Si tienes un escáner o una app OBD-II, conéctalo a tu carro y revisa los monitores de preparación: ¿están todos listos? Si no tienes, recorre la [simulación S17](#/simulacion/S17) y busca el estado de los monitores.`,
       ej: `**Monitores no listos.** El sedán que revisa Gerardo no tiene ningún testigo encendido y el escáner no muestra códigos. Pero 5 de los 7 monitores aparecen **no listos** y el escáner indica que los códigos se borraron hace 12 km. El vendedor dice que «le cambió la batería». Gerardo pide volver en una semana. Al regresar, el Check Engine está encendido con un código de eficiencia del catalizador: una reparación costosa que el vendedor quería esconder.`,
       prac: { s:"v", t:"Escanea un carro y revisa los monitores", tiempo:"20 min", h:"Escáner OBD-II o app con adaptador, o el [escáner virtual](#/simulacion/S17).", seg:"Carro estacionado con el freno de mano puesto.", pasos:["Localiza el puerto OBD-II bajo el tablero.", "Conecta el escáner con el contacto encendido.", "Lee los códigos guardados y pendientes.", "Revisa el estado de los monitores de preparación.", "Anota si alguno está no listo y la distancia desde el borrado si aparece."], obs:"Sabes si hay códigos y si los monitores están listos.", sim:"S17" },

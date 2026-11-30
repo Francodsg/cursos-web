@@ -58,7 +58,7 @@ Practica el método en el [diagnóstico por síntomas](#/simulacion/S19).`,
       d: "Rojo = detente; amarillo = revisa pronto; verde o azul = informativo; los 40 testigos más comunes.",
       preg: "Se enciende una luz en el tablero que nunca habías visto. ¿Te detienes o sigues? El color te lo dice.",
       obj: ["Interpretar el color de los testigos.", "Reconocer los testigos más importantes.", "Actuar correctamente ante cada uno."],
-      txt: `Los testigos son el primer aviso de la ECU y de los demás módulos (lección [6.5](#/leccion/6.5)). Su **color** sigue un código parecido al de un semáforo.
+      txt: `Los testigos son el primer aviso de la ECU y de los demás módulos (lección [1.7](#/leccion/1.7)). Su **color** sigue un código parecido al de un semáforo.
 
 ## El código de colores
 | Color | Significado | Qué hacer |
@@ -117,7 +117,7 @@ Consulta las **40 fichas** en la página de [testigos del tablero](#/testigos), 
 | **Rechinido o raspado metal con metal** | Al frenar | Pastillas terminadas: el metal toca el disco | **Alta** |
 | **Golpeteo seco (clonc)** | En baches o topes | Bujes, rótulas, tornillos de estabilizadora o amortiguadores (lección [12.9](#/leccion/12.9)) | Media a alta |
 | **Zumbido o rumor** que **crece con la velocidad** | En marcha, cambia al girar | **Balero de rueda** (lección [12.9](#/leccion/12.9)) o llantas con desgaste irregular | Media |
-| **Clic-clic al girar** con el volante muy girado | Al acelerar en curvas cerradas | **Junta homocinética** exterior (lección [9.7](#/leccion/9.7)) | Media |
+| **Clic-clic al girar** con el volante muy girado | Al acelerar en curvas cerradas | **Junta homocinética** exterior (lección [10.8](#/leccion/10.8)) | Media |
 | **Cascabeleo (pinging)** | Al acelerar fuerte o subir | Detonación: octanaje bajo, carbón, sensor de detonación (lección [3.8](#/leccion/3.8)) | Media |
 | **Golpeteo del motor (tac-tac grave)** | Aumenta con las rpm | Metales (cojinetes) desgastados, falta de aceite | **Alta: detente** |
 | **Tic-tic rápido del motor** | Con el motor frío o siempre | Levantaválvulas, inyectores (normal en algunos), fuga en el múltiple de escape | Baja a media |
@@ -165,7 +165,7 @@ Y **grábalo** en video con el teléfono, mejor si un acompañante graba cerca d
 | **Gasolina cruda** | Fuga en mangueras, inyectores, tanque o tapón; carro recién cargado y derramado | 🔴 Si el olor es fuerte o hay goteo: **apaga el motor**, no fumes, sin chispas, aléjate y pide revisión. Si es leve tras cargar, revisa el tapón. |
 | **Dulce, como jarabe** | **Refrigerante** fugando (manguera, radiador, calefactor) o quemándose | Revisa el nivel en frío; si huele dentro de la cabina y se empañan los vidrios, puede ser el núcleo del calefactor. |
 | **Aceite quemado** | Aceite goteando sobre el escape (empaque de la tapa de punterías, filtro mal puesto, derrame al rellenar) | Busca fugas; un derrame reciente se quema en unos minutos. |
-| **Clutch quemado** (como papel o cartón quemado) | Embrague patinando o usado a medio pedal (en subidas, arrancando con carga) | Deja de usar el pedal a medias; si es constante, el clutch está gastado (lección [9.3](#/leccion/9.3)). |
+| **Clutch quemado** (como papel o cartón quemado) | Embrague patinando o usado a medio pedal (en subidas, arrancando con carga) | Deja de usar el pedal a medias; si es constante, el clutch está gastado (lección [9.7](#/leccion/9.7)). |
 | **Frenos calientes** (olor acre, metálico) | Bajada larga frenando sin usar el motor, freno de mano olvidado, caliper pegado | Detente con seguridad y deja enfriar; si es de una sola rueda y está muy caliente, caliper pegado. |
 | **Huevo podrido (azufre)** | **Catalizador** sobrecargado: mezcla rica o catalizador dañado; batería sobrecargándose | Revisa el Check Engine; si la batería está hinchada o huele, 🔴 no la toques. |
 | **Plástico o cable quemado** | **Corto circuito**, un motor eléctrico trabado, algo tocando el escape | 🔴 Detente, apaga el motor y revisa si hay humo; ten el extintor a mano (lección [20.8](#/leccion/20.8)). |
@@ -206,7 +206,7 @@ Y **grábalo** en video con el teléfono, mejor si un acompañante graba cerca d
 
 ## Blanco
 - **Vapor normal:** en las **mañanas frías** o húmedas, sale vapor blanco y **delgado** que **desaparece** en el aire en pocos segundos y se **quita** cuando el motor se calienta. Puede gotear algo de agua por el escape. Es normal.
-- **Refrigerante quemándose:** humo blanco **espeso**, que **persiste** con el motor caliente, con olor **dulce**, y el nivel de refrigerante **baja** sin fugas visibles. Causa típica: **junta de cabeza** dañada (a menudo después de un sobrecalentamiento) o cabeza agrietada. Señales extra: burbujas en el depósito del refrigerante, aceite con aspecto de **café con leche** (lección [7.6](#/leccion/7.6)). Es **grave**: si sigues manejando, el motor se puede dañar del todo.
+- **Refrigerante quemándose:** humo blanco **espeso**, que **persiste** con el motor caliente, con olor **dulce**, y el nivel de refrigerante **baja** sin fugas visibles. Causa típica: **junta de cabeza** dañada (a menudo después de un sobrecalentamiento) o cabeza agrietada. Señales extra: burbujas en el depósito del refrigerante, aceite con aspecto de **café con leche** (lección [7.7](#/leccion/7.7)). Es **grave**: si sigues manejando, el motor se puede dañar del todo.
 
 ## Azul o gris azulado
 Indica que se está **quemando aceite**.
@@ -349,7 +349,7 @@ Revisa la presión de las llantas y busca chichones o daños; recuerda si la vib
 ## Rama 1: no pasa nada (ni clic, tablero apagado o muy débil)
 - **Batería** totalmente descargada (luces olvidadas, batería muerta) o **bornes** flojos o sulfatados (lección [18.8](#/leccion/18.8)).
 - Revisa: ¿encienden las luces interiores y del tablero? Mueve con la mano los bornes (motor apagado): si giran, están flojos.
-- **Solución:** apretar o limpiar bornes; **pasar corriente** o arrancador portátil (lección [14.6](#/leccion/14.6)).
+- **Solución:** apretar o limpiar bornes; **pasar corriente** o arrancador portátil (lección [14.7](#/leccion/14.7)).
 
 ## Rama 2: el tablero enciende pero no gira; hace clic o nada
 - Un **clic-clic-clic rápido** con luces que bajan: **batería débil**; el motor de arranque no recibe suficiente corriente.
@@ -414,7 +414,7 @@ Revisa el nivel cada semana en las mismas condiciones y anota cuánto agregas. M
 **Lo que sí puede ser falla:**
 - **Llantas bajas** (más resistencia al rodar).
 - **Frenos que rozan** (un caliper pegado: una rueda más caliente que las otras).
-- **Termostato abierto** (el motor nunca se calienta y la ECU enriquece la mezcla; la aguja de temperatura queda baja, lección [7.7](#/leccion/7.7)).
+- **Termostato abierto** (el motor nunca se calienta y la ECU enriquece la mezcla; la aguja de temperatura queda baja, lección [7.4](#/leccion/7.4)).
 - **Sensores**: oxígeno, MAF, temperatura del refrigerante con lecturas falsas.
 - **Inyectores** goteando, **filtro de aire** muy tapado, **bujías** gastadas, fallos de encendido.
 - **Alineación** incorrecta.

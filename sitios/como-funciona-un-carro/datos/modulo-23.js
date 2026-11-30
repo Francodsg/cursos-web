@@ -18,7 +18,7 @@ registrarModulo({
       txt: `Las pickups de los años 60, 70 y 80 son de los proyectos de restauración más populares en América. Hay buenas razones.
 
 ## Por qué son buenos proyectos
-- **Mecánica sencilla:** motores de carburador, encendido por platinos o electrónico simple, sin computadoras. Casi todo se puede entender y reparar con herramienta básica (lecciones [5.2](#/leccion/5.2) y [6.3](#/leccion/6.3)).
+- **Mecánica sencilla:** motores de carburador, encendido por platinos o electrónico simple, sin computadoras. Casi todo se puede entender y reparar con herramienta básica (lecciones [5.2](#/leccion/5.2) y [6.2](#/leccion/6.2)).
 - **Chasis de escalera** separado de la carrocería (lección [1.2](#/leccion/1.2)): la cabina y la caja se desmontan para trabajar el chasis y el óxido por partes.
 - **Mucho espacio** en el compartimento del motor: se trabaja cómodo.
 - **Refacciones:** se fabricaron por millones; hay piezas nuevas de reproducción, usadas y de desarme, y catálogos completos para los modelos más populares.
@@ -421,7 +421,7 @@ Muchos problemas de «carburación» son otras cosas: **tomas de aire** en mangu
 Un **vacuómetro** conectado al múltiple ayuda mucho a diagnosticar y ajustar.
 
 ## El encendido
-El sistema original de **platinos** (contactos que abren y cierran el circuito de la bobina, lección [6.3](#/leccion/6.3)) necesita ajustes frecuentes: abertura de los platinos (o ángulo de cierre), **tiempo** de encendido con lámpara estroboscópica, condensador.
+El sistema original de **platinos** (contactos que abren y cierran el circuito de la bobina, lección [6.2](#/leccion/6.2)) necesita ajustes frecuentes: abertura de los platinos (o ángulo de cierre), **tiempo** de encendido con lámpara estroboscópica, condensador.
 **Mejoras comunes:**
 - **Encendido electrónico de reemplazo** que se instala dentro del distribuidor original en lugar de los platinos: sin desgaste, chispa más estable, aspecto original.
 - **Distribuidor electrónico** completo con módulo y bobina de mayor energía.
@@ -460,7 +460,7 @@ Los arneses de 40–50 años tienen el aislamiento **cristalizado**, conectores 
 
 ## Frenos
 ### Lo mínimo: renovar todo
-Aunque conserves el diseño original, **cambia** todo lo de goma y lo gastado: mangueras flexibles, cilindros de rueda o calipers (reconstruidos o nuevos), cilindro maestro, balatas o pastillas, líneas de acero oxidadas, y el **líquido** (lección [11.5](#/leccion/11.5)). Un sistema que estuvo parado años tiene sellos secos y corrosión interna.
+Aunque conserves el diseño original, **cambia** todo lo de goma y lo gastado: mangueras flexibles, cilindros de rueda o calipers (reconstruidos o nuevos), cilindro maestro, balatas o pastillas, líneas de acero oxidadas, y el **líquido** (lecciones [11.2](#/leccion/11.2) y [11.5](#/leccion/11.5)). Un sistema que estuvo parado años tiene sellos secos y corrosión interna.
 ### Mejoras
 - **Discos delanteros** en lugar de tambores: hay **kits** para los modelos populares (y muchas pickups los tuvieron de fábrica en años posteriores). Frenan mejor, se desvanecen menos y se recuperan rápido tras mojarse (lección [11.3](#/leccion/11.3)).
 - **Cilindro maestro de doble circuito:** las pickups más antiguas tenían un **solo circuito**: una fuga dejaba **sin frenos** las cuatro ruedas. Con doble circuito, si falla uno, el otro sigue frenando. Es una de las mejoras de seguridad **más importantes**.

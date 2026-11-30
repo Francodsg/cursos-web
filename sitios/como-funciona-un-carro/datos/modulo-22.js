@@ -80,7 +80,7 @@ En un motor de calle **sin reprogramar**, admisión y escape juntos suelen dar *
 - Un escape muy ruidoso cansa en viajes largos y puede generar **resonancia** (zumbido) a velocidad de crucero.
 
 ## El catalizador: no se quita
-El **catalizador** convierte los gases más tóxicos (CO, HC y NOx) en otros menos dañinos (lección [8.4](#/leccion/8.4)). Quitarlo:
+El **catalizador** convierte los gases más tóxicos (CO, HC y NOx) en otros menos dañinos (lección [8.2](#/leccion/8.2)). Quitarlo:
 - Es **ilegal** en muchos países y hace imposible pasar la verificación.
 - **Aumenta mucho** la contaminación que respiran todos.
 - Enciende el **Check Engine** (sensor de oxígeno posterior) y algunos carros entran en modo de emergencia.
@@ -105,7 +105,7 @@ Lo mismo vale para el **filtro de partículas (DPF)** y el **EGR** en diésel, y
       d: "Remap por etapas, márgenes del fabricante, riesgos (temperatura, detonación, transmisión), talleres serios con dinamómetro.",
       preg: "Algunos motores ganan un 20–30 % de potencia solo cambiando el programa de la ECU. ¿De dónde sale esa potencia y qué cuesta?",
       obj: ["Entender qué cambia una reprogramación.", "Conocer las etapas y sus requisitos.", "Evaluar los riesgos y elegir un taller serio."],
-      txt: `La **ECU** decide cuánto combustible inyectar, cuándo hacer la chispa y, en motores turbo, cuánta **presión** dar (lecciones [6.4](#/leccion/6.4) y [5.6](#/leccion/5.6)). Sus mapas de fábrica dejan **márgenes** para proteger el motor en cualquier clima, combustible y uso, y para cumplir normas de emisiones y ruido. Una **reprogramación** (remap) modifica esos mapas.
+      txt: `La **ECU** decide cuánto combustible inyectar, cuándo hacer la chispa y, en motores turbo, cuánta **presión** dar (lecciones [6.3](#/leccion/6.3) y [5.6](#/leccion/5.6)). Sus mapas de fábrica dejan **márgenes** para proteger el motor en cualquier clima, combustible y uso, y para cumplir normas de emisiones y ruido. Una **reprogramación** (remap) modifica esos mapas.
 
 ## Qué se cambia
 - **Presión del turbo** (la mayor fuente de ganancia en motores turbo).
@@ -511,7 +511,7 @@ Anota cada cambio en [Mi garaje](#/garaje): fecha, kilometraje, pieza, marca, co
       preg: "En terreno, la mayoría de las camionetas se atascan por llantas inadecuadas o por manejar mal, no por falta de potencia. ¿Qué preparar primero?",
       obj: ["Elegir las mejoras más útiles para terreno.", "Conocer el equipo de rescate y su uso seguro.", "Aplicar técnicas básicas de manejo fuera del camino."],
       txt: `## Primero, conoce tu 4x4
-Lee la lección [9.8](#/leccion/9.8): ¿tienes **4x4 con caja de transferencia** y **baja** (4L), o una **tracción integral** sin reductora? ¿Bloqueo de diferencial? ¿Control de descenso? Cada sistema tiene límites distintos. Un SUV con tracción integral no es una 4x4 de terreno.
+Lee la lección [10.9](#/leccion/10.9): ¿tienes **4x4 con caja de transferencia** y **baja** (4L), o una **tracción integral** sin reductora? ¿Bloqueo de diferencial? ¿Control de descenso? Cada sistema tiene límites distintos. Un SUV con tracción integral no es una 4x4 de terreno.
 
 ## Las mejoras, en orden de utilidad
 1. **Llantas:** la mejora más importante.
