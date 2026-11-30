@@ -174,7 +174,7 @@
   function examenFinal() {
     var mods = window.CURSO.modulos.filter(function (m) { return m.n > 0; }), sel = [];
     mods.forEach(function (m) { var b = barajar(bancoModulo(m)); sel = sel.concat(b.slice(0, 2)); });
-    var gens = barajar(Object.keys(GEN)).slice(0, 10); sel = sel.concat(generar(gens));
+    var gens = barajar(Object.keys(GEN)).slice(0, Math.max(0, 40 - sel.length)); sel = sel.concat(generar(gens));
     return barajar(sel).slice(0, 40).map(function (q) { return preparar(q); });
   }
 
