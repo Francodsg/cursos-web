@@ -212,7 +212,7 @@
   var REF15 = { solar: [16000, 300, 25, 30], eolica: [24000, 700, 38, 25], geo: [70000, 2000, 80, 30], gas: [17000, 500, 60, 30] };
 
   // C2: lista de aparatos
-  var APARATOS = [["Refrigerador (moderno)", 150, 10, 60], ["Focos LED (6 de 9 W)", 54, 6, 60], ["Televisión", 100, 5, 60], ["Lavadora", 500, 1, 16], ["Aire acondicionado 1 ton (inverter)", 900, 8, 60], ["Bomba de agua ½ HP", 375, 1, 60], ["Computadora portátil", 60, 6, 60], ["Plancha", 1200, 0.5, 16], ["Microondas", 1100, 0.3, 60], ["Ventilador", 60, 8, 60], ["Módem e internet", 12, 24, 60], ["Horno eléctrico", 1500, 0.5, 16]];
+  var APARATOS = [["Refrigerador (moderno)", 150, 10, 60], ["Focos LED (6 de 9 W)", 54, 6, 60], ["Televisión", 100, 5, 60], ["Lavadora", 500, 1, 16], ["Aire acondicionado 1 ton (velocidad variable)", 900, 8, 60], ["Bomba de agua ½ HP", 375, 1, 60], ["Computadora portátil", 60, 6, 60], ["Plancha", 1200, 0.5, 16], ["Microondas", 1100, 0.3, 60], ["Ventilador", 60, 8, 60], ["Módem e internet", 12, 24, 60], ["Horno eléctrico", 1500, 0.5, 16]];
 
   function el(tag, attrs, html) { var e = document.createElement(tag); if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); if (html !== undefined) e.innerHTML = html; return e; }
   function escH(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }

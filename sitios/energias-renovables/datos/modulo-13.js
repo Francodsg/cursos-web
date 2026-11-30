@@ -63,7 +63,7 @@ Hace 15 años un panel costaba varias veces más por watt que hoy. En los próxi
         { t: "om", p: "En la COP28 se acordó, sobre la eficiencia energética,…", o: ["Duplicar su ritmo de mejora hacia 2030", "Eliminarla", "Reducirla a la mitad", "Nada"], c: 0, e: "Junto con triplicar las renovables." }
       ],
       res: ["Paneles y baterías bajaron 80–90 % desde 2010.", "La solar es la fuente que más crece.", "La electrificación aumenta la demanda de electricidad limpia.", "Las emisiones aún no bajan al ritmo necesario.", "Lee las proyecciones con fecha, escenario y supuestos."],
-      fue: ["IEA, World Energy Outlook (edición más reciente)", "IRENA, Renewable Power Generation Costs", "Ember, Global Electricity Review"]
+      fue: ["IEA, World Energy Outlook (edición más reciente)", "IRENA, Costos de generación de energía renovable (informe anual)", "Ember, Global Electricity Review"]
     },
     {
       id: "13-2", t: "Hidrógeno verde", d: "Electrólisis, usos (acero, fertilizantes, transporte pesado), retos.", min: 40, e: true,
@@ -199,8 +199,8 @@ Los cargadores inteligentes pueden:
 
 ## Del auto a la casa y a la red (V2H y V2G)
 Un auto eléctrico tiene una batería de 40 a 80 kWh: **¡varias veces más que una batería doméstica!** Con equipos bidireccionales:
-- **V2H (vehicle to home):** el auto alimenta la casa en un apagón.
-- **V2G (vehicle to grid):** el auto devuelve energía a la red en la punta, como parte de una planta virtual.
+- **V2H (del vehículo a la casa):** el auto alimenta la casa en un apagón.
+- **V2G (del vehículo a la red):** el auto devuelve energía a la red en la punta, como parte de una planta virtual.
 Ya existe en algunos países y modelos; requiere autos, cargadores y reglas que lo permitan.
 
 ## Emisiones
@@ -219,7 +219,7 @@ El transporte público eléctrico (trolebuses, autobuses y trenes eléctricos), 
       ejer: [["¿Cuántos kWh al año consume un auto que recorre 10 000 km con 0,15 kWh/km?", "1 500 kWh."], ["¿Qué es V2H?", "Que el auto alimente la casa, por ejemplo en un apagón."], ["¿Cuánto tarda en cargar 50 kWh un cargador de 7 kW?", "Unas 7 horas (más algo de pérdidas)."]],
       quiz: [
         { t: "num", p: "Un auto recorre 15 000 km al año con 0,16 kWh/km. ¿Cuántos kWh al año consume?", r: 2400, u: "kWh", e: "15 000 × 0,16 = 2 400 kWh." },
-        { t: "om", p: "V2G significa que el auto…", o: ["Devuelve energía a la red", "Usa gasolina", "No se puede cargar", "Funciona sin batería"], c: 0, e: "Vehicle to grid." },
+        { t: "om", p: "V2G (del vehículo a la red) significa que el auto…", o: ["Devuelve energía a la red", "Usa gasolina", "No se puede cargar", "Funciona sin batería"], c: 0, e: "En inglés, las siglas significan «del vehículo a la red»." },
         { t: "vf", p: "Un cargador de pared para auto eléctrico necesita un circuito dedicado.", c: true, e: "Lo instala un electricista." },
         { t: "om", p: "Un auto eléctrico cargado con paneles solares, al circular…", o: ["Casi no emite CO₂", "Emite más que uno de gasolina", "Emite humo negro", "No se mueve"], c: 0, e: "La energía viene del Sol." },
         { t: "om", p: "La carga inteligente permite…", o: ["Cargar con excedentes solares o en horas baratas", "Cargar más rápido que la carga rápida", "No pagar la luz", "Eliminar la batería"], c: 0, e: "Se adapta a la red y a los paneles." }
@@ -441,7 +441,7 @@ Hay caminos cortos (cursos técnicos y certificación como instalador) y largos 
         { t: "om", p: "Un buen primer paso para trabajar en el sector es…", o: ["Un curso técnico con prácticas supervisadas", "Instalar sistemas reales sin capacitación", "Abrir el inversor de un vecino", "Nada"], c: 0, e: "Aprender con seguridad." }
       ],
       res: ["Las renovables emplean a más de 15 millones de personas.", "Hay trabajos técnicos, de ingeniería, ventas, finanzas, sociales y de datos.", "En México: cursos técnicos, certificación EC0586, TSU e ingenierías.", "La seguridad es la habilidad más importante en campo.", "Empieza con el curso, experimentos, capacitación práctica y certificación."],
-      fue: ["IRENA y OIT, Renewable Energy and Jobs (informe anual)", "CONOCER, estándar EC0586"]
+      fue: ["IRENA y OIT, Energía renovable y empleos (informe anual)", "CONOCER, estándar EC0586"]
     },
     {
       id: "13-9", t: "Transición justa y qué puedes hacer tú", d: "Acciones personales, en la escuela y en la comunidad.", min: 30,

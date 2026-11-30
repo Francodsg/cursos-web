@@ -198,7 +198,7 @@ Usa 60 días si el aparato se usa a diario.
 |---|---|---|---|
 | Refrigerador moderno | 150 W (el compresor prende y apaga) | ≈ 10 h efectivas | ≈ 90 |
 | Refrigerador viejo (más de 10 años) | 250 W | ≈ 12 h | ≈ 180 |
-| Aire acondicionado 1 ton (inverter) | 900 W | 8 h | ≈ 430 |
+| Aire acondicionado 1 ton (de velocidad variable) | 900 W | 8 h | ≈ 430 |
 | Aire acondicionado 1 ton (convencional) | 1 300 W | 8 h | ≈ 620 |
 | Ventilador | 60 W | 8 h | ≈ 29 |
 | Televisión LED | 100 W | 5 h | 30 |
@@ -232,7 +232,7 @@ Suma todo. Si tu total es mucho menor que el recibo, olvidaste un aparato, el re
       idea: "kWh por bimestre = W × horas al día × días ÷ 1 000. Pocos aparatos (aire acondicionado, refrigerador, bomba) explican la mayor parte del recibo; el consumo fantasma también suma.",
       mx: "En el norte y las costas, el aire acondicionado puede triplicar el recibo de verano. Por eso la tarifa de esas regiones (1C a 1F) tiene más kWh subsidiados en verano y por eso muchas casas de esas zonas instalan paneles.",
       form: [["kWh = W × h/día × días ÷ 1 000", "Consumo de un aparato en el periodo."], ["P = V × I", "Potencia si solo conoces voltaje y corriente."]],
-      ej: { enun: "Un aire acondicionado de 1 300 W se usa 8 h al día los 60 días del bimestre. ¿Cuántos kWh consume y cuánto cuesta si esos kWh se pagan a 3,92 $ (excedente)?", pasos: ["kWh = 1 300 × 8 × 60 ÷ 1 000 = 624 kWh.", "Costo = 624 × 3,92 = 2 446 $."], res: "Unos 624 kWh y casi 2 450 $ por bimestre: cambiarlo por uno inverter de 900 W ahorraría unos 192 kWh." },
+      ej: { enun: "Un aire acondicionado de 1 300 W se usa 8 h al día los 60 días del bimestre. ¿Cuántos kWh consume y cuánto cuesta si esos kWh se pagan a 3,92 $ (excedente)?", pasos: ["kWh = 1 300 × 8 × 60 ÷ 1 000 = 624 kWh.", "Costo = 624 × 3,92 = 2 446 $."], res: "Unos 624 kWh y casi 2 450 $ por bimestre: cambiarlo por uno de velocidad variable de 900 W ahorraría unos 192 kWh." },
       calc: "C2", exp: "e-consumo",
       vida: "Haz el inventario de tu casa con la calculadora [C2](#/calculadora/C2). Ordena los aparatos de mayor a menor consumo y compara el total con tu recibo.",
       err: ["Pensar que lo que más potencia tiene siempre es lo que más consume.", "Olvidar el refrigerador porque «siempre está ahí».", "Ignorar el consumo fantasma de los aparatos en espera."],
@@ -423,7 +423,7 @@ A las 8 de la noche, la electricidad sale sobre todo de centrales de gas, hidroe
 
 ## Medidas de inversión
 - Cambia el **refrigerador** de más de 10 años por uno eficiente: puede ahorrar 80 a 100 kWh por bimestre.
-- Cambia el **aire acondicionado** convencional por uno **inverter**: ahorra 30 a 50 %.
+- Cambia el **aire acondicionado** convencional por uno **de velocidad variable**: ahorra 30 a 50 %.
 - **Aísla** el techo y sella las rendijas.
 - Cambia el calentador eléctrico por uno **solar** (módulo 5).
 
@@ -445,11 +445,11 @@ Si tu casa consume 800 kWh al bimestre y con eficiencia baja a 600, el sistema s
       quiz: [
         { t: "om", p: "La regla de los especialistas es…", o: ["Primero eficiencia, luego renovables", "Primero paneles, luego ahorro", "No ahorrar nunca", "Solo usar baterías"], c: 0, e: "El kWh más barato es el que no se usa." },
         { t: "num", p: "¿Cuántos kWh por bimestre ahorras al cambiar un foco de 60 W por uno LED de 9 W usado 5 h al día?", r: 15.3, u: "kWh", e: "(60 − 9) × 5 × 60 ÷ 1 000 = 15,3 kWh." },
-        { t: "vf", p: "Un aire acondicionado inverter ahorra entre 30 y 50 % frente a uno convencional.", c: true, e: "Regula su velocidad en lugar de prender y apagar." },
+        { t: "vf", p: "Un aire acondicionado de velocidad variable ahorra entre 30 y 50 % frente a uno convencional.", c: true, e: "Regula su velocidad en lugar de prender y apagar." },
         { t: "om", p: "Si reduces tu consumo de 800 a 600 kWh por bimestre, el sistema solar necesario…", o: ["Es 25 % más pequeño", "Es más grande", "Es igual", "Ya no hace falta nunca"], c: 0, e: "200 ÷ 800 = 25 %." },
         { t: "om", p: "Pintar el techo de blanco en clima caluroso…", o: ["Reduce la temperatura interior", "Aumenta el consumo", "Rompe los paneles", "No tiene efecto"], c: 0, e: "Refleja la radiación solar." }
       ],
-      res: ["Primero eficiencia, luego renovables.", "Medidas sin costo: apagar, desconectar, aire a 24–25 °C.", "Medidas baratas: focos LED, empaque del refrigerador, temporizadores.", "Medidas de inversión: refrigerador y aire inverter, aislamiento, calentador solar.", "Ahorrar reduce el tamaño y el costo del sistema solar."]
+      res: ["Primero eficiencia, luego renovables.", "Medidas sin costo: apagar, desconectar, aire a 24–25 °C.", "Medidas baratas: focos LED, empaque del refrigerador, temporizadores.", "Medidas de inversión: refrigerador y aire de velocidad variable, aislamiento, calentador solar.", "Ahorrar reduce el tamaño y el costo del sistema solar."]
     }
   ]
 });

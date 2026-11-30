@@ -492,7 +492,7 @@ Con una recuperación de unos 4 años y un ahorro de más de 5 000 $ al mes, a d
 ## Primero: eficiencia
 Antes de generar, reducir:
 - Tarjetas o sensores que apagan el aire acondicionado cuando la habitación está vacía (ahorro de 15 a 30 % del aire).
-- Aires acondicionados inverter al reemplazar los viejos.
+- Aires acondicionados de velocidad variable al reemplazar los viejos.
 - Iluminación LED y regaderas ahorradoras (reducen también el agua caliente).
 Supongamos que con esto el consumo baja a **5 600 kWh al mes** y el gas a **340 kg al mes**.
 

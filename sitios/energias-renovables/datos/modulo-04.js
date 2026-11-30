@@ -76,7 +76,7 @@ Hoy más de 95 % de los paneles nuevos son **monocristalinos**.
 
 ## Por la tecnología de la celda
 Los fabricantes compiten por reducir pérdidas internas:
-- **PERC** (*passivated emitter and rear cell*): agrega una capa en la parte trasera que refleja la luz de regreso a la celda. Fue el estándar durante años (≈ 21 %).
+- **PERC** (siglas en inglés de «emisor pasivado y celda trasera»): agrega una capa en la parte trasera que refleja la luz de regreso a la celda. Fue el estándar durante años (≈ 21 %).
 - **TOPCon** (*tunnel oxide passivated contact*): mejora los contactos con una capa de óxido ultradelgada; más eficiencia (22–23 %) y mejor coeficiente de temperatura. Es el nuevo estándar.
 - **Heterounión (HJT):** combina silicio cristalino con capas de silicio amorfo; muy eficiente y con el mejor coeficiente de temperatura, ideal para climas calurosos, aunque más cara.
 - **Contacto trasero (IBC, BC):** todos los contactos atrás, sin líneas al frente; muy eficiente y estético.
@@ -103,7 +103,7 @@ Los azules con vetas son policristalinos (menos eficientes), los negros uniforme
       ejer: [["¿Qué tipo de panel es negro uniforme y el más vendido hoy?", "El monocristalino."], ["¿Qué tecnología conviene en climas muy calurosos?", "TOPCon o heterounión (HJT), por su mejor coeficiente de temperatura."], ["¿Cuándo produce más un panel bifacial?", "Sobre superficies claras y con espacio para que llegue luz por detrás."]],
       quiz: [
         { t: "om", p: "Un panel azul con vetas como mosaico es…", o: ["Policristalino", "Monocristalino", "Bifacial de vidrio", "De perovskita"], c: 0, e: "Por sus muchos cristales." },
-        { t: "om", p: "¿Qué tecnología agrega una capa trasera que refleja la luz?", o: ["PERC", "CdTe", "Capa delgada amorfa", "Policristalino"], c: 0, e: "Passivated emitter and rear cell." },
+        { t: "om", p: "¿Qué tecnología agrega una capa trasera que refleja la luz?", o: ["PERC", "CdTe", "Capa delgada amorfa", "Policristalino"], c: 0, e: "Son las siglas en inglés de «emisor pasivado y celda trasera»." },
         { t: "vf", p: "Los paneles bifaciales captan luz por ambas caras.", c: true, e: "Aprovechan la luz reflejada." },
         { t: "om", p: "Si tienes poco espacio en el techo, conviene…", o: ["El panel de mayor eficiencia", "El más barato por panel", "Un policristalino", "Cualquiera"], c: 0, e: "Más W por metro cuadrado." },
         { t: "om", p: "¿Qué certificaciones internacionales debe tener un panel?", o: ["IEC 61215 y 61730", "ISO 9001 de cocina", "NOM de alimentos", "Ninguna"], c: 0, e: "Garantizan pruebas de calidad y seguridad." }

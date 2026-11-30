@@ -148,7 +148,7 @@ Cada kWh que dejas de consumir al año es un kWh que no tienes que producir con 
 | Temporizador y reparación de fugas de la bomba | Bajo | Variable |
 | Impermeabilizante reflectivo o aislamiento del techo | Medio | 10 – 30 % del consumo de aire acondicionado |
 | Cambiar refrigerador de más de 10 años | Alto | 80 – 100 kWh por bimestre |
-| Cambiar aire acondicionado convencional por inverter | Alto | 30 – 50 % de su consumo |
+| Cambiar aire acondicionado convencional por uno de velocidad variable | Alto | 30 – 50 % de su consumo |
 
 ## Un orden práctico
 1. **Medidas gratis:** hábitos, temperatura del aire, desconectar.
@@ -177,7 +177,7 @@ Si estás apenas por encima del límite de DAC, a veces las medidas de ahorro ba
       ejer: [["¿Cuántos kWp menos necesitas si ahorras 3 200 kWh al año (1 kWp = 1 600 kWh/año)?", "2 kWp."], ["¿Qué es el efecto rebote?", "Consumir más energía después de instalar paneles porque se siente «gratis»."], ["¿Cuál es el orden práctico de las medidas?", "Gratis, baratas, de inversión y luego dimensionar."]],
       quiz: [
         { t: "num", p: "Si ahorras 800 kWh al año y cada kWp produce 1 600 kWh/año, ¿cuántos kWp menos necesitas?", r: 0.5, u: "kWp", e: "800 ÷ 1 600 = 0,5 kWp." },
-        { t: "om", p: "¿Qué medida es gratis?", o: ["Poner el aire acondicionado a 24–25 °C", "Cambiar el refrigerador", "Aislar el techo", "Comprar un aire inverter"], c: 0, e: "Solo cambia un hábito." },
+        { t: "om", p: "¿Qué medida es gratis?", o: ["Poner el aire acondicionado a 24–25 °C", "Cambiar el refrigerador", "Aislar el techo", "Comprar un aire acondicionado nuevo"], c: 0, e: "Solo cambia un hábito." },
         { t: "vf", p: "Instalar paneles y luego consumir mucho más puede volver a subir el recibo.", c: true, e: "Es el efecto rebote." },
         { t: "om", p: "Antes de dimensionar los paneles conviene…", o: ["Aplicar las medidas de ahorro", "Comprar más aparatos", "Pasar a DAC", "Quitar el medidor"], c: 0, e: "Primero eficiencia, luego renovables." },
         { t: "om", p: "El impermeabilizante reflectivo ayuda sobre todo a…", o: ["Reducir el consumo del aire acondicionado", "Producir más electricidad", "Limpiar los paneles", "Cambiar de tarifa"], c: 0, e: "Reduce el calor que entra por el techo." }

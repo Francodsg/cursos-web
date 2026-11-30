@@ -359,7 +359,7 @@ Ninguna fuente es perfecta. La pregunta correcta no es «¿tiene impacto?», sin
         { t: "om", p: "Para evaluar el impacto de una renovable lo correcto es…", o: ["Compararlo con la alternativa que sustituye", "Compararlo con no hacer nada", "Ignorarlo", "Solo ver su precio"], c: 0, e: "Toda generación tiene algún impacto." }
       ],
       res: ["Las renovables casi no emiten, no usan combustible y son baratas.", "Retos: intermitencia, suelo, minerales, reciclaje, red y comunidades.", "La intermitencia se maneja con mezcla de fuentes y almacenamiento.", "Los proyectos necesitan consulta y beneficios para las comunidades.", "Se evalúan comparándolas con las alternativas fósiles."],
-      fue: ["IRENA, Renewable Power Generation Costs (informe anual)"]
+      fue: ["IRENA, Costos de generación de energía renovable (informe anual) (informe anual)"]
     },
     {
       id: "1-8", t: "La matriz energética del mundo", d: "Generación por fuente, países líderes, crecimiento solar y eólico (IEA, IRENA, Ember).", min: 35,

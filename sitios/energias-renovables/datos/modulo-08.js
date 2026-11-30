@@ -74,7 +74,7 @@ Donde hay roca caliente pero sin agua o sin permeabilidad, se pueden crear fract
       txt: `Una planta geotérmica es una **central térmica sin combustible**: el calor lo pone la Tierra. Como en otras centrales, el vapor mueve una **turbina** unida a un **generador** (lección 1.4).
 
 ## 1. Plantas de vapor seco
-En algunos yacimientos raros, del pozo sale **vapor casi puro**. Se limpia de partículas y va directo a la turbina. Es el sistema más sencillo. Ejemplos: Larderello (Italia), la primera del mundo gracias a [Piero Ginori Conti](#/personajes/conti), y The Geysers (Estados Unidos).
+En algunos yacimientos raros, del pozo sale **vapor casi puro**. Se limpia de partículas y va directo a la turbina. Es el sistema más sencillo. Ejemplos: Larderello (Italia), la primera del mundo gracias a [Piero Ginori Conti](#/personajes/conti), y el campo de Los Géiseres, en California (Estados Unidos).
 
 ## 2. Plantas de vapor flash (las más comunes)
 La mayoría de los yacimientos tienen **agua muy caliente a presión** (200–350 °C). En el subsuelo no hierve porque la presión es alta.
@@ -433,7 +433,7 @@ La solución más común es una **mezcla**: mucha solar y eólica (baratas), con
         { t: "om", p: "La mejor estrategia para una red limpia es…", o: ["Una mezcla de fuentes con almacenamiento y redes", "Una sola fuente", "Solo gas", "Solo carbón"], c: 0, e: "Cada fuente aporta algo distinto." }
       ],
       res: ["El LCOE es el costo por kWh en toda la vida de la central.", "Solar y eólica tienen hoy los LCOE más bajos.", "El LCOE no incluye la firmeza ni el respaldo.", "También hay que comparar emisiones, agua, suelo y tiempo de construcción.", "La mejor solución es una mezcla de fuentes."],
-      fue: ["IRENA, Renewable Power Generation Costs", "Lazard, Levelized Cost of Energy+"]
+      fue: ["IRENA, Costos de generación de energía renovable (informe anual)", "Lazard, Levelized Cost of Energy+"]
     }
   ]
 });
