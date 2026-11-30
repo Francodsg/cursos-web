@@ -37,7 +37,7 @@ window.CURSO = {
     S9: { t: "Resolución DNS paso a paso", d: "Pregunta por un nombre y sigue la consulta: resolutor, raíz, TLD y servidor autoritativo, con caché y TTL.", m: "m6" },
     S10: { t: "Fibra óptica", d: "Cambia el ángulo de entrada de la luz y mira cuándo se queda atrapada dentro del vidrio por reflexión total interna.", m: "m7" },
     S11: { t: "Mapa de cables submarinos", d: "Mapa esquemático de rutas submarinas entre continentes: corta un cable y mira cómo el tráfico busca otra ruta.", m: "m7" },
-    S12: { t: "Cobertura wifi", d: "Mueve el router y las paredes de una casa y mira la intensidad de la señal en cada cuarto, en 2,4 y en 5 GHz.", m: "m8" },
+    S12: { t: "Cobertura wifi", d: "Mueve el router por una casa con muros de ladrillo, concreto y un refrigerador, y mira la intensidad de la señal en cada cuarto en 2,4, 5 y 6 GHz.", m: "m8" },
     S13: { t: "Celdas y traspaso (4G y 5G)", d: "Viaja con un celular entre antenas: observa el traspaso de celda y compara la cobertura de 4G y de 5G.", m: "m9" },
     S14: { t: "Balanceador de carga", d: "Llegan miles de usuarios a una tienda en línea: agrega servidores y reparte la carga antes de que se caiga.", m: "m10" },
     S15: { t: "Centro de datos", d: "Administra un centro de datos: carga, temperatura, enfriamiento y qué pasa si se va la luz.", m: "m11" },

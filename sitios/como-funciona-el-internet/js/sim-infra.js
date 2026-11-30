@@ -56,4 +56,66 @@
     U.boton(bt, "Reparar todos los cables", function () { enlaces.forEach(function (e) { e.roto = false; }); g.pintar(); revisar(); }, true);
     lec.textContent = "Cada línea es una ruta de cables submarinos (esquema simplificado, no a escala). Toca una línea para cortarla y mira qué regiones quedan más expuestas.";
   };
+  // ---------- S12. Cobertura wifi en una casa ----------
+  S.S12 = function (c) {
+    var W = 16, H = 10, T = 30, router = { x: 2, y: 1 };
+    // Muros: [x1, y1, x2, y2, pérdida en dB a 2,4 GHz, nombre]
+    var MUROS = [[8, 0, 8, 3, 8, "ladrillo"], [8, 4, 8, 5, 8, "ladrillo"], [8, 4, 16, 4, 8, "ladrillo"], [0, 5, 7, 5, 8, "ladrillo"], [6, 5, 6, 10, 8, "ladrillo"], [9, 5, 9, 10, 12, "concreto"], [6, 5, 9, 5, 12, "concreto"], [14, 1, 14, 3, 20, "refrigerador (metal)"]];
+    var CUARTOS = [["Sala", 0, 0, 8, 5], ["Cocina", 8, 0, 16, 4], ["Recámara 1", 0, 5, 6, 10], ["Baño", 6, 5, 9, 10], ["Recámara 2", 9, 4, 16, 10]];
+    var BANDA = { "2.4": [2400, 1], "5": [5200, 1.5], "6": [6200, 1.8] };
+    var dib = U.el("div"); c.appendChild(dib);
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var banda = U.seleccion(ctrl, "s12-b", "Banda", [["2.4", "2,4 GHz (más alcance)"], ["5", "5 GHz (más velocidad)"], ["6", "6 GHz (wifi 6E/7)"]], "2.4", pintar);
+    var pos = U.seleccion(ctrl, "s12-p", "Ubicación del router (o toca un cuadro)", [["2,1", "Esquina de la sala (junto a la ventana)"], ["7,4", "Centro de la casa (pasillo)"], ["15,1", "Cocina, detrás del refrigerador"], ["12,7", "Recámara 2"]], "2,1", function (v) { var q = v.split(","); router = { x: +q[0], y: +q[1] }; pintar(); });
+    var lec = U.lectura(c);
+    function cruza(a, b, m) { function o(p, q, r) { return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); } var p1 = [m[0], m[1]], p2 = [m[2], m[3]]; return o(a, b, p1) * o(a, b, p2) < 0 && o(p1, p2, a) * o(p1, p2, b) < 0; }
+    function senal(cx, cy) {
+      var f = BANDA[banda.value], a = [router.x + 0.5, router.y + 0.5], b = [cx + 0.5, cy + 0.5], d = Math.max(0.5, Math.hypot(a[0] - b[0], a[1] - b[1]));
+      var pl = 20 * Math.log10(f[0]) + 30 * Math.log10(d) - 27.55, muros = 0;
+      MUROS.forEach(function (m) { if (cruza(a, b, m)) muros += m[4] * f[1]; });
+      return 20 - pl - muros;
+    }
+    function color(r) { return r > -55 ? "var(--ok)" : r > -67 ? "#65a30d" : r > -75 ? "var(--warn-line)" : "var(--no)"; }
+    function pintar() {
+      var sv = U.svg("0 0 " + W * T + " " + (H * T + 40), "Plano de una casa con la intensidad del wifi en cada punto"), prom = {};
+      for (var y = 0; y < H; y++) for (var x = 0; x < W; x++) {
+        var r = senal(x, y); sv += '<rect data-x="' + x + '" data-y="' + y + '" x="' + x * T + '" y="' + y * T + '" width="' + T + '" height="' + T + '" fill="' + color(r) + '" fill-opacity=".45" stroke="var(--line)" stroke-width=".5" style="cursor:pointer"/>';
+        CUARTOS.forEach(function (q) { if (x >= q[1] && x < q[3] && y >= q[2] && y < q[4]) { (prom[q[0]] = prom[q[0]] || []).push(r); } });
+      }
+      MUROS.forEach(function (m) { sv += '<line x1="' + m[0] * T + '" y1="' + m[1] * T + '" x2="' + m[2] * T + '" y2="' + m[3] * T + '" stroke="' + (m[5].indexOf("metal") >= 0 ? "var(--muted)" : "currentColor") + '" stroke-width="' + (m[5] === "concreto" ? 7 : m[5].indexOf("metal") >= 0 ? 9 : 4) + '"/>'; });
+      CUARTOS.forEach(function (q) { sv += '<text x="' + ((q[1] + q[3]) / 2 * T) + '" y="' + ((q[2] + q[4]) / 2 * T) + '" text-anchor="middle" font-size="12" font-weight="700">' + q[0] + "</text>"; });
+      sv += '<circle cx="' + (router.x + 0.5) * T + '" cy="' + (router.y + 0.5) * T + '" r="10" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/><text x="' + (router.x + 0.5) * T + '" y="' + ((router.y + 0.5) * T + 4) + '" text-anchor="middle" font-size="10" fill="var(--accent-ink)">R</text>';
+      [["excelente", "var(--ok)"], ["buena", "#65a30d"], ["regular", "var(--warn-line)"], ["mala", "var(--no)"]].forEach(function (l, i) { sv += '<rect x="' + (10 + i * 115) + '" y="' + (H * T + 14) + '" width="14" height="14" fill="' + l[1] + '" fill-opacity=".6"/><text x="' + (30 + i * 115) + '" y="' + (H * T + 26) + '" font-size="12">' + l[0] + "</text>"; });
+      dib.innerHTML = sv + "</svg>";
+      dib.querySelectorAll("rect[data-x]").forEach(function (r) { r.addEventListener("click", function () { router = { x: +r.getAttribute("data-x"), y: +r.getAttribute("data-y") }; pintar(); }); });
+      lec.textContent = "Señal promedio por cuarto (dBm; más cerca de 0 es mejor; −67 basta para video):\n" + CUARTOS.map(function (q) { var v = prom[q[0]], m = v.reduce(function (a, b) { return a + b; }, 0) / v.length; return "• " + q[0] + ": " + U.fmt(m, 0) + " dBm" + (m > -67 ? " ✓" : m > -75 ? " (regular)" : " ✗ zona débil"); }).join("\n") + "\nMuros: ladrillo (delgado), concreto (grueso) y el refrigerador (metal).";
+    }
+    pintar();
+  };
+
+  // ---------- S13. Celdas y traspaso (4G y 5G) ----------
+  S.S13 = function (c) {
+    var MODOS = { "4g": ["4G (banda baja y media)", 230, 60], "5gm": ["5G en banda media", 150, 400], "5gmm": ["5G en ondas milimétricas", 55, 1500] };
+    var dib = U.el("div"); c.appendChild(dib); var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var modo = U.seleccion(ctrl, "s13-m", "Red", Object.keys(MODOS).map(function (k) { return [k, MODOS[k][0]]; }), "4g", function () { celda = -1; reg = []; pintar(); });
+    var pos = U.rango(ctrl, "s13-x", "Posición del celular en la calle", 0, 500, 1, 20, function (v) { return U.fmt(v * 4) + " m"; }, function () { pintar(); });
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt); var lec = U.lectura(c);
+    var celda = -1, reg = [];
+    function antenas() { var r = MODOS[modo.value][1], sep = r * 1.4, a = []; for (var x = 30; x <= 520; x += sep) a.push(x); return a; }
+    function pintar() {
+      var m = MODOS[modo.value], r = m[1], ant = antenas(), x = pos.valor(), mejor = -1, md = 1e9;
+      ant.forEach(function (ax, i) { var d = Math.abs(ax - x); if (d < md) { md = d; mejor = i; } });
+      var cubierto = md <= r;
+      if (cubierto && mejor !== celda) { if (celda >= 0) reg.push("Traspaso: de la antena " + (celda + 1) + " a la " + (mejor + 1) + " (en " + U.fmt(x * 4) + " m)"); celda = mejor; }
+      if (!cubierto && celda !== -2) { reg.push("Sin cobertura en " + U.fmt(x * 4) + " m"); celda = -2; }
+      var sv = U.svg("0 0 520 190", "Calle con antenas celulares y un celular que se mueve");
+      ant.forEach(function (ax, i) { sv += '<circle cx="' + ax + '" cy="110" r="' + r + '" fill="' + (i === mejor && cubierto ? "var(--senal-soft)" : "var(--accent-soft)") + '" fill-opacity=".5" stroke="var(--accent)" stroke-dasharray="4 3"/><path d="M' + ax + " 110 l-6 30 h12 z" + '" fill="currentColor"/><circle cx="' + ax + '" cy="106" r="4" fill="var(--paq)"/><text x="' + ax + '" y="158" text-anchor="middle" font-size="10">antena ' + (i + 1) + "</text>"; });
+      sv += '<line x1="0" y1="140" x2="520" y2="140" stroke="var(--line)" stroke-width="3"/><rect x="' + (x - 6) + '" y="124" width="12" height="18" rx="2" fill="var(--ink)"/>' + (cubierto ? '<line x1="' + x + '" y1="124" x2="' + ant[mejor] + '" y2="106" stroke="var(--senal)" stroke-width="2"/>' : "");
+      dib.innerHTML = sv + "</svg>";
+      var vel = cubierto ? m[2] * Math.max(0.15, 1 - md / r) : 0;
+      lec.textContent = (cubierto ? "Conectado a la antena " + (mejor + 1) + " · velocidad estimada ≈ " + U.fmt(vel, 0) + " Mbps" : "✗ Sin cobertura: demasiado lejos de las antenas.") + "\nAntenas necesarias para esta calle de 2 km: " + ant.length + " (radio ≈ " + U.fmt(r * 4) + " m).\n" + reg.slice(-4).join("\n");
+    }
+    U.boton(bt, "Caminar por la calle", function () { var id = U.cada(function () { var v = pos.valor() + 4; if (v > 500) { U.parar(id); return; } pos.poner(v); }, 60); });
+    pintar(); lec.textContent += "\nMueve el celular o pulsa «Caminar».";
+  };
 })();
