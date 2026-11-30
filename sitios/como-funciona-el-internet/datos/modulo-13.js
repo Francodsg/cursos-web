@@ -152,7 +152,7 @@ Normalmente por **segundo u hora** de máquina encendida, más el almacenamiento
       sim: "S17",
       vida: "Muchos sitios y apps que usas corren en máquinas virtuales de IaaS que alguien administra; cuando leas sobre una fuga por un «servidor mal configurado en la nube», casi siempre fue un error del cliente, no del proveedor.",
       err: ["Pensar que en IaaS el proveedor actualiza tu sistema operativo: eso te toca a ti.", "Dejar máquinas virtuales encendidas que nadie usa (y pagarlas).", "Creer que estar en la nube hace seguro un servidor mal configurado."],
-      ejer: [["¿Qué renta el cliente en IaaS?", "Máquinas virtuales, almacenamiento y redes."], ["¿Qué administra el cliente en IaaS?", "El sistema operativo, los programas, las aplicaciones, los datos y los accesos."], ["¿Qué es lift and shift?", "Mudar sistemas existentes a máquinas virtuales de la nube casi sin cambios."]],
+      ejer: [["¿Qué renta el cliente en IaaS?", "Máquinas virtuales, almacenamiento y redes."], ["¿Qué administra el cliente en IaaS?", "El sistema operativo, los programas, las aplicaciones, los datos y los accesos."], ["¿Qué es «lift and shift»?", "Mudar sistemas existentes a máquinas virtuales de la nube casi sin cambios."]],
       quiz: [
         { t: "om", p: "¿Qué es IaaS?", o: ["Rentar máquinas virtuales, almacenamiento y redes", "Usar una app lista como el correo web", "Subir tu código para que la plataforma lo ejecute", "Comprar servidores propios"], c: 0, e: "Infraestructura como servicio." },
         { t: "om", p: "En IaaS, ¿quién actualiza el sistema operativo de la máquina virtual?", o: ["El cliente", "El proveedor", "Nadie", "El fabricante del celular"], c: 0, e: "El proveedor solo cuida lo que está debajo." },
