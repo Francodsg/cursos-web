@@ -317,9 +317,9 @@ Tras una comida grande, se activa el parasimpático («descanso y digestión»),
       res: ["El tubo digestivo mide unos 8 metros.", "Las enzimas rompen almidón, proteínas y grasas.", "Casi todo se absorbe en el intestino delgado.", "El intestino grueso absorbe agua y alberga la microbiota.", "Las señales de saciedad tardan unos 20 minutos."]
     },
     {
-      id: "2-8", t: "Los filtros: riñones, hígado y sistema urinario", d: "Explicar cómo se limpian la sangre y se eliminan desechos («detox» real vs mito).", min: 35,
+      id: "2-8", t: "Los filtros: riñones, hígado y sistema urinario", d: "Explicar cómo se limpian la sangre y se eliminan desechos («desintoxicación» real vs mito).", min: 35,
       preg: "Hay jugos y tés que prometen «desintoxicar» el cuerpo. ¿Quién hace realmente la limpieza?",
-      obj: ["Explicar cómo filtran la sangre los riñones.", "Describir las funciones de limpieza del hígado.", "Evaluar críticamente los productos «detox»."],
+      obj: ["Explicar cómo filtran la sangre los riñones.", "Describir las funciones de limpieza del hígado.", "Evaluar críticamente los productos «desintoxicantes»."],
       txt: `## Los riñones
 Son dos órganos del tamaño de un puño, debajo de las costillas, en la espalda. Cada uno tiene alrededor de un millón de [[nefrona|nefronas]], filtros microscópicos.
 
@@ -339,23 +339,23 @@ Pesa 1,5 kg y hace más de 500 tareas:
 ## Vejiga
 Guarda la orina; cuando tiene unos 300–400 mL sientes ganas de orinar.
 
-## El mito del «detox»
+## El mito de la «desintoxicación»
 Tu hígado y tus riñones ya desintoxican el cuerpo las 24 horas. No hay evidencia de que jugos, tés, parches o ayunos «limpien» órganos. Lo que sí ayuda a tus filtros: tomar agua, no abusar del alcohol, no automedicarse (algunos analgésicos en exceso dañan riñón e hígado), comer con poca sal y controlar la presión y la glucosa.`,
-      idea: { t: "Los riñones y el hígado limpian la sangre sin descanso; los productos «detox» no han demostrado hacerlo mejor.", ev: "solida" },
+      idea: { t: "Los riñones y el hígado limpian la sangre sin descanso; los productos «desintoxicantes» no han demostrado hacerlo mejor.", ev: "solida" },
       vida: "- Después de una fiesta con alcohol, el hígado trabaja horas para eliminarlo: ningún remedio lo acelera mucho.\n- Tomar paracetamol de más (por ejemplo, combinando varios antigripales que lo contienen) puede dañar el hígado.",
-      act: { t: "Revisa un producto «detox»", seg: "verde", pasos: ["Busca un anuncio o empaque de un producto «detox».", "Anota qué promete eliminar y de dónde.", "Busca si menciona estudios en personas.", "Compáralo con lo que hacen tus riñones e hígado."], obs: "Suelen hablar de «toxinas» sin decir cuáles ni medirlas." },
-      mitos: [["Los jugos detox limpian el hígado.", "El hígado se limpia solo; los jugos aportan sobre todo azúcar y algo de vitaminas."], ["La orina debe ser transparente como el agua.", "Amarillo claro es lo normal; totalmente transparente puede significar que bebes más de lo necesario."]],
+      act: { t: "Revisa un producto «desintoxicante»", seg: "verde", pasos: ["Busca un anuncio o empaque de un producto «desintoxicante».", "Anota qué promete eliminar y de dónde.", "Busca si menciona estudios en personas.", "Compáralo con lo que hacen tus riñones e hígado."], obs: "Suelen hablar de «toxinas» sin decir cuáles ni medirlas." },
+      mitos: [["Los jugos «desintoxicantes» limpian el hígado.", "El hígado se limpia solo; los jugos aportan sobre todo azúcar y algo de vitaminas."], ["La orina debe ser transparente como el agua.", "Amarillo claro es lo normal; totalmente transparente puede significar que bebes más de lo necesario."]],
       err: ["Aguantarse las ganas de orinar muchas horas con frecuencia.", "Mezclar varios medicamentos para el resfriado sin revisar que tengan el mismo ingrediente."],
       consultar: "Consulta si hay dolor o ardor al orinar, sangre en la orina, dolor fuerte en la espalda baja de un lado, piel u ojos amarillos, o hinchazón de piernas y cara.",
       ejer: [["¿Cuánta sangre filtran los riñones al día?", "Unos 180 litros."], ["¿Por qué la orina oscura puede indicar deshidratación?", "Porque los riñones ahorran agua y concentran los desechos en menos líquido."]],
       quiz: [
         { t: "om", p: "¿Cómo se llaman los filtros microscópicos del riñón?", o: ["Nefronas", "Alvéolos", "Neuronas", "Vellosidades"], c: 0, e: "Cada riñón tiene cerca de un millón de nefronas." },
         { t: "om", p: "¿Qué órgano transforma el alcohol y muchos medicamentos?", o: ["El hígado", "El pulmón", "El corazón", "El estómago"], c: 0, e: "El hígado transforma sustancias para que se eliminen." },
-        { t: "mito", p: "«Los tés detox limpian los órganos de toxinas.»", c: false, e: "No hay evidencia; el hígado y los riñones ya lo hacen." },
+        { t: "mito", p: "«Los tés «desintoxicantes» limpian los órganos de toxinas.»", c: false, e: "No hay evidencia; el hígado y los riñones ya lo hacen." },
         { t: "om", p: "Una orina amarillo claro suele indicar…", o: ["Buena hidratación", "Deshidratación grave", "Infección segura", "Exceso de proteínas"], c: 0, e: "Amarillo claro es lo esperado con buena hidratación." },
         { t: "diag", p: "Señala la vejiga.", c: "vejiga", e: "Guarda la orina hasta que la eliminas." }
       ],
-      res: ["Los riñones filtran unos 180 litros de sangre al día.", "Producen orina con desechos, sal y agua sobrante.", "El hígado guarda glucosa y transforma sustancias.", "El color de la orina orienta sobre la hidratación.", "Los productos «detox» no tienen evidencia; tus órganos ya limpian."]
+      res: ["Los riñones filtran unos 180 litros de sangre al día.", "Producen orina con desechos, sal y agua sobrante.", "El hígado guarda glucosa y transforma sustancias.", "El color de la orina orienta sobre la hidratación.", "Los productos «desintoxicantes» no tienen evidencia; tus órganos ya limpian."]
     },
     {
       id: "2-9", e: true, t: "Sistema inmunitario y linfático", d: "Distinguir defensa innata y adaptativa; vacunas, fiebre e inflamación.", min: 40,

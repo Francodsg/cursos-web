@@ -106,7 +106,7 @@ window.MITOS = [
   "ev": "solida"
  },
  {
-  "m": "Los jugos detox limpian el hígado.",
+  "m": "Los jugos «desintoxicantes» limpian el hígado.",
   "r": "El hígado se limpia solo; los jugos aportan sobre todo azúcar y algo de vitaminas.",
   "tema": "El cuerpo por dentro",
   "lec": "2-8",

@@ -279,7 +279,7 @@ Beber cantidades enormes de agua en poco tiempo (por ejemplo, en retos) puede ba
     },
     {
       id: "7-7", t: "Ultraprocesados y etiquetas", d: "Leer una etiqueta nutrimental y sellos de advertencia.", min: 35,
-      preg: "En el súper hay dos yogures: uno dice «light» y otro tiene sellos negros. ¿Cuál elegir?",
+      preg: "En el súper hay dos yogures: uno dice «ligero» o «bajo en calorías» y otro tiene sellos negros. ¿Cuál elegir?",
       obj: ["Distinguir alimentos naturales, procesados y ultraprocesados.", "Leer la tabla nutrimental y la lista de ingredientes.", "Interpretar los sellos de advertencia."],
       txt: `## Clasificación por procesamiento (sistema NOVA)
 | Grupo | Ejemplos |
@@ -302,7 +302,7 @@ Los **ultraprocesados** son fórmulas industriales con muchos ingredientes que n
 En varios países de América Latina, los productos llevan sellos negros como «EXCESO AZÚCARES», «EXCESO SODIO», «EXCESO GRASAS SATURADAS» o «CONTIENE CAFEÍNA – EVITAR EN NIÑOS». Un **sello menos** es mejor que más sellos, pero un producto sin sellos no es automáticamente saludable.
 
 ## Palabras engañosas
-«Natural», «light», «sin azúcar añadida», «multigrano» o «con vitaminas» no garantizan que un producto sea saludable. Lee siempre la tabla y los ingredientes.`,
+«Natural», «ligero» o «bajo en calorías», «sin azúcar añadida», «multigrano» o «con vitaminas» no garantizan que un producto sea saludable. Lee siempre la tabla y los ingredientes.`,
       idea: { t: "Los ultraprocesados conviene que sean la minoría de tu alimentación; la tabla nutrimental, la lista de ingredientes y los sellos ayudan a elegir.", ev: "probable" },
       vida: "- Un cereal «con vitaminas» puede tener 4 cucharaditas de azúcar por porción.\n- Comparar dos marcas del mismo producto con la etiqueta toma 30 segundos.",
       act: { t: "Compara dos productos", seg: "verde", pasos: ["Elige dos productos parecidos (dos yogures, dos cereales o dos panes).", "Copia los datos por 100 g en el [Lector de etiquetas](#/calculadora/C6).", "Compara los resultados y la lista de ingredientes.", "Decide cuál elegirías y por qué."], obs: "Comparar por 100 g evita el engaño de porciones distintas." },

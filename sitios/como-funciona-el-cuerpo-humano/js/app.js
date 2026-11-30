@@ -18,7 +18,7 @@
   var GLOS = {}; (window.GLOSARIO || []).forEach(function (g) { GLOS[slug(g.t)] = g; (g.sin || []).forEach(function (s) { GLOS[slug(s)] = g; }); });
   function inline(s) {
     s = esc(s);
-    s = s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<i>$2</i>").replace(/`([^`]+)`/g, "<code>$1</code>");
+    s = s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<i>$2</i>").replace(/\x60([^\x60]+)\x60/g, "<code>$1</code>");
     s = s.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, function (_, t, txt) { var g = GLOS[slug(t)]; return g ? '<a class="glos" href="#/glosario/' + slug(g.t) + '" title="' + esc(g.d) + '">' + (txt || t) + "</a>" : (txt || t); });
     s = s.replace(/\[([^\]]+)\]\((#[^)\s]+)\)/g, '<a href="$2">$1</a>');
     return s;
