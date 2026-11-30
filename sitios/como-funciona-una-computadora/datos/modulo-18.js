@@ -230,6 +230,7 @@ Si algún criterio quedó en 2 o menos, vuelve a las lecciones relacionadas y me
 6. Si no apruebas, revisa los temas que te indica el resultado y vuelve a intentarlo: las preguntas cambian.
 
 ?> Puedes hacer el examen las veces que quieras; se guarda tu mejor resultado.`,
+      form: [["Nota final = 0,4 × promedio de quizzes + 0,4 × examen + 0,2 × (puntos del proyecto ÷ 20 × 100)", "Ejemplo: 0,4 × 90 + 0,4 × 85 + 0,2 × 85 = 87."]],
       fig: "ipo", figTxt: "Todo el curso se apoya en la idea de entrada, proceso, almacenamiento y salida.",
       vida: "Repasar con resúmenes y preguntas de práctica (en lugar de volver a leer todo) es una de las técnicas de estudio más eficaces: obliga a recordar activamente.",
       ej: { enun: "En «Mi progreso» ves estas notas: M2 65 %, M4 90 %, M13 70 %, M14 72 %. ¿Qué repasas primero?", pasos: ["M2 tiene la nota más baja: repasa binario, hexadecimal y unidades.", "Después M13 (redes) y M14 (seguridad), que están justo en el límite.", "M4 está bien: un repaso rápido del resumen basta."], res: "Orden de repaso: M2, M13, M14 y luego un vistazo general." },

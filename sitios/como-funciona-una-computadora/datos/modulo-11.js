@@ -198,6 +198,7 @@ Con 8 núcleos, 8 hilos avanzan **realmente** al mismo tiempo, y el planificador
 Si un proceso usa el 100 % de un núcleo durante mucho tiempo, el planificador lo sigue interrumpiendo para dar turnos a los demás, pero el equipo se siente más lento. En el Administrador de tareas lo descubres ordenando por CPU.
 
 ?> Al abrir el [planificador de procesos](#/simulacion/S13) puedes cambiar la duración del turno y ver cuándo termina cada programa.`,
+      form: [["Tiempo total con turnos = suma del tiempo que necesita cada proceso", "Los turnos reparten el procesador, pero no lo hacen más rápido; cada cambio de contexto agrega un poco."]],
       fig: "turnos", figTxt: "Un núcleo alterna entre programas en turnos de milisegundos.",
       vida: "Si una videollamada se corta cuando el antivirus analiza el disco, el planificador está repartiendo el procesador entre ambos; pausar el análisis o darle menos prioridad ayuda.",
       ej: { enun: "Tres programas necesitan 4, 2 y 6 ms de procesador. Con turnos de 2 ms en orden A, B, C, ¿en qué orden terminan?", pasos: ["A 2 ms (le faltan 2), B 2 ms (termina en 4 ms), C 2 ms (le faltan 4).", "A 2 ms (termina en 8 ms), C 2 ms (le faltan 2).", "C 2 ms (termina en 12 ms)."], res: "Termina primero B (4 ms), luego A (8 ms) y al final C (12 ms)." },

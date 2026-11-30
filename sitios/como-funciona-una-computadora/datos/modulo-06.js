@@ -98,6 +98,7 @@ Si el disco recibe un golpe mientras gira, el cabezal puede **chocar contra el p
 Sigue siendo el almacenamiento **más barato por terabyte**, así que se usa para **respaldos, bibliotecas de fotos y video, servidores** y como segundo disco. Para el sistema operativo, ya conviene un SSD.
 
 ?> Si un disco duro hace ruidos de «clic» repetidos o zumbidos raros, puede estar a punto de fallar: respalda tus datos de inmediato (lección 6.9).`,
+      form: [["Tiempo de copia ≈ tamaño ÷ velocidad + número de archivos × tiempo de acceso", "El tiempo de acceso del disco duro (≈ 10 ms por archivo) lo hace lento con muchos archivos pequeños."]],
       fig: "hdd", figTxt: "Plato magnético que gira y brazo con el cabezal de lectura.",
       vida: "Si tu computadora tarda varios minutos en encender y el foquito del disco no deja de parpadear, es muy probable que tenga un disco duro trabajando a su límite. Un SSD lo resolvería.",
       ej: { enun: "Un disco duro tarda unos 10 ms en saltar a cada archivo pequeño. ¿Cuánto tarda en leer 6 000 archivos pequeños (sin contar la lectura de su contenido)?", pasos: ["Tiempo por salto: 10 ms = 0,01 s.", "6 000 × 0,01 s = 60 s."], res: "Un minuto solo en saltos: por eso el arranque con disco duro es tan lento." },
@@ -271,6 +272,7 @@ En laptops casi siempre hay espacio para una sola unidad: elige un SSD con la ca
 - **Caché DRAM**: los SSD que la tienen mantienen mejor la velocidad en tareas pesadas.
 
 ?> Evita el disco duro como disco principal de una computadora nueva: aunque sea más barato, la diferencia de velocidad en el uso diario es enorme.`,
+      form: [["Precio por GB = precio ÷ capacidad en GB", "Sirve para comparar discos de distinto tamaño."]],
       fig: "hdd", figTxt: "El disco duro sigue siendo el más barato por GB, ideal para guardar mucho.",
       vida: "Si tu PC tiene un disco duro de 1 TB lleno de fotos, puedes agregar un SSD de 500 GB para el sistema y los programas, y dejar el disco duro para las fotos: obtienes velocidad sin perder espacio.",
       ej: { enun: "Para una PC de juegos con presupuesto para 1 TB de SSD o 4 TB de disco duro, ¿qué conviene?", pasos: ["Los juegos cargan mucho más rápido desde un SSD.", "1 TB alcanza para el sistema y varios juegos grandes.", "Más adelante se puede agregar un disco duro para videos y respaldos."], res: "Un SSD NVMe de 1 TB ahora y, si hace falta, un disco duro después." },
@@ -470,6 +472,7 @@ Programas gratuitos (como CrystalDiskInfo en Windows o la utilidad Discos en Lin
 - Deja espacio libre en los SSD.
 
 +> Ningún cuidado sustituye a los respaldos: el disco que nunca falló simplemente todavía no ha fallado.`,
+      form: [["Años de vida por escritura = TBW ÷ (GB escritos al día × 365 ÷ 1 000)", "300 TBW escribiendo 30 GB al día ≈ 27 años."]],
       fig: "hdd", figTxt: "Las piezas mecánicas del disco duro se desgastan con el tiempo.",
       vida: "Si tu computadora empieza a congelarse unos segundos al abrir archivos y el disco duro hace clics, no esperes: copia hoy mismo tus fotos y documentos a otro lugar.",
       ej: { enun: "Un SSD tiene 300 TBW y escribes unos 30 GB al día. ¿Cuántos años tardarías en llegar al TBW?", pasos: ["Por año: 30 GB × 365 = 10 950 GB ≈ 10,95 TB.", "300 TB ÷ 10,95 TB por año ≈ 27,4 años."], res: "Unos 27 años: en uso normal, el TBW no es un problema." },

@@ -54,6 +54,7 @@ El bit es una idea; la computadora lo guarda de muchas formas:
 Letras, colores, sonidos, videos: todo se traduce a números, y los números se escriben en [[sistema binario|binario]]. En las siguientes lecciones aprenderás a contar en binario y verás cómo se codifica cada tipo de información.
 
 ?> [Claude Shannon](#/personajes/shannon) definió en 1948 el bit como la unidad de información. Su idea es la base de todas las telecomunicaciones modernas.`,
+      form: [["Combinaciones = 2ⁿ", "Con n bits hay 2ⁿ valores distintos: 8 bits → 256 valores (del 0 al 255)."]],
       fig: "focos", figTxt: "Ocho focos, ocho bits: encendido es 1, apagado es 0.",
       vida: "Un código QR, el código de barras de un producto y la tira magnética de una tarjeta guardan información con dos estados: cuadro negro o blanco, barra o espacio, imán hacia un lado o hacia el otro.",
       ej: { enun: "¿Cuántos bits necesitas para darle un número distinto a cada uno de 30 estudiantes?", pasos: ["Con 4 bits hay 2⁴ = 16 combinaciones: no alcanzan.", "Con 5 bits hay 2⁵ = 32 combinaciones: sí alcanzan para 30.", "Sobran 2 combinaciones sin usar."], res: "Necesitas 5 bits." },
@@ -114,6 +115,7 @@ Asigna a cada dedo de una mano un valor: pulgar 1, índice 2, medio 4, anular 8,
 
 ## Cómo se escribe
 Para no confundir 10 (diez) con 10 (dos en binario), a veces se agrega un subíndice o un prefijo: 10₂ o 0b10. En este curso diremos «en binario» cuando haga falta. También es costumbre escribir los números de 8 bits completos, con ceros a la izquierda: 00001101. Los ceros a la izquierda no cambian el valor, igual que 0013 sigue siendo 13.`,
+      form: [["Valor decimal = suma de (bit × 2^posición)", "Las posiciones se cuentan desde 0 a la derecha: 128, 64, 32, 16, 8, 4, 2, 1 en un byte."]],
       fig: "focos", figTxt: "Cada posición vale el doble que la de su derecha: 128, 64, 32, 16, 8, 4, 2, 1.",
       vida: "Algunos relojes «binarios» muestran la hora con columnas de lucecitas encendidas y apagadas. Con lo que aprendiste hoy ya podrías leerlos.",
       ej: { enun: "Lee el número binario 10010110.", pasos: ["Escribe los valores de cada posición: 128 64 32 16 8 4 2 1.", "Debajo pon los bits: 1 0 0 1 0 1 1 0.", "Suma los valores donde hay 1: 128 + 16 + 4 + 2."], res: "10010110 = 150." },
@@ -178,6 +180,7 @@ Con 8 bits llegas hasta 255 (11111111). Para números mayores agregas posiciones
 
 ## ¿Y de binario a decimal?
 Ya lo sabes: suma los valores de las posiciones con 1. 01100100 = 64 + 32 + 4 = 100.`,
+      form: [["Decimal → binario: dividir entre 2 y leer los residuos de abajo hacia arriba", "También se puede restar la mayor potencia de 2 que quepa, de mayor a menor."], ["Máximo con n bits = 2ⁿ − 1", "Con 8 bits el máximo es 255 (11111111)."]],
       fig: "focos", figTxt: "Para convertir, decide qué focos (potencias de 2) se encienden.",
       vida: "Las direcciones de red usan estas conversiones: la máscara 255.255.255.0 que verás en la configuración de tu wifi es, en binario, 24 unos seguidos de 8 ceros (módulo 13).",
       ej: { enun: "Convierte 77 a binario con los dos métodos.", pasos: ["Restas: 77 − 64 = 13 (1); 32 no (0); 16 no (0); 13 − 8 = 5 (1); 5 − 4 = 1 (1); 2 no (0); 1 − 1 = 0 (1) → 01001101.", "Divisiones: 77 ÷ 2 = 38 r1; 38 ÷ 2 = 19 r0; 19 ÷ 2 = 9 r1; 9 ÷ 2 = 4 r1; 4 ÷ 2 = 2 r0; 2 ÷ 2 = 1 r0; 1 ÷ 2 = 0 r1.", "Residuos de abajo hacia arriba: 1001101.", "Comprobación: 64 + 8 + 4 + 1 = 77."], res: "77 = 1001101 (01001101 con 8 bits)." },
@@ -237,6 +240,7 @@ Además, el sistema de archivos ocupa un poquito de espacio y algunos equipos re
 | Película en alta definición | 2–8 GB |
 | Videojuego moderno | 50–150 GB |
 | Sistema operativo | 15–40 GB |`,
+      form: [["1 byte = 8 bits", "Bits = bytes × 8; bytes = bits ÷ 8."], ["1 KB = 1 000 bytes · 1 MB = 1 000 KB · 1 GB = 1 000 MB · 1 TB = 1 000 GB", "Unidades decimales: las que usan los fabricantes."], ["1 KiB = 1 024 bytes · 1 MiB = 1 024 KiB · 1 GiB = 1 073 741 824 bytes", "Unidades binarias: GiB = bytes ÷ 1 073 741 824. Por eso 1 TB ≈ 931 GiB."]],
       fig: "unidades", figTxt: "Cada unidad es mil veces la anterior (en las unidades decimales).",
       vida: "Antes de comprar un celular con 64 GB, recuerda que el sistema operativo y las apps de fábrica pueden ocupar 15 GB o más. El espacio libre para tus fotos será bastante menor que lo anunciado.",
       ej: { enun: "¿Cuántos «GB» mostrará Windows para un disco de 500 GB?", pasos: ["500 GB = 500 × 1 000 000 000 = 500 000 000 000 bytes.", "Un GiB = 1 073 741 824 bytes.", "500 000 000 000 ÷ 1 073 741 824 ≈ 465,7."], res: "Windows mostrará unos 465 «GB» (en realidad, GiB)." },
@@ -307,6 +311,7 @@ Los colores de las páginas se escriben como **#RRGGBB**: dos dígitos hexadecim
 - En las **[[dirección MAC|direcciones MAC]]** de las tarjetas de red: 3C:52:82:A1:7F:0B.
 - En los códigos de error de una [[pantalla azul]]: 0x0000007B (el «0x» indica que es hexadecimal).
 - En las direcciones de memoria que usan los programadores.`,
+      form: [["Hexadecimal a decimal = d₁ × 16 + d₀", "Con A = 10, B = 11, C = 12, D = 13, E = 14 y F = 15. Ejemplo: 2F = 2 × 16 + 15 = 47."], ["1 dígito hexadecimal = 4 bits · 1 byte = 2 dígitos hexadecimales", "Para pasar de binario a hexadecimal, agrupa de 4 en 4 bits desde la derecha."]],
       fig: "focos", figTxt: "Un byte (8 bits) se escribe con dos dígitos hexadecimales: 0100 0001 = 41.",
       vida: "En los programas de dibujo y en las presentaciones puedes escribir un color con su código hexadecimal para usar exactamente el mismo tono en todos lados, por ejemplo el color de tu escuela o tu equipo.",
       ej: { enun: "Convierte el binario 10111110 a hexadecimal y a decimal.", pasos: ["Separa en grupos de 4: 1011 1110.", "1011 = B y 1110 = E → BE.", "BE = 11 × 16 + 14 = 176 + 14 = 190.", "Comprueba en binario: 128 + 32 + 16 + 8 + 4 + 2 = 190."], res: "10111110 = BE = 190." },
@@ -367,6 +372,7 @@ Unicode dice **qué número** tiene cada carácter; falta decidir **cómo guarda
 Por eso «año» ocupa 4 bytes (a = 1, ñ = 2, o = 1) y un emoji ocupa 4 bytes él solo. Más del 98 % de las páginas web usan UTF-8.
 
 ?> Los mensajes SMS tienen un límite de caracteres que se reduce si usas emojis o ciertos acentos: el teléfono cambia a una codificación que necesita más bytes por carácter.`,
+      form: [["Bytes de un texto en UTF-8 = suma de los bytes de cada carácter", "1 byte en letras sin acento, 2 en «ñ» y vocales acentuadas, 3 en «€» y la mayoría de los símbolos, 4 en muchos emojis."]],
       fig: "focos", figTxt: "La letra «A» se guarda como el número 65: 01000001.",
       vida: "Cuando un correo o un archivo muestra símbolos raros como «Ã±» en lugar de «ñ», el programa está leyendo bytes de UTF-8 como si fueran de otra tabla. Elegir la codificación «UTF-8» al abrirlo suele arreglarlo.",
       ej: { enun: "¿Cuántos bytes ocupa la palabra «Niño» en UTF-8?", pasos: ["N, i y o son caracteres ASCII: 1 byte cada uno → 3 bytes.", "La ñ (Unicode 241) necesita 2 bytes en UTF-8.", "Total: 3 + 2."], res: "«Niño» ocupa 5 bytes (40 bits)." },
@@ -423,6 +429,7 @@ Una foto de 4000 × 3000 a 24 bits: 12 000 000 píxeles × 3 bytes = **36 000 00
 
 ## Mapas de bits y vectores
 Las fotos son imágenes de **mapa de bits** (cuadrícula de píxeles): si las amplías, se ven pixeladas. Los logotipos y tipografías suelen guardarse como **vectores**: instrucciones del tipo «dibuja un círculo de este tamaño aquí». Se pueden ampliar sin perder calidad. Los diagramas de este curso son vectores (formato SVG).`,
+      form: [["Bytes de una imagen = ancho × alto × bits por píxel ÷ 8", "A 24 bits (color verdadero) cada píxel ocupa 3 bytes. Ejemplo: 4 000 × 3 000 × 3 = 36 MB."], ["Colores posibles = 2^(bits por píxel)", "Con 24 bits: 2²⁴ = 16 777 216 colores."]],
       fig: "pixeles", figTxt: "Cada píxel guarda tres bytes: rojo, verde y azul.",
       vida: "Cuando una app de mensajería «reduce la calidad» de tus fotos para enviarlas, baja la resolución y aumenta la compresión. Por eso, si quieres imprimir una foto, conviene pasar el archivo original.",
       ej: { enun: "¿Cuánto ocupa sin comprimir una captura de pantalla Full HD?", pasos: ["Píxeles: 1920 × 1080 = 2 073 600.", "Bytes por píxel en color verdadero: 3.", "2 073 600 × 3 = 6 220 800 bytes."], res: "Unos 6,2 MB. En PNG (compresión sin pérdida) suele quedar en 1 a 3 MB." },
@@ -476,6 +483,7 @@ Un video es una serie de imágenes fijas (**cuadros**) mostradas tan rápido que
 Un cuadro Full HD ocupa 1920 × 1080 × 3 = 6 220 800 bytes (≈ 6,2 MB). A 30 fps, **un segundo** ocupa ≈ 187 MB y **un minuto, más de 11 GB**. ¡Una película de dos horas pasaría de 1 300 GB! Por eso el video siempre se guarda comprimido: en la práctica, un minuto de video Full HD ocupa unos 60 MB.
 
 ?> Un archivo de video contiene dos «pistas» (la imagen y el sonido) más información para mantenerlas sincronizadas.`,
+      form: [["Bytes de audio = muestras por segundo × bits por muestra ÷ 8 × canales × segundos", "Calidad de CD: 44 100 × 16 ÷ 8 × 2 = 176 400 bytes por segundo (≈ 10,6 MB por minuto)."], ["Bytes de video sin comprimir = ancho × alto × 3 × fps × segundos", "Un segundo Full HD a 30 fps: 1920 × 1080 × 3 × 30 ≈ 187 MB."]],
       fig: "muestreo", figTxt: "La onda continua se convierte en una serie de muestras (números).",
       vida: "Al grabar un video con tu celular puedes elegir entre 30 y 60 fps y entre Full HD y 4K. Grabar en 4K a 60 fps se ve mejor, pero ocupa unas 4 a 6 veces más espacio que Full HD a 30 fps.",
       ej: { enun: "¿Cuánto ocupa sin comprimir un audio en calidad de CD de 3 minutos?", pasos: ["Segundos: 3 × 60 = 180.", "Bytes por segundo: 44 100 × 2 bytes × 2 canales = 176 400.", "176 400 × 180 = 31 752 000 bytes."], res: "Unos 31,8 MB; en MP3 a 128 kbps, unos 2,9 MB." },
@@ -524,6 +532,7 @@ Se **descarta información que los sentidos casi no perciben**. El archivo resul
 Cada vez que guardas un JPG o reenvías un video comprimido, se pierde un poco más de calidad. Por eso los memes muy compartidos se ven borrosos y con bloques. Guarda siempre el **original**.
 
 ?> Comprimir un JPG o un MP4 dentro de un ZIP casi no reduce su tamaño: ya están comprimidos y quedan pocas repeticiones que aprovechar.`,
+      form: [["Ahorro de compresión (%) = (1 − tamaño comprimido ÷ tamaño original) × 100", "Con RLE: original de 24 datos y comprimido de 6 → ahorro del 75 %."]],
       fig: "pixeles", figTxt: "Las zonas grandes de un mismo color se comprimen muy bien.",
       vida: "Si una página te pide subir un documento de menos de 2 MB y tu PDF pesa 8 MB, puedes reducir la resolución de las imágenes que contiene. Para fotos, conviene JPG; para capturas con texto, PNG.",
       ej: { enun: "Comprime con RLE la fila de píxeles BBBBBNNBBBBBBRRR.", pasos: ["Cuenta las repeticiones: 5 B, 2 N, 6 B, 3 R.", "Escribe cada serie como número y color: 5B 2N 6B 3R.", "Original: 16 datos; comprimido: 8 datos."], res: "Se ahorra el 50 % del espacio, y al descomprimir se recupera la fila exacta." },

@@ -338,6 +338,7 @@ En 1965, [Gordon Moore](#/personajes/moore) observó que la cantidad de transist
 Los transistores se hicieron tan pequeños que hoy se miden en **nanómetros** (milmillonésimas de metro): miles de veces más delgados que un cabello. Por eso caben miles de millones en un chip del tamaño de una uña.
 
 ?> Hoy la ley de Moore avanza más despacio: los transistores están llegando al tamaño de unos pocos átomos. La industria busca otros caminos, como apilar chips o especializarlos (lección 17.7).`,
+      form: [["Transistores futuros ≈ transistores actuales × 2^(años ÷ 2)", "Ley de Moore: el número de transistores se duplica cada dos años, aproximadamente."]],
       fig: "transistor", figTxt: "El transistor es un interruptor controlado por una señal eléctrica.",
       vida: "El celular que llevas tiene más transistores que todas las computadoras que existían en el mundo en 1970 juntas. Y cuesta mucho menos que una sola de ellas.",
       ej: { enun: "Si un chip tiene 1 000 millones de transistores y se cumple la ley de Moore, ¿cuántos tendrá un chip equivalente 6 años después?", pasos: ["Cada 2 años se duplica: en 6 años hay 3 duplicaciones.", "1 000 millones × 2 = 2 000 millones (2 años).", "× 2 = 4 000 millones (4 años); × 2 = 8 000 millones (6 años)."], res: "Unos 8 000 millones de transistores: 8 veces más en 6 años." },

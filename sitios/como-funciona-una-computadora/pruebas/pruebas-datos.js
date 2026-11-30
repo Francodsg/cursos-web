@@ -20,7 +20,7 @@ function revisarEnlaces(txt, donde) {
   for (const m of txt.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)) check(glos.has(norm(m[1])), donde + ": término de glosario inexistente [[" + m[1] + "]]");
   for (const m of txt.matchAll(/\]\((#[^)\s]+)\)/g)) {
     const r = m[1].replace(/^#\//, "").split("?")[0].split("/");
-    const ok2 = r[0] === "leccion" ? todasLec.has(r[1]) : r[0] === "modulo" || r[0] === "quiz" ? modIds.has(r[1]) : r[0] === "calculadora" ? !!C.calcs[r[1]] : r[0] === "simulacion" ? !!C.sims[r[1]] : r[0] === "personajes" ? !r[1] || pers.has(r[1]) : ["", "curso", "laboratorio", "calculadoras", "simulaciones", "glosario", "personajes", "linea-de-tiempo", "mitos", "compra", "progreso", "ajustes", "acerca", "buscar", "examen-final", "certificado"].includes(r[0]);
+    const ok2 = r[0] === "leccion" ? todasLec.has(r[1]) : r[0] === "modulo" || r[0] === "quiz" ? modIds.has(r[1]) : r[0] === "calculadora" ? !!C.calcs[r[1]] : r[0] === "simulacion" ? !!C.sims[r[1]] : r[0] === "personajes" ? !r[1] || pers.has(r[1]) : ["", "curso", "laboratorio", "calculadoras", "simulaciones", "glosario", "formulas", "personajes", "linea-de-tiempo", "mitos", "compra", "progreso", "ajustes", "acerca", "buscar", "examen-final", "certificado"].includes(r[0]);
     check(ok2, donde + ": enlace interno roto " + m[1]);
   }
 }
@@ -36,7 +36,7 @@ function revisarPregunta(q, donde) {
   else check(false, donde + ": tipo de pregunta desconocido " + q.t);
 }
 
-let minTotal = 0, nLec = 0, nPreg = 0, palabras = 0;
+let minTotal = 0, nLec = 0, nPreg = 0, palabras = 0, nForm = 0;
 mods.forEach(m => {
   const d = "M" + m.n, plan = PLAN[m.n];
   ["titulo", "objetivo", "evaluacion"].forEach(k => check(typeof m[k] === "string" && m[k].length > 5, d + ": falta " + k));
@@ -68,6 +68,7 @@ mods.forEach(m => {
     (l.quiz || []).forEach((q, k) => { revisarPregunta(q, dl + " pregunta " + (k + 1)); nPreg++; });
     [].concat(l.sim || []).forEach(s => { check(!!C.sims[s], dl + ": simulador inexistente " + s); check(typeof SIMS[s] === "function", dl + ": simulador sin implementar " + s); });
     [].concat(l.calc || []).forEach(s => check(!!C.calcs[s], dl + ": calculadora inexistente " + s));
+    if (l.form !== undefined) { check(Array.isArray(l.form) && l.form.length > 0, dl + ": form vacío"); (l.form || []).forEach((f, k) => check(Array.isArray(f) && f.length === 2 && typeof f[0] === "string" && f[0].length > 3 && typeof f[1] === "string" && f[1].length > 10, dl + ": fórmula " + (k + 1) + " mal formada")); nForm += (l.form || []).length; }
     if (l.rubrica) check(l.rubrica.length === 5, dl + ": la rúbrica debe tener 5 criterios");
     revisarEnlaces(textos(l, []).join("\n"), dl);
     minMod += l.min;
@@ -101,12 +102,16 @@ if (completo) {
   Object.keys(C.sims).forEach(s => check(usados.has(s), "El simulador " + s + " no se usa en ninguna lección"));
   for (let i = 0; i < 20; i++) check(Q.examenFinal().length === 40, "El examen final debe tener 40 preguntas");
   const m18 = mods.filter(m => m.id === "m18")[0]; check(m18 && m18.lecciones.some(l => l.rubrica), "M18 debe tener la rúbrica del proyecto");
+  check(nForm >= 50, "La hoja de fórmulas debe reunir al menos 50 fórmulas (tiene " + nForm + ")");
+  ["2-1", "2-4", "2-5", "2-7", "8-1", "9-3", "9-4", "13-10"].forEach(id => { const l = [].concat(...mods.map(m => m.lecciones)).filter(x => x.id === id)[0]; check(l && l.form && l.form.length, "La lección " + id + " debe tener sus fórmulas clave"); });
+  const textoForm = [].concat(...mods.map(m => m.lecciones)).map(l => (l.form || []).map(f => f[0]).join(" ")).join(" ");
+  ["2ⁿ", "8 bits", "GiB", "× 16", "ancho × alto", "× 1,4", "÷ eficiencia", "Mbps ÷ 8", "kWh", "log₂"].forEach(t => check(textoForm.indexOf(t) >= 0, "Falta en la hoja de fórmulas: " + t));
   const m14 = mods.filter(m => m.id === "m14")[0]; check(m14 && m14.criticas && Q.bancoModulo(m14).filter(q => q.crit).length >= 5, "M14 debe tener preguntas críticas");
 }
 mods.filter(m => m.id !== "m18").forEach(m => { for (let i = 0; i < 5; i++) { const q = Q.quizModulo(m); check(q.length === (m.quizN || 15), "M" + m.n + ": el quiz de módulo tiene " + q.length + " preguntas, se esperaban " + (m.quizN || 15)); } });
 // Los generadores dan preguntas válidas
 Object.keys(Q.GEN).forEach(g => { for (let i = 0; i < 30; i++) revisarPregunta(Q.GEN[g](), "Generador " + g); });
 
-console.log("\nMódulos: " + mods.length + " · Lecciones: " + nLec + " · Minutos: " + minTotal + " (" + Math.floor(minTotal / 60) + " h " + minTotal % 60 + " min) · Preguntas escritas: " + nPreg + " · Palabras de explicación: " + palabras + " · Glosario: " + (ctx.GLOSARIO || []).length);
+console.log("\nMódulos: " + mods.length + " · Lecciones: " + nLec + " · Minutos: " + minTotal + " (" + Math.floor(minTotal / 60) + " h " + minTotal % 60 + " min) · Preguntas escritas: " + nPreg + " · Palabras de explicación: " + palabras + " · Glosario: " + (ctx.GLOSARIO || []).length + " · Fórmulas: " + nForm);
 console.log("Comprobaciones correctas: " + ok + " · Fallos: " + fallos);
 process.exit(fallos ? 1 : 0);

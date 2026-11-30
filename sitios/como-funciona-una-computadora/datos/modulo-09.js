@@ -147,6 +147,7 @@ Fórmula práctica: **fuente ≈ consumo total × 1,4**, redondeando al siguient
 Una fuente puede tener suficientes watts pero no los conectores que pide tu tarjeta gráfica (por ejemplo, dos PCIe de 8 pines o uno de 16). Revísalo.
 
 ?> Usa la [calculadora C3](#/calculadora/C3): suma las piezas, aplica el margen y te sugiere el tamaño comercial.`,
+      form: [["Consumo total = suma del consumo de todas las piezas", "Procesador + tarjeta gráfica + placa + RAM + discos + ventiladores + USB."], ["Fuente recomendada ≈ consumo total × 1,4 → siguiente tamaño comercial", "413 W × 1,4 ≈ 578 W → fuente de 650 W."]],
       fig: "fuente", figTxt: "La fuente entrega lo que piden las piezas, hasta su máximo.",
       vida: "Si tu PC se apaga de golpe solo en los juegos más exigentes y no está caliente, la fuente puede estar al límite. Revisa sus watts frente al consumo de tu tarjeta gráfica.",
       ej: { enun: "Calcula la fuente para: procesador de 105 W, tarjeta gráfica de 220 W, placa 50 W, 2 módulos de RAM, 1 SSD, 3 ventiladores y 15 W de USB.", pasos: ["RAM: 2 × 4 = 8 W; SSD: 6 W; ventiladores: 3 × 3 = 9 W.", "Total: 105 + 220 + 50 + 8 + 6 + 9 + 15 = 413 W.", "Con margen del 40 %: 413 × 1,4 ≈ 578 W.", "Siguiente tamaño comercial: 650 W."], res: "Una fuente de 650 W de buena calidad." },
@@ -200,6 +201,7 @@ Las fuentes son menos eficientes a carga muy baja (por debajo del 20 %) y algo m
 Una PC pasa mucho tiempo con poca carga (navegar, escribir). Ahí consume 40–100 W en escritorio y 5–20 W en laptop. En suspensión, solo 1–5 W.
 
 ?> Una laptop es mucho más eficiente que una PC de escritorio: su procesador y su cargador están diseñados para ahorrar batería.`,
+      form: [["Watts de la pared = watts de las piezas ÷ eficiencia", "400 W con una fuente de 90 %: 400 ÷ 0,9 ≈ 444 W."], ["kWh = watts × horas × días ÷ 1 000", "150 W × 6 h × 30 días = 27 kWh al mes."], ["Costo = kWh × tarifa", "27 kWh × 1,5 = 40,50 al mes."]],
       fig: "fuente", figTxt: "Parte de la energía se pierde como calor dentro de la fuente.",
       vida: "Si dejas la PC encendida toda la noche descargando algo, una fuente eficiente y la suspensión automática de la pantalla reducen el gasto. Mejor aún: programa que se suspenda al terminar.",
       ej: { enun: "Una PC consume 300 W durante 5 horas diarias. Compara una fuente de 82 % y otra de 92 % en un mes de 30 días.", pasos: ["Fuente 82 %: 300 ÷ 0,82 ≈ 366 W de la pared.", "Fuente 92 %: 300 ÷ 0,92 ≈ 326 W.", "Diferencia: unos 40 W × 5 h × 30 días = 6 000 Wh = 6 kWh al mes."], res: "Unos 6 kWh al mes de ahorro con la fuente más eficiente." },

@@ -168,6 +168,7 @@ Con eso tienes un pequeño circuito de «decisión». Los procesadores contienen
 Una tabla de verdad enumera **todas las combinaciones** de entradas y la salida de cada una. Con 2 entradas hay 4 filas; con 3 entradas, 8 filas (2ⁿ, como viste en el módulo 2).
 
 ?> En las tablas se usa 1 para «verdadero» y 0 para «falso». Para el circuito, 1 es voltaje alto y 0 es voltaje bajo.`,
+      form: [["Filas de una tabla de verdad = 2^(número de entradas)", "2 entradas → 4 filas; 3 entradas → 8 filas."]],
       fig: "puertas", figTxt: "Símbolos de las puertas AND, OR y NOT.",
       vida: "Los cinturones de seguridad de un auto usan esta lógica: suena el aviso si el auto está en marcha AND (el cinturón del conductor NO está abrochado OR el del copiloto NO está abrochado y hay alguien sentado).",
       ej: { enun: "Escribe la tabla de verdad de la alarma: Sirena = Activada AND (Puerta OR Ventana), cuando la alarma está activada (1).", pasos: ["Con Activada = 1, la salida es igual a (Puerta OR Ventana).", "Puerta 0, Ventana 0 → OR = 0 → Sirena 0.", "Puerta 0, Ventana 1 → 1; Puerta 1, Ventana 0 → 1; Puerta 1, Ventana 1 → 1.", "Si Activada = 0, la sirena siempre es 0."], res: "Con la alarma activada, suena si se abre cualquier acceso; desactivada, nunca suena." },
@@ -299,6 +300,7 @@ Resultado: **0101 = 5**. ✓
 Todo eso lo hace la **[[ALU]]** del procesador (lección 4.2), que está hecha de miles de sumadores y otras puertas. Un procesador de 64 bits suma números de 64 bits encadenando circuitos como estos, en una fracción de nanosegundo.
 
 ?> El sumador en fila es sencillo pero lento, porque cada acarreo espera al anterior. Los procesadores reales usan diseños que calculan los acarreos por adelantado.`,
+      form: [["Suma = A XOR B · Acarreo = A AND B", "Medio sumador. En binario: 1 + 1 = 10 (se escribe 0 y se lleva 1)."], ["Sumador completo: suma = A XOR B XOR Cent", "Acarreo de salida = (A AND B) OR (Cent AND (A XOR B))."]],
       fig: "sumador", figTxt: "Medio sumador: XOR da la suma y AND da el acarreo.",
       vida: "Cada vez que tu hoja de cálculo suma una columna, millones de puertas XOR y AND se encienden y apagan dentro del procesador siguiendo exactamente la tabla de esta lección.",
       ej: { enun: "Suma 0110 + 0111 (6 + 7) en binario.", pasos: ["Columna 1: 0 + 1 = 1, lleva 0.", "Columna 2: 1 + 1 = 10 → escribe 0, lleva 1.", "Columna 3: 1 + 1 + 1 (acarreo) = 11 → escribe 1, lleva 1.", "Columna 4: 0 + 0 + 1 = 1, lleva 0.", "Resultado: 1101 → 8 + 4 + 1 = 13."], res: "6 + 7 = 13 = 1101." },

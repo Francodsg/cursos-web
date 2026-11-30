@@ -60,7 +60,7 @@
       agregar({ tipo: "modulo", titulo: "M" + m.n + ". " + m.titulo, clave: (m.clave || ""), texto: m.objetivo, ruta: "#/modulo/" + m.id, sub: "Nivel " + m.nivel });
       m.lecciones.forEach(function (l) {
         var enc = (l.txt || "").split("\n").filter(function (x) { return /^##/.test(x); }).join(" ");
-        var cuerpo = [l.d, l.preg, quitarMarcas(l.txt), (l.vida || ""), (l.err || []).join(" "), (l.res || []).join(" "), (l.ej ? l.ej.enun + " " + l.ej.pasos.join(" ") : ""), (l.act || "")].join(" ");
+        var cuerpo = [l.d, l.preg, quitarMarcas(l.txt), (l.vida || ""), (l.err || []).join(" "), (l.res || []).join(" "), (l.ej ? l.ej.enun + " " + l.ej.pasos.join(" ") : ""), (l.act || ""), (l.form || []).map(function (f) { return f.join(" "); }).join(" ")].join(" ");
         agregar({ tipo: "leccion", titulo: l.id.replace("-", ".") + " " + l.t, clave: (l.clave || ""), encab: enc, texto: cuerpo, ruta: "#/leccion/" + l.id, sub: "M" + m.n + ". " + m.titulo, desc: l.d });
       });
     });
@@ -69,7 +69,7 @@
     (window.GLOSARIO || []).forEach(function (g) { agregar({ tipo: "glosario", titulo: g.t, clave: (g.sin || []).join(" "), texto: g.d, ruta: "#/glosario/" + encodeURIComponent(norm(g.t).replace(/\s+/g, "-")), desc: g.d }); });
     (window.LINEA || []).forEach(function (x, k) { agregar({ tipo: "hito", titulo: x.a + " · " + x.t, clave: "historia", texto: x.d, ruta: "#/linea-de-tiempo", desc: x.d }); });
     (window.PERSONAJES || []).forEach(function (p) { agregar({ tipo: "personaje", titulo: p.n, clave: p.aporte, texto: p.txt, ruta: "#/personajes/" + p.id, desc: p.aporte }); });
-    [["Mapa del curso", "#/curso", "niveles módulos rutas"], ["Mi progreso", "#/progreso", "avance insignias exportar"], ["Mitos y verdades", "#/mitos", "mitos verdades creencias"], ["Lista de compra", "#/compra", "comprar compra verificar piezas"],
+    [["Mapa del curso", "#/curso", "niveles módulos rutas"], ["Mi progreso", "#/progreso", "avance insignias exportar"], ["Hoja de fórmulas", "#/formulas", "formulas formula calculos ecuaciones conversiones binario bytes pixeles watts mbps"], ["Mitos y verdades", "#/mitos", "mitos verdades creencias"], ["Lista de compra", "#/compra", "comprar compra verificar piezas"],
      ["Examen final", "#/examen-final", "examen evaluación"], ["Certificado", "#/certificado", "certificado diploma"], ["Línea de tiempo", "#/linea-de-tiempo", "historia fechas"],
      ["Ajustes", "#/ajustes", "configuración tema moneda"], ["Laboratorio virtual", "#/laboratorio", "laboratorio simulaciones calculadoras"]].forEach(function (s) {
       agregar({ tipo: "seccion", titulo: s[0], clave: s[2], texto: "", ruta: s[1] });

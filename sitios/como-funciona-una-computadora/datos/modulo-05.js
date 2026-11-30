@@ -207,6 +207,7 @@ Cada nivel funciona como «caché» del nivel de abajo. El resultado es una comp
 - Un **SSD** en lugar de disco duro hace que todo cargue muchísimo más rápido.
 - Suficiente **RAM** evita tener que bajar al disco (memoria virtual).
 - Más **caché** ayuda en programas que repiten mucho los mismos datos, como los juegos.`,
+      form: [["Tiempo a escala humana = tiempo real ÷ 0,3 ns", "Si un ciclo (0,3 ns) durara 1 segundo, la RAM (80 ns) tardaría unos 4,4 minutos."]],
       fig: "jerarquia", figTxt: "La pirámide de la jerarquía de memoria.",
       vida: "Cuando un juego tarda en cargar un nivel, está copiando datos del almacenamiento (abajo de la pirámide) a la RAM y a la memoria de la tarjeta gráfica. Con un SSD NVMe, esa espera se reduce mucho.",
       ej: { enun: "Un programa necesita leer un dato que está en el disco duro. ¿Cuántas veces más tarda que si estuviera en la RAM?", pasos: ["Disco duro: unos 10 ms = 10 000 000 ns.", "RAM: unos 80 ns.", "10 000 000 ÷ 80 = 125 000."], res: "Unas 125 000 veces más. Por eso conviene que los datos en uso estén en RAM." },
@@ -311,6 +312,7 @@ Al instalar memoria nueva, muchas veces la placa la hace funcionar a una velocid
 - Para juegos y gráficos integrados: una memoria rápida y en doble canal sí se nota.
 
 ?> Mezclar módulos de distinta velocidad suele funcionar, pero todos trabajarán a la velocidad del más lento.`,
+      form: [["Ancho de banda (MB/s) = MT/s × 8 bytes × número de canales", "DDR4-3200 en doble canal: 3 200 × 8 × 2 = 51 200 MB/s."], ["Latencia (ns) ≈ CL × 2 000 ÷ MT/s", "DDR4-3200 CL16: 16 × 2 000 ÷ 3 200 = 10 ns."]],
       fig: "placa", figTxt: "Dos módulos en las ranuras correctas activan el doble canal.",
       vida: "Si tu PC tiene gráficos integrados y los juegos van lentos, revisar que la RAM esté en doble canal (dos módulos en las ranuras correctas) puede mejorar el rendimiento de forma notable sin gastar mucho.",
       ej: { enun: "Calcula el ancho de banda de DDR5-5600 en un canal y en doble canal.", pasos: ["Un canal: 5 600 MT/s × 8 bytes = 44 800 MB/s ≈ 44,8 GB/s.", "Doble canal: 44,8 × 2 = 89,6 GB/s."], res: "≈ 44,8 GB/s con un módulo y ≈ 89,6 GB/s con dos en doble canal." },

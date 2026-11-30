@@ -133,6 +133,7 @@
     h += '<p class="pregunta-inicial">' + inline(l.preg) + "</p>";
     var cuerpo = seccion("objetivos", Tp.objetivos, "<ul>" + l.obj.map(function (o) { return "<li>" + inline(o) + "</li>"; }).join("") + "</ul>");
     cuerpo += seccion("explicacion", Tp.explicacion, md(l.txt));
+    if (l.form && l.form.length) cuerpo += seccion("formulas", Tp.formulas, '<div class="recuadro formula">' + l.form.map(function (f) { return '<span class="formula-linea">' + inline(f[0]) + "</span><p>" + inline(f[1]) + "</p>"; }).join("") + '</div><p class="sim-nota"><a href="#/formulas">Ver todas las fórmulas del curso</a></p>');
     if (l.fig && window.FIG[l.fig]) cuerpo += seccion("figura", Tp.figura, '<figure class="fig">' + window.FIG[l.fig]() + (l.figTxt ? "<figcaption>" + inline(l.figTxt) + "</figcaption>" : "") + "</figure>");
     if (l.vida) cuerpo += seccion("vida", Tp.vida, md(l.vida));
     if (l.ej) cuerpo += seccion("ejemplo", Tp.ejemplo, "<p><b>Situación:</b> " + inline(l.ej.enun) + '</p><ol class="pasos">' + l.ej.pasos.map(function (p) { return "<li>" + inline(p) + "</li>"; }).join("") + '</ol><div class="recuadro bien"><p><b>Resultado:</b> ' + inline(l.ej.res) + "</p></div>");
@@ -239,6 +240,19 @@
     document.getElementById("filtro-glos").addEventListener("input", function (e) { var q = B.norm(e.target.value); app.querySelectorAll(".glos-item").forEach(function (it) { it.hidden = q && B.norm(it.textContent).indexOf(q) < 0; }); });
     var qs = parseQS(location.hash); if (qs.l) irA("letra-" + qs.l);
     if (term) { var el = document.getElementById("g-" + term); if (el) { el.style.background = "var(--volt-soft)"; irA("g-" + term); } }
+  };
+  R.formulas = function () {
+    titulo("Hoja de fórmulas"); var tot = 0, cal = [];
+    var h = migas([["Inicio", "#/"], ["Fórmulas"]]) + '<h1>Hoja de fórmulas</h1><p class="lead">Todos los cálculos del curso reunidos por módulo: binario, bytes, píxeles, audio y video, procesador, memoria, almacenamiento, energía, redes y seguridad. Puedes imprimir esta página.</p><div class="botones no-imp"><button class="btn sec" onclick="window.print()">' + T.btn.imprimir + "</button></div>";
+    var bloques = "";
+    C.modulos.forEach(function (m) { var fs = []; m.lecciones.forEach(function (l) { (l.form || []).forEach(function (f) { fs.push([f, l]); }); }); if (!fs.length) return; tot += fs.length;
+      bloques += '<h2 id="f-' + m.id + '">M' + m.n + ". " + esc(m.titulo) + '</h2><div class="tabla"><table class="tabla-formulas"><thead><tr><th>Fórmula</th><th>Significado y ejemplo</th><th>Lección</th></tr></thead><tbody>' + fs.map(function (x) { return '<tr><td class="mono"><b>' + inline(x[0][0]) + "</b></td><td>" + inline(x[0][1]) + '</td><td><a href="#/leccion/' + x[1].id + '">' + x[1].id.replace("-", ".") + "</a></td></tr>"; }).join("") + "</tbody></table></div>";
+      if (m.calcs && m.calcs.length) cal.push(m); });
+    h += '<p class="estado">' + tot + ' fórmulas en total.</p><div class="chip-grupo no-imp" role="group" aria-label="Ir a un módulo">' + C.modulos.filter(function (m) { return m.lecciones.some(function (l) { return l.form && l.form.length; }); }).map(function (m) { return '<a class="chip" href="#/formulas#f-' + m.id + '">M' + m.n + "</a>"; }).join("") + "</div>";
+    h += '<div class="recuadro"><p><b>Las tres conversiones que más se usan:</b></p><span class="formula-linea">1 byte = 8 bits</span><span class="formula-linea">MB/s = Mbps ÷ 8</span><span class="formula-linea">1 GiB = 1 073 741 824 bytes (1 TB ≈ 931 GiB)</span></div>';
+    h += bloques;
+    h += '<h2 class="no-imp">Calculadoras para practicar</h2><div class="rejilla no-imp">' + Object.keys(C.calcs).map(function (k) { return '<a class="tarjeta" href="#/calculadora/' + k + '"><span class="etq">' + k + "</span><h3>" + esc(C.calcs[k].t) + "</h3><p>" + esc(C.calcs[k].d) + "</p></a>"; }).join("") + "</div>";
+    app.innerHTML = h;
   };
   R.mitos = function () {
     titulo("Mitos y verdades"); var L = window.MITOS || [];

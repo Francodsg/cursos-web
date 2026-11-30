@@ -263,6 +263,7 @@ Es como comparar dos cocineros: uno mueve las manos más rápido (más GHz), per
 Los procesadores no trabajan siempre a la misma velocidad. Tienen una **frecuencia base** (la que garantizan siempre) y una **frecuencia turbo** (más alta, por ratos, si la temperatura y la energía lo permiten). En reposo, bajan mucho la frecuencia para ahorrar energía.
 
 ?> Para comparar procesadores, mira pruebas de rendimiento con programas reales (lección 4.10), no solo los GHz.`,
+      form: [["Ciclos por segundo = frecuencia (GHz) × 1 000 000 000", "3,5 GHz = 3 500 millones de ciclos por segundo."], ["Duración de un ciclo = 1 ÷ frecuencia", "A 3,5 GHz: 1 ÷ 3 500 000 000 s ≈ 0,29 ns."], ["Instrucciones por segundo ≈ frecuencia × instrucciones por ciclo (IPC)", "Por eso los GHz solos no bastan para comparar procesadores."]],
       fig: "ciclo", figTxt: "En cada tic del reloj el ciclo avanza un paso.",
       vida: "En el Administrador de tareas verás que la velocidad del procesador cambia segundo a segundo: baja cuando no haces nada y sube cuando abres un programa o un juego.",
       ej: { enun: "Un procesador de 3 GHz ejecuta en promedio 4 instrucciones por ciclo. ¿Cuántas instrucciones hace por segundo?", pasos: ["3 GHz = 3 000 millones de ciclos por segundo.", "Instrucciones por segundo = ciclos × instrucciones por ciclo.", "3 000 millones × 4 = 12 000 millones."], res: "Unos 12 000 millones de instrucciones por segundo, en un solo núcleo." },
@@ -310,6 +311,7 @@ Muchos procesadores recientes mezclan **núcleos de rendimiento** (grandes y rá
 
 ## La multitarea
 Aun con un solo núcleo, la computadora parece hacer muchas cosas a la vez porque el [[sistema operativo]] reparte turnos rapidísimos (lección 11.4). Con varios núcleos, varias tareas avanzan **realmente** al mismo tiempo.`,
+      form: [["Tiempo con más núcleos ≈ tiempo original ÷ (núcleos nuevos ÷ núcleos originales) × (1 + pérdida por coordinación)", "Solo en tareas que se pueden repartir; nunca se gana el doble exacto."]],
       fig: "nucleos", figTxt: "Un procesador de cuatro núcleos que comparten la caché L3.",
       vida: "Si solo navegas, escribes y ves videos, 4 a 6 núcleos bastan. Si editas video o haces transmisiones en vivo mientras juegas, notarás la diferencia con 8 núcleos o más.",
       ej: { enun: "Un video tarda 40 minutos en exportarse con 4 núcleos. ¿Cuánto tardará con 8, si la tarea se reparte bien pero se pierde un 20 % en coordinación?", pasos: ["Con el doble de núcleos, el tiempo ideal sería 40 ÷ 2 = 20 minutos.", "Con un 20 % de pérdida, el beneficio real es menor: 20 × 1,2 = 24 minutos.", "Mejora: de 40 a 24 minutos."], res: "Unos 24 minutos: más rápido, pero no el doble." },
@@ -357,6 +359,7 @@ En los programas normales, más del **95 %** de los accesos se resuelven en la c
 La caché está hecha de celdas de 6 transistores (parecidas al biestable de la lección 3.6): es rápida, pero **ocupa mucho espacio en el chip y es cara**. La RAM usa una celda de un transistor y un capacitor: es lenta en comparación, pero barata y densa. Por eso las computadoras combinan memorias rápidas y pequeñas con memorias lentas y grandes: la **jerarquía de memoria** (lección 5.4).
 
 ?> Algunos procesadores para juegos tienen una caché L3 extra grande apilada sobre el chip, porque los juegos aprovechan mucho tener más datos cerca.`,
+      form: [["Tiempo promedio de acceso = % aciertos × tiempo de caché + % fallos × tiempo de RAM", "95 % × 2 ns + 5 % × 80 ns = 5,9 ns."]],
       fig: "jerarquia", figTxt: "Cuanto más cerca del procesador, más rápida y más pequeña es la memoria.",
       vida: "La segunda vez que abres un programa suele abrir más rápido: parte de él quedó en las cachés y en la RAM. La idea de guardar copias cerca está en todas partes: tu navegador también tiene una «caché» con las imágenes de las páginas que ya visitaste.",
       ej: { enun: "Si el 95 % de los accesos tardan 2 ns (caché) y el 5 % tarda 80 ns (RAM), ¿cuál es el tiempo promedio?", pasos: ["Parte de la caché: 0,95 × 2 = 1,9 ns.", "Parte de la RAM: 0,05 × 80 = 4 ns.", "Promedio: 1,9 + 4 = 5,9 ns."], res: "Unos 5,9 ns en promedio, frente a 80 ns sin caché: más de 13 veces más rápido." },
@@ -401,6 +404,7 @@ El número de bits indica el tamaño de los **registros** y de las direcciones d
 Además, los registros de 64 bits manejan números más grandes de una sola vez. Hoy prácticamente todos los procesadores, sistemas y programas son de 64 bits; Windows 11 ya solo existe en 64 bits.
 
 ?> Al descargar un programa, a veces debes elegir «x64» (PC con Intel o AMD) o «ARM64» (equipos con procesador ARM). Si eliges la versión equivocada, no se instalará o funcionará más lento.`,
+      form: [["Direcciones de memoria = 2^(bits de dirección)", "Con 32 bits: 2³² ≈ 4 300 millones de direcciones ≈ 4 GiB de memoria."]],
       fig: "soc", figTxt: "Los chips ARM de los celulares reúnen muchas funciones en un solo SoC.",
       vida: "Cuando Apple cambió sus Mac de procesadores Intel (x86) a sus chips M (ARM) en 2020, usó un traductor llamado Rosetta para que los programas antiguos siguieran funcionando mientras los desarrolladores los adaptaban.",
       ej: { enun: "¿Cuántas direcciones de memoria se pueden numerar con 32 bits y cuánta RAM es eso?", pasos: ["Con 32 bits hay 2³² combinaciones.", "2³² = 4 294 967 296 direcciones.", "Si cada dirección es un byte: 4 294 967 296 bytes = 4 GiB."], res: "Unos 4 GB: el límite de RAM de los sistemas de 32 bits." },
