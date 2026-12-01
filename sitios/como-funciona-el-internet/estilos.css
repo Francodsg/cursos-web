@@ -272,3 +272,4 @@ svg.sim-lienzo{height:auto;max-width:680px;margin:0 auto}
 .mensaje-ficticio .mf-tipo{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .mensaje-ficticio .mf-txt{margin:.5rem 0}
 .mensaje-ficticio .mf-enlace{font-size:.9rem}
+p,li,td,th,label,.enun{overflow-wrap:break-word}
