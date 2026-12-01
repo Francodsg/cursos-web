@@ -241,4 +241,44 @@
     U.boton(bt, "Ver la respuesta", function () { vista.querySelectorAll("select").forEach(function (s) { s.value = correcto(+s.getAttribute("data-i")); s.style.borderColor = ""; }); lec.textContent = MOD[mod.value][0] + ": tú administras " + CAPAS.filter(function (_, i) { return correcto(i) === "tu"; }).join(", ") + "."; }, true);
     pintar();
   };
+
+  // ---------- S30. Órbitas: GEO contra LEO ----------
+  S.S30 = function (c) {
+    var R = 6371, MU = 398600, C = 299792;
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var orb = U.seleccion(ctrl, "s30-o", "Órbita", [["550", "Órbita baja (LEO) · 550 km"], ["1200", "Órbita baja alta · 1 200 km"], ["8000", "Órbita media (MEO) · 8 000 km"], ["20200", "Navegación GPS · 20 200 km"], ["35786", "Geoestacionaria (GEO) · 35 786 km"]], "550", reiniciar);
+    var elev = U.rango(ctrl, "s30-e", "Ángulo mínimo sobre el horizonte", 10, 50, 5, 25, function (v) { return v + "°"; }, calcular);
+    var dib = U.el("div"); c.appendChild(dib); var lec = U.lectura(c);
+    var ang = 0, id = null;
+    function datos() {
+      var h = +orb.value, e = elev.valor() * Math.PI / 180;
+      var lam = Math.acos(R / (R + h) * Math.cos(e)) - e;              // ángulo central de cobertura
+      var frac = (1 - Math.cos(lam)) / 2;                                // fracción de la superficie cubierta
+      var T = 2 * Math.PI * Math.sqrt(Math.pow(R + h, 3) / MU) / 60;    // periodo en minutos
+      var dist = Math.sqrt(Math.pow(R + h, 2) - Math.pow(R * Math.cos(e), 2)) - R * Math.sin(e); // distancia oblicua en el borde
+      var lat = 4 * h / C * 1000, latBorde = 4 * dist / C * 1000;
+      var n = h > 35000 ? 3 : Math.ceil(1 / frac * 1.6);
+      return { h: h, lam: lam, frac: frac, T: T, lat: lat, latBorde: latBorde, n: n, geo: h > 35000 };
+    }
+    function calcular() {
+      var d = datos();
+      var cx = 260, cy = 150, er = 60, rOrb = Math.min(140, er + Math.max(14, Math.log10(1 + d.h / 100) * 34));
+      var sv = U.svg("0 0 520 300", "La Tierra con un satélite en su órbita y la zona que cubre");
+      sv += '<circle cx="' + cx + '" cy="' + cy + '" r="' + rOrb + '" fill="none" stroke="var(--line)" stroke-dasharray="4 4"/>';
+      var a = d.geo ? -Math.PI / 2 : ang - Math.PI / 2, sx = cx + rOrb * Math.cos(a), sy = cy + rOrb * Math.sin(a);
+      var l = d.lam, p1 = [cx + er * Math.cos(a - l), cy + er * Math.sin(a - l)], p2 = [cx + er * Math.cos(a + l), cy + er * Math.sin(a + l)];
+      sv += '<path d="M' + sx.toFixed(1) + "," + sy.toFixed(1) + " L" + p1[0].toFixed(1) + "," + p1[1].toFixed(1) + " A" + er + "," + er + " 0 0,1 " + p2[0].toFixed(1) + "," + p2[1].toFixed(1) + ' Z" fill="var(--senal)" fill-opacity=".18" stroke="var(--senal)"/>';
+      sv += '<circle cx="' + cx + '" cy="' + cy + '" r="' + er + '" fill="var(--accent)" fill-opacity=".25" stroke="var(--accent)"/><text x="' + cx + '" y="' + (cy + 4) + '" font-size="11" text-anchor="middle">Tierra</text>';
+      sv += '<rect x="' + (sx - 6).toFixed(1) + '" y="' + (sy - 4).toFixed(1) + '" width="12" height="8" fill="var(--warn-line)" stroke="currentColor"/>';
+      sv += '<text x="8" y="18" font-size="11">Altura: ' + U.fmt(d.h, 0) + " km (escala comprimida)</text><text x=\"8\" y=\"34\" font-size=\"11\">Cubre ≈ " + U.fmt(d.frac * 100, d.frac < 0.05 ? 2 : 1) + " % de la superficie</text>";
+      dib.innerHTML = sv + "</svg>";
+      lec.textContent = "Latencia mínima solo de propagación (subir y bajar, ida y vuelta, satélite justo encima): ≈ " + U.fmt(d.lat, 0) + " ms\n" +
+        "En el borde de la cobertura (satélite bajo en el horizonte): ≈ " + U.fmt(d.latBorde, 0) + " ms\n" +
+        "Una vuelta a la Tierra: " + (d.geo ? "24 horas (gira junto con la Tierra: parece quieto)" : U.fmt(d.T, 0) + " min (pasa sobre ti y se va)") + "\n" +
+        "Satélites necesarios para cubrir casi toda la Tierra: ≈ " + U.fmt(d.n, 0) + (d.geo ? " (más algunos de reserva; no cubren bien los polos)" : " como mínimo (las constelaciones reales usan muchos más para tener capacidad)") + "\n" +
+        (d.geo ? "Una antena fija apunta siempre al mismo punto, pero cada consulta tarda medio segundo o más." : "Latencia baja como la de una conexión terrestre, pero hacen falta muchos satélites y una antena que los siga.") + "\nCompruébalo con la herramienta H5. (Valores mínimos: en la práctica se suman equipos, estaciones en tierra y fibra.)";
+    }
+    function reiniciar() { if (id) { U.parar(id); id = null; } ang = 0; calcular(); var d = datos(); if (!d.geo) id = U.cada(function () { ang += 2 * Math.PI / 120; calcular(); }, 100); }
+    reiniciar();
+  };
 })();
