@@ -232,3 +232,63 @@
     reiniciar();
   };
 })();
+(function () {
+  "use strict";
+  var S = window.SIMS, U = S._U, esc = U.esc;
+  // ---------- S29. Un clasificador de spam que aprende (Bayes ingenuo de juguete) ----------
+  var BANCO = [
+    ["Ganaste un premio, reclama ya tu dinero gratis", 1], ["Oferta exclusiva solo hoy, haz clic aquí", 1], ["Tu cuenta será bloqueada, verifica tu contraseña", 1],
+    ["Gana dinero desde casa sin experiencia", 1], ["Felicidades, fuiste seleccionado para un regalo gratis", 1], ["Urgente: confirma tus datos bancarios", 1],
+    ["Préstamo inmediato sin buró, haz clic", 1], ["Último aviso: paga ahora para evitar la cancelación", 1], ["Promoción increíble, compra ahora con descuento", 1],
+    ["Mañana es la reunión de padres a las 5", 0], ["¿Vamos al cine el sábado?", 0], ["Te mando la tarea de matemáticas que pediste", 0],
+    ["La práctica de futbol se cambia al jueves", 0], ["Gracias por la foto, quedó muy bonita", 0], ["El examen de historia es el lunes", 0],
+    ["Mamá dice que traigas pan al regresar", 0], ["Ya subí el proyecto a la carpeta compartida", 0], ["Feliz cumpleaños, que pases un gran día", 0]
+  ];
+  var PRUEBA = [["Reclama tu premio gratis ahora", 1], ["Verifica tu cuenta o será bloqueada hoy", 1], ["Dinero rápido desde casa, haz clic", 1], ["Nos vemos en la práctica del jueves", 0], ["¿Me pasas la tarea de historia?", 0], ["La reunión es mañana a las 5", 0], ["Descuento exclusivo en tu compra de hoy", 1], ["Gracias por el regalo de cumpleaños", 0]];
+  var VACIAS = "a al de del el en es la las lo los me mi para por que se su te tu un una y ya o".split(" ");
+  function palabras(t) { return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9 ]/g, " ").split(/\s+/).filter(function (w) { return w.length > 1 && VACIAS.indexOf(w) < 0; }); }
+  function entrenar(ej) {
+    var m = { n: [0, 0], c: [{}, {}], tot: [0, 0], voc: {} };
+    ej.forEach(function (e) { m.n[e[1]]++; palabras(e[0]).forEach(function (w) { m.c[e[1]][w] = (m.c[e[1]][w] || 0) + 1; m.tot[e[1]]++; m.voc[w] = 1; }); });
+    return m;
+  }
+  function prob(m, t) {
+    var V = Object.keys(m.voc).length || 1, lp = [0, 1].map(function (k) { var p = Math.log((m.n[k] + 1) / (m.n[0] + m.n[1] + 2)); palabras(t).forEach(function (w) { p += Math.log(((m.c[k][w] || 0) + 1) / (m.tot[k] + V)); }); return p; });
+    return 1 / (1 + Math.exp(lp[0] - lp[1]));
+  }
+  S._clasificador = { entrenar: entrenar, prob: prob };
+  S.S29 = function (c) {
+    var ej = [];
+    var nota = U.el("p", { "class": "sim-nota" }, "Tú eres quien etiqueta los ejemplos. El modelo cuenta qué palabras aparecen en mensajes de spam y en mensajes normales y, con eso, calcula la probabilidad de que un mensaje nuevo sea spam (un método llamado «Bayes ingenuo»). Todo ocurre en tu navegador."); c.appendChild(nota);
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var tarjeta = U.el("div", { "class": "mensaje-ficticio" }); c.appendChild(tarjeta);
+    var bt2 = U.el("div", { "class": "botones" }); c.appendChild(bt2);
+    var dib = U.el("div"); c.appendChild(dib);
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var dm = U.el("div", { "class": "campo" }); dm.innerHTML = '<label for="s29-t">Prueba tu propio mensaje</label><input id="s29-t" type="text" value="Gana un regalo gratis, haz clic" autocomplete="off">'; ctrl.appendChild(dm);
+    var libre = dm.querySelector("input");
+    var lec = U.lectura(c);
+    var cola = BANCO.slice().sort(function () { return Math.random() - 0.5; }), k = 0;
+    function mostrar() { tarjeta.innerHTML = k < cola.length ? "<b>Ejemplo " + (k + 1) + " de " + cola.length + ":</b> «" + esc(cola[k][0]) + "»" : "<b>Ya etiquetaste todos los ejemplos.</b> Mira la exactitud abajo."; }
+    function etiquetar(v) { if (k >= cola.length) return; ej.push([cola[k][0], v]); k++; mostrar(); pintar(); }
+    var bS = U.boton(bt2, "🚫 Es spam", function () { etiquetar(1); }); var bN = U.boton(bt2, "✉ Es normal", function () { etiquetar(0); }, true);
+    U.boton(bt, "Etiquetar todo correctamente", function () { while (k < cola.length) { ej.push(cola[k]); k++; } mostrar(); pintar(); }, true);
+    U.boton(bt, "Etiquetar con errores (datos sesgados)", function () { while (k < cola.length) { var e = cola[k]; ej.push([e[0], /gratis|regalo|descuento|compra/.test(e[0].toLowerCase()) ? 0 : e[1]]); k++; } mostrar(); pintar(); }, true);
+    U.boton(bt, "Pocos ejemplos (solo 4)", function () { ej = []; var sp = BANCO.filter(function (e) { return e[1]; }).slice(0, 2), no = BANCO.filter(function (e) { return !e[1]; }).slice(0, 2); ej = sp.concat(no); k = cola.length; mostrar(); pintar(); }, true);
+    U.boton(bt, "Borrar y empezar", function () { ej = []; k = 0; cola.sort(function () { return Math.random() - 0.5; }); mostrar(); pintar(); }, true);
+    libre.addEventListener("input", pintar);
+    function pintar() {
+      var m = entrenar(ej), ac = 0;
+      var filas = PRUEBA.map(function (p) { var pr = ej.length ? prob(m, p[0]) : 0.5, dice = pr >= 0.5 ? 1 : 0; if (dice === p[1]) ac++; return [p[0], pr, dice === p[1]]; });
+      var sv = U.svg("0 0 400 " + (PRUEBA.length * 24 + 26), "Probabilidad de spam que asigna el modelo a mensajes de prueba nuevos");
+      sv += '<text x="2" y="12" font-size="11" fill="var(--muted)">Mensajes nuevos · barra = probabilidad de spam</text>';
+      filas.forEach(function (f, i) { var y = 22 + i * 24; sv += '<text x="2" y="' + (y + 12) + '" font-size="11">' + (f[2] ? "✓ " : "✗ ") + esc(f[0].length > 27 ? f[0].slice(0, 26) + "…" : f[0]) + '</text><rect x="200" y="' + (y + 3) + '" width="160" height="12" rx="3" fill="var(--panel2)" stroke="var(--line)"/><rect x="200" y="' + (y + 3) + '" width="' + (160 * f[1]).toFixed(1) + '" height="12" rx="3" fill="' + (f[1] >= 0.5 ? "var(--no)" : "var(--ok)") + '" fill-opacity=".75"/><text x="398" y="' + (y + 13) + '" font-size="11" text-anchor="end">' + Math.round(f[1] * 100) + "%</text>"; });
+      dib.innerHTML = sv + '<line x1="280" y1="20" x2="280" y2="' + (PRUEBA.length * 24 + 22) + '" stroke="currentColor" stroke-dasharray="3 3"/></svg>';
+      var spam = ej.filter(function (e) { return e[1]; }).length;
+      var top = Object.keys(m.voc).map(function (w) { return [w, ((m.c[1][w] || 0) + 1) / ((m.c[0][w] || 0) + 1)]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6).map(function (x) { return x[0]; });
+      var pl = ej.length ? prob(m, libre.value) : 0.5;
+      lec.textContent = "Ejemplos de entrenamiento: " + ej.length + " (" + spam + " spam, " + (ej.length - spam) + " normales)\nExactitud con mensajes nuevos: " + ac + " de " + PRUEBA.length + " (" + Math.round(ac / PRUEBA.length * 100) + " %)\n" + (top.length ? "Palabras que el modelo asocia más con spam: " + top.join(", ") + "\n" : "") + "Tu mensaje «" + libre.value + "»: " + Math.round(pl * 100) + " % de probabilidad de spam → " + (pl >= 0.5 ? "SPAM" : "normal") + "\n" + (ej.length === 0 ? "Etiqueta ejemplos para que el modelo aprenda." : ej.length < 8 ? "Con tan pocos ejemplos el modelo adivina mal: necesita más datos." : ac < PRUEBA.length ? "El modelo se equivoca con algunos mensajes nuevos. Si los ejemplos están mal etiquetados, aprende el error (basura entra, basura sale)." : "Con ejemplos suficientes y bien etiquetados, el modelo generaliza a mensajes que nunca vio.");
+    }
+    mostrar(); pintar();
+  };
+})();
