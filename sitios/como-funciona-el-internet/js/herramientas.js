@@ -210,7 +210,7 @@
     var pool = 0; if (/[a-zñ]/.test(pw)) pool += 27; if (/[A-ZÑ]/.test(pw)) pool += 27; if (/\d/.test(pw)) pool += 10; if (/[^A-Za-zÑñ0-9]/.test(pw)) pool += 33;
     var bits = pw.length ? pw.length * Math.log2(Math.max(pool, 1)) : 0, avisos = [];
     var baja = pw.toLowerCase().replace(/[@4]/g, "a").replace(/3/g, "e").replace(/[1!]/g, "i").replace(/0/g, "o").replace(/\$/g, "s");
-    if (COMUNES.some(function (c) { return baja.indexOf(c) >= 0; })) { bits = Math.min(bits, 16); avisos.push("Contiene una contraseña o palabra muy común: los atacantes la prueban primero (aunque cambies letras por números)."); }
+    if (COMUNES.some(function (c) { return baja.indexOf(c) >= 0 || pw.toLowerCase().indexOf(c) >= 0; })) { bits = Math.min(bits, 16); avisos.push("Contiene una contraseña o palabra muy común: los atacantes la prueban primero (aunque cambies letras por números)."); }
     if (/(.)\1\1/.test(pw)) { bits *= 0.8; avisos.push("Repite el mismo carácter varias veces."); }
     if (/(0123|1234|2345|3456|4567|5678|6789|abcd|qwer|asdf)/i.test(pw)) { bits *= 0.7; avisos.push("Tiene una secuencia de teclado o de números."); }
     if (/(19|20)\d\d/.test(pw)) { bits *= 0.85; avisos.push("Parece incluir un año: los años y las fechas son fáciles de adivinar."); }

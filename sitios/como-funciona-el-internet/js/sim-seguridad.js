@@ -96,3 +96,87 @@
     nuevo();
   };
 })();
+(function () {
+  "use strict";
+  var S = window.SIMS, U = S._U, esc = U.esc;
+  function tiempo(seg) {
+    if (!isFinite(seg) || seg > 1e30) return "más que la edad del universo";
+    if (seg < 1) return "menos de 1 segundo";
+    var a = seg / 31557600;
+    if (a >= 1e9) return U.fmt(a / 1e9, 0) + " mil millones de años" + (a > 1.4e10 ? " (más que la edad del universo)" : "");
+    if (a >= 1e6) return U.fmt(a / 1e6, 0) + " millones de años";
+    if (a >= 1000) return U.fmt(a / 1000, 0) + " mil años";
+    if (a >= 1) return U.fmt(a, a < 10 ? 1 : 0) + " años";
+    return window.NUM.duracion(seg);
+  }
+  // ---------- S26. Medidor de contraseñas ----------
+  S.S26 = function (c) {
+    var F = window.HERR.F;
+    var av = U.el("p", { "class": "sim-nota" }, "⚠ Escribe una contraseña de <b>prueba</b>, parecida a las que usas, pero <b>nunca una real</b>. Nada se guarda ni se envía: el cálculo ocurre en tu navegador.");
+    c.appendChild(av);
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var d = U.el("div", { "class": "campo" }); d.innerHTML = '<label for="s26-p">Contraseña de prueba</label><input id="s26-p" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" value="Lupita2010">'; ctrl.appendChild(d);
+    var inp = d.querySelector("input");
+    var vis = U.seleccion(ctrl, "s26-v", "Mostrar", [["si", "Mostrar lo que escribo"], ["no", "Ocultar con puntos"]], "si", function (v) { inp.type = v === "si" ? "text" : "password"; });
+    var ej = U.el("div", { "class": "botones" }); c.appendChild(ej);
+    [["123456"], ["P@ssw0rd!"], ["Lupita2010"], ["xK9#mQ2v"], ["tortuga-volcan-mango-faro"], ["tortuga-volcan-mango-faro-lluvia-cedro"]].forEach(function (e) { U.boton(ej, e[0], function () { inp.value = e[0]; pintar(); }, true); });
+    var barra = U.el("div", { "class": "barra s26-barra" }, "<i></i>"); c.appendChild(barra);
+    var lec = U.lectura(c);
+    function pintar() {
+      var r = F.fuerza(inp.value), col = ["var(--no)", "var(--no)", "var(--warn-line)", "var(--ok)", "var(--ok)"][r.nivel];
+      var i = barra.querySelector("i"); i.style.width = Math.min(100, r.bits / 100 * 100) + "%"; i.style.background = col;
+      var esc3 = [["Ataque en línea (el sitio limita los intentos: ~100 por segundo)", 100], ["Base robada con hash lento y sal (~10 000 por segundo)", 1e4], ["Base robada mal protegida, con tarjetas gráficas (~10 000 millones por segundo)", 1e10]];
+      lec.textContent = (inp.value ? "Fuerza: " + r.etiqueta + " · " + r.largo + " caracteres · ≈ " + U.fmt(r.bits, 0) + " bits de entropía\n\nTiempo promedio para adivinarla:\n" + esc3.map(function (e) { return "• " + e[0] + ": " + tiempo(Math.pow(2, r.bits) / 2 / e[1]); }).join("\n") + (r.avisos.length ? "\n\nAvisos:\n" + r.avisos.map(function (a) { return "• " + a; }).join("\n") : "\n\nNo se detectaron patrones comunes. Recuerda: además debe ser única y estar en tu gestor.") : "Escribe algo para medirlo.") + "\n\nEstimación educativa: los atacantes reales usan diccionarios y reglas, así que las contraseñas con palabras o datos personales caen mucho antes.";
+    }
+    inp.addEventListener("input", pintar); pintar();
+  };
+
+  // ---------- S27. Cifrado: César y clave pública ----------
+  var ABC = "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ";
+  function quitarAcentos(s) { return s.toUpperCase().replace(/[ÁÀÄ]/g, "A").replace(/[ÉÈË]/g, "E").replace(/[ÍÌÏ]/g, "I").replace(/[ÓÒÖ]/g, "O").replace(/[ÚÙÜ]/g, "U"); }
+  function cesar(t, k) { return quitarAcentos(t).split("").map(function (ch) { var i = ABC.indexOf(ch); return i < 0 ? ch : ABC[((i + k) % 27 + 27) % 27]; }).join(""); }
+  function potMod(b, e, m) { b = BigInt(b) % BigInt(m); e = BigInt(e); m = BigInt(m); var r = 1n; while (e > 0n) { if (e & 1n) r = r * b % m; b = b * b % m; e >>= 1n; } return Number(r); }
+  S._cesar = cesar; S._potMod = potMod;
+  S.S27 = function (c) {
+    var mod = U.seleccion(c, "s27-m", "Parte", [["cesar", "1. Cifrado César (simétrico)"], ["pub", "2. Candado público y llave privada"]], "cesar", function () { pintar(); });
+    var zona = U.el("div"); c.appendChild(zona); var lec = U.lectura(c);
+    function pintar() {
+      zona.innerHTML = ""; lec.textContent = "";
+      if (mod.value === "cesar") {
+        var ct = U.el("div", { "class": "sim-controles" }); zona.appendChild(ct);
+        var dm = U.el("div", { "class": "campo" }); dm.innerHTML = '<label for="s27-t">Mensaje</label><input id="s27-t" type="text" value="NOS VEMOS EN LA BIBLIOTECA" autocomplete="off">'; ct.appendChild(dm);
+        var t = dm.querySelector("input");
+        var k = U.rango(ct, "s27-k", "Clave (desplazamiento)", 1, 26, 1, 3, null, act);
+        var bt = U.el("div", { "class": "botones" }); zona.appendChild(bt);
+        var out = U.el("div", { "class": "sim-lectura" }); zona.appendChild(out);
+        U.boton(bt, "Romper por fuerza bruta (probar las 26 claves)", function () {
+          var cif = cesar(t.value, k.valor()), l = [];
+          for (var j = 1; j <= 26; j++) l.push((j < 10 ? " " : "") + j + ": " + cesar(cif, -j));
+          lec.textContent = "Texto cifrado: " + cif + "\nProbando cada desplazamiento hacia atrás:\n" + l.join("\n") + "\n\n¿Ves el mensaje original en la línea " + k.valor() + "? Con solo 26 claves, una computadora lo rompe al instante.";
+        }, true);
+        U.boton(bt, "Análisis de frecuencia", function () {
+          var cif = cesar(t.value, k.valor()), cnt = {}; cif.split("").forEach(function (ch) { if (ABC.indexOf(ch) >= 0) cnt[ch] = (cnt[ch] || 0) + 1; });
+          var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }).slice(0, 5);
+          var sup = top.length ? (ABC.indexOf(top[0]) - ABC.indexOf("E") + 27) % 27 : 0;
+          lec.textContent = "Letras más frecuentes en el cifrado: " + top.map(function (x) { return x + " (" + cnt[x] + ")"; }).join(", ") + "\nEn español, las más comunes son E y A. Si la más frecuente (" + (top[0] || "—") + ") fuera una E, la clave sería " + sup + " → " + cesar(cif, -sup) + "\n" + (sup === k.valor() ? "¡Acertó! Así se rompían los cifrados de sustitución." : "No acertó con este mensaje corto; con textos largos funciona casi siempre. Prueba suponer que es una A.");
+        }, true);
+        function act() { out.textContent = "Cifrado: " + cesar(t.value, k.valor()) + "\nDescifrado con la misma clave: " + cesar(cesar(t.value, k.valor()), -k.valor()); }
+        t.addEventListener("input", act); act();
+      } else {
+        var N = 3233, E = 17, D = 2753;
+        zona.innerHTML = '<p class="sim-nota">Versión de juguete del algoritmo RSA con números pequeños. Ana generó su par de claves con los primos 61 y 53: <b>candado público</b> (n = 3233, e = 17) que reparte a todos, y <b>llave privada</b> d = 2753 que nunca comparte. En la vida real los números tienen cientos de dígitos.</p>';
+        var ct2 = U.el("div", { "class": "sim-controles" }); zona.appendChild(ct2);
+        var m = U.rango(ct2, "s27-n", "Tu número secreto para Ana", 2, 3000, 1, 1234, null, act2);
+        var bt2 = U.el("div", { "class": "botones" }); zona.appendChild(bt2);
+        var cifr = null, estado = U.el("div", { "class": "sim-lectura" }); zona.appendChild(estado);
+        U.boton(bt2, "1. Cerrar con el candado de Ana", function () { cifr = potMod(m.valor(), E, N); act2(); });
+        U.boton(bt2, "2. Eva intercepta e intenta abrir", function () { if (cifr === null) return; lec.textContent = "Eva ve el número cifrado " + cifr + " y el candado público (3233, 17).\nSin la llave privada no puede abrirlo. Su única opción: descubrir los dos primos que multiplicados dan 3233.\nCon números pequeños lo logra (3233 = 61 × 53)… pero con números de 600 dígitos, todas las computadoras actuales tardarían miles de años."; }, true);
+        U.boton(bt2, "3. Ana abre con su llave privada", function () { if (cifr === null) return; lec.textContent = "Ana calcula " + cifr + "^2753 mod 3233 = " + potMod(cifr, D, N) + "\n" + (potMod(cifr, D, N) === m.valor() ? "✓ ¡Recuperó tu número secreto! Nadie tuvo que compartir una clave secreta antes." : ""); }, true);
+        U.boton(bt2, "Firmar en lugar de cifrar", function () { var f = potMod(m.valor(), D, N); lec.textContent = "FIRMA: Ana «firma» el número " + m.valor() + " con su llave PRIVADA: firma = " + f + "\nCualquiera verifica con el candado PÚBLICO: " + f + "^17 mod 3233 = " + potMod(f, E, N) + (potMod(f, E, N) === m.valor() ? " ✓ coincide: lo firmó Ana y no fue alterado." : "") + "\nSi alguien cambia el número o la firma, la verificación falla."; }, true);
+        function act2() { cifr = cifr === null ? null : potMod(m.valor(), E, N); estado.textContent = "Mensaje: " + m.valor() + "\nCifrado con el candado público (" + m.valor() + "^17 mod 3233): " + (cifr === null ? "— (pulsa 1)" : cifr); }
+        act2();
+      }
+    }
+    pintar();
+  };
+})();
