@@ -60,3 +60,39 @@
     reiniciar();
   };
 })();
+(function () {
+  "use strict";
+  var S = window.SIMS, U = S._U, esc = U.esc;
+  // ---------- S25. ¿Real o falso? ----------
+  S.S25 = function (c) {
+    var M = (window.PHISHING || []).slice(), orden, k, aciertos, resp;
+    var ICO = { correo: "✉ Correo", sms: "💬 SMS", chat: "💬 Mensajería", llamada: "📞 Llamada", web: "🌐 Página web" };
+    var cab = U.el("p", { "class": "sim-nota" }); c.appendChild(cab);
+    var tarjeta = U.el("div", { "class": "mensaje-ficticio" }); c.appendChild(tarjeta);
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var bReal = U.boton(bt, "✓ Es real", function () { responder(false); });
+    var bFalso = U.boton(bt, "✗ Es falso", function () { responder(true); });
+    var bSig = U.boton(bt, "Siguiente mensaje →", function () { if (k >= orden.length) nuevo(); else { k++; mostrar(); } }, true);
+    var lec = U.lectura(c);
+    function nuevo() { orden = M.map(function (_, i) { return i; }).sort(function () { return Math.random() - 0.5; }); k = 0; aciertos = 0; resp = 0; mostrar(); }
+    function mostrar() {
+      if (k >= orden.length) {
+        tarjeta.innerHTML = "<p><b>¡Terminaste los " + orden.length + " mensajes!</b></p><p>Aciertos: " + aciertos + " de " + orden.length + " (" + Math.round(aciertos / orden.length * 100) + " %).</p>";
+        lec.textContent = aciertos >= orden.length * 0.9 ? "Excelente ojo. Recuerda: ante la duda, verifica por otro canal." : "Repasa las señales que se te escaparon en las lecciones 21.2 a 21.5 y vuelve a intentarlo.";
+        bReal.disabled = bFalso.disabled = true; bSig.textContent = "Empezar de nuevo"; bSig.disabled = false;
+        return;
+      }
+      var m = M[orden[k]];
+      cab.textContent = "Mensaje " + (k + 1) + " de " + orden.length + " · aciertos: " + aciertos + " de " + resp + " · todos los mensajes, marcas y dominios son ficticios.";
+      tarjeta.innerHTML = '<div class="mf-tipo">' + esc(ICO[m.tipo] || m.tipo) + '</div><div class="mf-de"><b>De:</b> ' + esc(m.de) + "</div>" + (m.asunto ? '<div class="mf-asunto"><b>Asunto:</b> ' + esc(m.asunto) + "</div>" : "") + '<p class="mf-txt">' + esc(m.txt) + "</p>" + (m.enlace ? '<div class="mf-enlace">' + (/^Adjunto/.test(m.enlace) ? "📎 " + esc(m.enlace) : "🔗 Destino real del enlace: <code>" + esc(m.enlace) + "</code>") + "</div>" : "");
+      bReal.disabled = bFalso.disabled = false; bSig.disabled = true; bSig.textContent = "Siguiente mensaje →"; lec.textContent = "¿Es un mensaje real o un engaño? Lee el remitente, el tono, lo que pide y el destino del enlace.";
+    }
+    function responder(diceFalso) {
+      var m = M[orden[k]], bien = diceFalso === m.falso; resp++; if (bien) aciertos++;
+      bReal.disabled = bFalso.disabled = true; bSig.disabled = false;
+      lec.textContent = (bien ? "✓ ¡Correcto! " : "✗ No. ") + "Este mensaje es " + (m.falso ? "FALSO." : "REAL.") + "\n" + (m.falso ? "Señales de engaño:" : "Por qué parece confiable:") + "\n" + m.senales.map(function (s) { return "• " + s; }).join("\n") + "\n" + m.exp;
+      cab.textContent = "Mensaje " + (k + 1) + " de " + orden.length + " · aciertos: " + aciertos + " de " + resp;
+    }
+    nuevo();
+  };
+})();

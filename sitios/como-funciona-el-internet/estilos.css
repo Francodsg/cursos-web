@@ -268,3 +268,7 @@ svg.sim-lienzo{height:auto;max-width:680px;margin:0 auto}
   .panel,.tarjeta,.quiz,.sim,.certificado{box-shadow:none}
   details{border:0}details>*{display:block}
 }
+.mensaje-ficticio{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;background:var(--panel2);margin:.5rem 0;overflow-wrap:anywhere}
+.mensaje-ficticio .mf-tipo{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.mensaje-ficticio .mf-txt{margin:.5rem 0}
+.mensaje-ficticio .mf-enlace{font-size:.9rem}
