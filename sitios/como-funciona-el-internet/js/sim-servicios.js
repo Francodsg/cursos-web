@@ -123,4 +123,61 @@
     }
     pintar();
   };
+  // ---------- S23. Dominio + DNS + hosting ----------
+  S.S23 = function (c) {
+    var IP = "203.0.113.25";
+    var MIS = [
+      ["libre", "Configuración libre", null],
+      ["m1", "Misión 1: «No se encontró el servidor»", { dom: "ok", ns: "reg", a: "no", www: "cname", tls: "ok", host: "ok" }],
+      ["m2", "Misión 2: www no funciona", { dom: "ok", ns: "reg", a: "ok", www: "no", tls: "ok", host: "ok" }],
+      ["m3", "Misión 3: aparece la página de otra persona", { dom: "ok", ns: "reg", a: "viejo", www: "cname", tls: "ok", host: "ok" }],
+      ["m4", "Misión 4: cambié los NS y nada funciona", { dom: "ok", ns: "host", a: "ok", www: "cname", tls: "ok", host: "ok" }],
+      ["m5", "Misión 5: «Tu conexión no es privada»", { dom: "ok", ns: "reg", a: "ok", www: "cname", tls: "venc", host: "ok" }],
+      ["m6", "Misión 6: error 404 y dominio por vencer", { dom: "venc", ns: "reg", a: "ok", www: "cname", tls: "ok", host: "sinindex" }]
+    ];
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var mis = U.seleccion(ctrl, "s23-m", "Escenario", MIS.map(function (m) { return [m[0], m[1]]; }), "m1", function (v) { cargar(v); });
+    var C = {};
+    C.dom = U.seleccion(ctrl, "s23-d", "Dominio mipanaderia.ejemplo", [["ok", "Registrado y vigente"], ["venc", "Vencido (no se renovó)"]], "ok", pintar);
+    C.ns = U.seleccion(ctrl, "s23-n", "Servidores de nombres (NS)", [["reg", "Los del registrador (ahí editas los registros)"], ["host", "Los del hosting (pero los registros siguen en el registrador)"], ["mal", "Mal escritos"]], "reg", pintar);
+    C.a = U.seleccion(ctrl, "s23-a", "Registro A de @", [["no", "Sin registro"], ["ok", "A → " + IP + " (tu hosting)"], ["viejo", "A → 198.51.100.7 (servidor anterior)"]], "ok", pintar);
+    C.www = U.seleccion(ctrl, "s23-w", "Registro de www", [["no", "Sin registro"], ["cname", "CNAME → mipanaderia.ejemplo"]], "cname", pintar);
+    C.tls = U.seleccion(ctrl, "s23-t", "Certificado TLS", [["ok", "Vigente para el dominio y www"], ["solo", "Solo para el dominio (sin www)"], ["venc", "Vencido"], ["no", "Sin certificado"]], "ok", pintar);
+    C.host = U.seleccion(ctrl, "s23-h", "Hosting", [["ok", "Activo, con index.html"], ["sinindex", "Activo, pero sin index.html"], ["susp", "Suspendido por falta de pago"]], "ok", pintar);
+    var url = U.seleccion(ctrl, "s23-u", "Dirección que escribes", [["raiz", "https://mipanaderia.ejemplo"], ["www", "https://www.mipanaderia.ejemplo"]], "raiz", pintar);
+    var dib = U.el("div"); c.appendChild(dib); var lec = U.lectura(c);
+    function v(k) { return C[k].value; }
+    function cargar(id) { var m = MIS.filter(function (x) { return x[0] === id; })[0]; if (m && m[2]) Object.keys(m[2]).forEach(function (k) { C[k].value = m[2][k]; }); pintar(); }
+    function probar(nombre) {
+      // devuelve [pasos, mensaje final, ok]
+      var p = [];
+      if (v("dom") === "venc") return [[["DNS", false]], "No se encontró el servidor: el dominio venció. Renuévalo en tu registrador (y activa la renovación automática).", false];
+      if (v("ns") === "mal") return [[["DNS", false]], "No se encontró el servidor: los NS no existen, nadie responde por el dominio. Corrige los servidores de nombres.", false];
+      if (v("ns") === "host") return [[["DNS", false]], "No se encontró el servidor: los NS apuntan al hosting, pero tus registros están en el registrador. Vuelve a poner los NS del registrador o copia los registros al hosting.", false];
+      var reg = nombre === "www" ? (v("www") === "cname" ? v("a") : "no") : v("a");
+      if (reg === "no") return [[["DNS", false]], nombre === "www" ? "No se encontró el servidor para www: falta el CNAME de www." : "No se encontró el servidor: falta el registro A del dominio.", false];
+      p.push(["DNS", true]);
+      if (reg === "viejo") return [p.concat([["Servidor", false]]), "Carga la página del servidor anterior (198.51.100.7): el registro A apunta a otra IP. Cámbialo a " + IP + " y espera el TTL.", false];
+      if (v("host") === "susp") return [p.concat([["Servidor", false]]), "El servidor responde «cuenta suspendida»: paga o renueva el hosting.", false];
+      p.push(["Servidor", true]);
+      var t = v("tls");
+      if (t === "no" || t === "venc" || (t === "solo" && nombre === "www")) return [p.concat([["TLS", false]]), "«Tu conexión no es privada»: " + (t === "no" ? "no hay certificado; actívalo (Let's Encrypt es gratis)." : t === "venc" ? "el certificado venció; activa la renovación automática." : "el certificado no cubre www; inclúyelo."), false];
+      p.push(["TLS", true]);
+      if (v("host") === "sinindex") return [p.concat([["Página", false]]), "Error 404: el hosting no tiene index.html en la carpeta principal. Sube tu página con ese nombre.", false];
+      p.push(["Página", true]);
+      return [p, "✓ ¡Tu sitio carga con el candado!", true];
+    }
+    function pintar() {
+      var nombre = url.value, r = probar(nombre), pasos = ["DNS", "Servidor", "TLS", "Página"];
+      var est = {}; r[0].forEach(function (x) { est[x[0]] = x[1]; });
+      var etq = { DNS: "DNS (nombre → IP)", Servidor: "Hosting", TLS: "Candado TLS", Página: "index.html" };
+      var sv = U.svg("0 0 560 120", "Camino del navegador al sitio") + '<rect x="4" y="38" width="80" height="44" rx="8" fill="none" stroke="currentColor"/><text x="44" y="64" font-size="11" text-anchor="middle">Navegador</text>';
+      pasos.forEach(function (p, i) { var x = 112 + i * 112, s = est[p], col = s === true ? "var(--ok)" : s === false ? "var(--no)" : "var(--muted)";
+        sv += '<line x1="' + (x - 26) + '" y1="60" x2="' + x + '" y2="60" stroke="' + col + '" stroke-width="2"/><rect x="' + x + '" y="34" width="92" height="52" rx="8" fill="' + col + '" fill-opacity=".15" stroke="' + col + '"/><text x="' + (x + 46) + '" y="57" font-size="9.5" text-anchor="middle">' + esc(etq[p]) + '</text><text x="' + (x + 46) + '" y="75" font-size="13" text-anchor="middle" fill="' + col + '">' + (s === true ? "✓" : s === false ? "✗" : "—") + "</text>"; });
+      dib.innerHTML = sv + "</svg>";
+      var otro = probar(nombre === "www" ? "raiz" : "www");
+      lec.textContent = (nombre === "www" ? "https://www.mipanaderia.ejemplo" : "https://mipanaderia.ejemplo") + "\n" + r[1] + "\n\nLa otra dirección (" + (nombre === "www" ? "sin www" : "con www") + "): " + (otro[2] ? "también carga ✓" : "falla ✗") + "." + (r[2] && otro[2] && mis.value !== "libre" ? "\n🎉 Misión resuelta: el sitio carga con y sin www." : "");
+    }
+    cargar("m1");
+  };
 })();
