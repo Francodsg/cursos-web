@@ -180,3 +180,55 @@
     pintar();
   };
 })();
+(function () {
+  "use strict";
+  var S = window.SIMS, U = S._U, esc = U.esc;
+  // ---------- S28. Casa inteligente ----------
+  S.S28 = function (c) {
+    var ctrl = U.el("div", { "class": "sim-controles" }); c.appendChild(ctrl);
+    var inet = U.seleccion(ctrl, "s28-i", "Internet de la casa", [["si", "Funciona"], ["no", "Caído"]], "si", pintar);
+    var modo = U.seleccion(ctrl, "s28-m", "Dónde se ejecutan las reglas", [["nube", "En la nube del fabricante"], ["local", "En una central local (también hay nube para el control remoto)"]], "nube", pintar);
+    var pw = U.seleccion(ctrl, "s28-p", "Contraseña de la cámara", [["fab", "La de fábrica (admin / admin)"], ["unica", "Única y larga (en el gestor)"]], "fab", pintar);
+    var red = U.seleccion(ctrl, "s28-r", "Red de los aparatos", [["misma", "La misma red que las computadoras"], ["iot", "Red IoT separada"]], "misma", pintar);
+    var dib = U.el("div"); c.appendChild(dib);
+    var bt = U.el("div", { "class": "botones" }); c.appendChild(bt);
+    var lec = U.lectura(c);
+    var st, log;
+    function reiniciar() { st = { foco: false, aire: true, ventana: false, puerta: "abierta", sala: true, camara: "ok", pc: "ok" }; log = ["Casa lista. Son las 21:00 (de noche)."]; pintar(); }
+    function regla(nombre, fn) {
+      if (modo.value === "nube" && inet.value === "no") { log.push("✗ Regla «" + nombre + "»: no se ejecutó (las reglas viven en la nube y no hay internet)."); return; }
+      fn(); log.push("✓ Regla «" + nombre + "» ejecutada " + (modo.value === "local" ? "en la central local" : "en la nube") + ".");
+    }
+    function pintar() {
+      var on = "var(--warn-line)", off = "var(--muted)";
+      var sv = U.svg("0 0 520 230", "Plano de una casa inteligente con foco, aire, ventana, cerradura, cámara y computadora");
+      sv += '<rect x="10" y="10" width="500" height="200" rx="10" fill="none" stroke="currentColor"/><line x1="260" y1="10" x2="260" y2="210" stroke="var(--line)"/><text x="20" y="28" font-size="11">Entrada</text><text x="270" y="28" font-size="11">Sala</text>';
+      function ap(x, y, ico, etq, col, est) { return '<circle cx="' + x + '" cy="' + y + '" r="20" fill="' + col + '" fill-opacity=".25" stroke="' + col + '"/><text x="' + x + '" y="' + (y + 5) + '" font-size="15" text-anchor="middle">' + ico + '</text><text x="' + x + '" y="' + (y + 36) + '" font-size="10" text-anchor="middle">' + esc(etq) + '</text><text x="' + x + '" y="' + (y + 48) + '" font-size="9.5" text-anchor="middle" fill="var(--muted)">' + esc(est) + "</text>"; }
+      sv += ap(70, 75, "💡", "Foco entrada", st.foco ? on : off, st.foco ? "encendido" : "apagado");
+      sv += ap(190, 75, "🔒", "Cerradura", st.puerta === "cerrada" ? "var(--ok)" : off, st.puerta);
+      sv += ap(70, 155, "📷", "Cámara", st.camara === "ok" ? "var(--ok)" : "var(--no)", st.camara === "ok" ? "normal" : "¡en una botnet!");
+      sv += ap(320, 75, "❄", "Aire", st.aire ? "var(--senal)" : off, st.aire ? "encendido" : "apagado");
+      sv += ap(440, 75, "🪟", "Ventana", st.ventana ? "var(--warn-line)" : off, st.ventana ? "abierta" : "cerrada");
+      sv += ap(320, 155, "💡", "Luz sala", st.sala ? on : off, st.sala ? "encendida" : "apagada");
+      sv += ap(440, 155, "💻", "Computadora", st.pc === "ok" ? "var(--ok)" : "var(--no)", st.pc === "ok" ? "a salvo" : "atacada");
+      sv += '<text x="20" y="225" font-size="10" fill="' + (inet.value === "si" ? "var(--ok)" : "var(--no)") + '">Internet: ' + (inet.value === "si" ? "funciona" : "caído") + "</text>";
+      dib.innerHTML = sv + "</svg>";
+      lec.textContent = log.slice(-7).join("\n");
+    }
+    U.boton(bt, "🚶 Movimiento en la entrada", function () { log.push("— El sensor de movimiento detecta a alguien en la entrada."); regla("De noche, si hay movimiento, enciende el foco de la entrada", function () { st.foco = true; }); pintar(); });
+    U.boton(bt, "🪟 Abrir la ventana", function () { st.ventana = true; log.push("— Alguien abre la ventana con el aire encendido."); regla("Si la ventana se abre, apaga el aire", function () { st.aire = false; }); pintar(); }, true);
+    U.boton(bt, "🚪 Salir de casa", function () { log.push("— Toda la familia sale y pulsa «Salí de casa» en la app."); if (inet.value === "no") { log.push("✗ La app del celular no llega a la casa: no hay internet. Hay que apagar a mano y cerrar con llave."); } else regla("Al salir, apaga luces y cierra la puerta", function () { st.sala = false; st.foco = false; st.puerta = "cerrada"; }); pintar(); }, true);
+    U.boton(bt, "🔘 Usar el interruptor de pared", function () { st.sala = !st.sala; log.push("✓ Interruptor manual: la luz de la sala " + (st.sala ? "se encendió" : "se apagó") + " (no necesita internet)."); pintar(); }, true);
+    U.boton(bt, "🕷 Un escáner de internet prueba contraseñas", function () {
+      log.push("— Un programa automático (como Mirai) recorre internet probando contraseñas de fábrica…");
+      if (inet.value === "no") log.push("· Sin internet, el escáner no llega a la casa… pero en cuanto vuelva la conexión, lo intentará de nuevo.");
+      else if (pw.value === "unica") log.push("✓ La cámara rechazó admin/admin y las otras 60 contraseñas comunes. Ataque fallido.");
+      else { st.camara = "botnet"; log.push("✗ Entró con admin/admin: la cámara ahora forma parte de una botnet y sus imágenes pueden verse.");
+        if (red.value === "misma") { st.pc = "atacada"; log.push("✗ Desde la cámara, el atacante ve la computadora de la casa en la misma red e intenta entrar."); }
+        else log.push("✓ La red IoT separada contiene el daño: desde la cámara no se ve la computadora."); }
+      pintar();
+    }, true);
+    U.boton(bt, "Reiniciar", reiniciar, true);
+    reiniciar();
+  };
+})();
