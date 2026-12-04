@@ -1,6 +1,6 @@
 # Plan del sitio 20: curso web «Cómo administrar un abarrotes, un minisúper, una franquicia o un mercado»
 
-> **Estado: plan propuesto, en espera de aprobación.** Todavía no hay código del curso. Carpeta prevista: `sitios/como-administrar-un-abarrotes/`. Solo en español.
+> **Estado: construido.** El curso está en `sitios/como-administrar-un-abarrotes/` (32 módulos, 227 lecciones, 16 simuladores, 17 calculadoras). Solo en español.
 
 ## Contexto
 
